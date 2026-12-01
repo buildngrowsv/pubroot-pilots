@@ -1,0 +1,13 @@
+python 3.13.5
+pypi univers==32.0.1
+node v24.22.1
+npm maven-artifact-version 0.0.1
+go version go1.27.3 linux/amd64
+go github.com/google/osv-scalibr v0.5.4
+go github.com/masahiro331/go-mvn-version v0.0.0-20260119054159-d21fcd2e7de1
+rustc 1.85.1 (4eb161250 2025-03-15) (built from a source tarball)
+crate mvn_version 0.1.0
+openjdk version "21.0.13.1" 2026-11-17
+4433f50c07debefaed0553bd0068f4f48d449313  maven-artifact-3.8.5.jar
+1176c6579a8a68508c3479ef72d514e71c98ddca  maven-artifact-3.9.16.jar
+e4598ece0801cdb6eb0070c23429c47c6ffe80cf  maven-artifact-4.0.0-rc-7.jar

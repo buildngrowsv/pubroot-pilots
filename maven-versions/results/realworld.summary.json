@@ -1,0 +1,82 @@
+{
+ "families": {
+  "mvn": {
+   "cases_with_deviation": [],
+   "libs": {
+    "go-mvn-version": {
+     "agree": 127906,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 127906,
+     "wrong": 0
+    },
+    "maven-artifact 3.8.5": {
+     "agree": 127906,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 127906,
+     "wrong": 0
+    },
+    "maven-artifact 4.0.0-rc-7": {
+     "agree": 127906,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 127906,
+     "wrong": 0
+    },
+    "maven-artifact-version": {
+     "agree": 127906,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 127906,
+     "wrong": 0
+    },
+    "mvn_version": {
+     "agree": 127906,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 127906,
+     "wrong": 0
+    },
+    "osv-scalibr": {
+     "agree": 127906,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 127906,
+     "wrong": 0
+    },
+    "univers": {
+     "agree": 127906,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 127906,
+     "wrong": 0
+    }
+   },
+   "n": 127906,
+   "split_cases": 0
+  }
+ },
+ "n_cases": 127906
+}

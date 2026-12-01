@@ -1,0 +1,105 @@
+{
+ "families": {
+  "mvn": {
+   "cases_with_deviation": [
+    "osv-029284",
+    "osv-035055",
+    "osv-071350",
+    "osv-131936",
+    "osv-229260",
+    "osv-229261",
+    "osv-229317",
+    "osv-229318",
+    "osv-229464",
+    "osv-229465",
+    "osv-229555",
+    "osv-229556",
+    "osv-229675",
+    "osv-229676",
+    "osv-229696",
+    "osv-229697",
+    "osv-257586",
+    "osv-257588",
+    "osv-258741",
+    "osv-258742",
+    "osv-366510",
+    "osv-376778"
+   ],
+   "libs": {
+    "go-mvn-version": {
+     "agree": 409081,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 409081,
+     "wrong": 0
+    },
+    "maven-artifact 3.8.5": {
+     "agree": 409081,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 409081,
+     "wrong": 0
+    },
+    "maven-artifact 4.0.0-rc-7": {
+     "agree": 409080,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 409081,
+     "wrong": 1
+    },
+    "maven-artifact-version": {
+     "agree": 409080,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 409081,
+     "wrong": 1
+    },
+    "mvn_version": {
+     "agree": 409081,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 409081,
+     "wrong": 0
+    },
+    "osv-scalibr": {
+     "agree": 409080,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 409081,
+     "wrong": 1
+    },
+    "univers": {
+     "agree": 409061,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 409081,
+     "wrong": 20
+    }
+   },
+   "n": 409081,
+   "split_cases": 22
+  }
+ },
+ "n_cases": 409081
+}

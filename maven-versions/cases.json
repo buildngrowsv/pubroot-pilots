@@ -1,0 +1,751 @@
+[
+ {
+  "id": "mvn-Q01",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-alpha1",
+  "b": "1.0-beta1"
+ },
+ {
+  "id": "mvn-Q02",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-beta1",
+  "b": "1.0-milestone1"
+ },
+ {
+  "id": "mvn-Q03",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-milestone1",
+  "b": "1.0-rc1"
+ },
+ {
+  "id": "mvn-Q04",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-rc1",
+  "b": "1.0-SNAPSHOT"
+ },
+ {
+  "id": "mvn-Q05",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-SNAPSHOT",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-Q06",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0",
+  "b": "1.0-sp1"
+ },
+ {
+  "id": "mvn-Q07",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-a1",
+  "b": "1.0-alpha1"
+ },
+ {
+  "id": "mvn-Q08",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-b1",
+  "b": "1.0-beta1"
+ },
+ {
+  "id": "mvn-Q09",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-m1",
+  "b": "1.0-milestone1"
+ },
+ {
+  "id": "mvn-Q10",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-cr1",
+  "b": "1.0-rc1"
+ },
+ {
+  "id": "mvn-Q11",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-ga",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-Q12",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-final",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-Q13",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-release",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-Q14",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-alpha",
+  "b": "1.0-alpha1"
+ },
+ {
+  "id": "mvn-Q15",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-alpha-1",
+  "b": "1.0-alpha1"
+ },
+ {
+  "id": "mvn-Q16",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-preview",
+  "b": "1.0-rc1"
+ },
+ {
+  "id": "mvn-Q17",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0-a",
+  "b": "1.0-alpha"
+ },
+ {
+  "id": "mvn-Q18",
+  "fam": "mvn",
+  "group": "Q",
+  "a": "1.0a1",
+  "b": "1.0-alpha-1"
+ },
+ {
+  "id": "mvn-C01",
+  "fam": "mvn",
+  "group": "C",
+  "a": "1.0-RC1",
+  "b": "1.0-rc1"
+ },
+ {
+  "id": "mvn-C02",
+  "fam": "mvn",
+  "group": "C",
+  "a": "1.0.Final",
+  "b": "1.0.final"
+ },
+ {
+  "id": "mvn-C03",
+  "fam": "mvn",
+  "group": "C",
+  "a": "1.0-SNAPSHOT",
+  "b": "1.0-snapshot"
+ },
+ {
+  "id": "mvn-C04",
+  "fam": "mvn",
+  "group": "C",
+  "a": "1.0-ALPHA1",
+  "b": "1.0-alpha1"
+ },
+ {
+  "id": "mvn-C05",
+  "fam": "mvn",
+  "group": "C",
+  "a": "1.0-FOO",
+  "b": "1.0-foo"
+ },
+ {
+  "id": "mvn-P01",
+  "fam": "mvn",
+  "group": "P",
+  "a": "1",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-P02",
+  "fam": "mvn",
+  "group": "P",
+  "a": "1",
+  "b": "1.0.0"
+ },
+ {
+  "id": "mvn-P03",
+  "fam": "mvn",
+  "group": "P",
+  "a": "1.0.0.0.0",
+  "b": "1"
+ },
+ {
+  "id": "mvn-P04",
+  "fam": "mvn",
+  "group": "P",
+  "a": "1-0",
+  "b": "1"
+ },
+ {
+  "id": "mvn-P05",
+  "fam": "mvn",
+  "group": "P",
+  "a": "1.0.0-0",
+  "b": "1"
+ },
+ {
+  "id": "mvn-P06",
+  "fam": "mvn",
+  "group": "P",
+  "a": "1.ga",
+  "b": "1"
+ },
+ {
+  "id": "mvn-P07",
+  "fam": "mvn",
+  "group": "P",
+  "a": "1.0-final",
+  "b": "1.0.0"
+ },
+ {
+  "id": "mvn-P08",
+  "fam": "mvn",
+  "group": "P",
+  "a": "1.0.0",
+  "b": "1.0.0.0-final"
+ },
+ {
+  "id": "mvn-P09",
+  "fam": "mvn",
+  "group": "P",
+  "a": "1-0.0",
+  "b": "1"
+ },
+ {
+  "id": "mvn-P10",
+  "fam": "mvn",
+  "group": "P",
+  "a": "1.0-0.0.0",
+  "b": "1"
+ },
+ {
+  "id": "mvn-S01",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1.0.0.RC1",
+  "b": "1.0.0-RC2"
+ },
+ {
+  "id": "mvn-S02",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1.0.X",
+  "b": "1-X"
+ },
+ {
+  "id": "mvn-S03",
+  "fam": "mvn",
+  "group": "S",
+  "a": "2.0.a",
+  "b": "2-1"
+ },
+ {
+  "id": "mvn-S04",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1.0.0.abc1",
+  "b": "1.0.0-abc2"
+ },
+ {
+  "id": "mvn-S05",
+  "fam": "mvn",
+  "group": "S",
+  "a": "2-abc",
+  "b": "2.0.abc"
+ },
+ {
+  "id": "mvn-S06",
+  "fam": "mvn",
+  "group": "S",
+  "a": "2.0.0.a",
+  "b": "2.0.a"
+ },
+ {
+  "id": "mvn-S07",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1-0.alpha",
+  "b": "1"
+ },
+ {
+  "id": "mvn-S08",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1-0.beta",
+  "b": "1"
+ },
+ {
+  "id": "mvn-S09",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1a1",
+  "b": "1-a-1"
+ },
+ {
+  "id": "mvn-S10",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1.0alpha1",
+  "b": "1.0-alpha1"
+ },
+ {
+  "id": "mvn-S11",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1.0-1",
+  "b": "1.0.1"
+ },
+ {
+  "id": "mvn-S12",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1.0-1",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-S13",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1.0.1",
+  "b": "1.0-SNAPSHOT"
+ },
+ {
+  "id": "mvn-S14",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1-1",
+  "b": "1.1"
+ },
+ {
+  "id": "mvn-S15",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1.0.RC2",
+  "b": "1.0-RC3"
+ },
+ {
+  "id": "mvn-S16",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1.0-RC3",
+  "b": "1.0.1"
+ },
+ {
+  "id": "mvn-S17",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1-sp",
+  "b": "1-ga"
+ },
+ {
+  "id": "mvn-S18",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1-sp.1",
+  "b": "1-ga.1"
+ },
+ {
+  "id": "mvn-S19",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1-sp-1",
+  "b": "1-ga-1"
+ },
+ {
+  "id": "mvn-S20",
+  "fam": "mvn",
+  "group": "S",
+  "a": "1.0-alpha.1",
+  "b": "1.0-alpha-1"
+ },
+ {
+  "id": "mvn-N01",
+  "fam": "mvn",
+  "group": "N",
+  "a": "1.01",
+  "b": "1.1"
+ },
+ {
+  "id": "mvn-N02",
+  "fam": "mvn",
+  "group": "N",
+  "a": "1.001",
+  "b": "1.01"
+ },
+ {
+  "id": "mvn-N03",
+  "fam": "mvn",
+  "group": "N",
+  "a": "1.2147483647",
+  "b": "1.2147483648"
+ },
+ {
+  "id": "mvn-N04",
+  "fam": "mvn",
+  "group": "N",
+  "a": "1.9223372036854775807",
+  "b": "1.9223372036854775808"
+ },
+ {
+  "id": "mvn-N05",
+  "fam": "mvn",
+  "group": "N",
+  "a": "1.99999999999999999999999",
+  "b": "1.100000000000000000000000"
+ },
+ {
+  "id": "mvn-N06",
+  "fam": "mvn",
+  "group": "N",
+  "a": "20040616",
+  "b": "3.2.2"
+ },
+ {
+  "id": "mvn-N07",
+  "fam": "mvn",
+  "group": "N",
+  "a": "1.0.10",
+  "b": "1.0.9"
+ },
+ {
+  "id": "mvn-N08",
+  "fam": "mvn",
+  "group": "N",
+  "a": "2147483648",
+  "b": "2147483647"
+ },
+ {
+  "id": "mvn-N09",
+  "fam": "mvn",
+  "group": "N",
+  "a": "0",
+  "b": "0.0.0"
+ },
+ {
+  "id": "mvn-T01",
+  "fam": "mvn",
+  "group": "T",
+  "a": "1.0-20240101.123456-1",
+  "b": "1.0-SNAPSHOT"
+ },
+ {
+  "id": "mvn-T02",
+  "fam": "mvn",
+  "group": "T",
+  "a": "1.0-20240101.123456-1",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-T03",
+  "fam": "mvn",
+  "group": "T",
+  "a": "1.0-20240101.123456-2",
+  "b": "1.0-20240101.123456-10"
+ },
+ {
+  "id": "mvn-T04",
+  "fam": "mvn",
+  "group": "T",
+  "a": "1.0-SNAPSHOT",
+  "b": "1.0-rc1"
+ },
+ {
+  "id": "mvn-T05",
+  "fam": "mvn",
+  "group": "T",
+  "a": "1.0-alpha-SNAPSHOT",
+  "b": "1.0-alpha"
+ },
+ {
+  "id": "mvn-U01",
+  "fam": "mvn",
+  "group": "U",
+  "a": "1.0-foo",
+  "b": "1.0-sp"
+ },
+ {
+  "id": "mvn-U02",
+  "fam": "mvn",
+  "group": "U",
+  "a": "1.0-foo",
+  "b": "1.0-bar"
+ },
+ {
+  "id": "mvn-U03",
+  "fam": "mvn",
+  "group": "U",
+  "a": "1.0-jre",
+  "b": "1.0-android"
+ },
+ {
+  "id": "mvn-U04",
+  "fam": "mvn",
+  "group": "U",
+  "a": "1.0.RELEASE",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-U05",
+  "fam": "mvn",
+  "group": "U",
+  "a": "1.0.RELEASE",
+  "b": "1.0.Final"
+ },
+ {
+  "id": "mvn-U06",
+  "fam": "mvn",
+  "group": "U",
+  "a": "1.0-foo",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-U07",
+  "fam": "mvn",
+  "group": "U",
+  "a": "1.0-foo1",
+  "b": "1.0-foo10"
+ },
+ {
+  "id": "mvn-U08",
+  "fam": "mvn",
+  "group": "U",
+  "a": "1.0-dev",
+  "b": "1.0-alpha"
+ },
+ {
+  "id": "mvn-U09",
+  "fam": "mvn",
+  "group": "U",
+  "a": "1.0-incubating",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-U10",
+  "fam": "mvn",
+  "group": "U",
+  "a": "1.0-beta-jre",
+  "b": "1.0-jre"
+ },
+ {
+  "id": "mvn-R01",
+  "fam": "mvn",
+  "group": "R",
+  "a": "2.15.0-rc1",
+  "b": "2.15.0"
+ },
+ {
+  "id": "mvn-R02",
+  "fam": "mvn",
+  "group": "R",
+  "a": "2.0-beta9",
+  "b": "2.0-rc1"
+ },
+ {
+  "id": "mvn-R03",
+  "fam": "mvn",
+  "group": "R",
+  "a": "4.1.100.Final",
+  "b": "4.1.99.Final"
+ },
+ {
+  "id": "mvn-R04",
+  "fam": "mvn",
+  "group": "R",
+  "a": "5.10.0-M1",
+  "b": "5.10.0-RC1"
+ },
+ {
+  "id": "mvn-R05",
+  "fam": "mvn",
+  "group": "R",
+  "a": "5.3.9",
+  "b": "5.3.10"
+ },
+ {
+  "id": "mvn-R06",
+  "fam": "mvn",
+  "group": "R",
+  "a": "33.0.0-jre",
+  "b": "33.0.0-android"
+ },
+ {
+  "id": "mvn-R07",
+  "fam": "mvn",
+  "group": "R",
+  "a": "6.4.0.CR1",
+  "b": "6.4.0.Final"
+ },
+ {
+  "id": "mvn-R08",
+  "fam": "mvn",
+  "group": "R",
+  "a": "2.13.0-M5",
+  "b": "2.13.0-RC1"
+ },
+ {
+  "id": "mvn-R09",
+  "fam": "mvn",
+  "group": "R",
+  "a": "5.0.0.M1",
+  "b": "5.0.0.RC1"
+ },
+ {
+  "id": "mvn-R10",
+  "fam": "mvn",
+  "group": "R",
+  "a": "5.0.0.RC1",
+  "b": "5.0.0.RELEASE"
+ },
+ {
+  "id": "mvn-R11",
+  "fam": "mvn",
+  "group": "R",
+  "a": "2.17.1",
+  "b": "2.17.0-rc1"
+ },
+ {
+  "id": "mvn-R12",
+  "fam": "mvn",
+  "group": "R",
+  "a": "1.9.20-Beta",
+  "b": "1.9.20-RC"
+ },
+ {
+  "id": "mvn-R13",
+  "fam": "mvn",
+  "group": "R",
+  "a": "3.0.0-beta-1",
+  "b": "3.0.0-alpha-9"
+ },
+ {
+  "id": "mvn-R14",
+  "fam": "mvn",
+  "group": "R",
+  "a": "1.0.0.Beta1",
+  "b": "1.0.0.CR1"
+ },
+ {
+  "id": "mvn-R15",
+  "fam": "mvn",
+  "group": "R",
+  "a": "9.4.53.v20231009",
+  "b": "9.4.9.v20180320"
+ },
+ {
+  "id": "mvn-R16",
+  "fam": "mvn",
+  "group": "R",
+  "a": "1.78.1",
+  "b": "1.78"
+ },
+ {
+  "id": "mvn-R17",
+  "fam": "mvn",
+  "group": "R",
+  "a": "4.0.0-rc-7",
+  "b": "4.0.0-beta-5"
+ },
+ {
+  "id": "mvn-R18",
+  "fam": "mvn",
+  "group": "R",
+  "a": "2.0.0-M1",
+  "b": "2.0.0.M1"
+ },
+ {
+  "id": "mvn-E01",
+  "fam": "mvn",
+  "group": "E",
+  "a": "",
+  "b": "1"
+ },
+ {
+  "id": "mvn-E02",
+  "fam": "mvn",
+  "group": "E",
+  "a": "1..0",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-E03",
+  "fam": "mvn",
+  "group": "E",
+  "a": "1.0.",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-E04",
+  "fam": "mvn",
+  "group": "E",
+  "a": ".1",
+  "b": "0.1"
+ },
+ {
+  "id": "mvn-E05",
+  "fam": "mvn",
+  "group": "E",
+  "a": "-1",
+  "b": "1"
+ },
+ {
+  "id": "mvn-E06",
+  "fam": "mvn",
+  "group": "E",
+  "a": "1--1",
+  "b": "1-1"
+ },
+ {
+  "id": "mvn-E07",
+  "fam": "mvn",
+  "group": "E",
+  "a": "v1.0",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-E08",
+  "fam": "mvn",
+  "group": "E",
+  "a": "1.0+build.1",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-E09",
+  "fam": "mvn",
+  "group": "E",
+  "a": "1_0",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-E10",
+  "fam": "mvn",
+  "group": "E",
+  "a": "1.0 ",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-E11",
+  "fam": "mvn",
+  "group": "E",
+  "a": "1.0-",
+  "b": "1.0"
+ },
+ {
+  "id": "mvn-E12",
+  "fam": "mvn",
+  "group": "E",
+  "a": "1.0-.1",
+  "b": "1.0.1"
+ }
+]

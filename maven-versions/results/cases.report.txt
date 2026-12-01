@@ -1,0 +1,112 @@
+== mvn: 107 cases; reference maven-artifact 3.9.16 ComparableVersion
+   go-mvn-version: A97/107 W10 R0 Rw0 L0 X0 | maven-artifact 3.8.5: A99/107 W8 R0 Rw0 L0 X0 | maven-artifact 4.0.0-rc-7: A96/107 W3 R0 Rw0 L0 X8 | maven-artifact-version: A85/107 W22 R0 Rw0 L0 X0 | mvn_version: A99/107 W8 R0 Rw0 L0 X0 | osv-scalibr: A96/107 W11 R0 Rw0 L0 X0 | univers: A92/107 W15 R0 Rw0 L0 X0
+   split cases (libraries disagree among themselves): 28; cases with any deviation from the reference: 28
+id                                   a ref  b                            go-mvn-version maven-artifact maven-artifact maven-artifact mvn_version    osv-scalibr    univers       
+mvn-Q01                   '1.0-alpha1' <    '1.0-beta1'                  <              <              <              <              <              <              <             
+mvn-Q02                    '1.0-beta1' <    '1.0-milestone1'             <              <              <              <              <              <              <             
+mvn-Q03               '1.0-milestone1' <    '1.0-rc1'                    <              <              <              <              <              <              <             
+mvn-Q04                      '1.0-rc1' <    '1.0-SNAPSHOT'               <              <              <              <              <              <              <             
+mvn-Q05                 '1.0-SNAPSHOT' <    '1.0'                        <              <              <              <              <              <              <             
+mvn-Q06                          '1.0' <    '1.0-sp1'                    <              <              <              <              <              <              <             
+mvn-Q07                       '1.0-a1' =    '1.0-alpha1'                 =              =              =              =              =              =              =             
+mvn-Q08                       '1.0-b1' =    '1.0-beta1'                  =              =              =              =              =              =              =             
+mvn-Q09                       '1.0-m1' =    '1.0-milestone1'             =              =              =              =              =              =              =             
+mvn-Q10                      '1.0-cr1' =    '1.0-rc1'                    =              =              =              =              =              =              =             
+mvn-Q11                       '1.0-ga' =    '1.0'                        =              =              INC X          > W            =              =              =             
+mvn-Q12                    '1.0-final' =    '1.0'                        =              =              INC X          > W            =              =              =             
+mvn-Q13                  '1.0-release' =    '1.0'                        =              =              INC X          > W            =              =              > W           
+mvn-Q14                    '1.0-alpha' <    '1.0-alpha1'                 <              <              <              <              <              <              <             
+mvn-Q15                  '1.0-alpha-1' =    '1.0-alpha1'                 =              =              =              =              =              =              =             
+mvn-Q16                  '1.0-preview' >    '1.0-rc1'                    >              >              >              >              >              >              >             
+mvn-Q17                        '1.0-a' >    '1.0-alpha'                  >              >              >              >              >              >              >             
+mvn-Q18                        '1.0a1' =    '1.0-alpha-1'                =              =              =              =              =              =              =             
+mvn-C01                      '1.0-RC1' =    '1.0-rc1'                    =              =              =              =              =              =              =             
+mvn-C02                    '1.0.Final' =    '1.0.final'                  =              =              =              =              =              =              =             
+mvn-C03                 '1.0-SNAPSHOT' =    '1.0-snapshot'               =              =              =              =              =              =              =             
+mvn-C04                   '1.0-ALPHA1' =    '1.0-alpha1'                 =              =              =              =              =              =              =             
+mvn-C05                      '1.0-FOO' =    '1.0-foo'                    =              =              =              =              =              =              =             
+mvn-P01                            '1' =    '1.0'                        =              =              =              =              =              =              =             
+mvn-P02                            '1' =    '1.0.0'                      =              =              =              =              =              =              =             
+mvn-P03                    '1.0.0.0.0' =    '1'                          =              =              =              =              =              =              =             
+mvn-P04                          '1-0' =    '1'                          =              =              =              =              =              =              =             
+mvn-P05                      '1.0.0-0' =    '1'                          =              =              =              =              =              =              =             
+mvn-P06                         '1.ga' =    '1'                          =              =              INC X          > W            =              =              =             
+mvn-P07                    '1.0-final' =    '1.0.0'                      =              =              INC X          > W            =              =              =             
+mvn-P08                        '1.0.0' =    '1.0.0.0-final'              =              =              INC X          < W            =              =              =             
+mvn-P09                        '1-0.0' =    '1'                          =              =              =              =              =              =              =             
+mvn-P10                    '1.0-0.0.0' =    '1'                          =              =              =              =              =              =              =             
+mvn-S01                    '1.0.0.RC1' <    '1.0.0-RC2'                  > W            > W            <              > W            > W            > W            > W           
+mvn-S02                        '1.0.X' =    '1-X'                        > W            > W            =              > W            > W            > W            > W           
+mvn-S03                        '2.0.a' <    '2-1'                        > W            > W            <              > W            > W            > W            > W           
+mvn-S04                   '1.0.0.abc1' <    '1.0.0-abc2'                 > W            > W            <              > W            > W            > W            > W           
+mvn-S05                        '2-abc' =    '2.0.abc'                    < W            < W            =              < W            < W            < W            < W           
+mvn-S06                      '2.0.0.a' =    '2.0.a'                      > W            > W            =              > W            > W            > W            > W           
+mvn-S07                    '1-0.alpha' <    '1'                          <              <              <              = W            <              > W            = W           
+mvn-S08                     '1-0.beta' <    '1'                          <              <              <              = W            <              > W            = W           
+mvn-S09                          '1a1' <    '1-a-1'                      <              <              = W            <              <              <              <             
+mvn-S10                    '1.0alpha1' =    '1.0-alpha1'                 =              =              =              =              =              =              =             
+mvn-S11                        '1.0-1' <    '1.0.1'                      <              <              <              <              <              <              <             
+mvn-S12                        '1.0-1' >    '1.0'                        >              >              >              >              >              >              >             
+mvn-S13                        '1.0.1' >    '1.0-SNAPSHOT'               >              >              >              >              >              >              >             
+mvn-S14                          '1-1' <    '1.1'                        <              <              <              <              <              <              <             
+mvn-S15                      '1.0.RC2' <    '1.0-RC3'                    > W            > W            <              > W            > W            > W            > W           
+mvn-S16                      '1.0-RC3' <    '1.0.1'                      <              <              <              <              <              <              <             
+mvn-S17                         '1-sp' >    '1-ga'                       >              >              >              < W            >              >              >             
+mvn-S18                       '1-sp.1' >    '1-ga.1'                     >              >              >              < W            >              >              >             
+mvn-S19                       '1-sp-1' <    '1-ga-1'                     <              <              > W            <              <              <              <             
+mvn-S20                  '1.0-alpha.1' >    '1.0-alpha-1'                >              >              < W            >              >              >              >             
+mvn-N01                         '1.01' =    '1.1'                        =              =              =              =              =              =              =             
+mvn-N02                        '1.001' =    '1.01'                       =              =              =              =              =              =              =             
+mvn-N03                 '1.2147483647' <    '1.2147483648'               <              <              <              <              <              <              <             
+mvn-N04        '1.9223372036854775807' <    '1.9223372036854775808'      = W            <              <              = W            <              <              <             
+mvn-N05    '1.99999999999999999999999' <    '1.100000000000000000000000' = W            <              <              = W            <              <              <             
+mvn-N06                     '20040616' >    '3.2.2'                      >              >              >              >              >              >              >             
+mvn-N07                       '1.0.10' >    '1.0.9'                      >              >              >              >              >              >              >             
+mvn-N08                   '2147483648' >    '2147483647'                 >              >              >              >              >              >              >             
+mvn-N09                            '0' =    '0.0.0'                      =              =              =              =              =              =              =             
+mvn-T01        '1.0-20240101.123456-1' >    '1.0-SNAPSHOT'               >              >              >              >              >              >              >             
+mvn-T02        '1.0-20240101.123456-1' >    '1.0'                        >              >              >              >              >              >              >             
+mvn-T03        '1.0-20240101.123456-2' <    '1.0-20240101.123456-10'     <              <              <              <              <              <              <             
+mvn-T04                 '1.0-SNAPSHOT' >    '1.0-rc1'                    >              >              >              >              >              >              >             
+mvn-T05           '1.0-alpha-SNAPSHOT' <    '1.0-alpha'                  <              <              <              <              <              <              <             
+mvn-U01                      '1.0-foo' >    '1.0-sp'                     >              >              >              >              >              >              >             
+mvn-U02                      '1.0-foo' >    '1.0-bar'                    >              >              >              >              >              >              >             
+mvn-U03                      '1.0-jre' >    '1.0-android'                >              >              >              >              >              >              >             
+mvn-U04                  '1.0.RELEASE' =    '1.0'                        =              =              INC X          > W            =              =              > W           
+mvn-U05                  '1.0.RELEASE' =    '1.0.Final'                  =              =              INC X          > W            =              =              > W           
+mvn-U06                      '1.0-foo' >    '1.0'                        >              >              >              >              >              >              >             
+mvn-U07                     '1.0-foo1' <    '1.0-foo10'                  <              <              <              <              <              <              <             
+mvn-U08                      '1.0-dev' >    '1.0-alpha'                  >              >              >              >              >              >              >             
+mvn-U09               '1.0-incubating' >    '1.0'                        >              >              >              >              >              >              >             
+mvn-U10                 '1.0-beta-jre' <    '1.0-jre'                    <              <              <              <              <              <              <             
+mvn-R01                   '2.15.0-rc1' <    '2.15.0'                     <              <              <              <              <              <              <             
+mvn-R02                    '2.0-beta9' <    '2.0-rc1'                    <              <              <              <              <              <              <             
+mvn-R03                '4.1.100.Final' >    '4.1.99.Final'               >              >              >              >              >              >              >             
+mvn-R04                    '5.10.0-M1' <    '5.10.0-RC1'                 <              <              <              <              <              <              <             
+mvn-R05                        '5.3.9' <    '5.3.10'                     <              <              <              <              <              <              <             
+mvn-R06                   '33.0.0-jre' >    '33.0.0-android'             >              >              >              >              >              >              >             
+mvn-R07                    '6.4.0.CR1' <    '6.4.0.Final'                <              <              <              <              <              <              <             
+mvn-R08                    '2.13.0-M5' <    '2.13.0-RC1'                 <              <              <              <              <              <              <             
+mvn-R09                     '5.0.0.M1' <    '5.0.0.RC1'                  <              <              <              <              <              <              <             
+mvn-R10                    '5.0.0.RC1' <    '5.0.0.RELEASE'              <              <              <              <              <              <              <             
+mvn-R11                       '2.17.1' >    '2.17.0-rc1'                 >              >              >              >              >              >              >             
+mvn-R12                  '1.9.20-Beta' <    '1.9.20-RC'                  <              <              <              <              <              <              <             
+mvn-R13                 '3.0.0-beta-1' >    '3.0.0-alpha-9'              >              >              >              >              >              >              >             
+mvn-R14                  '1.0.0.Beta1' <    '1.0.0.CR1'                  <              <              <              <              <              <              <             
+mvn-R15             '9.4.53.v20231009' >    '9.4.9.v20180320'            >              >              >              >              >              >              >             
+mvn-R16                       '1.78.1' >    '1.78'                       >              >              >              >              >              >              >             
+mvn-R17                   '4.0.0-rc-7' >    '4.0.0-beta-5'               >              >              >              >              >              >              >             
+mvn-R18                     '2.0.0-M1' =    '2.0.0.M1'                   < W            < W            =              < W            < W            < W            < W           
+mvn-E01                             '' <    '1'                          <              <              <              <              <              <              <             
+mvn-E02                         '1..0' =    '1.0'                        =              =              =              =              =              =              =             
+mvn-E03                         '1.0.' =    '1.0'                        =              =              =              =              =              =              =             
+mvn-E04                           '.1' =    '0.1'                        =              =              =              =              =              =              =             
+mvn-E05                           '-1' <    '1'                          <              <              <              <              <              <              <             
+mvn-E06                         '1--1' <    '1-1'                        <              <              <              <              <              = W            <             
+mvn-E07                         'v1.0' <    '1.0'                        <              <              <              <              <              <              = W           
+mvn-E08                  '1.0+build.1' >    '1.0'                        >              >              >              >              >              >              >             
+mvn-E09                          '1_0' >    '1.0'                        >              >              >              >              >              >              >             
+mvn-E10                         '1.0 ' >    '1.0'                        >              >              >              >              >              >              = W           
+mvn-E11                         '1.0-' =    '1.0'                        =              =              =              =              =              =              =             
+mvn-E12                       '1.0-.1' <    '1.0.1'                      <              <              <              <              <              <              <             
+

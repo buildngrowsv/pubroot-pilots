@@ -1,0 +1,9 @@
+artifacts: 50; newest-version disagreements with maven-artifact 3.9.16:
+  go-mvn-version: 0
+  maven-artifact 3.8.5: 0
+  maven-artifact 4.0.0-rc-7: 0
+  maven-artifact-version: 0
+  mvn_version: 0
+  osv-scalibr: 0
+  univers: 0
+

@@ -1,0 +1,27 @@
+== mvn: 409081 cases; reference maven-artifact 3.9.16 ComparableVersion
+   go-mvn-version: A409081/409081 W0 R0 Rw0 L0 X0 | maven-artifact 3.8.5: A409081/409081 W0 R0 Rw0 L0 X0 | maven-artifact 4.0.0-rc-7: A409080/409081 W1 R0 Rw0 L0 X0 | maven-artifact-version: A409080/409081 W1 R0 Rw0 L0 X0 | mvn_version: A409081/409081 W0 R0 Rw0 L0 X0 | osv-scalibr: A409080/409081 W1 R0 Rw0 L0 X0 | univers: A409061/409081 W20 R0 Rw0 L0 X0
+   split cases (libraries disagree among themselves): 22; cases with any deviation from the reference: 22
+id                                   a ref  b                            go-mvn-version maven-artifact maven-artifact maven-artifact mvn_version    osv-scalibr    univers       
+osv-029284                    'v7.0.81' <    '7.0.71'                     <              <              <              <              <              <              > W           
+osv-035055     'v4.7.0-20250512.042306' <    '3.3.2.B'                    <              <              <              <              <              <              > W           
+osv-071350                    '7.4.2-1' >    '7.4.2-ga3'                  >              >              >              >              >              < W            >             
+osv-131936               'v7.0.0.BETA1' <    '6.5.1.RELEASE'              <              <              <              <              <              <              > W           
+osv-229260                 'v6.4.0-RC5' <    '6.1.0-RC5'                  <              <              <              <              <              <              > W           
+osv-229261                 'v6.4.0-RC6' <    '6.1.0-RC5'                  <              <              <              <              <              <              > W           
+osv-229317                 'v6.4.0-RC5' <    '6.1.0-RC5'                  <              <              <              <              <              <              > W           
+osv-229318                 'v6.4.0-RC6' <    '6.1.0-RC5'                  <              <              <              <              <              <              > W           
+osv-229464                 'v6.4.0-RC5' <    '6.1.0-RC5'                  <              <              <              <              <              <              > W           
+osv-229465                 'v6.4.0-RC6' <    '6.1.0-RC5'                  <              <              <              <              <              <              > W           
+osv-229555                 'v6.4.0-RC5' <    '6.1.0-RC5'                  <              <              <              <              <              <              > W           
+osv-229556                 'v6.4.0-RC6' <    '6.1.0-RC5'                  <              <              <              <              <              <              > W           
+osv-229675                 'v6.4.0-RC5' <    '6.1.0-RC5'                  <              <              <              <              <              <              > W           
+osv-229676                 'v6.4.0-RC6' <    '6.1.0-RC5'                  <              <              <              <              <              <              > W           
+osv-229696                 'v6.4.0-RC5' <    '6.1.0-RC5'                  <              <              <              <              <              <              > W           
+osv-229697                 'v6.4.0-RC6' <    '6.1.0-RC5'                  <              <              <              <              <              <              > W           
+osv-257586                   'v6.3.0.0' <    '4.51.0.0'                   <              <              <              <              <              <              > W           
+osv-257588                   'v6.4.1.0' <    '4.51.0.0'                   <              <              <              <              <              <              > W           
+osv-258741                   'v6.3.0.0' <    '4.51.0.0'                   <              <              <              <              <              <              > W           
+osv-258742                   'v6.4.1.0' <    '4.51.0.0'                   <              <              <              <              <              <              > W           
+osv-366510             '2.2.10.RELEASE' <    '2.2.10.RELEASE0.5'          <              <              <              = W            <              <              = W           
+osv-376778               '4.0.0-beta-1' <    '4.0.0-beta.2'               <              <              > W            <              <              <              <             
+

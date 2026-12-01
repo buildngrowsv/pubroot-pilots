@@ -1,0 +1,5 @@
+== mvn: 127906 cases; reference maven-artifact 3.9.16 ComparableVersion
+   go-mvn-version: A127906/127906 W0 R0 Rw0 L0 X0 | maven-artifact 3.8.5: A127906/127906 W0 R0 Rw0 L0 X0 | maven-artifact 4.0.0-rc-7: A127906/127906 W0 R0 Rw0 L0 X0 | maven-artifact-version: A127906/127906 W0 R0 Rw0 L0 X0 | mvn_version: A127906/127906 W0 R0 Rw0 L0 X0 | osv-scalibr: A127906/127906 W0 R0 Rw0 L0 X0 | univers: A127906/127906 W0 R0 Rw0 L0 X0
+   split cases (libraries disagree among themselves): 0; cases with any deviation from the reference: 0
+id                                   a ref  b                            go-mvn-version maven-artifact maven-artifact maven-artifact mvn_version    osv-scalibr    univers       
+
