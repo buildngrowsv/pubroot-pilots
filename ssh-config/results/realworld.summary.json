@@ -1,0 +1,1615 @@
+{
+ "agree": {
+  "asyncssh": 122,
+  "jsch": 92,
+  "kevinburke/ssh_config": 96,
+  "paramiko": 121,
+  "ssh-config (npm)": 110,
+  "ssh2-config": 100
+ },
+ "cases": 140,
+ "cases_with_any_deviation": 62,
+ "deviations": [
+  {
+   "dev": {
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "www.paramiko.org",
+   "id": "rw:paramiko/tests/configs/empty-canon#0",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/empty-canon#1",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "keys": []
+    },
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/invalid#0",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-all-after-canonical#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "keys": []
+    },
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-all-before-canonical#0",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "R",
+     "keys": []
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "specific",
+   "id": "rw:paramiko/tests/configs/match-canonical-no#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-canonical-no#1",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-canonical-yes#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "port"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port"
+     ]
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "target",
+   "id": "rw:paramiko/tests/configs/match-complex#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port"
+     ]
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "bogus",
+   "id": "rw:paramiko/tests/configs/match-complex#1",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port"
+     ]
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "remote",
+   "id": "rw:paramiko/tests/configs/match-complex#2",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "port"
+     ]
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "www",
+   "id": "rw:paramiko/tests/configs/match-complex#3",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port"
+     ]
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-complex#4",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    }
+   },
+   "group": "paramiko",
+   "host": "jump",
+   "id": "rw:paramiko/tests/configs/match-final#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "W",
+     "keys": [
+      "proxyjump"
+     ]
+    },
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "proxyjump"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "keys": [
+      "proxyjump"
+     ]
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "proxyjump"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "finally",
+   "id": "rw:paramiko/tests/configs/match-final#1",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "W",
+     "keys": [
+      "port",
+      "proxyjump"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "keys": [
+      "port",
+      "proxyjump"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "default-port",
+   "id": "rw:paramiko/tests/configs/match-final#2",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-final#3",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-host#1",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "www.paramiko.org",
+   "id": "rw:paramiko/tests/configs/match-host-canonicalized#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "docs.paramiko.org",
+   "id": "rw:paramiko/tests/configs/match-host-canonicalized#1",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-host-canonicalized#2",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "kevinburke/ssh_config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "original-host",
+   "id": "rw:paramiko/tests/configs/match-host-from-match#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "hostname",
+      "user"
+     ]
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "hostname",
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-host-from-match#2",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-host-glob#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "somehost",
+   "id": "rw:paramiko/tests/configs/match-host-glob-list#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-host-glob-list#1",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "kevinburke/ssh_config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-host-name#1",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-host-negated#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-host-no-arg#0",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "W",
+     "keys": [
+      "hostname"
+     ]
+    },
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "hostname",
+      "port"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "W",
+     "keys": [
+      "hostname"
+     ]
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "keys": [
+      "hostname"
+     ]
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "port"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-localuser#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-localuser-no-arg#0",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "target",
+   "id": "rw:paramiko/tests/configs/match-orighost#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "comma",
+   "id": "rw:paramiko/tests/configs/match-orighost#1",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "yep",
+   "id": "rw:paramiko/tests/configs/match-orighost#2",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-orighost#3",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "www",
+   "id": "rw:paramiko/tests/configs/match-orighost-canonical#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user"
+     ]
+    }
+   },
+   "group": "paramiko+canon",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-orighost-canonical#1",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-orighost-no-arg#0",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "W",
+     "keys": [
+      "hostname"
+     ]
+    },
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "hostname",
+      "port"
+     ]
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "W",
+     "keys": [
+      "hostname"
+     ]
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "keys": [
+      "hostname"
+     ]
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "port"
+     ]
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-user#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "keys": []
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-user-explicit#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/match-user-no-arg#0",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "keys": []
+    },
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "paramiko",
+   "host": "spoo.example.com",
+   "id": "rw:paramiko/tests/configs/robey#0",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "keys": []
+    },
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "paramiko",
+   "host": "rw-probe.example.net",
+   "id": "rw:paramiko/tests/configs/robey#1",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "paramiko": {
+     "cls": "W",
+     "keys": [
+      "forwardagent"
+     ]
+    }
+   },
+   "group": "ssh_config",
+   "host": "a",
+   "id": "rw:ssh_config/testdata/config1#5",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "W",
+     "keys": [
+      "proxycommand"
+     ]
+    }
+   },
+   "group": "ssh_config",
+   "host": "wopr",
+   "id": "rw:ssh_config/testdata/config1#6",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "keys": []
+    },
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "ssh_config",
+   "host": "rw-probe.example.net",
+   "id": "rw:ssh_config/testdata/config3#0",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "hostname",
+      "port"
+     ]
+    },
+    "paramiko": {
+     "cls": "W",
+     "keys": [
+      "hostname",
+      "port"
+     ]
+    }
+   },
+   "group": "ssh_config",
+   "host": "example",
+   "id": "rw:ssh_config/testdata/eol-comments#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "keys": []
+    },
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "ssh_config",
+   "host": "test.test",
+   "id": "rw:ssh_config/testdata/eqsign#0",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "keys": []
+    },
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "ssh_config",
+   "host": "rw-probe.example.net",
+   "id": "rw:ssh_config/testdata/eqsign#1",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "ssh_config",
+   "host": "test.test",
+   "id": "rw:ssh_config/testdata/invalid-port#0",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "keys": []
+    },
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "ssh_config",
+   "host": "rw-probe.example.net",
+   "id": "rw:ssh_config/testdata/invalid-port#1",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "port"
+     ]
+    }
+   },
+   "group": "ssh_config",
+   "host": "special",
+   "id": "rw:ssh_config/testdata/match-all#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port"
+     ]
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port"
+     ]
+    }
+   },
+   "group": "ssh_config",
+   "host": "rw-probe.example.net",
+   "id": "rw:ssh_config/testdata/match-all#1",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port",
+      "identityfile"
+     ]
+    },
+    "paramiko": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port",
+      "identityfile"
+     ]
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port",
+      "identityfile"
+     ]
+    }
+   },
+   "group": "ssh_config",
+   "host": "rw-probe.example.net",
+   "id": "rw:ssh_config/testdata/match-host#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "ssh_config",
+   "host": "rw-probe.example.net",
+   "id": "rw:ssh_config/testdata/match-host-negation#0",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "identityfile"
+     ]
+    },
+    "paramiko": {
+     "cls": "W",
+     "keys": [
+      "identityfile"
+     ]
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port",
+      "identityfile"
+     ]
+    }
+   },
+   "group": "ssh_config",
+   "host": "bastion",
+   "id": "rw:ssh_config/testdata/match-mixed#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "identityfile"
+     ]
+    },
+    "paramiko": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "port",
+      "identityfile"
+     ]
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "keys": [
+      "user",
+      "identityfile"
+     ]
+    }
+   },
+   "group": "ssh_config",
+   "host": "rw-probe.example.net",
+   "id": "rw:ssh_config/testdata/match-mixed#1",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "identityfile"
+     ]
+    }
+   },
+   "group": "ssh_config",
+   "host": "hasquotedidentity",
+   "id": "rw:ssh_config/testdata/quoted-identities#0",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "keys": [
+      "hostname"
+     ]
+    }
+   },
+   "group": "ssh_config",
+   "host": "hasquotedhostname",
+   "id": "rw:ssh_config/testdata/quoted-identities#1",
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "keys": []
+    },
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "ssh2-config",
+   "host": "tostapane",
+   "id": "rw:ssh2-config/assets/ssh.config#0",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "keys": []
+    },
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "ssh2-config",
+   "host": "192.168.1.30",
+   "id": "rw:ssh2-config/assets/ssh.config#1",
+   "ref_status": "ERR"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "keys": []
+    },
+    "jsch": {
+     "cls": "L",
+     "keys": []
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "keys": []
+    },
+    "paramiko": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "keys": []
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "keys": []
+    }
+   },
+   "group": "ssh2-config",
+   "host": "rw-probe.example.net",
+   "id": "rw:ssh2-config/assets/ssh.config#2",
+   "ref_status": "ERR"
+  }
+ ],
+ "per_group": {
+  "jsch": {
+   "asyncssh": 3,
+   "cases": 3,
+   "jsch": 3,
+   "kevinburke/ssh_config": 3,
+   "paramiko": 3,
+   "ssh-config (npm)": 3,
+   "ssh2-config": 3
+  },
+  "openssh-portable": {
+   "asyncssh": 1,
+   "cases": 1,
+   "jsch": 1,
+   "kevinburke/ssh_config": 1,
+   "paramiko": 1,
+   "ssh-config (npm)": 1,
+   "ssh2-config": 1
+  },
+  "paramiko": {
+   "asyncssh": 28,
+   "cases": 35,
+   "jsch": 17,
+   "kevinburke/ssh_config": 17,
+   "paramiko": 31,
+   "ssh-config (npm)": 26,
+   "ssh2-config": 18
+  },
+  "paramiko+canon": {
+   "asyncssh": 43,
+   "cases": 46,
+   "jsch": 32,
+   "kevinburke/ssh_config": 29,
+   "paramiko": 44,
+   "ssh-config (npm)": 33,
+   "ssh2-config": 35
+  },
+  "ssh-config": {
+   "asyncssh": 3,
+   "cases": 3,
+   "jsch": 3,
+   "kevinburke/ssh_config": 3,
+   "paramiko": 3,
+   "ssh-config (npm)": 3,
+   "ssh2-config": 3
+  },
+  "ssh2-config": {
+   "asyncssh": 0,
+   "cases": 3,
+   "jsch": 0,
+   "kevinburke/ssh_config": 0,
+   "paramiko": 0,
+   "ssh-config (npm)": 0,
+   "ssh2-config": 0
+  },
+  "ssh_config": {
+   "asyncssh": 44,
+   "cases": 49,
+   "jsch": 36,
+   "kevinburke/ssh_config": 43,
+   "paramiko": 39,
+   "ssh-config (npm)": 44,
+   "ssh2-config": 40
+  }
+ },
+ "tally": {
+  "asyncssh": {
+   "A": 109,
+   "B": 8,
+   "D": 5,
+   "L": 11,
+   "R": 0,
+   "W": 7
+  },
+  "jsch": {
+   "A": 88,
+   "B": 0,
+   "D": 4,
+   "L": 19,
+   "R": 0,
+   "W": 29
+  },
+  "kevinburke/ssh_config": {
+   "A": 89,
+   "B": 4,
+   "D": 3,
+   "L": 15,
+   "R": 26,
+   "W": 3
+  },
+  "paramiko": {
+   "A": 107,
+   "B": 9,
+   "D": 5,
+   "L": 10,
+   "R": 0,
+   "W": 9
+  },
+  "ssh-config (npm)": {
+   "A": 102,
+   "B": 5,
+   "D": 3,
+   "L": 14,
+   "R": 8,
+   "W": 8
+  },
+  "ssh2-config": {
+   "A": 94,
+   "B": 5,
+   "D": 1,
+   "L": 14,
+   "R": 0,
+   "W": 26
+  }
+ }
+}

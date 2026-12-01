@@ -1,0 +1,210 @@
+cases 87; cases where at least one library deviates: 33
+
+library                  agree  A   D   B   W   R   L
+asyncssh                   79  74   1   4   4   0   4
+jsch                       66  59   7   0  13   0   8
+kevinburke/ssh_config      70  65   5   0   5   4   8
+paramiko                   72  66   3   3  10   0   5
+ssh-config (npm)           69  64   5   0  10   0   8
+ssh2-config                77  69   4   4   5   1   4
+
+per group (agree count / cases):
+  F (10): asyncssh=10, jsch=10, kevinburke/ssh_config=10, paramiko=10, ssh-config (npm)=10, ssh2-config=9
+  P (17): asyncssh=16, jsch=16, kevinburke/ssh_config=16, paramiko=16, ssh-config (npm)=16, ssh2-config=17
+  K (15): asyncssh=13, jsch=9, kevinburke/ssh_config=12, paramiko=12, ssh-config (npm)=12, ssh2-config=12
+  M ( 6): asyncssh=4, jsch=6, kevinburke/ssh_config=5, paramiko=4, ssh-config (npm)=4, ssh2-config=5
+  I (10): asyncssh=10, jsch=4, kevinburke/ssh_config=10, paramiko=4, ssh-config (npm)=4, ssh2-config=10
+  X (10): asyncssh=9, jsch=7, kevinburke/ssh_config=3, paramiko=10, ssh-config (npm)=9, ssh2-config=7
+  T ( 6): asyncssh=5, jsch=5, kevinburke/ssh_config=5, paramiko=5, ssh-config (npm)=5, ssh2-config=5
+  V ( 9): asyncssh=8, jsch=5, kevinburke/ssh_config=5, paramiko=7, ssh-config (npm)=5, ssh2-config=8
+  H ( 4): asyncssh=4, jsch=4, kevinburke/ssh_config=4, paramiko=4, ssh-config (npm)=4, ssh2-config=4
+
+deviations:
+
+ssh-F04 [F] host='web1' same option twice in one block
+  ssh: ok {"hostname": "web1", "port": "2201", "user": "<local>"}
+  ssh2-config: W {"port": "2202"}
+
+ssh-P07 [P] host='web1' comma list in Host
+  ssh: ok {"hostname": "web1", "port": "22", "user": "b"}
+  asyncssh: W {"user": "a"}
+  ssh-config (npm): W {"user": "a"}
+
+ssh-P13 [P] host='web1' quoted pattern
+  ssh: ok {"hostname": "web1", "port": "22", "user": "a"}
+  jsch: W {"user": "b"}
+  kevinburke/ssh_config: W {"user": "b"}
+
+ssh-P17 [P] host='web1' bracket is literal in ssh patterns
+  ssh: ok {"hostname": "web1", "port": "22", "user": "b"}
+  paramiko: W {"user": "a"}
+
+ssh-K03 [K] host='web1' equals with spaces
+  ssh: ok {"hostname": "web1", "port": "2207", "user": "a"}
+  jsch: W {"port": null, "user": "= a"}
+
+ssh-K07 [K] host='web1' UTF-8 BOM
+  ssh: ERR: /root/.ssh/config: line 1: Bad configuration option: \357\273\277host {}
+  asyncssh: L ok
+  jsch: L ok
+  kevinburke/ssh_config: L ok
+  ssh-config (npm): L ok
+  ssh2-config: L ok
+
+ssh-K08 [K] host='web1' trailing comment
+  ssh: ok {"hostname": "web1", "port": "22", "user": "a"}
+  jsch: W {"user": "a # trailing comment"}
+  paramiko: W {"user": "a # trailing comment"}
+
+ssh-K11 [K] host='web1' quoted values
+  ssh: ok {"hostname": "web1", "identityfile": ["~/.ssh/my key"], "port": "22", "user": "a"}
+  jsch: W {"identityfile": ["\"~/.ssh/my key\""], "user": "\"a\""}
+
+ssh-K14 [K] host='web1' unknown keyword
+  ssh: ERR: /root/.ssh/config: line 3: Bad configuration option: nosuchoption {}
+  asyncssh: L ok
+  jsch: L ok
+  kevinburke/ssh_config: L ok
+  paramiko: L ok
+  ssh-config (npm): L ok
+  ssh2-config: L ok
+
+ssh-K15 [K] host='web1' two arguments for a one-argument keyword
+  ssh: ERR: /root/.ssh/config line 2: keyword user extra arguments at end of line {}
+  jsch: L ok
+  kevinburke/ssh_config: L ok
+  paramiko: L ok
+  ssh-config (npm): L ok
+  ssh2-config: L ok
+
+ssh-M02 [M] host='web1' duplicate IdentityFile
+  ssh: ok {"hostname": "web1", "identityfile": ["~/.ssh/a"], "port": "22", "user": "<local>"}
+  asyncssh: W {"identityfile": ["~/.ssh/a", "~/.ssh/a"]}
+  kevinburke/ssh_config: W {"identityfile": ["~/.ssh/a", "~/.ssh/a"]}
+  paramiko: W {"identityfile": ["~/.ssh/a", "~/.ssh/a"]}
+  ssh-config (npm): W {"identityfile": ["~/.ssh/a", "~/.ssh/a"]}
+  ssh2-config: W {"identityfile": ["~/.ssh/a", "~/.ssh/a"]}
+
+ssh-M03 [M] host='web1' 
+  ssh: ok {"hostname": "web1", "port": "22", "sendenv": ["LANG", "LC_*", "TZ"], "user": "<local>"}
+  paramiko: W {"sendenv": ["LANG"]}
+  ssh-config (npm): W {"sendenv": ["LANG"]}
+
+ssh-M06 [M] host='web1' 
+  ssh: ok {"hostname": "web1", "identityfile": ["none", "~/.ssh/c"], "port": "22", "user": "<local>"}
+  asyncssh: W {"identityfile": ["~/.ssh/c"]}
+
+ssh-I01 [I] host='web1' relative Include before Host
+  ssh: ok {"hostname": "web1", "port": "22", "user": "a"}
+  jsch: W {"user": "b"}
+  paramiko: W {"user": "b"}
+  ssh-config (npm): W {"user": "b"}
+
+ssh-I03 [I] host='web1' Include inside a Host block
+  ssh: ok {"hostname": "web1", "port": "2212", "user": "a"}
+  jsch: W {"port": null, "user": "b"}
+  paramiko: W {"port": null, "user": "b"}
+  ssh-config (npm): W {"port": null, "user": "b"}
+
+ssh-I05 [I] host='web1' glob, lexical order
+  ssh: ok {"hostname": "web1", "port": "2213", "user": "ten"}
+  jsch: W {"port": null, "user": null}
+  paramiko: W {"port": null, "user": null}
+  ssh-config (npm): W {"port": null, "user": null}
+
+ssh-I07 [I] host='web1' tilde path
+  ssh: ok {"hostname": "web1", "port": "22", "user": "tilde"}
+  jsch: W {"user": null}
+  paramiko: W {"user": null}
+  ssh-config (npm): W {"user": null}
+
+ssh-I08 [I] host='web1' two files on one line
+  ssh: ok {"hostname": "web1", "port": "2214", "user": "four"}
+  jsch: W {"port": null, "user": null}
+  paramiko: W {"port": null, "user": null}
+  ssh-config (npm): W {"port": null, "user": null}
+
+ssh-I09 [I] host='web1' Host * inside an included file
+  ssh: ok {"hostname": "web1", "port": "2215", "user": "six"}
+  jsch: W {"port": null, "user": null}
+  paramiko: W {"port": null, "user": null}
+  ssh-config (npm): W {"port": null, "user": null}
+
+ssh-X03 [X] host='web1' Match host sees HostName
+  ssh: ok {"hostname": "real.example.com", "port": "22", "user": "a"}
+  kevinburke/ssh_config: W {"user": null}
+
+ssh-X04 [X] host='web1' 
+  ssh: ok {"hostname": "web1", "port": "22", "user": "a"}
+  kevinburke/ssh_config: R ERR: (1, 7): ssh_config: unsupported Match criterion "originalhost"
+
+ssh-X05 [X] host='web1' Match pattern list
+  ssh: ok {"hostname": "web1", "port": "22", "user": "a"}
+  kevinburke/ssh_config: W {"user": "b"}
+
+ssh-X06 [X] host='web1' negated criterion
+  ssh: ok {"hostname": "web1", "port": "22", "user": "a"}
+  kevinburke/ssh_config: R ERR: (1, 7): ssh_config: unsupported Match criterion "!host"
+  ssh-config (npm): W {"user": null}
+
+ssh-X07 [X] host='web1' two criteria, second false
+  ssh: ok {"hostname": "web1", "port": "22", "user": "b"}
+  jsch: W {"user": "a"}
+  kevinburke/ssh_config: W {"user": "a"}
+  ssh2-config: W {"user": "a"}
+
+ssh-X08 [X] host='web1' final
+  ssh: ok {"hostname": "web1", "port": "22", "user": "a"}
+  asyncssh: W {"user": null}
+  kevinburke/ssh_config: R ERR: (1, 7): ssh_config: unsupported Match criterion "final"
+
+ssh-X09 [X] host='web1' canonical (no canonicalisation configured)
+  ssh: ok {"hostname": "web1", "port": "22", "user": "b"}
+  jsch: W {"user": "a"}
+  kevinburke/ssh_config: R ERR: (1, 7): ssh_config: unsupported Match criterion "canonical"
+  ssh2-config: W {"user": "a"}
+
+ssh-X10 [X] host='web1' 
+  ssh: ok {"hostname": "web1", "port": "22", "user": "b"}
+  jsch: W {"user": "a"}
+  ssh2-config: W {"user": "a"}
+
+ssh-T06 [T] host='web1' token in User
+  ssh: ERR: vdollar_percent_expand: unknown key %r {}
+  asyncssh: L ok
+  jsch: L ok
+  kevinburke/ssh_config: L ok
+  paramiko: L ok
+  ssh-config (npm): L ok
+  ssh2-config: L ok
+
+ssh-V01 [V] host='web1' invalid port
+  ssh: ERR: /root/.ssh/config line 2: Bad port 'abc'. {}
+  jsch: L ok
+  kevinburke/ssh_config: L ok
+  paramiko: L ok
+  ssh-config (npm): L ok
+
+ssh-V02 [V] host='web1' out-of-range port
+  ssh: ERR: /root/.ssh/config line 2: Bad port '70000'. {}
+  asyncssh: L ok
+  jsch: L ok
+  kevinburke/ssh_config: L ok
+  paramiko: L ok
+  ssh-config (npm): L ok
+
+ssh-V04 [V] host='web1' invalid yes/no
+  ssh: ok {"forwardagent": "maybe", "hostname": "web1", "port": "22", "user": "<local>"}
+  ssh2-config: R ERR: expected boolean value ('yes', 'no')
+
+ssh-V07 [V] host='web1' missing argument
+  ssh: ERR: /root/.ssh/config line 2: no argument after keyword "user" {}
+  jsch: L ok
+  kevinburke/ssh_config: L ok
+  ssh-config (npm): L ok
+
+ssh-V08 [V] host='web1' missing argument for HostName
+  ssh: ERR: /root/.ssh/config line 2: no argument after keyword "hostname" {}
+  jsch: L ok
+  kevinburke/ssh_config: L ok
+  ssh-config (npm): L ok

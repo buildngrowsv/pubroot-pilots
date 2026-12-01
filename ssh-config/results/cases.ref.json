@@ -1,0 +1,3586 @@
+{
+"ssh-F01": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "alice"
+}
+},
+"ssh-F02": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "bob"
+}
+},
+"ssh-F03": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "top"
+}
+},
+"ssh-F04": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2201",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-F05": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "a.example.com",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2203",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-F06": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "db",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "db",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2204",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "bob"
+}
+},
+"ssh-F07": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_star",
+"~/.ssh/id_web1"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-F08": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"proxyjump": "bastion1",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-F09": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-F10": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "5",
+"serveraliveinterval": "30",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-H01": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1.",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1.",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-H02": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1.example.com",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1.example.com",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-H03": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "::1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "::1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-H04": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1.example.com",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-I01": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-I02": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "b"
+}
+},
+"ssh-I03": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2212",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-I04": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "db",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "db",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "b"
+}
+},
+"ssh-I05": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2213",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "ten"
+}
+},
+"ssh-I06": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-I07": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "tilde"
+}
+},
+"ssh-I08": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2214",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "four"
+}
+},
+"ssh-I09": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2215",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "six"
+}
+},
+"ssh-I10": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2216",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-K01": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2205",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-K02": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2206",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-K03": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2207",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-K04": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-K05": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2208",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-K06": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2209",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-K07": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ERR: /root/.ssh/config: line 1: Bad configuration option: \\357\\273\\277host",
+"values": {}
+},
+"ssh-K08": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-K09": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-K10": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-K11": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/my key"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-K12": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "a.example.com",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-K13": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2210",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-K14": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ERR: /root/.ssh/config: line 3: Bad configuration option: nosuchoption",
+"values": {}
+},
+"ssh-K15": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ERR: /root/.ssh/config line 2: keyword user extra arguments at end of line",
+"values": {}
+},
+"ssh-M01": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/a",
+"~/.ssh/b",
+"~/.ssh/c"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-M02": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/a"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-M03": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"sendenv": [
+"LANG",
+"LC_*",
+"TZ"
+],
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-M04": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"sendenv": [
+"LANG",
+"LC_ALL"
+],
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-M05": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"localforward": [
+"8080 localhost:80",
+"8443 localhost:443"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-M06": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"none",
+"~/.ssh/c"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-P01": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "q"
+}
+},
+"ssh-P02": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web10",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web10",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "other"
+}
+},
+"ssh-P03": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web2",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web2",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "b"
+}
+},
+"ssh-P04": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web2",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web2",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "b"
+}
+},
+"ssh-P05": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "b"
+}
+},
+"ssh-P06": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-P07": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "b"
+}
+},
+"ssh-P08": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "b"
+}
+},
+"ssh-P09": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "b"
+}
+},
+"ssh-P10": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1.example.com",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1.example.com",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-P11": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "example.com",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "example.com",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "b"
+}
+},
+"ssh-P12": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "10.0.0.5",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "10.0.0.5",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-P13": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-P14": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-P15": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-P16": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-P17": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "b"
+}
+},
+"ssh-T01": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1.example.com",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-T02": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1.internal",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "2217",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-T03": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "100%.example.com",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-T04": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"proxycommand": "ssh -W %h:%p bastion",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-T05": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-T06": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ERR: vdollar_percent_expand: unknown key %r",
+"values": {}
+},
+"ssh-V01": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ERR: /root/.ssh/config line 2: Bad port 'abc'.",
+"values": {}
+},
+"ssh-V02": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ERR: /root/.ssh/config line 2: Bad port '70000'.",
+"values": {}
+},
+"ssh-V03": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "yes",
+"connecttimeout": "none",
+"forwardagent": "yes",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-V04": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "maybe",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-V05": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "accept-new",
+"user": "<local>"
+}
+},
+"ssh-V06": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "10",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "yes",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-V07": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ERR: /root/.ssh/config line 2: no argument after keyword \"user\"",
+"values": {}
+},
+"ssh-V08": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ERR: /root/.ssh/config line 2: no argument after keyword \"hostname\"",
+"values": {}
+},
+"ssh-V09": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"proxyjump": "user@bastion:2222,second",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+}
+},
+"ssh-X01": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-X02": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-X03": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "real.example.com",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-X04": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-X05": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-X06": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-X07": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "b"
+}
+},
+"ssh-X08": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "a"
+}
+},
+"ssh-X09": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "b"
+}
+},
+"ssh-X10": {
+"baseline": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "<local>"
+},
+"status": "ok",
+"values": {
+"compression": "no",
+"connecttimeout": "none",
+"forwardagent": "no",
+"hostname": "web1",
+"identitiesonly": "no",
+"identityfile": [
+"~/.ssh/id_rsa",
+"~/.ssh/id_ecdsa",
+"~/.ssh/id_ecdsa_sk",
+"~/.ssh/id_ed25519",
+"~/.ssh/id_ed25519_sk",
+"~/.ssh/id_xmss"
+],
+"port": "22",
+"serveralivecountmax": "3",
+"serveraliveinterval": "0",
+"stricthostkeychecking": "ask",
+"user": "b"
+}
+}
+}

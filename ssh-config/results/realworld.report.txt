@@ -1,0 +1,343 @@
+cases 140; cases where at least one library deviates: 62
+
+library                  agree  A   D   B   W   R   L
+asyncssh                  122 109   5   8   7   0  11
+jsch                       92  88   4   0  29   0  19
+kevinburke/ssh_config      96  89   3   4   3  26  15
+paramiko                  121 107   5   9   9   0  10
+ssh-config (npm)          110 102   3   5   8   8  14
+ssh2-config               100  94   1   5  26   0  14
+
+per group (agree count / cases):
+  paramiko (35): asyncssh=28, jsch=17, kevinburke/ssh_config=17, paramiko=31, ssh-config (npm)=26, ssh2-config=18
+  paramiko+canon (46): asyncssh=43, jsch=32, kevinburke/ssh_config=29, paramiko=44, ssh-config (npm)=33, ssh2-config=35
+  ssh_config (49): asyncssh=44, jsch=36, kevinburke/ssh_config=43, paramiko=39, ssh-config (npm)=44, ssh2-config=40
+  ssh2-config ( 3): asyncssh=0, jsch=0, kevinburke/ssh_config=0, paramiko=0, ssh-config (npm)=0, ssh2-config=0
+  ssh-config ( 3): asyncssh=3, jsch=3, kevinburke/ssh_config=3, paramiko=3, ssh-config (npm)=3, ssh2-config=3
+  jsch ( 3): asyncssh=3, jsch=3, kevinburke/ssh_config=3, paramiko=3, ssh-config (npm)=3, ssh2-config=3
+  openssh-portable ( 1): asyncssh=1, jsch=1, kevinburke/ssh_config=1, paramiko=1, ssh-config (npm)=1, ssh2-config=1
+
+deviations:
+
+rw:paramiko/tests/configs/empty-canon#0 host='www.paramiko.org' ssh: ERR
+  jsch: L 
+  kevinburke/ssh_config: L 
+  ssh-config (npm): L 
+
+rw:paramiko/tests/configs/empty-canon#1 host='rw-probe.example.net' ssh: ERR
+  jsch: L 
+  kevinburke/ssh_config: L 
+  ssh-config (npm): L 
+
+rw:paramiko/tests/configs/invalid#0 host='rw-probe.example.net' ssh: ERR
+  asyncssh: L 
+  jsch: L 
+  kevinburke/ssh_config: L 
+  ssh-config (npm): L 
+
+rw:paramiko/tests/configs/match-all-after-canonical#0 host='rw-probe.example.net' ssh: ok
+  asyncssh: W user
+  kevinburke/ssh_config: R 
+  paramiko: W user
+  ssh-config (npm): W user
+
+rw:paramiko/tests/configs/match-all-before-canonical#0 host='rw-probe.example.net' ssh: ERR
+  asyncssh: L 
+  jsch: L 
+  kevinburke/ssh_config: L 
+  ssh-config (npm): L 
+  ssh2-config: L 
+
+rw:paramiko/tests/configs/match-canonical-no#0 host='specific' ssh: ok
+  jsch: W user
+  kevinburke/ssh_config: R 
+  ssh-config (npm): R 
+
+rw:paramiko/tests/configs/match-canonical-no#1 host='rw-probe.example.net' ssh: ok
+  jsch: W user
+  kevinburke/ssh_config: R 
+  ssh-config (npm): R 
+  ssh2-config: W user
+
+rw:paramiko/tests/configs/match-canonical-yes#0 host='rw-probe.example.net' ssh: ok
+  jsch: W user
+  kevinburke/ssh_config: R 
+  ssh-config (npm): R 
+  ssh2-config: W user
+
+rw:paramiko/tests/configs/match-complex#0 host='target' ssh: ok
+  jsch: W port
+  kevinburke/ssh_config: R 
+  ssh-config (npm): R 
+  ssh2-config: W user port
+
+rw:paramiko/tests/configs/match-complex#1 host='bogus' ssh: ok
+  jsch: W user port
+  kevinburke/ssh_config: R 
+  ssh-config (npm): R 
+  ssh2-config: W user port
+
+rw:paramiko/tests/configs/match-complex#2 host='remote' ssh: ok
+  jsch: W user port
+  kevinburke/ssh_config: R 
+  ssh-config (npm): R 
+  ssh2-config: W user port
+
+rw:paramiko/tests/configs/match-complex#3 host='www' ssh: ok
+  jsch: W user port
+  kevinburke/ssh_config: R 
+  ssh-config (npm): R 
+  ssh2-config: W port
+
+rw:paramiko/tests/configs/match-complex#4 host='rw-probe.example.net' ssh: ok
+  jsch: W user port
+  kevinburke/ssh_config: R 
+  ssh-config (npm): R 
+  ssh2-config: W user port
+
+rw:paramiko/tests/configs/match-final#0 host='jump' ssh: ok
+  kevinburke/ssh_config: R 
+
+rw:paramiko/tests/configs/match-final#1 host='finally' ssh: ok
+  asyncssh: W proxyjump
+  jsch: W proxyjump
+  kevinburke/ssh_config: R 
+  ssh-config (npm): W proxyjump
+  ssh2-config: W proxyjump
+
+rw:paramiko/tests/configs/match-final#2 host='default-port' ssh: ok
+  asyncssh: W port proxyjump
+  kevinburke/ssh_config: R 
+  ssh-config (npm): W port proxyjump
+
+rw:paramiko/tests/configs/match-final#3 host='rw-probe.example.net' ssh: ok
+  kevinburke/ssh_config: R 
+
+rw:paramiko/tests/configs/match-host#1 host='rw-probe.example.net' ssh: ok
+  jsch: W user
+  ssh2-config: W user
+
+rw:paramiko/tests/configs/match-host-canonicalized#0 host='www.paramiko.org' ssh: ok
+  kevinburke/ssh_config: R 
+  ssh2-config: W user
+
+rw:paramiko/tests/configs/match-host-canonicalized#1 host='docs.paramiko.org' ssh: ok
+  asyncssh: W user
+  jsch: W user
+  kevinburke/ssh_config: R 
+  paramiko: W user
+  ssh-config (npm): W user
+
+rw:paramiko/tests/configs/match-host-canonicalized#2 host='rw-probe.example.net' ssh: ok
+  jsch: W user
+  kevinburke/ssh_config: R 
+  ssh2-config: W user
+
+rw:paramiko/tests/configs/match-host-from-match#0 host='original-host' ssh: ok
+  kevinburke/ssh_config: W user
+
+rw:paramiko/tests/configs/match-host-from-match#2 host='rw-probe.example.net' ssh: ok
+  jsch: W hostname user
+  ssh2-config: W hostname user
+
+rw:paramiko/tests/configs/match-host-glob#0 host='rw-probe.example.net' ssh: ok
+  jsch: W user
+  ssh2-config: W user
+
+rw:paramiko/tests/configs/match-host-glob-list#0 host='somehost' ssh: ok
+  jsch: W user
+  kevinburke/ssh_config: W user
+  ssh2-config: W user
+
+rw:paramiko/tests/configs/match-host-glob-list#1 host='rw-probe.example.net' ssh: ok
+  jsch: W user
+  ssh2-config: W user
+
+rw:paramiko/tests/configs/match-host-name#1 host='rw-probe.example.net' ssh: ok
+  kevinburke/ssh_config: W user
+
+rw:paramiko/tests/configs/match-host-negated#0 host='rw-probe.example.net' ssh: ok
+  kevinburke/ssh_config: R 
+  ssh-config (npm): W user
+
+rw:paramiko/tests/configs/match-host-no-arg#0 host='rw-probe.example.net' ssh: ERR
+  jsch: L 
+  ssh2-config: L 
+
+rw:paramiko/tests/configs/match-localuser#0 host='rw-probe.example.net' ssh: ok
+  asyncssh: W hostname
+  jsch: W hostname port
+  kevinburke/ssh_config: R 
+  paramiko: W hostname
+  ssh-config (npm): W hostname
+  ssh2-config: W port
+
+rw:paramiko/tests/configs/match-localuser-no-arg#0 host='rw-probe.example.net' ssh: ERR
+  jsch: L 
+  ssh2-config: L 
+
+rw:paramiko/tests/configs/match-orighost#0 host='target' ssh: ok
+  kevinburke/ssh_config: R 
+  ssh2-config: W user
+
+rw:paramiko/tests/configs/match-orighost#1 host='comma' ssh: ok
+  jsch: W user
+  kevinburke/ssh_config: R 
+  ssh2-config: W user
+
+rw:paramiko/tests/configs/match-orighost#2 host='yep' ssh: ok
+  jsch: W user
+  kevinburke/ssh_config: R 
+  ssh2-config: W user
+
+rw:paramiko/tests/configs/match-orighost#3 host='rw-probe.example.net' ssh: ok
+  jsch: W user
+  kevinburke/ssh_config: R 
+  ssh-config (npm): W user
+
+rw:paramiko/tests/configs/match-orighost-canonical#0 host='www' ssh: ok
+  kevinburke/ssh_config: R 
+
+rw:paramiko/tests/configs/match-orighost-canonical#1 host='rw-probe.example.net' ssh: ok
+  jsch: W user
+  kevinburke/ssh_config: R 
+  ssh2-config: W user
+
+rw:paramiko/tests/configs/match-orighost-no-arg#0 host='rw-probe.example.net' ssh: ERR
+  jsch: L 
+  ssh2-config: L 
+
+rw:paramiko/tests/configs/match-user#0 host='rw-probe.example.net' ssh: ok
+  asyncssh: W hostname
+  jsch: W hostname port
+  kevinburke/ssh_config: R 
+  paramiko: W hostname
+  ssh-config (npm): W hostname
+  ssh2-config: W port
+
+rw:paramiko/tests/configs/match-user-explicit#0 host='rw-probe.example.net' ssh: ok
+  kevinburke/ssh_config: R 
+
+rw:paramiko/tests/configs/match-user-no-arg#0 host='rw-probe.example.net' ssh: ERR
+  jsch: L 
+  ssh2-config: L 
+
+rw:paramiko/tests/configs/robey#0 host='spoo.example.com' ssh: ERR
+  asyncssh: L 
+  jsch: L 
+  kevinburke/ssh_config: L 
+  paramiko: L 
+  ssh-config (npm): L 
+  ssh2-config: L 
+
+rw:paramiko/tests/configs/robey#1 host='rw-probe.example.net' ssh: ERR
+  asyncssh: L 
+  jsch: L 
+  kevinburke/ssh_config: L 
+  paramiko: L 
+  ssh-config (npm): L 
+  ssh2-config: L 
+
+rw:ssh_config/testdata/config1#5 host='a' ssh: ok
+  paramiko: W forwardagent
+
+rw:ssh_config/testdata/config1#6 host='wopr' ssh: ok
+  asyncssh: W proxycommand
+
+rw:ssh_config/testdata/config3#0 host='rw-probe.example.net' ssh: ERR
+  asyncssh: L 
+  jsch: L 
+  kevinburke/ssh_config: L 
+  paramiko: L 
+  ssh-config (npm): L 
+  ssh2-config: L 
+
+rw:ssh_config/testdata/eol-comments#0 host='example' ssh: ok
+  jsch: W hostname port
+  paramiko: W hostname port
+
+rw:ssh_config/testdata/eqsign#0 host='test.test' ssh: ERR
+  asyncssh: L 
+  jsch: L 
+  kevinburke/ssh_config: L 
+  paramiko: L 
+  ssh-config (npm): L 
+  ssh2-config: L 
+
+rw:ssh_config/testdata/eqsign#1 host='rw-probe.example.net' ssh: ERR
+  asyncssh: L 
+  jsch: L 
+  kevinburke/ssh_config: L 
+  paramiko: L 
+  ssh-config (npm): L 
+  ssh2-config: L 
+
+rw:ssh_config/testdata/invalid-port#0 host='test.test' ssh: ERR
+  jsch: L 
+  kevinburke/ssh_config: L 
+  paramiko: L 
+  ssh-config (npm): L 
+
+rw:ssh_config/testdata/invalid-port#1 host='rw-probe.example.net' ssh: ERR
+  asyncssh: L 
+  jsch: L 
+  kevinburke/ssh_config: L 
+  paramiko: L 
+  ssh-config (npm): L 
+
+rw:ssh_config/testdata/match-all#0 host='special' ssh: ok
+  ssh2-config: W port
+
+rw:ssh_config/testdata/match-all#1 host='rw-probe.example.net' ssh: ok
+  jsch: W user port
+  ssh2-config: W user port
+
+rw:ssh_config/testdata/match-host#0 host='rw-probe.example.net' ssh: ok
+  jsch: W user port identityfile
+  paramiko: W user port identityfile
+  ssh2-config: W user port identityfile
+
+rw:ssh_config/testdata/match-host-negation#0 host='rw-probe.example.net' ssh: ERR
+  jsch: L 
+  kevinburke/ssh_config: L 
+  ssh2-config: L 
+
+rw:ssh_config/testdata/match-mixed#0 host='bastion' ssh: ok
+  jsch: W identityfile
+  paramiko: W identityfile
+  ssh2-config: W user port identityfile
+
+rw:ssh_config/testdata/match-mixed#1 host='rw-probe.example.net' ssh: ok
+  jsch: W user identityfile
+  paramiko: W user port identityfile
+  ssh2-config: W user identityfile
+
+rw:ssh_config/testdata/quoted-identities#0 host='hasquotedidentity' ssh: ok
+  jsch: W identityfile
+
+rw:ssh_config/testdata/quoted-identities#1 host='hasquotedhostname' ssh: ok
+  jsch: W hostname
+
+rw:ssh2-config/assets/ssh.config#0 host='tostapane' ssh: ERR
+  asyncssh: L 
+  jsch: L 
+  kevinburke/ssh_config: L 
+  paramiko: L 
+  ssh-config (npm): L 
+  ssh2-config: L 
+
+rw:ssh2-config/assets/ssh.config#1 host='192.168.1.30' ssh: ERR
+  asyncssh: L 
+  jsch: L 
+  kevinburke/ssh_config: L 
+  paramiko: L 
+  ssh-config (npm): L 
+  ssh2-config: L 
+
+rw:ssh2-config/assets/ssh.config#2 host='rw-probe.example.net' ssh: ERR
+  asyncssh: L 
+  jsch: L 
+  kevinburke/ssh_config: L 
+  paramiko: L 
+  ssh-config (npm): L 
+  ssh2-config: L 

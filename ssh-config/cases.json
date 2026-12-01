@@ -1,0 +1,718 @@
+[
+ {
+  "id": "ssh-F01",
+  "group": "F",
+  "host": "web1",
+  "config": "Host web1\n  User alice\nHost *\n  User bob\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-F02",
+  "group": "F",
+  "host": "web1",
+  "config": "Host *\n  User bob\nHost web1\n  User alice\n",
+  "files": {},
+  "note": "general block first"
+ },
+ {
+  "id": "ssh-F03",
+  "group": "F",
+  "host": "web1",
+  "config": "User top\nHost web1\n  User alice\n",
+  "files": {},
+  "note": "option before any Host"
+ },
+ {
+  "id": "ssh-F04",
+  "group": "F",
+  "host": "web1",
+  "config": "Host web1\n  Port 2201\n  Port 2202\n",
+  "files": {},
+  "note": "same option twice in one block"
+ },
+ {
+  "id": "ssh-F05",
+  "group": "F",
+  "host": "web1",
+  "config": "Host web1\n  HostName a.example.com\nHost web*\n  HostName b.example.com\n  Port 2203\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-F06",
+  "group": "F",
+  "host": "db",
+  "config": "Host web1\n  User alice\nHost *\n  User bob\n  Port 2204\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-F07",
+  "group": "F",
+  "host": "web1",
+  "config": "Host *\n  IdentityFile ~/.ssh/id_star\nHost web1\n  IdentityFile ~/.ssh/id_web1\n",
+  "files": {},
+  "note": "IdentityFile accumulates in file order"
+ },
+ {
+  "id": "ssh-F08",
+  "group": "F",
+  "host": "web1",
+  "config": "Host web1\n  ProxyJump bastion1\nHost *\n  ProxyJump bastion2\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-F09",
+  "group": "F",
+  "host": "web1",
+  "config": "Host web1\n  ProxyJump none\nHost *\n  ProxyJump bastion\n",
+  "files": {},
+  "note": "none set first"
+ },
+ {
+  "id": "ssh-F10",
+  "group": "F",
+  "host": "web1",
+  "config": "Host web1\n  ServerAliveInterval 30\nHost *\n  ServerAliveInterval 60\n  ServerAliveCountMax 5\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-P01",
+  "group": "P",
+  "host": "web1",
+  "config": "Host web?\n  User q\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-P02",
+  "group": "P",
+  "host": "web10",
+  "config": "Host web?\n  User q\nHost *\n  User other\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-P03",
+  "group": "P",
+  "host": "web2",
+  "config": "Host web* !web2\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": "negation in the same line"
+ },
+ {
+  "id": "ssh-P04",
+  "group": "P",
+  "host": "web2",
+  "config": "Host !web2 web*\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": "negation first"
+ },
+ {
+  "id": "ssh-P05",
+  "group": "P",
+  "host": "web1",
+  "config": "Host !web2\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": "negation-only line"
+ },
+ {
+  "id": "ssh-P06",
+  "group": "P",
+  "host": "web1",
+  "config": "Host web1 web2\n  User a\n",
+  "files": {},
+  "note": "two patterns"
+ },
+ {
+  "id": "ssh-P07",
+  "group": "P",
+  "host": "web1",
+  "config": "Host web2,web1\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": "comma list in Host"
+ },
+ {
+  "id": "ssh-P08",
+  "group": "P",
+  "host": "Web1",
+  "config": "Host web1\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": "host argument in upper case"
+ },
+ {
+  "id": "ssh-P09",
+  "group": "P",
+  "host": "web1",
+  "config": "Host WEB1\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": "pattern in upper case"
+ },
+ {
+  "id": "ssh-P10",
+  "group": "P",
+  "host": "web1.example.com",
+  "config": "Host *.example.com\n  User a\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-P11",
+  "group": "P",
+  "host": "example.com",
+  "config": "Host *.example.com\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-P12",
+  "group": "P",
+  "host": "10.0.0.5",
+  "config": "Host 10.0.0.*\n  User a\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-P13",
+  "group": "P",
+  "host": "web1",
+  "config": "Host \"web1\"\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": "quoted pattern"
+ },
+ {
+  "id": "ssh-P14",
+  "group": "P",
+  "host": "web1",
+  "config": "Host *\n  User a\nHost !*\n  User b\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-P15",
+  "group": "P",
+  "host": "web1",
+  "config": "Host *1\n  User a\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-P16",
+  "group": "P",
+  "host": "web1",
+  "config": "Host w*b1\n  User a\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-P17",
+  "group": "P",
+  "host": "web1",
+  "config": "Host [w]eb1\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": "bracket is literal in ssh patterns"
+ },
+ {
+  "id": "ssh-K01",
+  "group": "K",
+  "host": "web1",
+  "config": "HOST web1\n  USER a\n  PORT 2205\n",
+  "files": {},
+  "note": "upper-case keywords"
+ },
+ {
+  "id": "ssh-K02",
+  "group": "K",
+  "host": "web1",
+  "config": "Host web1\n  User=a\n  Port=2206\n",
+  "files": {},
+  "note": "equals without spaces"
+ },
+ {
+  "id": "ssh-K03",
+  "group": "K",
+  "host": "web1",
+  "config": "Host web1\n  User = a\n  Port = 2207\n",
+  "files": {},
+  "note": "equals with spaces"
+ },
+ {
+  "id": "ssh-K04",
+  "group": "K",
+  "host": "web1",
+  "config": "Host=web1\n  User a\n",
+  "files": {},
+  "note": "Host=pattern"
+ },
+ {
+  "id": "ssh-K05",
+  "group": "K",
+  "host": "web1",
+  "config": "Host web1\n\tUser\ta\n\tPort\t2208\n",
+  "files": {},
+  "note": "tabs"
+ },
+ {
+  "id": "ssh-K06",
+  "group": "K",
+  "host": "web1",
+  "config": "Host web1\r\n  User a\r\n  Port 2209\r\n",
+  "files": {},
+  "note": "CRLF"
+ },
+ {
+  "id": "ssh-K07",
+  "group": "K",
+  "host": "web1",
+  "config": "\ufeffHost web1\n  User a\n",
+  "files": {},
+  "note": "UTF-8 BOM"
+ },
+ {
+  "id": "ssh-K08",
+  "group": "K",
+  "host": "web1",
+  "config": "Host web1\n  User a # trailing comment\n",
+  "files": {},
+  "note": "trailing comment"
+ },
+ {
+  "id": "ssh-K09",
+  "group": "K",
+  "host": "web1",
+  "config": "Host web1 # comment\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": "comment after Host pattern"
+ },
+ {
+  "id": "ssh-K10",
+  "group": "K",
+  "host": "web1",
+  "config": "# comment\n\nHost web1\n\n  # indented comment\n  User a\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-K11",
+  "group": "K",
+  "host": "web1",
+  "config": "Host web1\n  User \"a\"\n  IdentityFile \"~/.ssh/my key\"\n",
+  "files": {},
+  "note": "quoted values"
+ },
+ {
+  "id": "ssh-K12",
+  "group": "K",
+  "host": "web1",
+  "config": "Host web1\n  HostName  a.example.com  \n",
+  "files": {},
+  "note": "trailing spaces"
+ },
+ {
+  "id": "ssh-K13",
+  "group": "K",
+  "host": "web1",
+  "config": "Host web1\nUser a\nPort 2210\n",
+  "files": {},
+  "note": "no indentation"
+ },
+ {
+  "id": "ssh-K14",
+  "group": "K",
+  "host": "web1",
+  "config": "Host web1\n  User a\n  NoSuchOption yes\n  Port 2211\n",
+  "files": {},
+  "note": "unknown keyword"
+ },
+ {
+  "id": "ssh-K15",
+  "group": "K",
+  "host": "web1",
+  "config": "Host web1\n  User a b\n",
+  "files": {},
+  "note": "two arguments for a one-argument keyword"
+ },
+ {
+  "id": "ssh-M01",
+  "group": "M",
+  "host": "web1",
+  "config": "Host web1\n  IdentityFile ~/.ssh/a\n  IdentityFile ~/.ssh/b\nHost *\n  IdentityFile ~/.ssh/c\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-M02",
+  "group": "M",
+  "host": "web1",
+  "config": "Host web1\n  IdentityFile ~/.ssh/a\n  IdentityFile ~/.ssh/a\n",
+  "files": {},
+  "note": "duplicate IdentityFile"
+ },
+ {
+  "id": "ssh-M03",
+  "group": "M",
+  "host": "web1",
+  "config": "Host web1\n  SendEnv LANG\n  SendEnv LC_*\nHost *\n  SendEnv TZ\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-M04",
+  "group": "M",
+  "host": "web1",
+  "config": "Host web1\n  SendEnv LANG LC_ALL\n",
+  "files": {},
+  "note": "two values on one SendEnv line"
+ },
+ {
+  "id": "ssh-M05",
+  "group": "M",
+  "host": "web1",
+  "config": "Host web1\n  LocalForward 8080 localhost:80\n  LocalForward 8443 localhost:443\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-M06",
+  "group": "M",
+  "host": "web1",
+  "config": "Host web1\n  IdentityFile none\nHost *\n  IdentityFile ~/.ssh/c\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-I01",
+  "group": "I",
+  "host": "web1",
+  "config": "Include inc1\nHost *\n  User b\n",
+  "files": {
+   ".ssh/inc1": "Host web1\n  User a\n"
+  },
+  "note": "relative Include before Host"
+ },
+ {
+  "id": "ssh-I02",
+  "group": "I",
+  "host": "web1",
+  "config": "Host *\n  User b\nInclude inc1\n",
+  "files": {
+   ".ssh/inc1": "Host web1\n  User a\n"
+  },
+  "note": "Include after Host * (inside that block)"
+ },
+ {
+  "id": "ssh-I03",
+  "group": "I",
+  "host": "web1",
+  "config": "Host web1\n  Include inc2\nHost *\n  User b\n",
+  "files": {
+   ".ssh/inc2": "User a\nPort 2212\n"
+  },
+  "note": "Include inside a Host block"
+ },
+ {
+  "id": "ssh-I04",
+  "group": "I",
+  "host": "db",
+  "config": "Host web1\n  Include inc2\nHost *\n  User b\n",
+  "files": {
+   ".ssh/inc2": "User a\nPort 2212\n"
+  },
+  "note": "Include inside a non-matching Host block"
+ },
+ {
+  "id": "ssh-I05",
+  "group": "I",
+  "host": "web1",
+  "config": "Include conf.d/*.conf\n",
+  "files": {
+   ".ssh/conf.d/10.conf": "Host web1\n  User ten\n",
+   ".ssh/conf.d/20.conf": "Host web1\n  User twenty\n  Port 2213\n"
+  },
+  "note": "glob, lexical order"
+ },
+ {
+  "id": "ssh-I06",
+  "group": "I",
+  "host": "web1",
+  "config": "Include nonexistent\nHost web1\n  User a\n",
+  "files": {},
+  "note": "missing file"
+ },
+ {
+  "id": "ssh-I07",
+  "group": "I",
+  "host": "web1",
+  "config": "Include ~/.ssh/inc3\n",
+  "files": {
+   ".ssh/inc3": "Host web1\n  User tilde\n"
+  },
+  "note": "tilde path"
+ },
+ {
+  "id": "ssh-I08",
+  "group": "I",
+  "host": "web1",
+  "config": "Include inc4 inc5\n",
+  "files": {
+   ".ssh/inc4": "Host web1\n  User four\n",
+   ".ssh/inc5": "Host web1\n  User five\n  Port 2214\n"
+  },
+  "note": "two files on one line"
+ },
+ {
+  "id": "ssh-I09",
+  "group": "I",
+  "host": "web1",
+  "config": "Include inc6\n",
+  "files": {
+   ".ssh/inc6": "Host web1\n  User six\nHost *\n  Port 2215\n"
+  },
+  "note": "Host * inside an included file"
+ },
+ {
+  "id": "ssh-I10",
+  "group": "I",
+  "host": "web1",
+  "config": "Include inc7\nHost web1\n  Port 2216\n",
+  "files": {
+   ".ssh/inc7": "Host db\n  User x\n"
+  },
+  "note": "included file leaves a Host block open"
+ },
+ {
+  "id": "ssh-X01",
+  "group": "X",
+  "host": "web1",
+  "config": "Match host web1\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-X02",
+  "group": "X",
+  "host": "web1",
+  "config": "Match all\n  User a\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-X03",
+  "group": "X",
+  "host": "web1",
+  "config": "Host web1\n  HostName real.example.com\nMatch host real.example.com\n  User a\n",
+  "files": {},
+  "note": "Match host sees HostName"
+ },
+ {
+  "id": "ssh-X04",
+  "group": "X",
+  "host": "web1",
+  "config": "Match originalhost web1\n  User a\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-X05",
+  "group": "X",
+  "host": "web1",
+  "config": "Match host web*,!web2\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": "Match pattern list"
+ },
+ {
+  "id": "ssh-X06",
+  "group": "X",
+  "host": "web1",
+  "config": "Match !host db\n  User a\n",
+  "files": {},
+  "note": "negated criterion"
+ },
+ {
+  "id": "ssh-X07",
+  "group": "X",
+  "host": "web1",
+  "config": "Match host web1 user nobody\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": "two criteria, second false"
+ },
+ {
+  "id": "ssh-X08",
+  "group": "X",
+  "host": "web1",
+  "config": "Match final host web1\n  User a\n",
+  "files": {},
+  "note": "final"
+ },
+ {
+  "id": "ssh-X09",
+  "group": "X",
+  "host": "web1",
+  "config": "Match canonical all\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": "canonical (no canonicalisation configured)"
+ },
+ {
+  "id": "ssh-X10",
+  "group": "X",
+  "host": "web1",
+  "config": "Match host db\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-T01",
+  "group": "T",
+  "host": "web1",
+  "config": "Host web1\n  HostName %h.example.com\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-T02",
+  "group": "T",
+  "host": "web1",
+  "config": "Host web*\n  HostName %h.internal\n  Port 2217\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-T03",
+  "group": "T",
+  "host": "web1",
+  "config": "Host web1\n  HostName 100%%.example.com\n",
+  "files": {},
+  "note": "escaped percent"
+ },
+ {
+  "id": "ssh-T04",
+  "group": "T",
+  "host": "web1",
+  "config": "Host web1\n  ProxyCommand ssh -W %h:%p bastion\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-T05",
+  "group": "T",
+  "host": "web1",
+  "config": "Host web1\n  ProxyCommand none\nHost *\n  ProxyCommand nc %h %p\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-T06",
+  "group": "T",
+  "host": "web1",
+  "config": "Host web1\n  User %r\n",
+  "files": {},
+  "note": "token in User"
+ },
+ {
+  "id": "ssh-V01",
+  "group": "V",
+  "host": "web1",
+  "config": "Host web1\n  Port abc\n",
+  "files": {},
+  "note": "invalid port"
+ },
+ {
+  "id": "ssh-V02",
+  "group": "V",
+  "host": "web1",
+  "config": "Host web1\n  Port 70000\n",
+  "files": {},
+  "note": "out-of-range port"
+ },
+ {
+  "id": "ssh-V03",
+  "group": "V",
+  "host": "web1",
+  "config": "Host web1\n  ForwardAgent YES\n  Compression yes\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-V04",
+  "group": "V",
+  "host": "web1",
+  "config": "Host web1\n  ForwardAgent maybe\n",
+  "files": {},
+  "note": "invalid yes/no"
+ },
+ {
+  "id": "ssh-V05",
+  "group": "V",
+  "host": "web1",
+  "config": "Host web1\n  StrictHostKeyChecking accept-new\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-V06",
+  "group": "V",
+  "host": "web1",
+  "config": "Host web1\n  ConnectTimeout 10\n  IdentitiesOnly yes\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-V07",
+  "group": "V",
+  "host": "web1",
+  "config": "Host web1\n  User\n",
+  "files": {},
+  "note": "missing argument"
+ },
+ {
+  "id": "ssh-V08",
+  "group": "V",
+  "host": "web1",
+  "config": "Host web1\n  HostName\n  User a\n",
+  "files": {},
+  "note": "missing argument for HostName"
+ },
+ {
+  "id": "ssh-V09",
+  "group": "V",
+  "host": "web1",
+  "config": "Host web1\n  ProxyJump user@bastion:2222,second\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-H01",
+  "group": "H",
+  "host": "web1.",
+  "config": "Host web1.\n  User a\nHost *\n  User b\n",
+  "files": {},
+  "note": "trailing dot"
+ },
+ {
+  "id": "ssh-H02",
+  "group": "H",
+  "host": "WEB1.EXAMPLE.COM",
+  "config": "Host web1.example.com\n  HostName real.example.com\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-H03",
+  "group": "H",
+  "host": "::1",
+  "config": "Host ::1\n  User a\n",
+  "files": {},
+  "note": ""
+ },
+ {
+  "id": "ssh-H04",
+  "group": "H",
+  "host": "web1",
+  "config": "Host web1\n  HostName Web1.Example.COM\n",
+  "files": {},
+  "note": "HostName case"
+ }
+]

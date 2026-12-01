@@ -1,0 +1,1366 @@
+{
+ "agree": {
+  "asyncssh": 79,
+  "jsch": 66,
+  "kevinburke/ssh_config": 70,
+  "paramiko": 72,
+  "ssh-config (npm)": 69,
+  "ssh2-config": 77
+ },
+ "cases": 87,
+ "cases_with_any_deviation": 33,
+ "deviations": [
+  {
+   "dev": {
+    "ssh2-config": {
+     "cls": "W",
+     "got": {
+      "port": "2202"
+     },
+     "keys": [
+      "port"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "F",
+   "host": "web1",
+   "id": "ssh-F04",
+   "note": "same option twice in one block",
+   "ref": {
+    "hostname": "web1",
+    "port": "2201",
+    "user": "<local>"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "W",
+     "got": {
+      "user": "a"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "got": {
+      "user": "a"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "P",
+   "host": "web1",
+   "id": "ssh-P07",
+   "note": "comma list in Host",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "user": "b"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "got": {
+      "user": "b"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    },
+    "kevinburke/ssh_config": {
+     "cls": "W",
+     "got": {
+      "user": "b"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "P",
+   "host": "web1",
+   "id": "ssh-P13",
+   "note": "quoted pattern",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "user": "a"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "paramiko": {
+     "cls": "W",
+     "got": {
+      "user": "a"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "P",
+   "host": "web1",
+   "id": "ssh-P17",
+   "note": "bracket is literal in ssh patterns",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "user": "b"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "got": {
+      "port": null,
+      "user": "= a"
+     },
+     "keys": [
+      "user",
+      "port"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "K",
+   "host": "web1",
+   "id": "ssh-K03",
+   "note": "equals with spaces",
+   "ref": {
+    "hostname": "web1",
+    "port": "2207",
+    "user": "a"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "jsch": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    }
+   },
+   "group": "K",
+   "host": "web1",
+   "id": "ssh-K07",
+   "note": "UTF-8 BOM",
+   "ref": {},
+   "ref_status": "ERR: /root/.ssh/config: line 1: Bad configuration option: \\357\\273\\277host"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "got": {
+      "user": "a # trailing comment"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    },
+    "paramiko": {
+     "cls": "W",
+     "got": {
+      "user": "a # trailing comment"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "K",
+   "host": "web1",
+   "id": "ssh-K08",
+   "note": "trailing comment",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "user": "a"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "got": {
+      "identityfile": [
+       "\"~/.ssh/my key\""
+      ],
+      "user": "\"a\""
+     },
+     "keys": [
+      "user",
+      "identityfile"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "K",
+   "host": "web1",
+   "id": "ssh-K11",
+   "note": "quoted values",
+   "ref": {
+    "hostname": "web1",
+    "identityfile": [
+     "~/.ssh/my key"
+    ],
+    "port": "22",
+    "user": "a"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "jsch": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "paramiko": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    }
+   },
+   "group": "K",
+   "host": "web1",
+   "id": "ssh-K14",
+   "note": "unknown keyword",
+   "ref": {},
+   "ref_status": "ERR: /root/.ssh/config: line 3: Bad configuration option: nosuchoption"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "paramiko": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    }
+   },
+   "group": "K",
+   "host": "web1",
+   "id": "ssh-K15",
+   "note": "two arguments for a one-argument keyword",
+   "ref": {},
+   "ref_status": "ERR: /root/.ssh/config line 2: keyword user extra arguments at end of line"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "W",
+     "got": {
+      "identityfile": [
+       "~/.ssh/a",
+       "~/.ssh/a"
+      ]
+     },
+     "keys": [
+      "identityfile"
+     ],
+     "status": "ok"
+    },
+    "kevinburke/ssh_config": {
+     "cls": "W",
+     "got": {
+      "identityfile": [
+       "~/.ssh/a",
+       "~/.ssh/a"
+      ]
+     },
+     "keys": [
+      "identityfile"
+     ],
+     "status": "ok"
+    },
+    "paramiko": {
+     "cls": "W",
+     "got": {
+      "identityfile": [
+       "~/.ssh/a",
+       "~/.ssh/a"
+      ]
+     },
+     "keys": [
+      "identityfile"
+     ],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "got": {
+      "identityfile": [
+       "~/.ssh/a",
+       "~/.ssh/a"
+      ]
+     },
+     "keys": [
+      "identityfile"
+     ],
+     "status": "ok"
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "got": {
+      "identityfile": [
+       "~/.ssh/a",
+       "~/.ssh/a"
+      ]
+     },
+     "keys": [
+      "identityfile"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "M",
+   "host": "web1",
+   "id": "ssh-M02",
+   "note": "duplicate IdentityFile",
+   "ref": {
+    "hostname": "web1",
+    "identityfile": [
+     "~/.ssh/a"
+    ],
+    "port": "22",
+    "user": "<local>"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "paramiko": {
+     "cls": "W",
+     "got": {
+      "sendenv": [
+       "LANG"
+      ]
+     },
+     "keys": [
+      "sendenv"
+     ],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "got": {
+      "sendenv": [
+       "LANG"
+      ]
+     },
+     "keys": [
+      "sendenv"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "M",
+   "host": "web1",
+   "id": "ssh-M03",
+   "note": "",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "sendenv": [
+     "LANG",
+     "LC_*",
+     "TZ"
+    ],
+    "user": "<local>"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "W",
+     "got": {
+      "identityfile": [
+       "~/.ssh/c"
+      ]
+     },
+     "keys": [
+      "identityfile"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "M",
+   "host": "web1",
+   "id": "ssh-M06",
+   "note": "",
+   "ref": {
+    "hostname": "web1",
+    "identityfile": [
+     "none",
+     "~/.ssh/c"
+    ],
+    "port": "22",
+    "user": "<local>"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "got": {
+      "user": "b"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    },
+    "paramiko": {
+     "cls": "W",
+     "got": {
+      "user": "b"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "got": {
+      "user": "b"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "I",
+   "host": "web1",
+   "id": "ssh-I01",
+   "note": "relative Include before Host",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "user": "a"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "got": {
+      "port": null,
+      "user": "b"
+     },
+     "keys": [
+      "user",
+      "port"
+     ],
+     "status": "ok"
+    },
+    "paramiko": {
+     "cls": "W",
+     "got": {
+      "port": null,
+      "user": "b"
+     },
+     "keys": [
+      "user",
+      "port"
+     ],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "got": {
+      "port": null,
+      "user": "b"
+     },
+     "keys": [
+      "user",
+      "port"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "I",
+   "host": "web1",
+   "id": "ssh-I03",
+   "note": "Include inside a Host block",
+   "ref": {
+    "hostname": "web1",
+    "port": "2212",
+    "user": "a"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "got": {
+      "port": null,
+      "user": null
+     },
+     "keys": [
+      "user",
+      "port"
+     ],
+     "status": "ok"
+    },
+    "paramiko": {
+     "cls": "W",
+     "got": {
+      "port": null,
+      "user": null
+     },
+     "keys": [
+      "user",
+      "port"
+     ],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "got": {
+      "port": null,
+      "user": null
+     },
+     "keys": [
+      "user",
+      "port"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "I",
+   "host": "web1",
+   "id": "ssh-I05",
+   "note": "glob, lexical order",
+   "ref": {
+    "hostname": "web1",
+    "port": "2213",
+    "user": "ten"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "got": {
+      "user": null
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    },
+    "paramiko": {
+     "cls": "W",
+     "got": {
+      "user": null
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "got": {
+      "user": null
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "I",
+   "host": "web1",
+   "id": "ssh-I07",
+   "note": "tilde path",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "user": "tilde"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "got": {
+      "port": null,
+      "user": null
+     },
+     "keys": [
+      "user",
+      "port"
+     ],
+     "status": "ok"
+    },
+    "paramiko": {
+     "cls": "W",
+     "got": {
+      "port": null,
+      "user": null
+     },
+     "keys": [
+      "user",
+      "port"
+     ],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "got": {
+      "port": null,
+      "user": null
+     },
+     "keys": [
+      "user",
+      "port"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "I",
+   "host": "web1",
+   "id": "ssh-I08",
+   "note": "two files on one line",
+   "ref": {
+    "hostname": "web1",
+    "port": "2214",
+    "user": "four"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "got": {
+      "port": null,
+      "user": null
+     },
+     "keys": [
+      "user",
+      "port"
+     ],
+     "status": "ok"
+    },
+    "paramiko": {
+     "cls": "W",
+     "got": {
+      "port": null,
+      "user": null
+     },
+     "keys": [
+      "user",
+      "port"
+     ],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "got": {
+      "port": null,
+      "user": null
+     },
+     "keys": [
+      "user",
+      "port"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "I",
+   "host": "web1",
+   "id": "ssh-I09",
+   "note": "Host * inside an included file",
+   "ref": {
+    "hostname": "web1",
+    "port": "2215",
+    "user": "six"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "kevinburke/ssh_config": {
+     "cls": "W",
+     "got": {
+      "user": null
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "host": "web1",
+   "id": "ssh-X03",
+   "note": "Match host sees HostName",
+   "ref": {
+    "hostname": "real.example.com",
+    "port": "22",
+    "user": "a"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "got": {},
+     "keys": [],
+     "status": "ERR: (1, 7): ssh_config: unsupported Match criterion \"originalhost\""
+    }
+   },
+   "group": "X",
+   "host": "web1",
+   "id": "ssh-X04",
+   "note": "",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "user": "a"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "kevinburke/ssh_config": {
+     "cls": "W",
+     "got": {
+      "user": "b"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "host": "web1",
+   "id": "ssh-X05",
+   "note": "Match pattern list",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "user": "a"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "got": {},
+     "keys": [],
+     "status": "ERR: (1, 7): ssh_config: unsupported Match criterion \"!host\""
+    },
+    "ssh-config (npm)": {
+     "cls": "W",
+     "got": {
+      "user": null
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "host": "web1",
+   "id": "ssh-X06",
+   "note": "negated criterion",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "user": "a"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "got": {
+      "user": "a"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    },
+    "kevinburke/ssh_config": {
+     "cls": "W",
+     "got": {
+      "user": "a"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "got": {
+      "user": "a"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "host": "web1",
+   "id": "ssh-X07",
+   "note": "two criteria, second false",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "user": "b"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "W",
+     "got": {
+      "user": null
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "got": {},
+     "keys": [],
+     "status": "ERR: (1, 7): ssh_config: unsupported Match criterion \"final\""
+    }
+   },
+   "group": "X",
+   "host": "web1",
+   "id": "ssh-X08",
+   "note": "final",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "user": "a"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "got": {
+      "user": "a"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    },
+    "kevinburke/ssh_config": {
+     "cls": "R",
+     "got": {},
+     "keys": [],
+     "status": "ERR: (1, 7): ssh_config: unsupported Match criterion \"canonical\""
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "got": {
+      "user": "a"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "host": "web1",
+   "id": "ssh-X09",
+   "note": "canonical (no canonicalisation configured)",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "user": "b"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "W",
+     "got": {
+      "user": "a"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    },
+    "ssh2-config": {
+     "cls": "W",
+     "got": {
+      "user": "a"
+     },
+     "keys": [
+      "user"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "host": "web1",
+   "id": "ssh-X10",
+   "note": "",
+   "ref": {
+    "hostname": "web1",
+    "port": "22",
+    "user": "b"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "jsch": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "paramiko": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "ssh2-config": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    }
+   },
+   "group": "T",
+   "host": "web1",
+   "id": "ssh-T06",
+   "note": "token in User",
+   "ref": {},
+   "ref_status": "ERR: vdollar_percent_expand: unknown key %r"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "paramiko": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    }
+   },
+   "group": "V",
+   "host": "web1",
+   "id": "ssh-V01",
+   "note": "invalid port",
+   "ref": {},
+   "ref_status": "ERR: /root/.ssh/config line 2: Bad port 'abc'."
+  },
+  {
+   "dev": {
+    "asyncssh": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "jsch": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "paramiko": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    }
+   },
+   "group": "V",
+   "host": "web1",
+   "id": "ssh-V02",
+   "note": "out-of-range port",
+   "ref": {},
+   "ref_status": "ERR: /root/.ssh/config line 2: Bad port '70000'."
+  },
+  {
+   "dev": {
+    "ssh2-config": {
+     "cls": "R",
+     "got": {},
+     "keys": [],
+     "status": "ERR: expected boolean value ('yes', 'no')"
+    }
+   },
+   "group": "V",
+   "host": "web1",
+   "id": "ssh-V04",
+   "note": "invalid yes/no",
+   "ref": {
+    "forwardagent": "maybe",
+    "hostname": "web1",
+    "port": "22",
+    "user": "<local>"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    }
+   },
+   "group": "V",
+   "host": "web1",
+   "id": "ssh-V07",
+   "note": "missing argument",
+   "ref": {},
+   "ref_status": "ERR: /root/.ssh/config line 2: no argument after keyword \"user\""
+  },
+  {
+   "dev": {
+    "jsch": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "kevinburke/ssh_config": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    },
+    "ssh-config (npm)": {
+     "cls": "L",
+     "got": {},
+     "keys": [],
+     "status": "ok"
+    }
+   },
+   "group": "V",
+   "host": "web1",
+   "id": "ssh-V08",
+   "note": "missing argument for HostName",
+   "ref": {},
+   "ref_status": "ERR: /root/.ssh/config line 2: no argument after keyword \"hostname\""
+  }
+ ],
+ "per_group": {
+  "F": {
+   "asyncssh": 10,
+   "cases": 10,
+   "jsch": 10,
+   "kevinburke/ssh_config": 10,
+   "paramiko": 10,
+   "ssh-config (npm)": 10,
+   "ssh2-config": 9
+  },
+  "H": {
+   "asyncssh": 4,
+   "cases": 4,
+   "jsch": 4,
+   "kevinburke/ssh_config": 4,
+   "paramiko": 4,
+   "ssh-config (npm)": 4,
+   "ssh2-config": 4
+  },
+  "I": {
+   "asyncssh": 10,
+   "cases": 10,
+   "jsch": 4,
+   "kevinburke/ssh_config": 10,
+   "paramiko": 4,
+   "ssh-config (npm)": 4,
+   "ssh2-config": 10
+  },
+  "K": {
+   "asyncssh": 13,
+   "cases": 15,
+   "jsch": 9,
+   "kevinburke/ssh_config": 12,
+   "paramiko": 12,
+   "ssh-config (npm)": 12,
+   "ssh2-config": 12
+  },
+  "M": {
+   "asyncssh": 4,
+   "cases": 6,
+   "jsch": 6,
+   "kevinburke/ssh_config": 5,
+   "paramiko": 4,
+   "ssh-config (npm)": 4,
+   "ssh2-config": 5
+  },
+  "P": {
+   "asyncssh": 16,
+   "cases": 17,
+   "jsch": 16,
+   "kevinburke/ssh_config": 16,
+   "paramiko": 16,
+   "ssh-config (npm)": 16,
+   "ssh2-config": 17
+  },
+  "T": {
+   "asyncssh": 5,
+   "cases": 6,
+   "jsch": 5,
+   "kevinburke/ssh_config": 5,
+   "paramiko": 5,
+   "ssh-config (npm)": 5,
+   "ssh2-config": 5
+  },
+  "V": {
+   "asyncssh": 8,
+   "cases": 9,
+   "jsch": 5,
+   "kevinburke/ssh_config": 5,
+   "paramiko": 7,
+   "ssh-config (npm)": 5,
+   "ssh2-config": 8
+  },
+  "X": {
+   "asyncssh": 9,
+   "cases": 10,
+   "jsch": 7,
+   "kevinburke/ssh_config": 3,
+   "paramiko": 10,
+   "ssh-config (npm)": 9,
+   "ssh2-config": 7
+  }
+ },
+ "tally": {
+  "asyncssh": {
+   "A": 74,
+   "B": 4,
+   "D": 1,
+   "L": 4,
+   "R": 0,
+   "W": 4
+  },
+  "jsch": {
+   "A": 59,
+   "B": 0,
+   "D": 7,
+   "L": 8,
+   "R": 0,
+   "W": 13
+  },
+  "kevinburke/ssh_config": {
+   "A": 65,
+   "B": 0,
+   "D": 5,
+   "L": 8,
+   "R": 4,
+   "W": 5
+  },
+  "paramiko": {
+   "A": 66,
+   "B": 3,
+   "D": 3,
+   "L": 5,
+   "R": 0,
+   "W": 10
+  },
+  "ssh-config (npm)": {
+   "A": 64,
+   "B": 0,
+   "D": 5,
+   "L": 8,
+   "R": 0,
+   "W": 10
+  },
+  "ssh2-config": {
+   "A": 69,
+   "B": 4,
+   "D": 4,
+   "L": 4,
+   "R": 1,
+   "W": 5
+  }
+ }
+}

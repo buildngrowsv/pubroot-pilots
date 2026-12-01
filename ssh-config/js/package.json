@@ -1,0 +1,8 @@
+{
+  "name": "ssh-config-pilot-js",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "ssh-config": "5.3.1"
+  }
+}
