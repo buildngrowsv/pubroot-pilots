@@ -1,0 +1,83 @@
+== deb: 20471 cases; reference dpkg --compare-versions
+   deb-version-compare: A20471/20471 W0 R0 Rw0 L0 X0 | debversion: A20471/20471 W0 R0 Rw0 L0 X0 | go-deb-version: A20471/20471 W0 R0 Rw0 L0 X0 | osv-scalibr: A20471/20471 W0 R0 Rw0 L0 X0 | python-debian: A20471/20471 W0 R0 Rw0 L0 X0 | univers: A20471/20471 W0 R0 Rw0 L0 X0
+   split cases (libraries disagree among themselves): 0; cases with any deviation from the reference: 0
+id                                   a ref  b                            deb-version-co debversion     go-deb-version osv-scalibr    python-debian  univers       
+
+== rpm: 26246 cases; reference rpm Lua rpm.ver (rpmverCmp)
+   cavaliergopher/rpm: A4006/4006 W0 R0 Rw0 L0 X0 | go-rpm-version: A26246/26246 W0 R0 Rw0 L0 X0 | go-rpmutils: A4006/4006 W0 R0 Rw0 L0 X0 | osv-scalibr: A26246/26246 W0 R0 Rw0 L0 X0 | rpm-vercmp: A4006/4006 W0 R0 Rw0 L0 X0 | rpm-version: A26246/26246 W0 R0 Rw0 L0 X0 | univers: A26245/26246 W1 R0 Rw0 L0 X0
+   split cases (libraries disagree among themselves): 1; cases with any deviation from the reference: 1
+id                                   a ref  b                            cavaliergopher go-rpm-version go-rpmutils    osv-scalibr    rpm-vercmp     rpm-version    univers       
+upv-rpm-04005                     'v2.5.5' <    '2.5.5'                      <              <              <              <              <              <              = W           
+
+== apk: 3552 cases; reference apk version -t
+   go-apk-version: A3552/3552 W0 R0 Rw0 L0 X0 | osv-scalibr: A3552/3552 W0 R0 Rw0 L0 X0 | univers: A3485/3552 W0 R67 Rw0 L0 X0
+   split cases (libraries disagree among themselves): 67; cases with any deviation from the reference: 67
+id                                   a ref  b                            go-apk-version osv-scalibr    univers       
+up-apk-00353                 '0.9.3.1-r0' <    '0.9.3.1_git20240709-r0'     <              <              ERR R         
+up-apk-00498      '2.19.1_git20240216-r0' <    '2.20.0-r0'                  <              <              ERR R         
+up-apk-00500           '0_git20240624-r0' <    '0.9.0-r0'                   <              <              ERR R         
+up-apk-00506       '0.3.2_git20230126-r0' <    '0.3.2_git20250219-r0'       <              <              ERR R         
+up-apk-00515       '0.9.2_git20220315-r1' <    '0.9.2_git20250510-r0'       <              <              ERR R         
+up-apk-00584       '0.1.0_git20231211-r2' <    '0.3.0-r0'                   <              <              ERR R         
+up-apk-00714           '0_git20240402-r1' <    '0_git20250527-r0'           <              <              ERR R         
+up-apk-00861           '0_git20240419-r0' <    '0.24.2-r0'                  <              <              ERR R         
+up-apk-00862           '0_git20230225-r0' <    '0_git20241209-r0'           <              <              ERR R         
+up-apk-00985                '20241120-r0' >    '1.1_git20250210-r0'         >              >              ERR R         
+up-apk-01433           '0_git20221110-r0' <    '0_git20241227-r0'           <              <              ERR R         
+up-apk-01434           '0_git20221106-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01435           '0_git20220406-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01436           '0_git20220120-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01437           '0_git20220719-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01438           '0_git20230127-r0' <    '0_git20250131-r0'           <              <              ERR R         
+up-apk-01439           '0_git20221214-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01440           '0_git20230120-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01441           '0_git20240628-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01442           '0_git20191009-r1' <    '0_git20250117-r0'           <              <              ERR R         
+up-apk-01444           '0_git20230109-r1' <    '0_git20241006-r0'           <              <              ERR R         
+up-apk-01446           '0_git20220926-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01447           '0_git20230107-r0' <    '0_git20241123-r0'           <              <              ERR R         
+up-apk-01448           '0_git20220726-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01449           '0_git20220730-r0' <    '0_git20240629-r0'           <              <              ERR R         
+up-apk-01450           '0_git20230113-r0' <    '0_git20250124-r0'           <              <              ERR R         
+up-apk-01451           '0_git20230121-r0' <    '0_git20250120-r0'           <              <              ERR R         
+up-apk-01452           '0_git20230102-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01453           '0_git20220616-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01454           '0_git20221207-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01455           '0_git20230126-r0' <    '0_git20250125-r0'           <              <              ERR R         
+up-apk-01456           '0_git20220725-r0' <    '0_git20241021-r1'           <              <              ERR R         
+up-apk-01457           '0_git20241029-r0' <    '0_git20250121-r0'           <              <              ERR R         
+up-apk-01458           '0_git20230102-r0' <    '0_git20250119-r0'           <              <              ERR R         
+up-apk-01459           '0_git20220726-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01460           '0_git20220726-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01461           '0_git20230109-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01462           '0_git20220725-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01463           '0_git20220819-r0' <    '0_git20240629-r0'           <              <              ERR R         
+up-apk-01464           '0_git20220409-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01465           '0_git20220806-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01466           '0_git20220414-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01467           '0_git20220409-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01468           '0_git20221007-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01469           '0_git20230109-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01470           '0_git20221119-r0' <    '0_git20241021-r0'           <              <              ERR R         
+up-apk-01478      '1.10.3_git20221121-r2' <    '1.10.5-r0'                  <              <              ERR R         
+up-apk-01582       '0.9.2_git20230827-r0' <    '0.9.2_git20241227-r0'       <              <              ERR R         
+up-apk-01640           '0_git20240409-r0' <    '0_git20250824-r0'           <              <              ERR R         
+up-apk-01728       '1.5.0_git20230717-r2' <    '1.5.0_git20230717-r3'       <              <              ERR R         
+up-apk-01858           '0_git20241018-r0' <    '0_git20250424-r0'           <              <              ERR R         
+up-apk-01914        '1.20_svn20201119-r4' <    '1.20_svn20201119-r5'        <              <              ERR R         
+up-apk-01940                   '1.2.0-r0' <    '1.2.0_git20221228-r0'       <              <              ERR R         
+up-apk-02135           '0_git20240110-r0' <    '0_git20241022-r1'           <              <              ERR R         
+up-apk-02238       '0.2.0_git20210320-r2' <    '0.2.0_git20210320-r3'       <              <              ERR R         
+up-apk-02665         '1.0_git20230325-r2' <    '1.0_git20230325-r3'         <              <              ERR R         
+up-apk-02755     '5.15.10_git20230714-r3' <    '5.15.10_git20230714-r4'     <              <              ERR R         
+up-apk-02756           '0_git20190103-r3' <    '0_git20230712-r0'           <              <              ERR R         
+up-apk-02757     '5.15.10_git20230714-r0' <    '5.15.10_git20230714-r1'     <              <              ERR R         
+up-apk-02835                '05.01.01-r0' <    '05.03.02-r0'                <              <              ERR R         
+up-apk-02846           '0_git20240417-r0' <    '0_git20240417-r1'           <              <              ERR R         
+up-apk-02862           '0_git20171016-r2' <    '0_git20171016-r3'           <              <              ERR R         
+up-apk-03188           '0_git20210212-r5' <    '0_git20210212-r11'          <              <              ERR R         
+up-apk-03198           '0_git20240728-r1' <    '0_git20241203-r0'           <              <              ERR R         
+up-apk-03233          '0_git20220202-r27' <    '0_git20220202-r33'          <              <              ERR R         
+up-apk-03355           '0_git20230412-r0' <    '2025.01-r0'                 <              <              ERR R         
+up-apk-03368          '0.5.3.20230718-r2' >    '0.5.3_git20250505-r0'       >              >              ERR R         
+

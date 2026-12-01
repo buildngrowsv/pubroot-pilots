@@ -1,0 +1,199 @@
+== deb: 69 cases; reference dpkg --compare-versions
+   deb-version-compare: A53/69 W8 R0 Rw0 L8 X0 | debversion: A60/69 W0 R1 Rw2 L6 X0 | go-deb-version: A59/69 W2 R1 Rw3 L4 X0 | osv-scalibr: A62/69 W0 R0 Rw0 L7 X0 | python-debian: A62/69 W0 R1 Rw2 L4 X0 | univers: A55/69 W0 R2 Rw4 L4 X4
+   split cases (libraries disagree among themselves): 19; cases with any deviation from the reference: 21
+id                                   a ref  b                            deb-version-co debversion     go-deb-version osv-scalibr    python-debian  univers       
+deb-E01                        '1:1.0' >    '2.0'                        >              >              >              >              >              >             
+deb-E02                        '0:1.0' =    '1.0'                        =              =              =              =              =              =             
+deb-E03                       '01:1.0' =    '1:1.0'                      =              =              =              =              =              =             
+deb-E04                      '1:1.0-1' =    '1:1.0-1'                    =              =              =              =              =              =             
+deb-E05                        '2:0.1' >    '1:9.9'                      >              >              >              >              >              >             
+deb-E06               '4294967295:1.0' ERR  '1.0'                        > L            > L            > L            > L            > L            > L           
+deb-E07               '4294967296:1.0' ERR  '1.0'                        > L            ERR            > L            > L            > L            > L           
+deb-E08                    '1:1.0:2-1' >    '1:1.0-1'                    >              >              >              >              >              ERR R         
+deb-T01                      '1.0~rc1' <    '1.0'                        <              <              <              <              <              <             
+deb-T02                        '1.0~~' <    '1.0~'                       <              <              <              <              <              <             
+deb-T03                         '1.0~' <    '1.0'                        <              <              <              <              <              <             
+deb-T04                      '1.0~rc1' <    '1.0~rc2'                    <              <              <              <              <              <             
+deb-T05                    '1.0~rc1~1' <    '1.0~rc1'                    <              <              <              <              <              <             
+deb-T06                '1.0-1~bpo12+1' <    '1.0-1'                      <              <              <              <              <              <             
+deb-T07                        '1.0~a' >    '1.0~~a'                     >              >              >              >              >              >             
+deb-T08                     '1.0~rc10' >    '1.0~rc9'                    >              >              >              >              >              >             
+deb-R01                        '1.0-1' >    '1.0'                        >              >              >              >              >              >             
+deb-R02                        '1.0-0' =    '1.0'                        > W            =              =              =              =              =             
+deb-R03                        '1.0-1' <    '1.0-1.1'                    <              <              <              <              <              <             
+deb-R04                      '1.0-2-1' >    '1.0-2'                      >              >              >              >              >              >             
+deb-R05                 '1.0-1ubuntu1' >    '1.0-1'                      >              >              >              >              >              >             
+deb-R06                     '1.0-1+b1' <    '1.0-1.1'                    <              <              <              <              <              <             
+deb-R07                '1.0-1+deb12u1' <    '1.0-1+deb12u10'             <              <              <              <              <              <             
+deb-R08                        '1.0-a' >    '1.0-1'                      < W            >              >              >              >              >             
+deb-R09                      '1.0-1-1' >    '1.0-1'                      >              >              >              >              >              >             
+deb-R10                         '1.0-' ERR  '1.0'                        = L            > L            = L            = L            > L            INC X         
+deb-Z01                         '1.01' =    '1.1'                        < W            =              =              =              =              INC X         
+deb-Z02                       '1.0010' =    '1.10'                       < W            =              =              =              =              INC X         
+deb-Z03                         '1.00' =    '1.0'                        < W            =              =              =              =              INC X         
+deb-Z04                        '1.0.0' >    '1.0'                        >              >              >              >              >              >             
+deb-Z05       '1.12345678901234567890' <    '1.12345678901234567891'     <              <              = W            <              <              <             
+deb-Z06       '1.99999999999999999999' <    '1.100000000000000000000'    <              <              = W            <              <              <             
+deb-Z07                     '20260101' >    '2026.01.01'                 >              >              >              >              >              >             
+deb-Z08                          '0.0' >    '0'                          >              >              >              >              >              >             
+deb-L01                         '1.0a' >    '1.0'                        >              >              >              >              >              >             
+deb-L02                         '1.0a' <    '1.0b'                       <              <              <              <              <              <             
+deb-L03                         '1.0A' <    '1.0a'                       <              <              <              <              <              <             
+deb-L04                         '1.0a' <    '1.0+'                       <              <              <              <              <              <             
+deb-L05                         '1.0a' <    '1.0.'                       <              <              <              <              <              <             
+deb-L06                         '1.0Z' >    '1.0~'                       >              >              >              >              >              >             
+deb-L07                         '1.0a' <    '1.0.1'                      <              <              <              <              <              <             
+deb-L08                     '1.0alpha' <    '1.0beta'                    <              <              <              <              <              <             
+deb-L09                       '1.0rc1' >    '1.0'                        >              >              >              >              >              >             
+deb-S01                         '1.0+' <    '1.0.'                       <              <              <              <              <              <             
+deb-S02                         '1.0.' ERR  '1.0-'                       > L            > L            > L            > L            > L            > L           
+deb-S03                     '1.0+dfsg' >    '1.0'                        >              >              >              >              >              >             
+deb-S04                   '1.0+dfsg-1' >    '1.0-1'                      >              >              >              >              >              >             
+deb-S05                        '1.0.1' >    '1.0+1'                      >              >              >              >              >              >             
+deb-S06              '1.0+git20200101' >    '1.0+git20191231'            >              >              >              >              >              >             
+deb-S07                '1.0+really0.9' >    '1.0'                        >              >              >              >              >              >             
+deb-P01              '2.36-9+deb12u10' >    '2.36-9+deb12u7'             >              >              >              >              >              >             
+deb-P02          '1:9.18.33-1~deb12u2' >    '1:9.18.28-1~deb12u2'        >              >              >              >              >              >             
+deb-P03             '2.31-0ubuntu9.16' >    '2.31-0ubuntu9.9'            >              >              >              >              >              >             
+deb-P04             '3.0.15-1~deb12u1' >    '3.0.11-1~deb12u2'           >              >              >              >              >              >             
+deb-P05                '1.2.13.dfsg-1' <    '1:1.2.13.dfsg-1'            <              <              <              <              <              <             
+deb-P06           '7.88.1-10+deb12u12' >    '7.88.1-10+deb12u5'          >              >              >              >              >              >             
+deb-P07        '115.15.0esr-1~deb12u1' >    '115.9.0esr-1~deb12u1'       >              >              >              >              >              >             
+deb-P08                     '6.1.0-28' >    '6.1.0-9'                    >              >              >              >              >              >             
+deb-I01                         'a1.0' >w   '1.0'                        < W            >              ERR Rw         >              >              ERR Rw        
+deb-I02                        '1.0_1' >w   '1.0'                        >              ERR Rw         >              >              ERR Rw         ERR Rw        
+deb-I03                           '1:' ERR  '1.0'                        > L            > L            ERR            > L            ERR            ERR           
+deb-I04                        '1.0 2' ERR  '1.0'                        > L            ERR            ERR            > L            ERR            > L           
+deb-I05                             '' <    '1.0'                        = W            ERR R          ERR R          <              ERR R          ERR R         
+deb-I06                         '1.0@' >w   '1.0'                        >              ERR Rw         ERR Rw         >              ERR Rw         ERR Rw        
+deb-I07                          '1:a' >w   '1:1'                        < W            >              ERR Rw         >              >              ERR Rw        
+deb-I08                        'a:1.0' ERR  '1.0'                        < L            > L            ERR            ERR            ERR            ERR           
+deb-I09                       '1.0--1' >    '1.0-1'                      >              >              >              >              >              >             
+deb-I10                         '1..0' >    '1.0'                        >              >              >              >              >              >             
+deb-I11                       '-1:1.0' ERR  '1.0'                        > L            > L            ERR            < L            ERR            ERR           
+
+== rpm: 62 cases; reference rpm Lua rpm.ver (rpmverCmp)
+   cavaliergopher/rpm: A31/36 W4 R0 Rw0 L1 X0 | go-rpm-version: A59/62 W2 R0 Rw0 L1 X0 | go-rpmutils: A31/36 W4 R0 Rw0 L1 X0 | osv-scalibr: A61/62 W0 R0 Rw0 L1 X0 | rpm-vercmp: A31/36 W4 R0 Rw0 L1 X0 | rpm-version: A60/62 W1 R0 Rw0 L1 X0 | univers: A60/62 W1 R1 Rw0 L0 X0
+   split cases (libraries disagree among themselves): 7; cases with any deviation from the reference: 7
+id                                   a ref  b                            cavaliergopher go-rpm-version go-rpmutils    osv-scalibr    rpm-vercmp     rpm-version    univers       
+rpm-E01                      '1:1.0-1' >    '2.0-1'                      NA             >              NA             >              NA             >              >             
+rpm-E02                      '0:1.0-1' =    '1.0-1'                      NA             =              NA             =              NA             =              =             
+rpm-E03                     '01:1.0-1' =    '1:1.0-1'                    NA             =              NA             =              NA             =              =             
+rpm-E04                      '2:0.1-1' >    '1:9.9-9'                    NA             >              NA             >              NA             >              >             
+rpm-E05                        '1:1.0' >    '1.0'                        NA             >              NA             >              NA             >              >             
+rpm-E06             '4294967296:1.0-1' >    '1.0-1'                      NA             >              NA             >              NA             >              >             
+rpm-T01                      '1.0~rc1' <    '1.0'                        <              <              <              <              <              <              <             
+rpm-T02                        '1.0~~' <    '1.0~'                       <              <              <              <              <              <              <             
+rpm-T03                      '1.0~rc1' <    '1.0~rc2'                    <              <              <              <              <              <              <             
+rpm-T04                    '1.0~rc1-1' <    '1.0-1'                      NA             <              NA             <              NA             <              <             
+rpm-T05                      '1.0-1~1' <    '1.0-1'                      NA             <              NA             <              NA             <              <             
+rpm-C01                         '1.0^' >    '1.0'                        = W            >              = W            >              = W            >              >             
+rpm-C02                     '1.0^git1' >    '1.0'                        >              >              >              >              >              >              >             
+rpm-C03                     '1.0^git1' <    '1.0.1'                      <              <              <              <              <              <              <             
+rpm-C04                     '1.0^git1' <    '1.0^git2'                   <              <              <              <              <              <              <             
+rpm-C05                 '1.0~rc1^git1' >    '1.0~rc1'                    >              >              >              >              >              >              >             
+rpm-C06                 '1.0~rc1^git1' <    '1.0'                        <              <              <              <              <              <              <             
+rpm-C07                         '1.0^' <    '1.0^^'                      = W            <              = W            <              = W            <              <             
+rpm-C08                 '1.0^git1~pre' <    '1.0^git1'                   <              <              <              <              <              <              <             
+rpm-C09                     '1.0^git1' <    '1.0a'                       > W            <              > W            <              > W            <              <             
+rpm-C10                 '1.0^20160101' <    '1.0.1'                      > W            <              > W            <              > W            <              <             
+rpm-C11               '1.0^20160101-1' >    '1.0-1'                      NA             >              NA             >              NA             >              >             
+rpm-R01                        '1.0-1' <    '1.0-2'                      NA             <              NA             <              NA             <              <             
+rpm-R02                        '1.0-1' >    '1.0'                        NA             >              NA             >              NA             >              >             
+rpm-R03                    '1.0-1.el9' <    '1.0-1.el9_2'                NA             <              NA             <              NA             <              <             
+rpm-R04                  '1.0-1.el9_2' <    '1.0-1.el9_10'               NA             <              NA             <              NA             <              <             
+rpm-R05                  '1.0-10.fc40' >    '1.0-9.fc41'                 NA             >              NA             >              NA             >              >             
+rpm-R06                      '1.0-1-1' >    '1.0-1'                      NA             >              NA             >              NA             >              >             
+rpm-Z01                         '1.01' =    '1.1'                        =              =              =              =              =              =              =             
+rpm-Z02                       '1.0010' =    '1.10'                       =              =              =              =              =              =              =             
+rpm-Z03                        '1.0.0' >    '1.0'                        >              >              >              >              >              >              >             
+rpm-Z04       '1.12345678901234567890' <    '1.12345678901234567891'     <              <              <              <              <              <              <             
+rpm-Z05       '1.99999999999999999999' <    '1.100000000000000000000'    <              <              <              <              <              <              <             
+rpm-Z06                     '20260101' >    '2026.01.01'                 >              >              >              >              >              >              >             
+rpm-L01                         '1.0a' >    '1.0'                        >              >              >              >              >              >              >             
+rpm-L02                          '1.a' <    '1.1'                        <              <              <              <              <              <              <             
+rpm-L03                         '1.0a' <    '1.0.1'                      <              <              <              <              <              <              <             
+rpm-L04                         '1.0A' <    '1.0a'                       <              <              <              <              <              <              <             
+rpm-L05                     '1.0alpha' <    '1.0beta'                    <              <              <              <              <              <              <             
+rpm-L06                            'a' <    '1'                          <              <              <              <              <              <              <             
+rpm-L07                         '1.0a' =    '1.0.a'                      =              =              =              =              =              =              =             
+rpm-L08                       '1.0rc1' >    '1.0'                        >              >              >              >              >              >              >             
+rpm-S01                        '1.0_1' =    '1.0.1'                      =              =              =              =              =              =              =             
+rpm-S02                        '1.0.1' =    '1.0+1'                      =              =              =              =              =              =              =             
+rpm-S03                          '1.0' =    '1.0.'                       =              =              =              =              =              =              =             
+rpm-S04                         '1..0' =    '1.0'                        =              =              =              =              =              =              =             
+rpm-S05                          '1.0' =    '1_0'                        =              =              =              =              =              =              =             
+rpm-S06                         '+1.0' =    '1.0'                        =              =              =              =              =              =              =             
+rpm-S07                        '1.0%1' =    '1.0.1'                      =              =              =              =              =              =              =             
+rpm-P01             '2.34-125.el9_5.8' >    '2.34-125.el9_5.1'           NA             >              NA             >              NA             >              >             
+rpm-P02               '1:3.0.7-27.el9' >    '1:3.0.7-6.el9_2'            NA             >              NA             >              NA             >              >             
+rpm-P03        '5.14.0-503.11.1.el9_5' >    '5.14.0-427.13.1.el9_4'      NA             >              NA             >              NA             >              >             
+rpm-P04            '7.76.1-29.el9_4.1' >    '7.76.1-29.el9_4'            NA             >              NA             >              NA             >              >             
+rpm-P05   '1.0-1.module+el8.4.0+1234+abcdef12' <    '1.0-1.module+el8.10.0+5678+abcdef12' NA             <              NA             <              NA             <              <             
+rpm-P06      '115.15.0-1.el9_4.alma.1' >    '115.15.0-1.el9_4'           NA             >              NA             >              NA             >              >             
+rpm-P07             '3.9.18-3.el9_4.5' <    '3.9.18-3.el9_4.10'          NA             <              NA             <              NA             <              <             
+rpm-I01                             '' ERR  '1.0'                        < L            < L            < L            < L            < L            < L            ERR           
+rpm-I02                           '1:' >    '1.0'                        NA             >              NA             >              NA             >              >             
+rpm-I03                        'a:1.0' <    '1.0'                        NA             = W            NA             <              NA             <              ERR R         
+rpm-I04                        '1.0 2' >    '1.0'                        >              >              >              >              >              >              >             
+rpm-I05                           '-1' <    '1.0'                        NA             <              NA             <              NA             <              <             
+rpm-I06                         '1.0-' >    '1.0'                        NA             = W            NA             >              NA             = W            = W           
+
+== apk: 53 cases; reference apk version -t
+   go-apk-version: A43/53 W3 R7 Rw0 L0 X0 | osv-scalibr: A40/53 W13 R0 Rw0 L0 X0 | univers: A30/53 W5 R18 Rw0 L0 X0
+   split cases (libraries disagree among themselves): 24; cases with any deviation from the reference: 26
+id                                   a ref  b                            go-apk-version osv-scalibr    univers       
+apk-S01                      '1.0_rc1' <    '1.0'                        > W            <              <             
+apk-S02                   '1.0_alpha1' <    '1.0_beta1'                  <              <              <             
+apk-S03                    '1.0_beta1' <    '1.0_pre1'                   <              <              <             
+apk-S04                     '1.0_pre1' <    '1.0_rc1'                    <              <              <             
+apk-S05                       '1.0_p1' >    '1.0'                        >              >              >             
+apk-S06                     '1.0_cvs1' >    '1.0'                        >              >              ERR R         
+apk-S07                     '1.0_svn1' <    '1.0_git1'                   <              <              ERR R         
+apk-S08                     '1.0_git1' <    '1.0_hg1'                    <              <              ERR R         
+apk-S09                      '1.0_hg1' <    '1.0_p1'                     <              <              ERR R         
+apk-S10                   '1.0_rc1_p2' >    '1.0_rc1'                    >              >              >             
+apk-S11                       '1.0_rc' <    '1.0_rc1'                    <              <              <             
+apk-S12              '1.0_git20240101' >    '1.0_git20231231'            >              >              ERR R         
+apk-S13                       '1.0_p1' <    '1.0.1'                      <              <              <             
+apk-S14                    '1.0_alpha' <    '1.0_alpha0'                 <              = W            = W           
+apk-R01                       '1.0-r1' >    '1.0-r0'                     >              >              >             
+apk-R02                       '1.0-r0' >    '1.0'                        >              = W            = W           
+apk-R03                      '1.0-r10' >    '1.0-r9'                     >              >              >             
+apk-R04                   '1.0_rc1-r5' <    '1.0-r0'                     <              <              <             
+apk-R05                       '1.0-r1' <    '1.0.1-r0'                   <              <              <             
+apk-L01                         '1.0a' >    '1.0'                        >              >              >             
+apk-L02                         '1.0a' <    '1.0b'                       <              <              <             
+apk-L03                         '1.0a' <    '1.0.1'                      <              <              <             
+apk-L04                         '1.0z' >    '1.0_p1'                     >              >              >             
+apk-L05                     '1.0a_rc1' <    '1.0a'                       <              <              <             
+apk-Z01                         '1.01' <    '1.1'                        <              <              <             
+apk-Z02                        '1.010' <    '1.1'                        <              <              <             
+apk-Z03                        '1.0.0' >    '1.0'                        >              = W            >             
+apk-Z04                         '1.00' <    '1.0'                        <              > W            = W           
+apk-Z05       '1.12345678901234567890' =    '1.12345678901234567891'     < W            < W            < W           
+apk-Z06       '1.99999999999999999999' =    '1.100000000000000000000'    < W            < W            < W           
+apk-Z07                     '20260101' >    '2026.01.01'                 >              >              >             
+apk-Z08                         '1.05' <    '1.5'                        <              <              <             
+apk-Z09                         '1.05' <    '1.4'                        <              <              <             
+apk-T01                   '1.0~abc123' >    '1.0'                        ERR R          = W            ERR R         
+apk-T02                      '1.0~abc' =    '1.0~abd'                    ERR R          =              ERR R         
+apk-T03              '1.0_git1~abc-r0' >    '1.0_git1-r0'                ERR R          = W            ERR R         
+apk-P01                     '3.3.2-r0' >    '3.3.1-r2'                   >              >              >             
+apk-P02                    '8.11.1-r0' >    '8.9.1-r1'                   >              >              >             
+apk-P03                   '1.36.1-r29' >    '1.36.1-r7'                  >              >              >             
+apk-P04                    '2.40.1-r0' <    '2.40.1_git20240101-r0'      <              <              ERR R         
+apk-P05                    '6.12.1-r0' >    '6.6.62-r0'                  >              >              >             
+apk-P06         '0.9.7_git20230101-r2' >    '0.9.7-r0'                   >              >              ERR R         
+apk-P07                    '3.0.15-r1' <    '3.0.15_p1-r0'               <              <              <             
+apk-I01                         'a1.0' <    '1.0'                        <              <              ERR R         
+apk-I02                     '1.0_foo1' <    '1.0'                        ERR R          <              ERR R         
+apk-I03                        '1.0-r' >    '1.0'                        >              = W            ERR R         
+apk-I04                             '' <    '1.0'                        <              <              ERR R         
+apk-I05                        '1.0.a' >    '1.0'                        >              >              ERR R         
+apk-I06                    '1.0-r1-r2' >    '1.0-r1'                     >              < W            ERR R         
+apk-I07                        '1.0 2' >    '1.0'                        ERR R          < W            >             
+apk-I08                        '1:1.0' >    '1.0'                        ERR R          < W            ERR R         
+apk-I09                        '1.0+1' >    '1.0'                        ERR R          < W            ERR R         
+apk-I10                  '1.0_rc1_rc2' <    '1.0_rc1'                    <              <              <             
+

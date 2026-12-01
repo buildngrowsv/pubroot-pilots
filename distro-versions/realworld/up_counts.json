@@ -1,0 +1,42 @@
+{
+ "deb": {
+  "old_packages": 34289,
+  "new_packages": 37591,
+  "pairs": 20471,
+  "distinct_versions": 28673,
+  "features": {
+   "epoch": 1477,
+   "leading_zero_segment": 2004,
+   "plus": 7945,
+   "tilde": 2930
+  }
+ },
+ "rpm": {
+  "old_packages": 23660,
+  "new_packages": 23237,
+  "pairs": 22240,
+  "distinct_versions": 31754,
+  "features": {
+   "caret": 410,
+   "epoch": 1311,
+   "leading_zero_segment": 2891,
+   "long_number_19plus_digits": 1,
+   "plus": 9,
+   "tilde": 245
+  },
+  "version_part_pairs": 4006,
+  "version_part_pairs_with_caret": 74
+ },
+ "apk": {
+  "old_packages": 8413,
+  "new_packages": 8723,
+  "pairs": 3552,
+  "distinct_versions": 6698,
+  "features": {
+   "apk_p_suffix": 38,
+   "apk_pre_suffix": 25,
+   "apk_vcs_suffix": 231,
+   "leading_zero_segment": 400
+  }
+ }
+}

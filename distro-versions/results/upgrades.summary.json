@@ -1,0 +1,256 @@
+{
+ "families": {
+  "apk": {
+   "cases_with_deviation": [
+    "up-apk-00353",
+    "up-apk-00498",
+    "up-apk-00500",
+    "up-apk-00506",
+    "up-apk-00515",
+    "up-apk-00584",
+    "up-apk-00714",
+    "up-apk-00861",
+    "up-apk-00862",
+    "up-apk-00985",
+    "up-apk-01433",
+    "up-apk-01434",
+    "up-apk-01435",
+    "up-apk-01436",
+    "up-apk-01437",
+    "up-apk-01438",
+    "up-apk-01439",
+    "up-apk-01440",
+    "up-apk-01441",
+    "up-apk-01442",
+    "up-apk-01444",
+    "up-apk-01446",
+    "up-apk-01447",
+    "up-apk-01448",
+    "up-apk-01449",
+    "up-apk-01450",
+    "up-apk-01451",
+    "up-apk-01452",
+    "up-apk-01453",
+    "up-apk-01454",
+    "up-apk-01455",
+    "up-apk-01456",
+    "up-apk-01457",
+    "up-apk-01458",
+    "up-apk-01459",
+    "up-apk-01460",
+    "up-apk-01461",
+    "up-apk-01462",
+    "up-apk-01463",
+    "up-apk-01464",
+    "up-apk-01465",
+    "up-apk-01466",
+    "up-apk-01467",
+    "up-apk-01468",
+    "up-apk-01469",
+    "up-apk-01470",
+    "up-apk-01478",
+    "up-apk-01582",
+    "up-apk-01640",
+    "up-apk-01728",
+    "up-apk-01858",
+    "up-apk-01914",
+    "up-apk-01940",
+    "up-apk-02135",
+    "up-apk-02238",
+    "up-apk-02665",
+    "up-apk-02755",
+    "up-apk-02756",
+    "up-apk-02757",
+    "up-apk-02835",
+    "up-apk-02846",
+    "up-apk-02862",
+    "up-apk-03188",
+    "up-apk-03198",
+    "up-apk-03233",
+    "up-apk-03355",
+    "up-apk-03368"
+   ],
+   "libs": {
+    "go-apk-version": {
+     "agree": 3552,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 3552,
+     "wrong": 0
+    },
+    "osv-scalibr": {
+     "agree": 3552,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 3552,
+     "wrong": 0
+    },
+    "univers": {
+     "agree": 3485,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 67,
+     "rejects_warned": 0,
+     "scored": 3552,
+     "wrong": 0
+    }
+   },
+   "n": 3552,
+   "split_cases": 67
+  },
+  "deb": {
+   "cases_with_deviation": [],
+   "libs": {
+    "deb-version-compare": {
+     "agree": 20471,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 20471,
+     "wrong": 0
+    },
+    "debversion": {
+     "agree": 20471,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 20471,
+     "wrong": 0
+    },
+    "go-deb-version": {
+     "agree": 20471,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 20471,
+     "wrong": 0
+    },
+    "osv-scalibr": {
+     "agree": 20471,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 20471,
+     "wrong": 0
+    },
+    "python-debian": {
+     "agree": 20471,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 20471,
+     "wrong": 0
+    },
+    "univers": {
+     "agree": 20471,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 20471,
+     "wrong": 0
+    }
+   },
+   "n": 20471,
+   "split_cases": 0
+  },
+  "rpm": {
+   "cases_with_deviation": [
+    "upv-rpm-04005"
+   ],
+   "libs": {
+    "cavaliergopher/rpm": {
+     "agree": 4006,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 22240,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 4006,
+     "wrong": 0
+    },
+    "go-rpm-version": {
+     "agree": 26246,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 26246,
+     "wrong": 0
+    },
+    "go-rpmutils": {
+     "agree": 4006,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 22240,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 4006,
+     "wrong": 0
+    },
+    "osv-scalibr": {
+     "agree": 26246,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 26246,
+     "wrong": 0
+    },
+    "rpm-vercmp": {
+     "agree": 4006,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 22240,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 4006,
+     "wrong": 0
+    },
+    "rpm-version": {
+     "agree": 26246,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 26246,
+     "wrong": 0
+    },
+    "univers": {
+     "agree": 26245,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 26246,
+     "wrong": 1
+    }
+   },
+   "n": 26246,
+   "split_cases": 1
+  }
+ },
+ "n_cases": 50269
+}

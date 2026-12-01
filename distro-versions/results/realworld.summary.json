@@ -1,0 +1,191 @@
+{
+ "families": {
+  "apk": {
+   "cases_with_deviation": [
+    "rw-apk-000369"
+   ],
+   "libs": {
+    "go-apk-version": {
+     "agree": 1400,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 1400,
+     "wrong": 0
+    },
+    "osv-scalibr": {
+     "agree": 1400,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 1400,
+     "wrong": 0
+    },
+    "univers": {
+     "agree": 1399,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 1,
+     "rejects_warned": 0,
+     "scored": 1400,
+     "wrong": 0
+    }
+   },
+   "n": 1400,
+   "split_cases": 1
+  },
+  "deb": {
+   "cases_with_deviation": [
+    "rw-deb-008270",
+    "rw-deb-011410"
+   ],
+   "libs": {
+    "deb-version-compare": {
+     "agree": 25107,
+     "inconsistent": 0,
+     "lenient": 1,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 25109,
+     "wrong": 1
+    },
+    "debversion": {
+     "agree": 25108,
+     "inconsistent": 0,
+     "lenient": 1,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 25109,
+     "wrong": 0
+    },
+    "go-deb-version": {
+     "agree": 25108,
+     "inconsistent": 0,
+     "lenient": 1,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 25109,
+     "wrong": 0
+    },
+    "osv-scalibr": {
+     "agree": 25108,
+     "inconsistent": 0,
+     "lenient": 1,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 25109,
+     "wrong": 0
+    },
+    "python-debian": {
+     "agree": 25108,
+     "inconsistent": 0,
+     "lenient": 1,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 25109,
+     "wrong": 0
+    },
+    "univers": {
+     "agree": 25108,
+     "inconsistent": 0,
+     "lenient": 1,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 25109,
+     "wrong": 0
+    }
+   },
+   "n": 25109,
+   "split_cases": 1
+  },
+  "rpm": {
+   "cases_with_deviation": [],
+   "libs": {
+    "cavaliergopher/rpm": {
+     "agree": 0,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 27566,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 0,
+     "wrong": 0
+    },
+    "go-rpm-version": {
+     "agree": 27566,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 27566,
+     "wrong": 0
+    },
+    "go-rpmutils": {
+     "agree": 0,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 27566,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 0,
+     "wrong": 0
+    },
+    "osv-scalibr": {
+     "agree": 27566,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 27566,
+     "wrong": 0
+    },
+    "rpm-vercmp": {
+     "agree": 0,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 27566,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 0,
+     "wrong": 0
+    },
+    "rpm-version": {
+     "agree": 27566,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 27566,
+     "wrong": 0
+    },
+    "univers": {
+     "agree": 27566,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 27566,
+     "wrong": 0
+    }
+   },
+   "n": 27566,
+   "split_cases": 0
+  }
+ },
+ "n_cases": 54075
+}

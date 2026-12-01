@@ -1,0 +1,9 @@
+[package]
+name = "distro_versions_rs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+debversion = "=0.5.5"
+rpm-version = "=0.5.2"
+serde_json = "1"

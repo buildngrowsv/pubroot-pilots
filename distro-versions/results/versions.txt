@@ -1,0 +1,19 @@
+python 3.13.5
+pypi python-debian==1.1.1
+pypi rpm_vercmp==0.1.2
+pypi univers==32.0.1
+node v24.22.1
+npm deb-version-compare 1.2.1
+go version go1.27.3 linux/amd64
+go github.com/cavaliergopher/rpm v1.3.0
+go github.com/google/osv-scalibr v0.5.4
+go github.com/knqyf263/go-apk-version v0.0.0-20200609155635-041fdbb8563f
+go github.com/knqyf263/go-deb-version v0.0.0-20241115132648-6f4aee6ccd23
+go github.com/knqyf263/go-rpm-version v0.0.0-20260811110310-1815e1f1b790
+go github.com/sassoftware/go-rpmutils v0.4.0
+rustc 1.85.1 (4eb161250 2025-03-15) (built from a source tarball)
+crate debversion 0.5.5
+crate rpm-version 0.5.2
+Debian 'dpkg' package management program version 1.22.22 (amd64).
+RPM version 4.20.1
+apk-tools 2.14.13, compiled for x86_64.

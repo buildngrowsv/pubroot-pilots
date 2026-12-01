@@ -1,0 +1,7 @@
+attrs==26.1.0
+packaging==26.4
+python-debian==1.1.1
+rpm_vercmp==0.1.2
+semantic-version==2.10.0
+semver==3.2.0
+univers==32.0.1

@@ -1,0 +1,835 @@
+{
+"apk-I01": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-I02": {
+"rel": "<",
+"valid": [
+false,
+true
+]
+},
+"apk-I03": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-I04": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-I05": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-I06": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-I07": {
+"rel": ">",
+"valid": [
+false,
+true
+]
+},
+"apk-I08": {
+"rel": ">",
+"valid": [
+false,
+true
+]
+},
+"apk-I09": {
+"rel": ">",
+"valid": [
+false,
+true
+]
+},
+"apk-I10": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-L01": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-L02": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-L03": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-L04": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-L05": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-P01": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-P02": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-P03": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-P04": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-P05": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-P06": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-P07": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-R01": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-R02": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-R03": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-R04": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-R05": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-S01": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-S02": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-S03": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-S04": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-S05": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-S06": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-S07": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-S08": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-S09": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-S10": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-S11": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-S12": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-S13": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-S14": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-T01": {
+"rel": ">",
+"valid": [
+false,
+true
+]
+},
+"apk-T02": {
+"rel": "=",
+"valid": [
+false,
+false
+]
+},
+"apk-T03": {
+"rel": ">",
+"valid": [
+false,
+true
+]
+},
+"apk-Z01": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-Z02": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-Z03": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-Z04": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-Z05": {
+"rel": "=",
+"valid": [
+false,
+false
+]
+},
+"apk-Z06": {
+"rel": "=",
+"valid": [
+false,
+false
+]
+},
+"apk-Z07": {
+"rel": ">",
+"valid": [
+true,
+true
+]
+},
+"apk-Z08": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"apk-Z09": {
+"rel": "<",
+"valid": [
+true,
+true
+]
+},
+"deb-E01": {
+"rel": ">",
+"warn": false
+},
+"deb-E02": {
+"rel": "=",
+"warn": false
+},
+"deb-E03": {
+"rel": "=",
+"warn": false
+},
+"deb-E04": {
+"rel": "=",
+"warn": false
+},
+"deb-E05": {
+"rel": ">",
+"warn": false
+},
+"deb-E06": {
+"msg": "dpkg: error: version '4294967295:1.0' has bad syntax: epoch in version is too big",
+"rel": "ERR"
+},
+"deb-E07": {
+"msg": "dpkg: error: version '4294967296:1.0' has bad syntax: epoch in version is too big",
+"rel": "ERR"
+},
+"deb-E08": {
+"rel": ">",
+"warn": false
+},
+"deb-I01": {
+"rel": ">",
+"warn": true
+},
+"deb-I02": {
+"rel": ">",
+"warn": true
+},
+"deb-I03": {
+"msg": "dpkg: error: version '1:' has bad syntax: nothing after colon in version number",
+"rel": "ERR"
+},
+"deb-I04": {
+"msg": "dpkg: error: version '1.0 2' has bad syntax: version string has embedded spaces",
+"rel": "ERR"
+},
+"deb-I05": {
+"rel": "<",
+"warn": false
+},
+"deb-I06": {
+"rel": ">",
+"warn": true
+},
+"deb-I07": {
+"rel": ">",
+"warn": true
+},
+"deb-I08": {
+"msg": "dpkg: error: version 'a:1.0' has bad syntax: epoch in version is empty",
+"rel": "ERR"
+},
+"deb-I09": {
+"rel": ">",
+"warn": false
+},
+"deb-I10": {
+"rel": ">",
+"warn": false
+},
+"deb-I11": {
+"msg": "dpkg: error: version '-1:1.0' has bad syntax: epoch in version is negative",
+"rel": "ERR"
+},
+"deb-L01": {
+"rel": ">",
+"warn": false
+},
+"deb-L02": {
+"rel": "<",
+"warn": false
+},
+"deb-L03": {
+"rel": "<",
+"warn": false
+},
+"deb-L04": {
+"rel": "<",
+"warn": false
+},
+"deb-L05": {
+"rel": "<",
+"warn": false
+},
+"deb-L06": {
+"rel": ">",
+"warn": false
+},
+"deb-L07": {
+"rel": "<",
+"warn": false
+},
+"deb-L08": {
+"rel": "<",
+"warn": false
+},
+"deb-L09": {
+"rel": ">",
+"warn": false
+},
+"deb-P01": {
+"rel": ">",
+"warn": false
+},
+"deb-P02": {
+"rel": ">",
+"warn": false
+},
+"deb-P03": {
+"rel": ">",
+"warn": false
+},
+"deb-P04": {
+"rel": ">",
+"warn": false
+},
+"deb-P05": {
+"rel": "<",
+"warn": false
+},
+"deb-P06": {
+"rel": ">",
+"warn": false
+},
+"deb-P07": {
+"rel": ">",
+"warn": false
+},
+"deb-P08": {
+"rel": ">",
+"warn": false
+},
+"deb-R01": {
+"rel": ">",
+"warn": false
+},
+"deb-R02": {
+"rel": "=",
+"warn": false
+},
+"deb-R03": {
+"rel": "<",
+"warn": false
+},
+"deb-R04": {
+"rel": ">",
+"warn": false
+},
+"deb-R05": {
+"rel": ">",
+"warn": false
+},
+"deb-R06": {
+"rel": "<",
+"warn": false
+},
+"deb-R07": {
+"rel": "<",
+"warn": false
+},
+"deb-R08": {
+"rel": ">",
+"warn": false
+},
+"deb-R09": {
+"rel": ">",
+"warn": false
+},
+"deb-R10": {
+"msg": "dpkg: error: version '1.0-' has bad syntax: revision number is empty",
+"rel": "ERR"
+},
+"deb-S01": {
+"rel": "<",
+"warn": false
+},
+"deb-S02": {
+"msg": "dpkg: error: version '1.0-' has bad syntax: revision number is empty",
+"rel": "ERR"
+},
+"deb-S03": {
+"rel": ">",
+"warn": false
+},
+"deb-S04": {
+"rel": ">",
+"warn": false
+},
+"deb-S05": {
+"rel": ">",
+"warn": false
+},
+"deb-S06": {
+"rel": ">",
+"warn": false
+},
+"deb-S07": {
+"rel": ">",
+"warn": false
+},
+"deb-T01": {
+"rel": "<",
+"warn": false
+},
+"deb-T02": {
+"rel": "<",
+"warn": false
+},
+"deb-T03": {
+"rel": "<",
+"warn": false
+},
+"deb-T04": {
+"rel": "<",
+"warn": false
+},
+"deb-T05": {
+"rel": "<",
+"warn": false
+},
+"deb-T06": {
+"rel": "<",
+"warn": false
+},
+"deb-T07": {
+"rel": ">",
+"warn": false
+},
+"deb-T08": {
+"rel": ">",
+"warn": false
+},
+"deb-Z01": {
+"rel": "=",
+"warn": false
+},
+"deb-Z02": {
+"rel": "=",
+"warn": false
+},
+"deb-Z03": {
+"rel": "=",
+"warn": false
+},
+"deb-Z04": {
+"rel": ">",
+"warn": false
+},
+"deb-Z05": {
+"rel": "<",
+"warn": false
+},
+"deb-Z06": {
+"rel": "<",
+"warn": false
+},
+"deb-Z07": {
+"rel": ">",
+"warn": false
+},
+"deb-Z08": {
+"rel": ">",
+"warn": false
+},
+"rpm-C01": {
+"rel": ">"
+},
+"rpm-C02": {
+"rel": ">"
+},
+"rpm-C03": {
+"rel": "<"
+},
+"rpm-C04": {
+"rel": "<"
+},
+"rpm-C05": {
+"rel": ">"
+},
+"rpm-C06": {
+"rel": "<"
+},
+"rpm-C07": {
+"rel": "<"
+},
+"rpm-C08": {
+"rel": "<"
+},
+"rpm-C09": {
+"rel": "<"
+},
+"rpm-C10": {
+"rel": "<"
+},
+"rpm-C11": {
+"rel": ">"
+},
+"rpm-E01": {
+"rel": ">"
+},
+"rpm-E02": {
+"rel": "="
+},
+"rpm-E03": {
+"rel": "="
+},
+"rpm-E04": {
+"rel": ">"
+},
+"rpm-E05": {
+"rel": ">"
+},
+"rpm-E06": {
+"rel": ">"
+},
+"rpm-I01": {
+"rel": "ERR"
+},
+"rpm-I02": {
+"rel": ">"
+},
+"rpm-I03": {
+"rel": "<"
+},
+"rpm-I04": {
+"rel": ">"
+},
+"rpm-I05": {
+"rel": "<"
+},
+"rpm-I06": {
+"rel": ">"
+},
+"rpm-L01": {
+"rel": ">"
+},
+"rpm-L02": {
+"rel": "<"
+},
+"rpm-L03": {
+"rel": "<"
+},
+"rpm-L04": {
+"rel": "<"
+},
+"rpm-L05": {
+"rel": "<"
+},
+"rpm-L06": {
+"rel": "<"
+},
+"rpm-L07": {
+"rel": "="
+},
+"rpm-L08": {
+"rel": ">"
+},
+"rpm-P01": {
+"rel": ">"
+},
+"rpm-P02": {
+"rel": ">"
+},
+"rpm-P03": {
+"rel": ">"
+},
+"rpm-P04": {
+"rel": ">"
+},
+"rpm-P05": {
+"rel": "<"
+},
+"rpm-P06": {
+"rel": ">"
+},
+"rpm-P07": {
+"rel": "<"
+},
+"rpm-R01": {
+"rel": "<"
+},
+"rpm-R02": {
+"rel": ">"
+},
+"rpm-R03": {
+"rel": "<"
+},
+"rpm-R04": {
+"rel": "<"
+},
+"rpm-R05": {
+"rel": ">"
+},
+"rpm-R06": {
+"rel": ">"
+},
+"rpm-S01": {
+"rel": "="
+},
+"rpm-S02": {
+"rel": "="
+},
+"rpm-S03": {
+"rel": "="
+},
+"rpm-S04": {
+"rel": "="
+},
+"rpm-S05": {
+"rel": "="
+},
+"rpm-S06": {
+"rel": "="
+},
+"rpm-S07": {
+"rel": "="
+},
+"rpm-T01": {
+"rel": "<"
+},
+"rpm-T02": {
+"rel": "<"
+},
+"rpm-T03": {
+"rel": "<"
+},
+"rpm-T04": {
+"rel": "<"
+},
+"rpm-T05": {
+"rel": "<"
+},
+"rpm-Z01": {
+"rel": "="
+},
+"rpm-Z02": {
+"rel": "="
+},
+"rpm-Z03": {
+"rel": ">"
+},
+"rpm-Z04": {
+"rel": "<"
+},
+"rpm-Z05": {
+"rel": "<"
+},
+"rpm-Z06": {
+"rel": ">"
+}
+}

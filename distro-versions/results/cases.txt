@@ -1,0 +1,9 @@
+== deb: 69 cases; reference dpkg --compare-versions
+   deb-version-compare: A53/69 W8 R0 Rw0 L8 X0 | debversion: A60/69 W0 R1 Rw2 L6 X0 | go-deb-version: A59/69 W2 R1 Rw3 L4 X0 | osv-scalibr: A62/69 W0 R0 Rw0 L7 X0 | python-debian: A62/69 W0 R1 Rw2 L4 X0 | univers: A55/69 W0 R2 Rw4 L4 X4
+   split cases (libraries disagree among themselves): 19; cases with any deviation from the reference: 21
+== rpm: 62 cases; reference rpm Lua rpm.ver (rpmverCmp)
+   cavaliergopher/rpm: A31/36 W4 R0 Rw0 L1 X0 | go-rpm-version: A59/62 W2 R0 Rw0 L1 X0 | go-rpmutils: A31/36 W4 R0 Rw0 L1 X0 | osv-scalibr: A61/62 W0 R0 Rw0 L1 X0 | rpm-vercmp: A31/36 W4 R0 Rw0 L1 X0 | rpm-version: A60/62 W1 R0 Rw0 L1 X0 | univers: A60/62 W1 R1 Rw0 L0 X0
+   split cases (libraries disagree among themselves): 7; cases with any deviation from the reference: 7
+== apk: 53 cases; reference apk version -t
+   go-apk-version: A43/53 W3 R7 Rw0 L0 X0 | osv-scalibr: A40/53 W13 R0 Rw0 L0 X0 | univers: A30/53 W5 R18 Rw0 L0 X0
+   split cases (libraries disagree among themselves): 24; cases with any deviation from the reference: 26

@@ -1,0 +1,243 @@
+{
+ "families": {
+  "apk": {
+   "cases_with_deviation": [
+    "apk-S01",
+    "apk-S06",
+    "apk-S07",
+    "apk-S08",
+    "apk-S09",
+    "apk-S12",
+    "apk-S14",
+    "apk-R02",
+    "apk-Z03",
+    "apk-Z04",
+    "apk-Z05",
+    "apk-Z06",
+    "apk-T01",
+    "apk-T02",
+    "apk-T03",
+    "apk-P04",
+    "apk-P06",
+    "apk-I01",
+    "apk-I02",
+    "apk-I03",
+    "apk-I04",
+    "apk-I05",
+    "apk-I06",
+    "apk-I07",
+    "apk-I08",
+    "apk-I09"
+   ],
+   "libs": {
+    "go-apk-version": {
+     "agree": 43,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 7,
+     "rejects_warned": 0,
+     "scored": 53,
+     "wrong": 3
+    },
+    "osv-scalibr": {
+     "agree": 40,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 53,
+     "wrong": 13
+    },
+    "univers": {
+     "agree": 30,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 18,
+     "rejects_warned": 0,
+     "scored": 53,
+     "wrong": 5
+    }
+   },
+   "n": 53,
+   "split_cases": 24
+  },
+  "deb": {
+   "cases_with_deviation": [
+    "deb-E06",
+    "deb-E07",
+    "deb-E08",
+    "deb-R02",
+    "deb-R08",
+    "deb-R10",
+    "deb-Z01",
+    "deb-Z02",
+    "deb-Z03",
+    "deb-Z05",
+    "deb-Z06",
+    "deb-S02",
+    "deb-I01",
+    "deb-I02",
+    "deb-I03",
+    "deb-I04",
+    "deb-I05",
+    "deb-I06",
+    "deb-I07",
+    "deb-I08",
+    "deb-I11"
+   ],
+   "libs": {
+    "deb-version-compare": {
+     "agree": 53,
+     "inconsistent": 0,
+     "lenient": 8,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 69,
+     "wrong": 8
+    },
+    "debversion": {
+     "agree": 60,
+     "inconsistent": 0,
+     "lenient": 6,
+     "na": 0,
+     "rejects": 1,
+     "rejects_warned": 2,
+     "scored": 69,
+     "wrong": 0
+    },
+    "go-deb-version": {
+     "agree": 59,
+     "inconsistent": 0,
+     "lenient": 4,
+     "na": 0,
+     "rejects": 1,
+     "rejects_warned": 3,
+     "scored": 69,
+     "wrong": 2
+    },
+    "osv-scalibr": {
+     "agree": 62,
+     "inconsistent": 0,
+     "lenient": 7,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 69,
+     "wrong": 0
+    },
+    "python-debian": {
+     "agree": 62,
+     "inconsistent": 0,
+     "lenient": 4,
+     "na": 0,
+     "rejects": 1,
+     "rejects_warned": 2,
+     "scored": 69,
+     "wrong": 0
+    },
+    "univers": {
+     "agree": 55,
+     "inconsistent": 4,
+     "lenient": 4,
+     "na": 0,
+     "rejects": 2,
+     "rejects_warned": 4,
+     "scored": 69,
+     "wrong": 0
+    }
+   },
+   "n": 69,
+   "split_cases": 19
+  },
+  "rpm": {
+   "cases_with_deviation": [
+    "rpm-C01",
+    "rpm-C07",
+    "rpm-C09",
+    "rpm-C10",
+    "rpm-I01",
+    "rpm-I03",
+    "rpm-I06"
+   ],
+   "libs": {
+    "cavaliergopher/rpm": {
+     "agree": 31,
+     "inconsistent": 0,
+     "lenient": 1,
+     "na": 26,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 36,
+     "wrong": 4
+    },
+    "go-rpm-version": {
+     "agree": 59,
+     "inconsistent": 0,
+     "lenient": 1,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 62,
+     "wrong": 2
+    },
+    "go-rpmutils": {
+     "agree": 31,
+     "inconsistent": 0,
+     "lenient": 1,
+     "na": 26,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 36,
+     "wrong": 4
+    },
+    "osv-scalibr": {
+     "agree": 61,
+     "inconsistent": 0,
+     "lenient": 1,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 62,
+     "wrong": 0
+    },
+    "rpm-vercmp": {
+     "agree": 31,
+     "inconsistent": 0,
+     "lenient": 1,
+     "na": 26,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 36,
+     "wrong": 4
+    },
+    "rpm-version": {
+     "agree": 60,
+     "inconsistent": 0,
+     "lenient": 1,
+     "na": 0,
+     "rejects": 0,
+     "rejects_warned": 0,
+     "scored": 62,
+     "wrong": 1
+    },
+    "univers": {
+     "agree": 60,
+     "inconsistent": 0,
+     "lenient": 0,
+     "na": 0,
+     "rejects": 1,
+     "rejects_warned": 0,
+     "scored": 62,
+     "wrong": 1
+    }
+   },
+   "n": 62,
+   "split_cases": 7
+  }
+ },
+ "n_cases": 184
+}
