@@ -1,0 +1,325 @@
+cases 99 (GLib rejects 11); cases where at least one library deviates: 57
+
+library                            agree   A   W   R   L   B | differing queries
+desktop-entry-lib                     62  56  29   3   5   6 | Categories 4, Comment 1, Exec 4, Icon 1, Name 11, Name@de_DE 12, Name@sr_RS@latin 13, Terminal 4, Type 2
+desktop-entry-parser (npm)            73  73  15   0  11   0 | Categories 3, Exec 1, Name 6, Name@de_DE 8, Name@sr_RS@latin 8, Terminal 1, Type 1
+freedesktop-desktop-entry (Rust)      74  67  14   7   4   7 | Categories 7, Exec 1, MimeType 2, Name 1, Name@de_DE 1, Name@sr_RS@latin 3, Terminal 2
+pyxdg                                 73  66  22   0   4   7 | Categories 3, Comment 1, Exec 3, Icon 1, Name 9, Name@de_DE 11, Name@sr_RS@latin 10, Terminal 2, Type 1
+tslocum/desktop (Go)                  68  63  23   2   6   5 | Comment 1, Exec 4, Icon 2, Name 13, Terminal 3, Type 3
+
+agree if a trailing empty list item is dropped: desktop-entry-lib=62, desktop-entry-parser (npm)=73, freedesktop-desktop-entry (Rust)=82, pyxdg=72, tslocum/desktop (Go)=68
+
+per group (agree / cases):
+  S (26): desktop-entry-lib=15, desktop-entry-parser (npm)=15, freedesktop-desktop-entry (Rust)=19, pyxdg=22, tslocum/desktop (Go)=18
+  V (16): desktop-entry-lib=13, desktop-entry-parser (npm)=14, freedesktop-desktop-entry (Rust)=14, pyxdg=14, tslocum/desktop (Go)=11
+  E (11): desktop-entry-lib=0, desktop-entry-parser (npm)=7, freedesktop-desktop-entry (Rust)=8, pyxdg=0, tslocum/desktop (Go)=0
+  X ( 6): desktop-entry-lib=6, desktop-entry-parser (npm)=6, freedesktop-desktop-entry (Rust)=6, pyxdg=6, tslocum/desktop (Go)=5
+  B (13): desktop-entry-lib=9, desktop-entry-parser (npm)=12, freedesktop-desktop-entry (Rust)=11, pyxdg=11, tslocum/desktop (Go)=8
+  L (11): desktop-entry-lib=7, desktop-entry-parser (npm)=8, freedesktop-desktop-entry (Rust)=3, pyxdg=8, tslocum/desktop (Go)=11
+  T (16): desktop-entry-lib=12, desktop-entry-parser (npm)=11, freedesktop-desktop-entry (Rust)=13, pyxdg=12, tslocum/desktop (Go)=15
+
+where GLib departs from the specification:
+  T090 Name@sr_RS@latin: spec 'Фу-RS', GLib 'Fu-lat'; desktop-entry-lib='Foo', desktop-entry-parser (npm)='Foo', freedesktop-desktop-entry (Rust)='Foo', pyxdg='Фу-RS', tslocum/desktop (Go)=None
+
+deviations:
+
+S001 [S] baseline (GLib: ok)
+  GLib: {"Categories": ["Utility"], "MimeType": ["text/plain"]}
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType got={"Categories": ["Utility", ""], "MimeType": ["text/plain", ""]}
+
+S003 [S] comment after group header (GLib: reject)
+  desktop-entry-parser (npm): L  
+  freedesktop-desktop-entry (Rust): L  
+  tslocum/desktop (Go): L  
+
+S006 [S] UTF-8 byte order mark (GLib: reject)
+  desktop-entry-parser (npm): L  
+
+S007 [S] empty file (GLib: reject)
+  desktop-entry-parser (npm): L  
+  freedesktop-desktop-entry (Rust): L  
+
+S008 [S] header only (GLib: ok)
+  GLib: {"Type": null}
+  desktop-entry-lib: W  Type got={"Type": "Application"}
+
+S009 [S] missing group header (GLib: reject)
+  desktop-entry-parser (npm): L  
+
+S010 [S] key before first group (GLib: reject)
+  desktop-entry-lib: L  
+  desktop-entry-parser (npm): L  
+  tslocum/desktop (Go): L  
+
+S011 [S] other group first (GLib: reject)
+  desktop-entry-lib: L  
+  desktop-entry-parser (npm): L  
+  freedesktop-desktop-entry (Rust): L  
+  pyxdg: L  
+
+S014 [S] duplicate group (GLib: ok)
+  GLib: {"Exec": "foo", "Type": "Application", "Name": "Baz", "Icon": "bar"}
+  desktop-entry-lib: W  Exec got={"Exec": null}
+  desktop-entry-parser (npm): W  Type,Exec got={"Type": null, "Exec": null}
+  pyxdg: W  Type,Exec got={"Type": "", "Exec": ""}
+  tslocum/desktop (Go): W  Name,Icon got={"Name": "Foo", "Icon": ""}
+
+S015 [S] spaces around = (GLib: ok)
+  GLib: {"Name": "Foo", "Exec": "foo", "Name@de_DE": "Foo", "Name@sr_RS@latin": "Foo", "Type": "Application"}
+  desktop-entry-lib: W  Name,Exec,Name@de_DE,Name@sr_RS@latin got={"Name": "", "Exec": null, "Name@de_DE": "", "Name@sr_RS@latin": ""}
+  freedesktop-desktop-entry (Rust): W  Exec got={"Exec": " foo"}
+  tslocum/desktop (Go): W  Type,Name,Exec got={"Type": null, "Name": "", "Exec": ""}
+
+S018 [S] line without = (GLib: reject)
+  desktop-entry-lib: L  
+  desktop-entry-parser (npm): L  
+  tslocum/desktop (Go): L  
+
+S019 [S] lower-case group name (GLib: reject)
+  desktop-entry-parser (npm): L  
+  freedesktop-desktop-entry (Rust): L  
+  tslocum/desktop (Go): L  
+
+S020 [S] trailing space after group header (GLib: ok)
+  desktop-entry-lib: R ERR: InvalidDesktopEntry: Invalid Desktop Entry 
+
+S021 [S] leading space before key (GLib: ok)
+  GLib: {"Name": "Foo", "Name@de_DE": "Foo", "Name@sr_RS@latin": "Foo"}
+  desktop-entry-lib: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "", "Name@de_DE": "", "Name@sr_RS@latin": ""}
+
+S022 [S] leading space before group header (GLib: ok)
+  desktop-entry-lib: R ERR: InvalidDesktopEntry: Invalid Desktop Entry 
+  freedesktop-desktop-entry (Rust): R ERR: InvalidEntry 
+
+S023 [S] unclosed group header (GLib: reject)
+  desktop-entry-parser (npm): L  
+  pyxdg: L  
+
+S024 [S] empty key (GLib: reject)
+  desktop-entry-lib: L  
+  desktop-entry-parser (npm): L  
+  pyxdg: L  
+  tslocum/desktop (Go): L  
+
+S025 [S] tab before = (GLib: ok)
+  GLib: {"Name": "Foo", "Name@de_DE": "Foo", "Name@sr_RS@latin": "Foo"}
+  desktop-entry-lib: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "", "Name@de_DE": "", "Name@sr_RS@latin": ""}
+  tslocum/desktop (Go): W  Name got={"Name": ""}
+
+V027 [V] value with leading spaces (GLib: ok)
+  GLib: {"Name": "Foo", "Name@de_DE": "Foo", "Name@sr_RS@latin": "Foo"}
+  desktop-entry-lib: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "   Foo", "Name@de_DE": "   Foo", "Name@sr_RS@latin": "   Foo"}
+  freedesktop-desktop-entry (Rust): W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "  Foo", "Name@de_DE": "  Foo", "Name@sr_RS@latin": "  Foo"}
+  tslocum/desktop (Go): W  Name got={"Name": "   Foo"}
+
+V028 [V] value with trailing spaces (GLib: ok)
+  GLib: {"Name": "Foo   ", "Name@de_DE": "Foo   ", "Name@sr_RS@latin": "Foo   "}
+  desktop-entry-parser (npm): W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "Foo", "Name@de_DE": "Foo", "Name@sr_RS@latin": "Foo"}
+  pyxdg: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "Foo", "Name@de_DE": "Foo", "Name@sr_RS@latin": "Foo"}
+  tslocum/desktop (Go): W  Name got={"Name": "Foo"}
+
+V034 [V] Latin-1 byte in value (GLib: ok)
+  GLib: {"Name": null, "Name@de_DE": null, "Name@sr_RS@latin": null}
+  desktop-entry-lib: R ERR: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe9 in position 41: invalid continuation byte 
+  desktop-entry-parser (npm): W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "Caf�", "Name@de_DE": "Caf�", "Name@sr_RS@latin": "Caf�"}
+  freedesktop-desktop-entry (Rust): R ERR: Io(Error { kind: InvalidData, message: "stream did not contain valid UTF-8" }) 
+  pyxdg: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "Caf�", "Name@de_DE": "Caf�", "Name@sr_RS@latin": "Caf�"}
+  tslocum/desktop (Go): W  Name got={"Name": "Caf�"}
+
+V038 [V] unknown Type (GLib: ok)
+  GLib: {"Type": "Service"}
+  tslocum/desktop (Go): W  Type got={"Type": null}
+
+V039 [V] lower-case type (GLib: ok)
+  GLib: {"Type": "application"}
+  tslocum/desktop (Go): W  Type got={"Type": "Application"}
+
+V040 [V] missing Type (GLib: ok)
+  GLib: {"Type": null}
+  desktop-entry-lib: W  Type got={"Type": "Application"}
+
+E043 [E] \s in Name (GLib: ok)
+  GLib: {"Name": "a b", "Name@de_DE": "a b", "Name@sr_RS@latin": "a b"}
+  desktop-entry-lib: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "a\\sb", "Name@de_DE": "a\\sb", "Name@sr_RS@latin": "a\\sb"}
+  pyxdg: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "a\\sb", "Name@de_DE": "a\\sb", "Name@sr_RS@latin": "a\\sb"}
+  tslocum/desktop (Go): W  Name got={"Name": "a\\sb"}
+
+E044 [E] \n \t \r in Comment (GLib: ok)
+  GLib: {"Comment": "a\nb\tc\rd"}
+  desktop-entry-lib: W  Comment got={"Comment": "a\\nb\\tc\\rd"}
+  pyxdg: W  Comment got={"Comment": "a\\nb\\tc\\rd"}
+  tslocum/desktop (Go): W  Comment got={"Comment": "a\\nb\\tc\\rd"}
+
+E045 [E] \\ in Name (GLib: ok)
+  GLib: {"Name": "a\\b", "Name@de_DE": "a\\b", "Name@sr_RS@latin": "a\\b"}
+  desktop-entry-lib: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "a\\\\b", "Name@de_DE": "a\\\\b", "Name@sr_RS@latin": "a\\\\b"}
+  pyxdg: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "a\\\\b", "Name@de_DE": "a\\\\b", "Name@sr_RS@latin": "a\\\\b"}
+  tslocum/desktop (Go): W  Name got={"Name": "a\\\\b"}
+
+E046 [E] \; in a string (GLib: ok)
+  GLib: {"Name": null, "Name@de_DE": null, "Name@sr_RS@latin": null}
+  desktop-entry-lib: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "a\\;b", "Name@de_DE": "a\\;b", "Name@sr_RS@latin": "a\\;b"}
+  desktop-entry-parser (npm): W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "a;b", "Name@de_DE": "a;b", "Name@sr_RS@latin": "a;b"}
+  freedesktop-desktop-entry (Rust): R ERR: InvalidValue 
+  pyxdg: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "a\\;b", "Name@de_DE": "a\\;b", "Name@sr_RS@latin": "a\\;b"}
+  tslocum/desktop (Go): W  Name got={"Name": "a\\;b"}
+
+E047 [E] invalid escape \q (GLib: ok)
+  GLib: {"Name": null, "Name@de_DE": null, "Name@sr_RS@latin": null}
+  desktop-entry-lib: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "a\\qb", "Name@de_DE": "a\\qb", "Name@sr_RS@latin": "a\\qb"}
+  desktop-entry-parser (npm): W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "a\\qb", "Name@de_DE": "a\\qb", "Name@sr_RS@latin": "a\\qb"}
+  freedesktop-desktop-entry (Rust): R ERR: InvalidValue 
+  pyxdg: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "a\\qb", "Name@de_DE": "a\\qb", "Name@sr_RS@latin": "a\\qb"}
+  tslocum/desktop (Go): W  Name got={"Name": "a\\qb"}
+
+E048 [E] trailing backslash (GLib: ok)
+  GLib: {"Name": null, "Name@de_DE": null, "Name@sr_RS@latin": null}
+  desktop-entry-lib: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "ab\\", "Name@de_DE": "ab\\", "Name@sr_RS@latin": "ab\\"}
+  desktop-entry-parser (npm): W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "ab\\", "Name@de_DE": "ab\\", "Name@sr_RS@latin": "ab\\"}
+  freedesktop-desktop-entry (Rust): R ERR: InvalidValue 
+  pyxdg: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "ab\\", "Name@de_DE": "ab\\", "Name@sr_RS@latin": "ab\\"}
+  tslocum/desktop (Go): W  Name got={"Name": "ab\\"}
+
+E049 [E] leading \s keeps space (GLib: ok)
+  GLib: {"Name": " Foo", "Name@de_DE": " Foo", "Name@sr_RS@latin": " Foo"}
+  desktop-entry-lib: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "\\sFoo", "Name@de_DE": "\\sFoo", "Name@sr_RS@latin": "\\sFoo"}
+  pyxdg: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "\\sFoo", "Name@de_DE": "\\sFoo", "Name@sr_RS@latin": "\\sFoo"}
+  tslocum/desktop (Go): W  Name got={"Name": "\\sFoo"}
+
+E050 [E] \s in Exec (GLib: ok)
+  GLib: {"Exec": "foo bar"}
+  desktop-entry-lib: W  Exec got={"Exec": "foo\\sbar"}
+  pyxdg: W  Exec got={"Exec": "foo\\sbar"}
+  tslocum/desktop (Go): W  Exec got={"Exec": "foo\\sbar"}
+
+E051 [E] Exec with quoted arg and \\ (GLib: ok)
+  GLib: {"Exec": "foo \"a\\\\b\" %f"}
+  desktop-entry-lib: W  Exec got={"Exec": "foo \"a\\\\\\\\b\" %f"}
+  pyxdg: W  Exec got={"Exec": "foo \"a\\\\\\\\b\" %f"}
+  tslocum/desktop (Go): W  Exec got={"Exec": "foo \"a\\\\\\\\b\" %f"}
+
+E052 [E] \s in Icon (GLib: ok)
+  GLib: {"Icon": "my icon"}
+  desktop-entry-lib: W  Icon got={"Icon": "my\\sicon"}
+  pyxdg: W  Icon got={"Icon": "my\\sicon"}
+  tslocum/desktop (Go): W  Icon got={"Icon": "my\\sicon"}
+
+E053 [E] escaped backslash then s (GLib: ok)
+  GLib: {"Name": "a\\sb", "Name@de_DE": "a\\sb", "Name@sr_RS@latin": "a\\sb"}
+  desktop-entry-lib: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "a\\\\sb", "Name@de_DE": "a\\\\sb", "Name@sr_RS@latin": "a\\\\sb"}
+  desktop-entry-parser (npm): W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "a\\ b", "Name@de_DE": "a\\ b", "Name@sr_RS@latin": "a\\ b"}
+  pyxdg: W  Name,Name@de_DE,Name@sr_RS@latin got={"Name": "a\\\\sb", "Name@de_DE": "a\\\\sb", "Name@sr_RS@latin": "a\\\\sb"}
+  tslocum/desktop (Go): W  Name got={"Name": "a\\\\sb"}
+
+X055 [X] percent literal (GLib: ok)
+  GLib: {"Exec": "foo 100%%"}
+  tslocum/desktop (Go): W  Exec got={"Exec": "foo 100%"}
+
+B062 [B] Terminal='True' (GLib: ok)
+  GLib: {"Terminal": null}
+  desktop-entry-lib: W  Terminal got={"Terminal": true}
+  desktop-entry-parser (npm): W  Terminal got={"Terminal": true}
+  pyxdg: W  Terminal got={"Terminal": true}
+  tslocum/desktop (Go): W  Terminal got={"Terminal": true}
+
+B064 [B] Terminal='1' (GLib: ok)
+  GLib: {"Terminal": true}
+  desktop-entry-lib: W  Terminal got={"Terminal": null}
+  freedesktop-desktop-entry (Rust): W  Terminal got={"Terminal": false}
+  pyxdg: W  Terminal got={"Terminal": false}
+  tslocum/desktop (Go): W  Terminal got={"Terminal": false}
+
+B068 [B] Terminal=' true' (GLib: ok)
+  GLib: {"Terminal": true}
+  desktop-entry-lib: W  Terminal got={"Terminal": null}
+  tslocum/desktop (Go): W  Terminal got={"Terminal": false}
+
+B069 [B] Terminal='true ' (GLib: ok)
+  GLib: {"Terminal": true}
+  desktop-entry-lib: W  Terminal got={"Terminal": null}
+  freedesktop-desktop-entry (Rust): W  Terminal got={"Terminal": false}
+
+B070 [B] NoDisplay=true (GLib: ok)
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+B071 [B] Hidden=true (GLib: ok)
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+L073 [L] list with trailing ; (GLib: ok)
+  GLib: {"Categories": ["GTK", "Utility"]}
+  freedesktop-desktop-entry (Rust): W  Categories got={"Categories": ["GTK", "Utility", ""]}
+
+L076 [L] empty item ;; (GLib: ok)
+  GLib: {"Categories": ["GTK", "", "Utility"]}
+  desktop-entry-parser (npm): W  Categories got={"Categories": ["GTK", "Utility"]}
+  freedesktop-desktop-entry (Rust): W  Categories got={"Categories": ["GTK", "", "Utility", ""]}
+
+L077 [L] escaped \; in item (GLib: ok)
+  GLib: {"Categories": ["A;B", "C"]}
+  desktop-entry-lib: W  Categories got={"Categories": ["A\\", "B", "C"]}
+  desktop-entry-parser (npm): W  Categories got={"Categories": ["A", "B", "C"]}
+  freedesktop-desktop-entry (Rust): R ERR: InvalidValue 
+  pyxdg: W  Categories got={"Categories": ["A\\;B", "C"]}
+
+L078 [L] spaces around items (GLib: ok)
+  GLib: {"Categories": ["GTK ", " Utility "]}
+  desktop-entry-lib: W  Categories got={"Categories": [" GTK ", " Utility "]}
+  freedesktop-desktop-entry (Rust): W  Categories got={"Categories": ["GTK ", " Utility ", ""]}
+
+L079 [L] only ; (GLib: ok)
+  GLib: {"Categories": [""]}
+  desktop-entry-parser (npm): W  Categories got={"Categories": []}
+  freedesktop-desktop-entry (Rust): W  Categories got={"Categories": ["", ""]}
+
+L080 [L] empty list (GLib: ok)
+  GLib: {"Categories": []}
+  desktop-entry-lib: W  Categories got={"Categories": [""]}
+  freedesktop-desktop-entry (Rust): W  Categories got={"Categories": [""]}
+
+L081 [L] MimeType list (GLib: ok)
+  GLib: {"MimeType": ["text/plain", "image/png", "x-scheme-handler/foo"]}
+  freedesktop-desktop-entry (Rust): W  MimeType got={"MimeType": ["text/plain", "image/png", "x-scheme-handler/foo", ""]}
+
+L082 [L] \s in list item (GLib: ok)
+  GLib: {"Categories": ["A B", "C"]}
+  desktop-entry-lib: W  Categories got={"Categories": ["A\\sB", "C"]}
+  freedesktop-desktop-entry (Rust): W  Categories got={"Categories": ["A B", "C", ""]}
+  pyxdg: W  Categories got={"Categories": ["A\\sB", "C"]}
+
+L083 [L] comma separated (wrong) (GLib: ok)
+  GLib: {"Categories": ["GTK,Utility"]}
+  pyxdg: W  Categories got={"Categories": ["GTK", "Utility"]}
+
+T089 [T] Name[sr@latin] (modifier) (GLib: ok)
+  GLib: {"Name@sr_RS@latin": "Fu-lat"}
+  desktop-entry-lib: W  Name@sr_RS@latin got={"Name@sr_RS@latin": "Фу"}
+  desktop-entry-parser (npm): W  Name@sr_RS@latin got={"Name@sr_RS@latin": "Фу"}
+  freedesktop-desktop-entry (Rust): W  Name@sr_RS@latin got={"Name@sr_RS@latin": "Фу"}
+
+T090 [T] Name[sr_RS] and Name[sr@latin] (GLib: ok)
+  GLib: {"Name@sr_RS@latin": "Fu-lat"}
+  desktop-entry-lib: W  Name@sr_RS@latin got={"Name@sr_RS@latin": "Foo"}
+  desktop-entry-parser (npm): W  Name@sr_RS@latin got={"Name@sr_RS@latin": "Foo"}
+  freedesktop-desktop-entry (Rust): W  Name@sr_RS@latin got={"Name@sr_RS@latin": "Foo"}
+  pyxdg: W  Name@sr_RS@latin got={"Name@sr_RS@latin": "Фу-RS"}
+
+T093 [T] localized only, no base (GLib: ok)
+  GLib: {"Name@de_DE": "Fu"}
+  freedesktop-desktop-entry (Rust): R ERR: KeyDoesNotExist 
+  pyxdg: W  Name@de_DE got={"Name@de_DE": ""}
+
+T094 [T] empty localized value (GLib: ok)
+  GLib: {"Name@de_DE": ""}
+  desktop-entry-parser (npm): W  Name@de_DE got={"Name@de_DE": "Foo"}
+
+T095 [T] localized with escapes (GLib: ok)
+  GLib: {"Name@de_DE": "F u"}
+  desktop-entry-lib: W  Name@de_DE got={"Name@de_DE": "F\\su"}
+  desktop-entry-parser (npm): W  Name@de_DE got={"Name@de_DE": "F\\su"}
+  pyxdg: W  Name@de_DE got={"Name@de_DE": "F\\su"}
+
+T096 [T] space before [ (GLib: reject)
+  desktop-entry-lib: L  
+  desktop-entry-parser (npm): L  
+  pyxdg: L  
+  tslocum/desktop (Go): L  

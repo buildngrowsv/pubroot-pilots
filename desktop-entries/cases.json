@@ -1,0 +1,597 @@
+[
+ {
+  "id": "S001",
+  "group": "S",
+  "note": "baseline",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nIcon=foo\nComment=A foo\nGenericName=Fooer\nTerminal=false\nCategories=Utility;\nMimeType=text/plain;\n"
+ },
+ {
+  "id": "S002",
+  "group": "S",
+  "note": "comment and blank lines",
+  "text": "# a comment\n\n[Desktop Entry]\n# inside\nType=Application\nName=Foo\nExec=foo\n\n"
+ },
+ {
+  "id": "S003",
+  "group": "S",
+  "note": "comment after group header",
+  "text": "[Desktop Entry] # c\nType=Application\nName=Foo\nExec=foo\n"
+ },
+ {
+  "id": "S004",
+  "group": "S",
+  "note": "no final newline",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo"
+ },
+ {
+  "id": "S005",
+  "group": "S",
+  "note": "CRLF line endings",
+  "text": "[Desktop Entry]\r\nType=Application\r\nName=Foo\r\nExec=foo\r\nIcon=foo\r\n"
+ },
+ {
+  "id": "S006",
+  "group": "S",
+  "note": "UTF-8 byte order mark",
+  "text": "﻿[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\n"
+ },
+ {
+  "id": "S007",
+  "group": "S",
+  "note": "empty file",
+  "text": ""
+ },
+ {
+  "id": "S008",
+  "group": "S",
+  "note": "header only",
+  "text": "[Desktop Entry]\n"
+ },
+ {
+  "id": "S009",
+  "group": "S",
+  "note": "missing group header",
+  "text": "Type=Application\nName=Foo\nExec=foo\n"
+ },
+ {
+  "id": "S010",
+  "group": "S",
+  "note": "key before first group",
+  "text": "Name=Bar\n[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\n"
+ },
+ {
+  "id": "S011",
+  "group": "S",
+  "note": "other group first",
+  "text": "[Desktop Action new]\nName=New\nExec=foo --new\n\n[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\n"
+ },
+ {
+  "id": "S012",
+  "group": "S",
+  "note": "action group after main group",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nActions=new;\n\n[Desktop Action new]\nName=New\nExec=foo --new\n"
+ },
+ {
+  "id": "S013",
+  "group": "S",
+  "note": "duplicate key (later value)",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName=Bar\n"
+ },
+ {
+  "id": "S014",
+  "group": "S",
+  "note": "duplicate group",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\n\n[Desktop Entry]\nIcon=bar\nName=Baz\n"
+ },
+ {
+  "id": "S015",
+  "group": "S",
+  "note": "spaces around =",
+  "text": "[Desktop Entry]\nType = Application\nName = Foo\nExec  =  foo\n"
+ },
+ {
+  "id": "S016",
+  "group": "S",
+  "note": "space inside key",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nGeneric Name=Fooer\n"
+ },
+ {
+  "id": "S017",
+  "group": "S",
+  "note": "key with invalid character",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nIcon_name=foo\nIcon=foo\n"
+ },
+ {
+  "id": "S018",
+  "group": "S",
+  "note": "line without =",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\ngarbage line\n"
+ },
+ {
+  "id": "S019",
+  "group": "S",
+  "note": "lower-case group name",
+  "text": "[desktop entry]\nType=Application\nName=Foo\nExec=foo\n"
+ },
+ {
+  "id": "S020",
+  "group": "S",
+  "note": "trailing space after group header",
+  "text": "[Desktop Entry] \nType=Application\nName=Foo\nExec=foo\n"
+ },
+ {
+  "id": "S021",
+  "group": "S",
+  "note": "leading space before key",
+  "text": "[Desktop Entry]\nType=Application\n  Name=Foo\nExec=foo\n"
+ },
+ {
+  "id": "S022",
+  "group": "S",
+  "note": "leading space before group header",
+  "text": " [Desktop Entry]\nType=Application\nName=Foo\nExec=foo\n"
+ },
+ {
+  "id": "S023",
+  "group": "S",
+  "note": "unclosed group header",
+  "text": "[Desktop Entry\nType=Application\nName=Foo\nExec=foo\n"
+ },
+ {
+  "id": "S024",
+  "group": "S",
+  "note": "empty key",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\n=value\n"
+ },
+ {
+  "id": "S025",
+  "group": "S",
+  "note": "tab before =",
+  "text": "[Desktop Entry]\nType=Application\nName\t=Foo\nExec=foo\n"
+ },
+ {
+  "id": "S026",
+  "group": "S",
+  "note": "X- vendor key",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nX-GNOME-Autostart-enabled=true\n"
+ },
+ {
+  "id": "V027",
+  "group": "V",
+  "note": "value with leading spaces",
+  "text": "[Desktop Entry]\nType=Application\nName=   Foo\nExec=foo\n"
+ },
+ {
+  "id": "V028",
+  "group": "V",
+  "note": "value with trailing spaces",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo   \nExec=foo\n"
+ },
+ {
+  "id": "V029",
+  "group": "V",
+  "note": "empty value",
+  "text": "[Desktop Entry]\nType=Application\nName=\nExec=foo\nIcon=\n"
+ },
+ {
+  "id": "V030",
+  "group": "V",
+  "note": "= inside value",
+  "text": "[Desktop Entry]\nType=Application\nName=a=b\nExec=foo --x=1\n"
+ },
+ {
+  "id": "V031",
+  "group": "V",
+  "note": "# inside value",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo # bar\nExec=foo\n"
+ },
+ {
+  "id": "V032",
+  "group": "V",
+  "note": "[ ] inside value",
+  "text": "[Desktop Entry]\nType=Application\nName=[Foo]\nExec=foo\n"
+ },
+ {
+  "id": "V033",
+  "group": "V",
+  "note": "non-ASCII UTF-8",
+  "text": "[Desktop Entry]\nType=Application\nName=Ünïcødé ✓ 日本\nExec=foo\n"
+ },
+ {
+  "id": "V034",
+  "group": "V",
+  "note": "Latin-1 byte in value",
+  "text": "[Desktop Entry]\nType=Application\nName=Café\nExec=foo\n",
+  "latin1": true
+ },
+ {
+  "id": "V035",
+  "group": "V",
+  "note": "very long value",
+  "text": "[Desktop Entry]\nType=Application\nName=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nExec=foo\n"
+ },
+ {
+  "id": "V036",
+  "group": "V",
+  "note": "Type=Link with URL",
+  "text": "[Desktop Entry]\nType=Link\nName=Site\nURL=https://example.org/\n"
+ },
+ {
+  "id": "V037",
+  "group": "V",
+  "note": "Type=Directory",
+  "text": "[Desktop Entry]\nType=Directory\nName=Folder\nIcon=folder\n"
+ },
+ {
+  "id": "V038",
+  "group": "V",
+  "note": "unknown Type",
+  "text": "[Desktop Entry]\nType=Service\nName=Foo\nExec=foo\n"
+ },
+ {
+  "id": "V039",
+  "group": "V",
+  "note": "lower-case type",
+  "text": "[Desktop Entry]\nType=application\nName=Foo\nExec=foo\n"
+ },
+ {
+  "id": "V040",
+  "group": "V",
+  "note": "missing Type",
+  "text": "[Desktop Entry]\nName=Foo\nExec=foo\n"
+ },
+ {
+  "id": "V041",
+  "group": "V",
+  "note": "missing Name",
+  "text": "[Desktop Entry]\nType=Application\nExec=foo\n"
+ },
+ {
+  "id": "V042",
+  "group": "V",
+  "note": "absolute icon path",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nIcon=/usr/share/pixmaps/foo.png\n"
+ },
+ {
+  "id": "E043",
+  "group": "E",
+  "note": "\\s in Name",
+  "text": "[Desktop Entry]\nType=Application\nName=a\\sb\nExec=foo\n"
+ },
+ {
+  "id": "E044",
+  "group": "E",
+  "note": "\\n \\t \\r in Comment",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nComment=a\\nb\\tc\\rd\n"
+ },
+ {
+  "id": "E045",
+  "group": "E",
+  "note": "\\\\ in Name",
+  "text": "[Desktop Entry]\nType=Application\nName=a\\\\b\nExec=foo\n"
+ },
+ {
+  "id": "E046",
+  "group": "E",
+  "note": "\\; in a string",
+  "text": "[Desktop Entry]\nType=Application\nName=a\\;b\nExec=foo\n"
+ },
+ {
+  "id": "E047",
+  "group": "E",
+  "note": "invalid escape \\q",
+  "text": "[Desktop Entry]\nType=Application\nName=a\\qb\nExec=foo\n"
+ },
+ {
+  "id": "E048",
+  "group": "E",
+  "note": "trailing backslash",
+  "text": "[Desktop Entry]\nType=Application\nName=ab\\\nExec=foo\n"
+ },
+ {
+  "id": "E049",
+  "group": "E",
+  "note": "leading \\s keeps space",
+  "text": "[Desktop Entry]\nType=Application\nName=\\sFoo\nExec=foo\n"
+ },
+ {
+  "id": "E050",
+  "group": "E",
+  "note": "\\s in Exec",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\\sbar\n"
+ },
+ {
+  "id": "E051",
+  "group": "E",
+  "note": "Exec with quoted arg and \\\\",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo \"a\\\\\\\\b\" %f\n"
+ },
+ {
+  "id": "E052",
+  "group": "E",
+  "note": "\\s in Icon",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nIcon=my\\sicon\n"
+ },
+ {
+  "id": "E053",
+  "group": "E",
+  "note": "escaped backslash then s",
+  "text": "[Desktop Entry]\nType=Application\nName=a\\\\sb\nExec=foo\n"
+ },
+ {
+  "id": "X054",
+  "group": "X",
+  "note": "field codes",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo %U\n"
+ },
+ {
+  "id": "X055",
+  "group": "X",
+  "note": "percent literal",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo 100%%\n"
+ },
+ {
+  "id": "X056",
+  "group": "X",
+  "note": "quoted program with spaces",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=\"/opt/My App/foo\" %F\n"
+ },
+ {
+  "id": "X057",
+  "group": "X",
+  "note": "deprecated field code %m",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo %m %i %c %k\n"
+ },
+ {
+  "id": "X058",
+  "group": "X",
+  "note": "env prefix",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=env FOO=1 foo\n"
+ },
+ {
+  "id": "X059",
+  "group": "X",
+  "note": "TryExec and Path",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nTryExec=foo\nPath=/tmp\n"
+ },
+ {
+  "id": "B060",
+  "group": "B",
+  "note": "Terminal='true'",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nTerminal=true\n"
+ },
+ {
+  "id": "B061",
+  "group": "B",
+  "note": "Terminal='false'",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nTerminal=false\n"
+ },
+ {
+  "id": "B062",
+  "group": "B",
+  "note": "Terminal='True'",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nTerminal=True\n"
+ },
+ {
+  "id": "B063",
+  "group": "B",
+  "note": "Terminal='FALSE'",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nTerminal=FALSE\n"
+ },
+ {
+  "id": "B064",
+  "group": "B",
+  "note": "Terminal='1'",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nTerminal=1\n"
+ },
+ {
+  "id": "B065",
+  "group": "B",
+  "note": "Terminal='0'",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nTerminal=0\n"
+ },
+ {
+  "id": "B066",
+  "group": "B",
+  "note": "Terminal='yes'",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nTerminal=yes\n"
+ },
+ {
+  "id": "B067",
+  "group": "B",
+  "note": "Terminal=''",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nTerminal=\n"
+ },
+ {
+  "id": "B068",
+  "group": "B",
+  "note": "Terminal=' true'",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nTerminal= true\n"
+ },
+ {
+  "id": "B069",
+  "group": "B",
+  "note": "Terminal='true '",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nTerminal=true \n"
+ },
+ {
+  "id": "B070",
+  "group": "B",
+  "note": "NoDisplay=true",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nNoDisplay=true\n"
+ },
+ {
+  "id": "B071",
+  "group": "B",
+  "note": "Hidden=true",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nHidden=true\n"
+ },
+ {
+  "id": "B072",
+  "group": "B",
+  "note": "NoDisplay=false Hidden=false",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nNoDisplay=false\nHidden=false\n"
+ },
+ {
+  "id": "L073",
+  "group": "L",
+  "note": "list with trailing ;",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nCategories=GTK;Utility;\n"
+ },
+ {
+  "id": "L074",
+  "group": "L",
+  "note": "list without trailing ;",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nCategories=GTK;Utility\n"
+ },
+ {
+  "id": "L075",
+  "group": "L",
+  "note": "single item",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nCategories=Utility\n"
+ },
+ {
+  "id": "L076",
+  "group": "L",
+  "note": "empty item ;;",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nCategories=GTK;;Utility;\n"
+ },
+ {
+  "id": "L077",
+  "group": "L",
+  "note": "escaped \\; in item",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nCategories=A\\;B;C;\n"
+ },
+ {
+  "id": "L078",
+  "group": "L",
+  "note": "spaces around items",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nCategories= GTK ; Utility ;\n"
+ },
+ {
+  "id": "L079",
+  "group": "L",
+  "note": "only ;",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nCategories=;\n"
+ },
+ {
+  "id": "L080",
+  "group": "L",
+  "note": "empty list",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nCategories=\n"
+ },
+ {
+  "id": "L081",
+  "group": "L",
+  "note": "MimeType list",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nMimeType=text/plain;image/png;x-scheme-handler/foo;\n"
+ },
+ {
+  "id": "L082",
+  "group": "L",
+  "note": "\\s in list item",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nCategories=A\\sB;C;\n"
+ },
+ {
+  "id": "L083",
+  "group": "L",
+  "note": "comma separated (wrong)",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nCategories=GTK,Utility\n"
+ },
+ {
+  "id": "T084",
+  "group": "T",
+  "note": "Name[de]",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName[de]=Fu\n"
+ },
+ {
+  "id": "T085",
+  "group": "T",
+  "note": "Name[de_DE] and Name[de]",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName[de]=Fu\nName[de_DE]=FuDE\n"
+ },
+ {
+  "id": "T086",
+  "group": "T",
+  "note": "Name[de_AT] only",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName[de_AT]=FuAT\n"
+ },
+ {
+  "id": "T087",
+  "group": "T",
+  "note": "Name[de_DE.UTF-8]",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName[de_DE.UTF-8]=FuUTF\n"
+ },
+ {
+  "id": "T088",
+  "group": "T",
+  "note": "Name[de@euro]",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName[de@euro]=FuEuro\n"
+ },
+ {
+  "id": "T089",
+  "group": "T",
+  "note": "Name[sr@latin] (modifier)",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName[sr]=Фу\nName[sr@latin]=Fu-lat\n"
+ },
+ {
+  "id": "T090",
+  "group": "T",
+  "note": "Name[sr_RS] and Name[sr@latin]",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName[sr_RS]=Фу-RS\nName[sr@latin]=Fu-lat\n"
+ },
+ {
+  "id": "T091",
+  "group": "T",
+  "note": "Name[sr_RS@latin] exact",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName[sr]=Фу\nName[sr_RS]=Фу-RS\nName[sr@latin]=Fu-lat\nName[sr_RS@latin]=Fu-RS-lat\n"
+ },
+ {
+  "id": "T092",
+  "group": "T",
+  "note": "localized key before base key",
+  "text": "[Desktop Entry]\nType=Application\nName[de]=Fu\nName=Foo\nExec=foo\n"
+ },
+ {
+  "id": "T093",
+  "group": "T",
+  "note": "localized only, no base",
+  "text": "[Desktop Entry]\nType=Application\nName[de]=Fu\nExec=foo\n"
+ },
+ {
+  "id": "T094",
+  "group": "T",
+  "note": "empty localized value",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName[de]=\n"
+ },
+ {
+  "id": "T095",
+  "group": "T",
+  "note": "localized with escapes",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName[de]=F\\su\n"
+ },
+ {
+  "id": "T096",
+  "group": "T",
+  "note": "space before [",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName [de]=Fu\n"
+ },
+ {
+  "id": "T097",
+  "group": "T",
+  "note": "upper-case locale DE",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName[DE]=Fu\n"
+ },
+ {
+  "id": "T098",
+  "group": "T",
+  "note": "localized Comment",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nComment=c\nComment[de]=k\n"
+ },
+ {
+  "id": "T099",
+  "group": "T",
+  "note": "Name[C]",
+  "text": "[Desktop Entry]\nType=Application\nName=Foo\nExec=foo\nName[C]=Foo-C\n"
+ }
+]

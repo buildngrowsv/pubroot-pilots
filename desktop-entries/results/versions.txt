@@ -1,0 +1,7 @@
+GLib 2.84.4 (libglib2.0-0t64 2.84.4-3~deb13u5)
+pyxdg 0.28
+desktop-entry-lib 5.0
+freedesktop-desktop-entry 0.8.4
+codeberg.org/tslocum/desktop v0.1.6
+desktop-entry-parser (npm) 1.0.0
+go1.27.3, node v24.22.1, toolchain 1.100.1, python 3.13.5

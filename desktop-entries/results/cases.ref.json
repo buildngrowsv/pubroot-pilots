@@ -1,0 +1,1797 @@
+{
+"B060": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": true,
+"Type": "Application"
+}
+},
+"B061": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": false,
+"Type": "Application"
+}
+},
+"B062": {
+"errors": {
+"Terminal": 5
+},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"B063": {
+"errors": {
+"Terminal": 5
+},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"B064": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": true,
+"Type": "Application"
+}
+},
+"B065": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": false,
+"Type": "Application"
+}
+},
+"B066": {
+"errors": {
+"Terminal": 5
+},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"B067": {
+"errors": {
+"Terminal": 5
+},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"B068": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": true,
+"Type": "Application"
+}
+},
+"B069": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": true,
+"Type": "Application"
+}
+},
+"B070": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": true,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"B071": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": true,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"B072": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": false,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": false,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"E043": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "a b",
+"Name@de_DE": "a b",
+"Name@sr_RS@latin": "a b",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"E044": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": "a\nb\tc\rd",
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"E045": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "a\\b",
+"Name@de_DE": "a\\b",
+"Name@sr_RS@latin": "a\\b",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"E046": {
+"errors": {
+"Name": 5,
+"Name@de_DE": 5,
+"Name@sr_RS@latin": 5
+},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": null,
+"Name@de_DE": null,
+"Name@sr_RS@latin": null,
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"E047": {
+"errors": {
+"Name": 5,
+"Name@de_DE": 5,
+"Name@sr_RS@latin": 5
+},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": null,
+"Name@de_DE": null,
+"Name@sr_RS@latin": null,
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"E048": {
+"errors": {
+"Name": 5,
+"Name@de_DE": 5,
+"Name@sr_RS@latin": 5
+},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": null,
+"Name@de_DE": null,
+"Name@sr_RS@latin": null,
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"E049": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": " Foo",
+"Name@de_DE": " Foo",
+"Name@sr_RS@latin": " Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"E050": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo bar",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"E051": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo \"a\\\\b\" %f",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"E052": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": "my icon",
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"E053": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "a\\sb",
+"Name@de_DE": "a\\sb",
+"Name@sr_RS@latin": "a\\sb",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"L073": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": [
+"GTK",
+"Utility"
+],
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"L074": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": [
+"GTK",
+"Utility"
+],
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"L075": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": [
+"Utility"
+],
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"L076": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": [
+"GTK",
+"",
+"Utility"
+],
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"L077": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": [
+"A;B",
+"C"
+],
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"L078": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": [
+"GTK ",
+" Utility "
+],
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"L079": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": [
+""
+],
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"L080": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": [],
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"L081": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": [
+"text/plain",
+"image/png",
+"x-scheme-handler/foo"
+],
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"L082": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": [
+"A B",
+"C"
+],
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"L083": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": [
+"GTK,Utility"
+],
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S001": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": [
+"Utility"
+],
+"Comment": "A foo",
+"Exec": "foo",
+"GenericName": "Fooer",
+"Hidden": null,
+"Icon": "foo",
+"MimeType": [
+"text/plain"
+],
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": false,
+"Type": "Application"
+}
+},
+"S002": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S003": {
+"errors": {},
+"load": "reject",
+"load_error": 1,
+"values": {}
+},
+"S004": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S005": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": "foo",
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S006": {
+"errors": {},
+"load": "reject",
+"load_error": 1,
+"values": {}
+},
+"S007": {
+"errors": {},
+"load": "reject",
+"load_error": "first group is not [Desktop Entry]",
+"values": {}
+},
+"S008": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": null,
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": null,
+"Name@de_DE": null,
+"Name@sr_RS@latin": null,
+"NoDisplay": null,
+"Terminal": null,
+"Type": null
+}
+},
+"S009": {
+"errors": {},
+"load": "reject",
+"load_error": 4,
+"values": {}
+},
+"S010": {
+"errors": {},
+"load": "reject",
+"load_error": 4,
+"values": {}
+},
+"S011": {
+"errors": {},
+"load": "reject",
+"load_error": "first group is not [Desktop Entry]",
+"values": {}
+},
+"S012": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S013": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Bar",
+"Name@de_DE": "Bar",
+"Name@sr_RS@latin": "Bar",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S014": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": "bar",
+"MimeType": null,
+"Name": "Baz",
+"Name@de_DE": "Baz",
+"Name@sr_RS@latin": "Baz",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S015": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S016": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S017": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": "foo",
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S018": {
+"errors": {},
+"load": "reject",
+"load_error": 1,
+"values": {}
+},
+"S019": {
+"errors": {},
+"load": "reject",
+"load_error": "first group is not [Desktop Entry]",
+"values": {}
+},
+"S020": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S021": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S022": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S023": {
+"errors": {},
+"load": "reject",
+"load_error": 1,
+"values": {}
+},
+"S024": {
+"errors": {},
+"load": "reject",
+"load_error": 1,
+"values": {}
+},
+"S025": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"S026": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T084": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Fu",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T085": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "FuDE",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T086": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T087": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T088": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T089": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Fu-lat",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T090": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Fu-lat",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T091": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Fu-RS-lat",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T092": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Fu",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T093": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": null,
+"Name@de_DE": "Fu",
+"Name@sr_RS@latin": null,
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T094": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T095": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "F u",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T096": {
+"errors": {},
+"load": "reject",
+"load_error": 1,
+"values": {}
+},
+"T097": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T098": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": "c",
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"T099": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"V027": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"V028": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo   ",
+"Name@de_DE": "Foo   ",
+"Name@sr_RS@latin": "Foo   ",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"V029": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": "",
+"MimeType": null,
+"Name": "",
+"Name@de_DE": "",
+"Name@sr_RS@latin": "",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"V030": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo --x=1",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "a=b",
+"Name@de_DE": "a=b",
+"Name@sr_RS@latin": "a=b",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"V031": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo # bar",
+"Name@de_DE": "Foo # bar",
+"Name@sr_RS@latin": "Foo # bar",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"V032": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "[Foo]",
+"Name@de_DE": "[Foo]",
+"Name@sr_RS@latin": "[Foo]",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"V033": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Ünïcødé ✓ 日本",
+"Name@de_DE": "Ünïcødé ✓ 日本",
+"Name@sr_RS@latin": "Ünïcødé ✓ 日本",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"V034": {
+"errors": {
+"Name": 0,
+"Name@de_DE": 0,
+"Name@sr_RS@latin": 0
+},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": null,
+"Name@de_DE": null,
+"Name@sr_RS@latin": null,
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"V035": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+"Name@de_DE": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+"Name@sr_RS@latin": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"V036": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": null,
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Site",
+"Name@de_DE": "Site",
+"Name@sr_RS@latin": "Site",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Link"
+}
+},
+"V037": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": null,
+"GenericName": null,
+"Hidden": null,
+"Icon": "folder",
+"MimeType": null,
+"Name": "Folder",
+"Name@de_DE": "Folder",
+"Name@sr_RS@latin": "Folder",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Directory"
+}
+},
+"V038": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Service"
+}
+},
+"V039": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "application"
+}
+},
+"V040": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": null
+}
+},
+"V041": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": null,
+"Name@de_DE": null,
+"Name@sr_RS@latin": null,
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"V042": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": "/usr/share/pixmaps/foo.png",
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"X054": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo %U",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"X055": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo 100%%",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"X056": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "\"/opt/My App/foo\" %F",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"X057": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo %m %i %c %k",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"X058": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "env FOO=1 foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+},
+"X059": {
+"errors": {},
+"load": "ok",
+"values": {
+"Categories": null,
+"Comment": null,
+"Exec": "foo",
+"GenericName": null,
+"Hidden": null,
+"Icon": null,
+"MimeType": null,
+"Name": "Foo",
+"Name@de_DE": "Foo",
+"Name@sr_RS@latin": "Foo",
+"NoDisplay": null,
+"Terminal": null,
+"Type": "Application"
+}
+}
+}

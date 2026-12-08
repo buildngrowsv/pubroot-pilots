@@ -1,0 +1,7 @@
+365 files. Files with each feature:
+  Categories or MimeType ending in ;: 298
+  NoDisplay=true or Hidden=true: 24
+  Name[sr] and Name[sr@latin], no Name[sr_RS*]: 16
+  space before = in [Desktop Entry]: 9
+  whitespace inside a Categories item: 1
+  a queried value GLib refuses (invalid escape or boolean): 1

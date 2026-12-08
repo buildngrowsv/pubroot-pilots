@@ -1,0 +1,1 @@
+{ "name": "desktop-entries-js", "private": true, "type": "module", "dependencies": { "desktop-entry-parser": "1.0.0" } }

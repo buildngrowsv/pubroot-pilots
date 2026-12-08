@@ -1,0 +1,2298 @@
+{
+ "agree": {
+  "desktop-entry-lib": 62,
+  "desktop-entry-parser (npm)": 73,
+  "freedesktop-desktop-entry (Rust)": 74,
+  "pyxdg": 73,
+  "tslocum/desktop (Go)": 68
+ },
+ "agree_if_trailing_empty_list_item_dropped": {
+  "desktop-entry-lib": 62,
+  "desktop-entry-parser (npm)": 73,
+  "freedesktop-desktop-entry (Rust)": 82,
+  "pyxdg": 72,
+  "tslocum/desktop (Go)": 68
+ },
+ "cases": 99,
+ "cases_with_any_deviation": 57,
+ "deviations": [
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       "Utility",
+       ""
+      ],
+      "MimeType": [
+       "text/plain",
+       ""
+      ]
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Categories": [
+     "Utility"
+    ],
+    "MimeType": [
+     "text/plain"
+    ]
+   },
+   "glib_load": "ok",
+   "group": "S",
+   "id": "S001",
+   "note": "baseline"
+  },
+  {
+   "dev": {
+    "desktop-entry-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    }
+   },
+   "glib": {},
+   "glib_load": "reject",
+   "group": "S",
+   "id": "S003",
+   "note": "comment after group header"
+  },
+  {
+   "dev": {
+    "desktop-entry-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    }
+   },
+   "glib": {},
+   "glib_load": "reject",
+   "group": "S",
+   "id": "S006",
+   "note": "UTF-8 byte order mark"
+  },
+  {
+   "dev": {
+    "desktop-entry-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    }
+   },
+   "glib": {},
+   "glib_load": "reject",
+   "group": "S",
+   "id": "S007",
+   "note": "empty file"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Type"
+     ],
+     "cls": "W",
+     "got": {
+      "Type": "Application"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Type": null
+   },
+   "glib_load": "ok",
+   "group": "S",
+   "id": "S008",
+   "note": "header only"
+  },
+  {
+   "dev": {
+    "desktop-entry-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    }
+   },
+   "glib": {},
+   "glib_load": "reject",
+   "group": "S",
+   "id": "S009",
+   "note": "missing group header"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    }
+   },
+   "glib": {},
+   "glib_load": "reject",
+   "group": "S",
+   "id": "S010",
+   "note": "key before first group"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    }
+   },
+   "glib": {},
+   "glib_load": "reject",
+   "group": "S",
+   "id": "S011",
+   "note": "other group first"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Exec"
+     ],
+     "cls": "W",
+     "got": {
+      "Exec": null
+     },
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Type",
+      "Exec"
+     ],
+     "cls": "W",
+     "got": {
+      "Exec": null,
+      "Type": null
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Type",
+      "Exec"
+     ],
+     "cls": "W",
+     "got": {
+      "Exec": "",
+      "Type": ""
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Name",
+      "Icon"
+     ],
+     "cls": "W",
+     "got": {
+      "Icon": "",
+      "Name": "Foo"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Exec": "foo",
+    "Icon": "bar",
+    "Name": "Baz",
+    "Type": "Application"
+   },
+   "glib_load": "ok",
+   "group": "S",
+   "id": "S014",
+   "note": "duplicate group"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Exec",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Exec": null,
+      "Name": "",
+      "Name@de_DE": "",
+      "Name@sr_RS@latin": ""
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Exec"
+     ],
+     "cls": "W",
+     "got": {
+      "Exec": " foo"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Type",
+      "Name",
+      "Exec"
+     ],
+     "cls": "W",
+     "got": {
+      "Exec": "",
+      "Name": "",
+      "Type": null
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Exec": "foo",
+    "Name": "Foo",
+    "Name@de_DE": "Foo",
+    "Name@sr_RS@latin": "Foo",
+    "Type": "Application"
+   },
+   "glib_load": "ok",
+   "group": "S",
+   "id": "S015",
+   "note": "spaces around ="
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    }
+   },
+   "glib": {},
+   "glib_load": "reject",
+   "group": "S",
+   "id": "S018",
+   "note": "line without ="
+  },
+  {
+   "dev": {
+    "desktop-entry-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    }
+   },
+   "glib": {},
+   "glib_load": "reject",
+   "group": "S",
+   "id": "S019",
+   "note": "lower-case group name"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [],
+     "cls": "R",
+     "got": {},
+     "status": "ERR: InvalidDesktopEntry: Invalid Desktop Entry"
+    }
+   },
+   "glib": {},
+   "glib_load": "ok",
+   "group": "S",
+   "id": "S020",
+   "note": "trailing space after group header"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "",
+      "Name@de_DE": "",
+      "Name@sr_RS@latin": ""
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name": "Foo",
+    "Name@de_DE": "Foo",
+    "Name@sr_RS@latin": "Foo"
+   },
+   "glib_load": "ok",
+   "group": "S",
+   "id": "S021",
+   "note": "leading space before key"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [],
+     "cls": "R",
+     "got": {},
+     "status": "ERR: InvalidDesktopEntry: Invalid Desktop Entry"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": {},
+     "status": "ERR: InvalidEntry"
+    }
+   },
+   "glib": {},
+   "glib_load": "ok",
+   "group": "S",
+   "id": "S022",
+   "note": "leading space before group header"
+  },
+  {
+   "dev": {
+    "desktop-entry-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    }
+   },
+   "glib": {},
+   "glib_load": "reject",
+   "group": "S",
+   "id": "S023",
+   "note": "unclosed group header"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    }
+   },
+   "glib": {},
+   "glib_load": "reject",
+   "group": "S",
+   "id": "S024",
+   "note": "empty key"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "",
+      "Name@de_DE": "",
+      "Name@sr_RS@latin": ""
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Name"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": ""
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name": "Foo",
+    "Name@de_DE": "Foo",
+    "Name@sr_RS@latin": "Foo"
+   },
+   "glib_load": "ok",
+   "group": "S",
+   "id": "S025",
+   "note": "tab before ="
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "   Foo",
+      "Name@de_DE": "   Foo",
+      "Name@sr_RS@latin": "   Foo"
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "  Foo",
+      "Name@de_DE": "  Foo",
+      "Name@sr_RS@latin": "  Foo"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Name"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "   Foo"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name": "Foo",
+    "Name@de_DE": "Foo",
+    "Name@sr_RS@latin": "Foo"
+   },
+   "glib_load": "ok",
+   "group": "V",
+   "id": "V027",
+   "note": "value with leading spaces"
+  },
+  {
+   "dev": {
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "Foo",
+      "Name@de_DE": "Foo",
+      "Name@sr_RS@latin": "Foo"
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "Foo",
+      "Name@de_DE": "Foo",
+      "Name@sr_RS@latin": "Foo"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Name"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "Foo"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name": "Foo   ",
+    "Name@de_DE": "Foo   ",
+    "Name@sr_RS@latin": "Foo   "
+   },
+   "glib_load": "ok",
+   "group": "V",
+   "id": "V028",
+   "note": "value with trailing spaces"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [],
+     "cls": "R",
+     "got": {},
+     "status": "ERR: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe9 in position 41: invalid continuation byte"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "Caf�",
+      "Name@de_DE": "Caf�",
+      "Name@sr_RS@latin": "Caf�"
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": {},
+     "status": "ERR: Io(Error { kind: InvalidData, message: \"stream did not contain valid UTF-8\" })"
+    },
+    "pyxdg": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "Caf�",
+      "Name@de_DE": "Caf�",
+      "Name@sr_RS@latin": "Caf�"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Name"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "Caf�"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name": null,
+    "Name@de_DE": null,
+    "Name@sr_RS@latin": null
+   },
+   "glib_load": "ok",
+   "group": "V",
+   "id": "V034",
+   "note": "Latin-1 byte in value"
+  },
+  {
+   "dev": {
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Type"
+     ],
+     "cls": "W",
+     "got": {
+      "Type": null
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Type": "Service"
+   },
+   "glib_load": "ok",
+   "group": "V",
+   "id": "V038",
+   "note": "unknown Type"
+  },
+  {
+   "dev": {
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Type"
+     ],
+     "cls": "W",
+     "got": {
+      "Type": "Application"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Type": "application"
+   },
+   "glib_load": "ok",
+   "group": "V",
+   "id": "V039",
+   "note": "lower-case type"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Type"
+     ],
+     "cls": "W",
+     "got": {
+      "Type": "Application"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Type": null
+   },
+   "glib_load": "ok",
+   "group": "V",
+   "id": "V040",
+   "note": "missing Type"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\sb",
+      "Name@de_DE": "a\\sb",
+      "Name@sr_RS@latin": "a\\sb"
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\sb",
+      "Name@de_DE": "a\\sb",
+      "Name@sr_RS@latin": "a\\sb"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Name"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\sb"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name": "a b",
+    "Name@de_DE": "a b",
+    "Name@sr_RS@latin": "a b"
+   },
+   "glib_load": "ok",
+   "group": "E",
+   "id": "E043",
+   "note": "\\s in Name"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Comment"
+     ],
+     "cls": "W",
+     "got": {
+      "Comment": "a\\nb\\tc\\rd"
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Comment"
+     ],
+     "cls": "W",
+     "got": {
+      "Comment": "a\\nb\\tc\\rd"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Comment"
+     ],
+     "cls": "W",
+     "got": {
+      "Comment": "a\\nb\\tc\\rd"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Comment": "a\nb\tc\rd"
+   },
+   "glib_load": "ok",
+   "group": "E",
+   "id": "E044",
+   "note": "\\n \\t \\r in Comment"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\\\b",
+      "Name@de_DE": "a\\\\b",
+      "Name@sr_RS@latin": "a\\\\b"
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\\\b",
+      "Name@de_DE": "a\\\\b",
+      "Name@sr_RS@latin": "a\\\\b"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Name"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\\\b"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name": "a\\b",
+    "Name@de_DE": "a\\b",
+    "Name@sr_RS@latin": "a\\b"
+   },
+   "glib_load": "ok",
+   "group": "E",
+   "id": "E045",
+   "note": "\\\\ in Name"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\;b",
+      "Name@de_DE": "a\\;b",
+      "Name@sr_RS@latin": "a\\;b"
+     },
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a;b",
+      "Name@de_DE": "a;b",
+      "Name@sr_RS@latin": "a;b"
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": {},
+     "status": "ERR: InvalidValue"
+    },
+    "pyxdg": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\;b",
+      "Name@de_DE": "a\\;b",
+      "Name@sr_RS@latin": "a\\;b"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Name"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\;b"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name": null,
+    "Name@de_DE": null,
+    "Name@sr_RS@latin": null
+   },
+   "glib_load": "ok",
+   "group": "E",
+   "id": "E046",
+   "note": "\\; in a string"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\qb",
+      "Name@de_DE": "a\\qb",
+      "Name@sr_RS@latin": "a\\qb"
+     },
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\qb",
+      "Name@de_DE": "a\\qb",
+      "Name@sr_RS@latin": "a\\qb"
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": {},
+     "status": "ERR: InvalidValue"
+    },
+    "pyxdg": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\qb",
+      "Name@de_DE": "a\\qb",
+      "Name@sr_RS@latin": "a\\qb"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Name"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\qb"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name": null,
+    "Name@de_DE": null,
+    "Name@sr_RS@latin": null
+   },
+   "glib_load": "ok",
+   "group": "E",
+   "id": "E047",
+   "note": "invalid escape \\q"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "ab\\",
+      "Name@de_DE": "ab\\",
+      "Name@sr_RS@latin": "ab\\"
+     },
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "ab\\",
+      "Name@de_DE": "ab\\",
+      "Name@sr_RS@latin": "ab\\"
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": {},
+     "status": "ERR: InvalidValue"
+    },
+    "pyxdg": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "ab\\",
+      "Name@de_DE": "ab\\",
+      "Name@sr_RS@latin": "ab\\"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Name"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "ab\\"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name": null,
+    "Name@de_DE": null,
+    "Name@sr_RS@latin": null
+   },
+   "glib_load": "ok",
+   "group": "E",
+   "id": "E048",
+   "note": "trailing backslash"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "\\sFoo",
+      "Name@de_DE": "\\sFoo",
+      "Name@sr_RS@latin": "\\sFoo"
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "\\sFoo",
+      "Name@de_DE": "\\sFoo",
+      "Name@sr_RS@latin": "\\sFoo"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Name"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "\\sFoo"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name": " Foo",
+    "Name@de_DE": " Foo",
+    "Name@sr_RS@latin": " Foo"
+   },
+   "glib_load": "ok",
+   "group": "E",
+   "id": "E049",
+   "note": "leading \\s keeps space"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Exec"
+     ],
+     "cls": "W",
+     "got": {
+      "Exec": "foo\\sbar"
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Exec"
+     ],
+     "cls": "W",
+     "got": {
+      "Exec": "foo\\sbar"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Exec"
+     ],
+     "cls": "W",
+     "got": {
+      "Exec": "foo\\sbar"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Exec": "foo bar"
+   },
+   "glib_load": "ok",
+   "group": "E",
+   "id": "E050",
+   "note": "\\s in Exec"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Exec"
+     ],
+     "cls": "W",
+     "got": {
+      "Exec": "foo \"a\\\\\\\\b\" %f"
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Exec"
+     ],
+     "cls": "W",
+     "got": {
+      "Exec": "foo \"a\\\\\\\\b\" %f"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Exec"
+     ],
+     "cls": "W",
+     "got": {
+      "Exec": "foo \"a\\\\\\\\b\" %f"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Exec": "foo \"a\\\\b\" %f"
+   },
+   "glib_load": "ok",
+   "group": "E",
+   "id": "E051",
+   "note": "Exec with quoted arg and \\\\"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Icon"
+     ],
+     "cls": "W",
+     "got": {
+      "Icon": "my\\sicon"
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Icon"
+     ],
+     "cls": "W",
+     "got": {
+      "Icon": "my\\sicon"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Icon"
+     ],
+     "cls": "W",
+     "got": {
+      "Icon": "my\\sicon"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Icon": "my icon"
+   },
+   "glib_load": "ok",
+   "group": "E",
+   "id": "E052",
+   "note": "\\s in Icon"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\\\sb",
+      "Name@de_DE": "a\\\\sb",
+      "Name@sr_RS@latin": "a\\\\sb"
+     },
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\ b",
+      "Name@de_DE": "a\\ b",
+      "Name@sr_RS@latin": "a\\ b"
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\\\sb",
+      "Name@de_DE": "a\\\\sb",
+      "Name@sr_RS@latin": "a\\\\sb"
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Name"
+     ],
+     "cls": "W",
+     "got": {
+      "Name": "a\\\\sb"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name": "a\\sb",
+    "Name@de_DE": "a\\sb",
+    "Name@sr_RS@latin": "a\\sb"
+   },
+   "glib_load": "ok",
+   "group": "E",
+   "id": "E053",
+   "note": "escaped backslash then s"
+  },
+  {
+   "dev": {
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Exec"
+     ],
+     "cls": "W",
+     "got": {
+      "Exec": "foo 100%"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Exec": "foo 100%%"
+   },
+   "glib_load": "ok",
+   "group": "X",
+   "id": "X055",
+   "note": "percent literal"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Terminal"
+     ],
+     "cls": "W",
+     "got": {
+      "Terminal": true
+     },
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Terminal"
+     ],
+     "cls": "W",
+     "got": {
+      "Terminal": true
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Terminal"
+     ],
+     "cls": "W",
+     "got": {
+      "Terminal": true
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Terminal"
+     ],
+     "cls": "W",
+     "got": {
+      "Terminal": true
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Terminal": null
+   },
+   "glib_load": "ok",
+   "group": "B",
+   "id": "B062",
+   "note": "Terminal='True'"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Terminal"
+     ],
+     "cls": "W",
+     "got": {
+      "Terminal": null
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Terminal"
+     ],
+     "cls": "W",
+     "got": {
+      "Terminal": false
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Terminal"
+     ],
+     "cls": "W",
+     "got": {
+      "Terminal": false
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Terminal"
+     ],
+     "cls": "W",
+     "got": {
+      "Terminal": false
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Terminal": true
+   },
+   "glib_load": "ok",
+   "group": "B",
+   "id": "B064",
+   "note": "Terminal='1'"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Terminal"
+     ],
+     "cls": "W",
+     "got": {
+      "Terminal": null
+     },
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Terminal"
+     ],
+     "cls": "W",
+     "got": {
+      "Terminal": false
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Terminal": true
+   },
+   "glib_load": "ok",
+   "group": "B",
+   "id": "B068",
+   "note": "Terminal=' true'"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Terminal"
+     ],
+     "cls": "W",
+     "got": {
+      "Terminal": null
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Terminal"
+     ],
+     "cls": "W",
+     "got": {
+      "Terminal": false
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Terminal": true
+   },
+   "glib_load": "ok",
+   "group": "B",
+   "id": "B069",
+   "note": "Terminal='true '"
+  },
+  {
+   "dev": {
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": {},
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": {},
+   "glib_load": "ok",
+   "group": "B",
+   "id": "B070",
+   "note": "NoDisplay=true"
+  },
+  {
+   "dev": {
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": {},
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": {},
+   "glib_load": "ok",
+   "group": "B",
+   "id": "B071",
+   "note": "Hidden=true"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       "GTK",
+       "Utility",
+       ""
+      ]
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Categories": [
+     "GTK",
+     "Utility"
+    ]
+   },
+   "glib_load": "ok",
+   "group": "L",
+   "id": "L073",
+   "note": "list with trailing ;"
+  },
+  {
+   "dev": {
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       "GTK",
+       "Utility"
+      ]
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       "GTK",
+       "",
+       "Utility",
+       ""
+      ]
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Categories": [
+     "GTK",
+     "",
+     "Utility"
+    ]
+   },
+   "glib_load": "ok",
+   "group": "L",
+   "id": "L076",
+   "note": "empty item ;;"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       "A\\",
+       "B",
+       "C"
+      ]
+     },
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       "A",
+       "B",
+       "C"
+      ]
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": {},
+     "status": "ERR: InvalidValue"
+    },
+    "pyxdg": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       "A\\;B",
+       "C"
+      ]
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Categories": [
+     "A;B",
+     "C"
+    ]
+   },
+   "glib_load": "ok",
+   "group": "L",
+   "id": "L077",
+   "note": "escaped \\; in item"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       " GTK ",
+       " Utility "
+      ]
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       "GTK ",
+       " Utility ",
+       ""
+      ]
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Categories": [
+     "GTK ",
+     " Utility "
+    ]
+   },
+   "glib_load": "ok",
+   "group": "L",
+   "id": "L078",
+   "note": "spaces around items"
+  },
+  {
+   "dev": {
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": []
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       "",
+       ""
+      ]
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Categories": [
+     ""
+    ]
+   },
+   "glib_load": "ok",
+   "group": "L",
+   "id": "L079",
+   "note": "only ;"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       ""
+      ]
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       ""
+      ]
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Categories": []
+   },
+   "glib_load": "ok",
+   "group": "L",
+   "id": "L080",
+   "note": "empty list"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": {
+      "MimeType": [
+       "text/plain",
+       "image/png",
+       "x-scheme-handler/foo",
+       ""
+      ]
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "MimeType": [
+     "text/plain",
+     "image/png",
+     "x-scheme-handler/foo"
+    ]
+   },
+   "glib_load": "ok",
+   "group": "L",
+   "id": "L081",
+   "note": "MimeType list"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       "A\\sB",
+       "C"
+      ]
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       "A B",
+       "C",
+       ""
+      ]
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       "A\\sB",
+       "C"
+      ]
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Categories": [
+     "A B",
+     "C"
+    ]
+   },
+   "glib_load": "ok",
+   "group": "L",
+   "id": "L082",
+   "note": "\\s in list item"
+  },
+  {
+   "dev": {
+    "pyxdg": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": {
+      "Categories": [
+       "GTK",
+       "Utility"
+      ]
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Categories": [
+     "GTK,Utility"
+    ]
+   },
+   "glib_load": "ok",
+   "group": "L",
+   "id": "L083",
+   "note": "comma separated (wrong)"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name@sr_RS@latin": "Фу"
+     },
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name@sr_RS@latin": "Фу"
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name@sr_RS@latin": "Фу"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name@sr_RS@latin": "Fu-lat"
+   },
+   "glib_load": "ok",
+   "group": "T",
+   "id": "T089",
+   "note": "Name[sr@latin] (modifier)"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name@sr_RS@latin": "Foo"
+     },
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name@sr_RS@latin": "Foo"
+     },
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name@sr_RS@latin": "Foo"
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": {
+      "Name@sr_RS@latin": "Фу-RS"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name@sr_RS@latin": "Fu-lat"
+   },
+   "glib_load": "ok",
+   "group": "T",
+   "id": "T090",
+   "note": "Name[sr_RS] and Name[sr@latin]"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": {},
+     "status": "ERR: KeyDoesNotExist"
+    },
+    "pyxdg": {
+     "bad": [
+      "Name@de_DE"
+     ],
+     "cls": "W",
+     "got": {
+      "Name@de_DE": ""
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name@de_DE": "Fu"
+   },
+   "glib_load": "ok",
+   "group": "T",
+   "id": "T093",
+   "note": "localized only, no base"
+  },
+  {
+   "dev": {
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@de_DE"
+     ],
+     "cls": "W",
+     "got": {
+      "Name@de_DE": "Foo"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name@de_DE": ""
+   },
+   "glib_load": "ok",
+   "group": "T",
+   "id": "T094",
+   "note": "empty localized value"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@de_DE"
+     ],
+     "cls": "W",
+     "got": {
+      "Name@de_DE": "F\\su"
+     },
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@de_DE"
+     ],
+     "cls": "W",
+     "got": {
+      "Name@de_DE": "F\\su"
+     },
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Name@de_DE"
+     ],
+     "cls": "W",
+     "got": {
+      "Name@de_DE": "F\\su"
+     },
+     "status": "ok"
+    }
+   },
+   "glib": {
+    "Name@de_DE": "F u"
+   },
+   "glib_load": "ok",
+   "group": "T",
+   "id": "T095",
+   "note": "localized with escapes"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": {},
+     "status": "ok"
+    }
+   },
+   "glib": {},
+   "glib_load": "reject",
+   "group": "T",
+   "id": "T096",
+   "note": "space before ["
+  }
+ ],
+ "glib_rejects": 11,
+ "key_differences": {
+  "desktop-entry-lib": {
+   "Categories": 4,
+   "Comment": 1,
+   "Exec": 4,
+   "Icon": 1,
+   "Name": 11,
+   "Name@de_DE": 12,
+   "Name@sr_RS@latin": 13,
+   "Terminal": 4,
+   "Type": 2
+  },
+  "desktop-entry-parser (npm)": {
+   "Categories": 3,
+   "Exec": 1,
+   "Name": 6,
+   "Name@de_DE": 8,
+   "Name@sr_RS@latin": 8,
+   "Terminal": 1,
+   "Type": 1
+  },
+  "freedesktop-desktop-entry (Rust)": {
+   "Categories": 7,
+   "Exec": 1,
+   "MimeType": 2,
+   "Name": 1,
+   "Name@de_DE": 1,
+   "Name@sr_RS@latin": 3,
+   "Terminal": 2
+  },
+  "pyxdg": {
+   "Categories": 3,
+   "Comment": 1,
+   "Exec": 3,
+   "Icon": 1,
+   "Name": 9,
+   "Name@de_DE": 11,
+   "Name@sr_RS@latin": 10,
+   "Terminal": 2,
+   "Type": 1
+  },
+  "tslocum/desktop (Go)": {
+   "Comment": 1,
+   "Exec": 4,
+   "Icon": 2,
+   "Name": 13,
+   "Terminal": 3,
+   "Type": 3
+  }
+ },
+ "per_group": {
+  "B": {
+   "cases": 13,
+   "desktop-entry-lib": 9,
+   "desktop-entry-parser (npm)": 12,
+   "freedesktop-desktop-entry (Rust)": 11,
+   "pyxdg": 11,
+   "tslocum/desktop (Go)": 8
+  },
+  "E": {
+   "cases": 11,
+   "desktop-entry-lib": 0,
+   "desktop-entry-parser (npm)": 7,
+   "freedesktop-desktop-entry (Rust)": 8,
+   "pyxdg": 0,
+   "tslocum/desktop (Go)": 0
+  },
+  "L": {
+   "cases": 11,
+   "desktop-entry-lib": 7,
+   "desktop-entry-parser (npm)": 8,
+   "freedesktop-desktop-entry (Rust)": 3,
+   "pyxdg": 8,
+   "tslocum/desktop (Go)": 11
+  },
+  "S": {
+   "cases": 26,
+   "desktop-entry-lib": 15,
+   "desktop-entry-parser (npm)": 15,
+   "freedesktop-desktop-entry (Rust)": 19,
+   "pyxdg": 22,
+   "tslocum/desktop (Go)": 18
+  },
+  "T": {
+   "cases": 16,
+   "desktop-entry-lib": 12,
+   "desktop-entry-parser (npm)": 11,
+   "freedesktop-desktop-entry (Rust)": 13,
+   "pyxdg": 12,
+   "tslocum/desktop (Go)": 15
+  },
+  "V": {
+   "cases": 16,
+   "desktop-entry-lib": 13,
+   "desktop-entry-parser (npm)": 14,
+   "freedesktop-desktop-entry (Rust)": 14,
+   "pyxdg": 14,
+   "tslocum/desktop (Go)": 11
+  },
+  "X": {
+   "cases": 6,
+   "desktop-entry-lib": 6,
+   "desktop-entry-parser (npm)": 6,
+   "freedesktop-desktop-entry (Rust)": 6,
+   "pyxdg": 6,
+   "tslocum/desktop (Go)": 5
+  }
+ },
+ "spec_notes": {
+  "T090 Name@sr_RS@latin": {
+   "glib": "Fu-lat",
+   "libs": {
+    "desktop-entry-lib": "Foo",
+    "desktop-entry-parser (npm)": "Foo",
+    "freedesktop-desktop-entry (Rust)": "Foo",
+    "pyxdg": "Фу-RS",
+    "tslocum/desktop (Go)": null
+   },
+   "spec": "Фу-RS"
+  }
+ },
+ "tally": {
+  "desktop-entry-lib": {
+   "A": 56,
+   "B": 6,
+   "L": 5,
+   "R": 3,
+   "W": 29
+  },
+  "desktop-entry-parser (npm)": {
+   "A": 73,
+   "L": 11,
+   "W": 15
+  },
+  "freedesktop-desktop-entry (Rust)": {
+   "A": 67,
+   "B": 7,
+   "L": 4,
+   "R": 7,
+   "W": 14
+  },
+  "pyxdg": {
+   "A": 66,
+   "B": 7,
+   "L": 4,
+   "W": 22
+  },
+  "tslocum/desktop (Go)": {
+   "A": 63,
+   "B": 5,
+   "L": 6,
+   "R": 2,
+   "W": 23
+  }
+ }
+}

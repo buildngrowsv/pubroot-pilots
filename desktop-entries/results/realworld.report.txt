@@ -1,0 +1,1039 @@
+cases 365 (GLib rejects 0); cases where at least one library deviates: 317
+
+library                            agree   A   W   R   L   B | differing queries
+desktop-entry-lib                    337 337  27   1   0   0 | Categories 9, Comment 9, Exec 10, GenericName 1, Icon 9, Name 9, Name@de_DE 9, Name@sr_RS@latin 25, Terminal 1, Type 1
+desktop-entry-parser (npm)           346 346  19   0   0   0 | Categories 1, Exec 1, Name 1, Name@de_DE 1, Name@sr_RS@latin 17
+freedesktop-desktop-entry (Rust)      57  57 304   4   0   0 | Categories 295, MimeType 80, Name@sr_RS@latin 16
+pyxdg                                362 362   3   0   0   0 | Categories 1, Exec 1, Name 1, Name@de_DE 1, Name@sr_RS@latin 1
+tslocum/desktop (Go)                 330 330  11  24   0   0 | Comment 9, Exec 10, GenericName 1, Icon 9, Name 10, Terminal 1, Type 9
+
+agree if a trailing empty list item is dropped: desktop-entry-lib=337, desktop-entry-parser (npm)=346, freedesktop-desktop-entry (Rust)=345, pyxdg=362, tslocum/desktop (Go)=330
+
+deviations:
+
+sugar-browse-activity__org.laptop.WebActivity.activity.desktop [] sugar-browse-activity 208-1 (GLib: ok)
+  desktop-entry-lib: W  Name,Comment,Icon,Exec,Categories,Name@de_DE,Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): W  Type,Name,Comment,Icon,Exec
+
+ceni__ceni.desktop [] ceni 2.33-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+sasview__org.sasview.sasview.desktop [] sasview 6.0.1-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+jedit__jedit.desktop [] jedit 5.5.0+dfsg-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+nwg-clipman__nwg-clipman.desktop [] nwg-clipman 0.2.4-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+screenruler__screenruler.desktop [] screenruler 1.2.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ferret__ferret.desktop [] ferret 0.7-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+python3-navarp__navarp.desktop [] python3-navarp 1.6.0-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+formiko__formiko-vim.desktop [] formiko 1.4.3-2.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+formiko__formiko.desktop [] formiko 1.4.3-2.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+jmeter__jmeter.desktop [] jmeter 2.13-5 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+redshift-gtk__redshift-gtk.desktop [] redshift-gtk 1.12-4.2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+mpdris2__mpdris2.desktop [] mpdris2 0.9.1-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+reportbug-gtk__reportbug.desktop [] reportbug-gtk 13.2.0 (GLib: ok)
+  freedesktop-desktop-entry (Rust): R ERR: KeyDoesNotExist 
+
+isag__isag.desktop [] isag 12.7.5-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+expeyes__Phoenix-ASM.desktop [] expeyes 5.3.3+repack-2 (GLib: ok)
+  desktop-entry-parser (npm): W  Categories
+  pyxdg: W  Categories
+
+expeyes__expeyes-junior.desktop [] expeyes 5.3.3+repack-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+expeyes__expeyes.desktop [] expeyes 5.3.3+repack-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+gtimelog__gtimelog.desktop [] gtimelog 0.12.0-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+etm__etm.desktop [] etm 3.2.39-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+umlet__umlet.desktop [] umlet 15.1+ds-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+xfce4-panel-profiles__org.xfce.PanelProfiles.desktop [] xfce4-panel-profiles 1.0.15-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ginga__ginga.desktop [] ginga 5.3.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+ftools-fv__fv.desktop [] ftools-fv 5.5.3+dfsg-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+catfish__org.xfce.Catfish.desktop [] catfish 4.20.0-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+kupfer__kupfer-exec.desktop [] kupfer 328-1 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  MimeType,Name@sr_RS@latin
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+kupfer__kupfer.desktop [] kupfer 328-1 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,Name@sr_RS@latin
+
+terminator__terminator.desktop [] terminator 2.1.4-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+pampi__pampi.desktop [] pampi 1.3+dfsg1-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+colossal-cave-adventure__colossal-cave-adventure.desktop [] colossal-cave-adventure 1.6-1 (GLib: ok)
+  desktop-entry-lib: W  Name,GenericName,Comment,Icon,Exec,Terminal,Categories,Name@de_DE,Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): W  Type,Name,GenericName,Comment,Icon,Exec,Terminal
+
+clamtk__clamtk.desktop [] clamtk 6.07-1.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+policycoreutils-gui__selinux-polgengui.desktop [] policycoreutils-gui 3.8.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+policycoreutils-gui__sepolicy.desktop [] policycoreutils-gui 3.8.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+policycoreutils-gui__system-config-selinux.desktop [] policycoreutils-gui 3.8.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+sugar-imageviewer-activity__org.laptop.ImageViewerActivity.activity.desktop [] sugar-imageviewer-activity 65-2 (GLib: ok)
+  desktop-entry-lib: W  Name,Comment,Icon,Exec,Categories,Name@de_DE,Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): W  Type,Name,Comment,Icon,Exec
+
+voctomix-gui__voctogui.desktop [] voctomix-gui 1.3-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+accerciser__accerciser.desktop [] accerciser 3.46.2-3 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,Name@sr_RS@latin
+
+pympress__io.github.pympress.desktop [] pympress 1.8.5-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+onionshare__org.onionshare.OnionShare.desktop [] onionshare 2.6.3-1+deb13u2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+openlp__openlp.desktop [] openlp 3.1.7+ds-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+fccexam__fccexam.desktop [] fccexam 1.0.7-1.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+giara__org.gabmus.giara.desktop [] giara 1.1.0-0.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  MimeType
+
+bpython__org.bpython-interpreter.bpython.desktop [] bpython 0.25-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ticketbooth__me.iepure.Ticketbooth.desktop [] ticketbooth 1.1.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+mcomix__mcomix.desktop [] mcomix 3.1.0-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+rmlint-gui__shredder.desktop [] rmlint-gui 2.10.2-0.2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+idle__idle.desktop [] idle 3.13.5-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+backintime-qt__backintime-qt-root.desktop [] backintime-qt 1.5.5-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+backintime-qt__backintime-qt.desktop [] backintime-qt 1.5.5-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+python3-opensnitch-ui__opensnitch_ui.desktop [] python3-opensnitch-ui 1.6.9-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+gdebi__gdebi.desktop [] gdebi 0.9.5.8 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+gtg__org.gnome.GTG.desktop [] gtg 0.6-11 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+angband-data__angband.desktop [] angband-data 1:4.2.5+dfsg1-3 (GLib: ok)
+  desktop-entry-lib: W  Exec
+  desktop-entry-parser (npm): W  Exec
+  freedesktop-desktop-entry (Rust): R ERR: InvalidValue 
+  pyxdg: W  Exec
+  tslocum/desktop (Go): W  Exec
+
+screenie__screenie.desktop [] screenie 20120406-5 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+emboss-explorer__emboss-explorer.desktop [] emboss-explorer 2.2.0-12 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+pyzo__pyzo.desktop [] pyzo 4.15.0-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+drascula-french__drascula-french.desktop [] drascula-french 1.0+ds4-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+spyder__spyder.desktop [] spyder 6.0.5+ds-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+variety__variety.desktop [] variety 0.8.13-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+ibus-braille__ibus-braille-abbreviation-editor.desktop [] ibus-braille 0.3-9 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ibus-braille__ibus-braille-language-editor.desktop [] ibus-braille 0.3-9 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ibus-braille__ibus-braille-preferences.desktop [] ibus-braille 0.3-9 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+x2gothinclient-minidesktop__x2gothinclient-minidesktop.desktop [] x2gothinclient-minidesktop 1.5.0.1-10.2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+x2gothinclient-minidesktop__x2gothinclient-x-www-browser.desktop [] x2gothinclient-minidesktop 1.5.0.1-10.2 (GLib: ok)
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+idle-python3.13__idle-python3.13.desktop [] idle-python3.13 3.13.5-2+deb13u5 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+treeline__treeline.desktop [] treeline 3.1.5-1.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+gosa-desktop__gosa-desktop.desktop [] gosa-desktop 2.8~git20230203.10abe45+dfsg-19+deb13u1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+wavesurfer__net.sourceforge.wavesurfer.desktop [] wavesurfer 1.8.8p5-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+alacarte__alacarte.desktop [] alacarte 3.56.0-2 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,Name@sr_RS@latin
+
+bleachbit__bleachbit-root.desktop [] bleachbit 4.6.2-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+bleachbit__org.bleachbit.BleachBit.desktop [] bleachbit 4.6.2-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+lios__Lios.desktop [] lios 2.7.2-8 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+lios__Tesseract-Trainer.desktop [] lios 2.7.2-8 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+sugar-memorize-activity__org.laptop.Memorize.activity.desktop [] sugar-memorize-activity 59-1 (GLib: ok)
+  desktop-entry-lib: W  Name,Comment,Icon,Exec,Categories,Name@de_DE,Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): W  Type,Name,Comment,Icon,Exec
+
+supercollider-emacs__scel.desktop [] supercollider-emacs 1:3.13.0+repack-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+gwakeonlan__gwakeonlan.desktop [] gwakeonlan 0.8.6-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): R ERR: InvalidValue 
+
+gpsprune__gpsprune.desktop [] gpsprune 25.2-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+fracatux__fracatux.desktop [] fracatux 1.5.2+dfsg1-1 (GLib: ok)
+  desktop-entry-lib: R ERR: KeyError: 'Desktop Action ' 
+  freedesktop-desktop-entry (Rust): W  Categories
+
+gnome-kiosk-search-appliance__org.gnome.Kiosk.SearchApp.desktop [] gnome-kiosk-search-appliance 48.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+vim-common__vim.desktop [] vim-common 2:9.1.1230-2+deb13u2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+poezio__io.poez.Poezio.desktop [] poezio 0.15.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+openstereogram__openstereogram.desktop [] openstereogram 0.1+20080921-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+gtkman__gtkman.desktop [] gtkman 2.3.3-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+freecad__org.freecad.FreeCAD.desktop [] freecad 1.0.0+dfsg-8+deb13u3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+veusz__veusz.desktop [] veusz 3.6.2-1.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+openmotor__openmotor.desktop [] openmotor 0.6.0-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+soundconverter__soundconverter.desktop [] soundconverter 4.0.6-2 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType,Name@sr_RS@latin
+
+fastqc__fastqc.desktop [] fastqc 0.12.1+dfsg-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+mailnag__mailnag-config.desktop [] mailnag 2.2.0-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+mailnag__mailnag.desktop [] mailnag 2.2.0-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+deluge-gtk__deluge.desktop [] deluge-gtk 2.2.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+showtime__org.gnome.Showtime.desktop [] showtime 48.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+entagged__entagged.desktop [] entagged 0.35-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+hsqldb-utils__hsqldb-databasemanager.desktop [] hsqldb-utils 2.7.4-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+nfoview__io.otsaloma.nfoview.desktop [] nfoview 2.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+shutter__shutter.desktop [] shutter 0.99.6-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+jaxe__jaxe.desktop [] jaxe 3.5-14 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+linux-show-player__linux-show-player.desktop [] linux-show-player 0.5.3-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+jupyter-qtconsole__jupyter-qtconsole.desktop [] jupyter-qtconsole 5.6.1-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+scoary__scoary.desktop [] scoary 1.6.16-10 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+typecatcher__typecatcher.desktop [] typecatcher 0.4-0.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+python3-guidata__guidata-tests.desktop [] python3-guidata 3.6.2-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+units-master__units-master.desktop [] units-master 4.2.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ding__ding.desktop [] ding 1.9-9 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+wike__com.github.hugolabe.Wike.desktop [] wike 3.1.1-1+deb13u1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+image-analyzer__image-analyzer.desktop [] image-analyzer 3.2.6-5 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+persepolis__com.github.persepolisdm.persepolis.desktop [] persepolis 5.1.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+chordpro__org.chordpro.desktop [] chordpro 6.070+ds-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+eartag__app.drey.EarTag.desktop [] eartag 0.6.5-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+mintstick__mintstick-format-kde.desktop [] mintstick 1.6.3-1 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,Name@sr_RS@latin
+
+mintstick__mintstick-format.desktop [] mintstick 1.6.3-1 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,Name@sr_RS@latin
+
+mintstick__mintstick-kde.desktop [] mintstick 1.6.3-1 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,Name@sr_RS@latin
+
+mintstick__mintstick.desktop [] mintstick 1.6.3-1 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,Name@sr_RS@latin
+
+pyacidobasic__pyacidobasic.desktop [] pyacidobasic 3.3-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+x2goserver-fmbindings__x2gofm.desktop [] x2goserver-fmbindings 4.1.0.6-1.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  MimeType
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+winff__winff.desktop [] winff 1.6.4+dfsg-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+pdfsam__pdfsam.desktop [] pdfsam 4.3.4-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+icedtea-netx__icedtea-netx-javaws.desktop [] icedtea-netx 1.8.8-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+icedtea-netx__itweb-settings.desktop [] icedtea-netx 1.8.8-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+qemu-system-data__qemu.desktop [] qemu-system-data 1:10.0.13+ds-0+deb13u1 (GLib: ok)
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+freealchemist__freealchemist.desktop [] freealchemist 0.5-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+jupyter-notebook__jupyter-notebook.desktop [] jupyter-notebook 6.4.13-5 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+gnome-kiosk-script-session__org.gnome.Kiosk.Script.desktop [] gnome-kiosk-script-session 48.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+gitso__gitso.desktop [] gitso 0.6.2+svn158+dfsg-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+mantis-xray__mantis-xray.desktop [] mantis-xray 3.2.2-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+nwg-displays__nwg-displays.desktop [] nwg-displays 0.3.20-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+tuned-gtk__tuned-gui.desktop [] tuned-gtk 2.25.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+oneisenough__oneisenough.desktop [] oneisenough 0.40-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+pytrainer__pytrainer.desktop [] pytrainer 2.2.1-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+debian-reference-common__debian-reference-common.desktop [] debian-reference-common 2.127 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+graide__graide.desktop [] graide 1.1.0+dfsg-7 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+gnome-mousetrap__gnome-mousetrap.desktop [] gnome-mousetrap 3.17.3-10 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ayatana-webmail__ayatana-webmail.desktop [] ayatana-webmail 24.5.17+dfsg-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+kde-style-breeze-data__breezestyleconfig.desktop [] kde-style-breeze-data 4:6.3.5-1 (GLib: ok)
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+font-downloader__org.gustavoperedo.FontDownloader.desktop [] font-downloader 10.0.0-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ibus-avro__ibus-setup-ibus-avro.desktop [] ibus-avro 1.2+git20230914-1 (GLib: ok)
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+errands__io.github.mrvladus.List.desktop [] errands 46.2.8-1+deb13u1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+king__king.desktop [] king 2.24+dfsg2-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+carburetor__io.frama.tractor.carburetor.desktop [] carburetor 5.1.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+cyclograph-gtk3__cyclograph-gtk3.desktop [] cyclograph-gtk3 1.9.1-1.3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+fusion-icon__fusion-icon.desktop [] fusion-icon 0.2.4-9 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+doublecmd-common__doublecmd.desktop [] doublecmd-common 1.1.22-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+a2d__a2d.desktop [] a2d 2.0.5-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+thonny__org.thonny.Thonny.desktop [] thonny 4.1.7-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  MimeType
+
+oidc-agent-desktop__oidc-gen.desktop [] oidc-agent-desktop 4.2.6-1.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  MimeType
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+pyspread__io.gitlab.pyspread.pyspread.desktop [] pyspread 2.4-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+sugar-pippy-activity__org.laptop.Pippy.activity.desktop [] sugar-pippy-activity 76-1 (GLib: ok)
+  desktop-entry-lib: W  Name,Comment,Icon,Exec,Categories,Name@de_DE,Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): W  Type,Name,Comment,Icon,Exec
+
+caffeine__caffeine-indicator.desktop [] caffeine 2.9.12-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+caffeine__caffeine.desktop [] caffeine 2.9.12-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+clawsker__clawsker.desktop [] clawsker 1.4.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+joe-jupp__org.mirbsd.Jupp.jmacs.desktop [] joe-jupp 3.1.41-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+joe-jupp__org.mirbsd.Jupp.joe.desktop [] joe-jupp 3.1.41-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+joe-jupp__org.mirbsd.Jupp.jpico.desktop [] joe-jupp 3.1.41-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+joe-jupp__org.mirbsd.Jupp.jstar.desktop [] joe-jupp 3.1.41-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+tunnelx__tunnelx.desktop [] tunnelx 20190701-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+plover__plover.desktop [] plover 4.0.0~rc5-0.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+neurodebian-desktop__neurodebian-caret.desktop [] neurodebian-desktop 0.42.2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+xhtml2ps__xhtml2ps.desktop [] xhtml2ps 1.0b7-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+silx__org.silx.SilxView.desktop [] silx 2.2.1+dfsg-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+wxglade__wxGlade.desktop [] wxglade 1:1.1.1+repack-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+openbox-lxde-session__lxde-logout.desktop [] openbox-lxde-session 0.99.3-1 (GLib: ok)
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+openbox-lxde-session__lxde-screenlock.desktop [] openbox-lxde-session 0.99.3-1 (GLib: ok)
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+mopidy__mopidy.desktop [] mopidy 3.4.2-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+cyclograph-qt5__cyclograph-qt.desktop [] cyclograph-qt5 1.9.1-1.3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+secpanel__secpanel.desktop [] secpanel 1:0.6.1-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+tkremind__tkremind.desktop [] tkremind 05.03.07-1+deb13u1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+saldo__org.tabos.saldo.desktop [] saldo 0.8.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+autokey-gtk__autokey-gtk.desktop [] autokey-gtk 0.96.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+minigalaxy__io.github.sharkwouter.Minigalaxy.desktop [] minigalaxy 1.2.6-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+meld__org.gnome.Meld.desktop [] meld 3.22.3-1 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType,Name@sr_RS@latin
+
+piper__org.freedesktop.Piper.desktop [] piper 0.8-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+planner-data__app.drey.Planner.desktop [] planner-data 0.14.92-1.1 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType,Name@sr_RS@latin
+
+solfege__solfege.desktop [] solfege 3.23.4-13 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+spview__org.spview.desktop [] spview 2.0.2-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+gnome-browser-connector__org.gnome.BrowserConnector.desktop [] gnome-browser-connector 42.1-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  MimeType
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+stegosuite__org.stegosuite.desktop [] stegosuite 0.9.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+nanovna-saver__NanoVNASaver.desktop [] nanovna-saver 0.7.3-1.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+topcat__topcat.desktop [] topcat 4.10.3-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+gnome-activity-journal__org.gnome.ActivityJournal.desktop [] gnome-activity-journal 1.0.0.19.g1e469ff-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+tkcon__tkcon-console.desktop [] tkcon 2:2.7.11-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+magicmaze__com.github.kentdahl.magic_maze.desktop [] magicmaze 1.5.0.0+dfsg-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+gnome-keysign__org.gnome.Keysign.desktop [] gnome-keysign 1.3.0-5.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+portfolio-filemanager__dev.tchx84.Portfolio.desktop [] portfolio-filemanager 1.0.2-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+flatseal__com.github.tchx84.Flatseal.desktop [] flatseal 2.3.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+dpkg-www__dpkg-www.desktop [] dpkg-www 2.65 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+sugar-terminal-activity__org.laptop.Terminal.activity.desktop [] sugar-terminal-activity 47-2 (GLib: ok)
+  desktop-entry-lib: W  Name,Comment,Icon,Exec,Categories,Name@de_DE,Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): W  Type,Name,Comment,Icon,Exec
+
+gnome-feeds__org.gabmus.gfeeds.desktop [] gnome-feeds 2.2.0-5 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+ibus-table__ibus-setup-table.desktop [] ibus-table 1.17.11-1 (GLib: ok)
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+diffuse__io.github.mightycreak.Diffuse.desktop [] diffuse 0.9.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+ffado-mixer-qt4__org.ffado.FfadoMixer.desktop [] ffado-mixer-qt4 2.4.9-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+fcitx-data__fcitx-configtool.desktop [] fcitx-data 1:4.2.9.9-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+fcitx-data__fcitx-skin-installer.desktop [] fcitx-data 1:4.2.9.9-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+fcitx-data__fcitx.desktop [] fcitx-data 1:4.2.9.9-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+pdfarranger__com.github.jeromerobert.pdfarranger.desktop [] pdfarranger 1.11.1-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+lightdm-settings__lightdm-settings.desktop [] lightdm-settings 2.0.7-1 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,Name@sr_RS@latin
+
+natbraille__natbraille.desktop [] natbraille 2.0rc3-15 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ibus-cangjie__org.freedesktop.cangjie.ibus.cangjie-setup.desktop [] ibus-cangjie 2.5-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+ibus-cangjie__org.freedesktop.cangjie.ibus.quick-setup.desktop [] ibus-cangjie 2.5-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+rednotebook__rednotebook.desktop [] rednotebook 2.39+ds-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+hamster-time-tracker__org.gnome.Hamster.GUI.desktop [] hamster-time-tracker 3.0.3-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+controku__controku.desktop [] controku 1.1.0-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+autokey-qt__autokey-qt.desktop [] autokey-qt 0.96.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+terraintool__terraintool.desktop [] terraintool 1.19-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+kanadic__kanadic-fullkatahira.desktop [] kanadic 6.5deb2-13.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+kanadic__kanadic-hira.desktop [] kanadic 6.5deb2-13.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+kanadic__kanadic-hiraplus.desktop [] kanadic 6.5deb2-13.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+kanadic__kanadic-kata.desktop [] kanadic 6.5deb2-13.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+kanadic__kanadic-kataplus.desktop [] kanadic 6.5deb2-13.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+twinvoicerecalc__twinvoicerecalc.desktop [] twinvoicerecalc 0.0.20170711-1.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+twinvoicerecalc__twinvoicerecalc_forward.desktop [] twinvoicerecalc 0.0.20170711-1.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+drascula-german__drascula-german.desktop [] drascula-german 1.0+ds4-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+sugar-log-activity__org.laptop.Log.activity.desktop [] sugar-log-activity 42-2 (GLib: ok)
+  desktop-entry-lib: W  Name,Comment,Icon,Exec,Categories,Name@de_DE,Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): W  Type,Name,Comment,Icon,Exec
+
+bambam__bambam.desktop [] bambam 1.4.1+dfsg-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+gajim__org.gajim.Gajim.desktop [] gajim 2.1.1-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+nicotine__org.nicotine_plus.Nicotine.desktop [] nicotine 3.3.10-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+puredata-gui__org.puredata.pd-gui.desktop [] puredata-gui 0.55.2+ds-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  MimeType
+
+cozy__com.github.geigi.cozy.desktop [] cozy 1.3.0-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+zim__org.zim_wiki.Zim.desktop [] zim 0.76.3-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+bouncy__bouncy.desktop [] bouncy 0.6.20071104-10 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+gnome-pass-search-provider__org.gnome.Pass.SearchProvider.desktop [] gnome-pass-search-provider 1.4.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+yorick-cubeview__cubeview.desktop [] yorick-cubeview 2.2-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+lxqt-branding-debian__lxqt-xfwm-settings.desktop [] lxqt-branding-debian 0.14.0.6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+lxqt-branding-debian__lxqt-xfwm-workspaces.desktop [] lxqt-branding-debian 0.14.0.6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+lxqt-branding-debian__lxqt-xfwmtweaks.desktop [] lxqt-branding-debian 0.14.0.6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+needrestart-session__needrestart-session.desktop [] needrestart-session 0.3-12 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+needrestart-session__needrestart.desktop [] needrestart-session 0.3-12 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+pycirkuit__pycirkuit.desktop [] pycirkuit 0.5.1-3.1 (GLib: ok)
+  desktop-entry-lib: W  Type
+
+lightyears__lightyears.desktop [] lightyears 1.5.0-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+dhelp__dhelp.desktop [] dhelp 0.6.31 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+mozo__mozo.desktop [] mozo 1.26.2-1 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,Name@sr_RS@latin
+
+isenkram__isenkramd.desktop [] isenkram 0.69+deb13u1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+cream__cream.desktop [] cream 0.43-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+menulibre__menulibre.desktop [] menulibre 2.2.2-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+tkabber__tkabber.desktop [] tkabber 1.1.2+20250413-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+gpodder__gpodder-url-handler.desktop [] gpodder 3.11.3-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  MimeType
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+gpodder__gpodder.desktop [] gpodder 3.11.3-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+tkcvs__tkcvs.desktop [] tkcvs 8.2.3-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+imagej__imagej.desktop [] imagej 1.54g-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+perlprimer__perlprimer.desktop [] perlprimer 1.2.4-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+python3-dogtail__sniff.desktop [] python3-dogtail 1.0.0-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+gnome-tweaks__org.gnome.tweaks.desktop [] gnome-tweaks 46.1-1 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,Name@sr_RS@latin
+
+hplip-gui__hp-fab.desktop [] hplip-gui 3.22.10+dfsg0-8.1+deb13u1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+hplip-gui__hp-sendfax.desktop [] hplip-gui 3.22.10+dfsg0-8.1+deb13u1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+hplip-gui__hplip-kubuntu.desktop [] hplip-gui 3.22.10+dfsg0-8.1+deb13u1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+hplip-gui__hplip.desktop [] hplip-gui 3.22.10+dfsg0-8.1+deb13u1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+javamorph__javamorph.desktop [] javamorph 0.0.20100201-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+printer-driver-foo2zjs-common__hplj1020.desktop [] printer-driver-foo2zjs-common 20200505dfsg0-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+jxplorer__jxplorer.desktop [] jxplorer 3.3.2+dfsg-7 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+lomiri-tfamanager-app__lomiri-tfamanager-app.desktop [] lomiri-tfamanager-app 1.7.3+dfsg-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+sublime-music__sublime-music.desktop [] sublime-music 0.12.0-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+saods9__saods9.desktop [] saods9 8.6+repack-5 (GLib: ok)
+  desktop-entry-parser (npm): W  Name,Name@de_DE,Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories
+  pyxdg: W  Name,Name@de_DE,Name@sr_RS@latin
+  tslocum/desktop (Go): W  Name
+
+avahi-discover__avahi-discover.desktop [] avahi-discover 0.8-16 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,Name@sr_RS@latin
+
+syncthing-gtk__syncthing-gtk.desktop [] syncthing-gtk 0.9.4.4+ds+git20221205+12a9702d29ab-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+plasmidomics__plasmidomics.desktop [] plasmidomics 0.2.0-10 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+sugar-read-activity__org.laptop.sugar.ReadActivity.activity.desktop [] sugar-read-activity 124-1 (GLib: ok)
+  desktop-entry-lib: W  Name,Comment,Icon,Exec,Categories,Name@de_DE,Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): W  Type,Name,Comment,Icon,Exec
+
+gameconqueror__org.scanmem.gameconqueror.desktop [] gameconqueror 0.17-5 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+qttinysa__qttinysa.desktop [] qttinysa 1.0.2+git20250424T094920-a2d39d0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+lybniz__lybniz.desktop [] lybniz 3.0.4-7 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+streamdeck-ui__streamdeck.desktop [] streamdeck-ui 2.0.15-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ghextris__ghextris.desktop [] ghextris 0.9.0-5 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+exaile__exaile.desktop [] exaile 4.1.4~beta1+dfsg-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+lynis__lynis.desktop [] lynis 3.1.4-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+davmail__davmail.desktop [] davmail 6.3.0.3627-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+mapivi__mapivi.desktop [] mapivi 1.2+svn356-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): R ERR: KeyDoesNotExist 
+
+gnumed-client__gnumed_client.desktop [] gnumed-client 1.8.21+dfsg-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+sweethome3d-textures-editor__sweethome3d-textures-editor.desktop [] sweethome3d-textures-editor 2.1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+cdemu-client__cdemu-client.desktop [] cdemu-client 3.2.5-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+tryton-client__tryton-client.desktop [] tryton-client 7.0.24-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+git-cola__git-cola-folder-handler.desktop [] git-cola 4.12.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+  tslocum/desktop (Go): R NIL: no entry returned 
+
+git-cola__git-cola.desktop [] git-cola 4.12.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+git-cola__git-dag.desktop [] git-cola 4.12.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+lollypop__org.gnome.Lollypop.desktop [] lollypop 1.4.41-1 (GLib: ok)
+  desktop-entry-lib: W  Name@sr_RS@latin
+  desktop-entry-parser (npm): W  Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories,Name@sr_RS@latin
+
+simple-image-reducer__simple-image-reducer.desktop [] simple-image-reducer 1.0.2+git20191008-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+hdf-compass__HDFCompass.desktop [] hdf-compass 0.7~b15-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+calamares-settings-debian__calamares-install-debian.desktop [] calamares-settings-debian 13.0.13-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+apostrophe__org.gnome.gitlab.somas.Apostrophe.desktop [] apostrophe 3.2-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+slbackup-php__slbackup-php.desktop [] slbackup-php 0.4.5-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+supercollider-vim__scvim.desktop [] supercollider-vim 1:3.13.0+repack-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+sugar-write-activity__org.laptop.AbiWordActivity.activity.desktop [] sugar-write-activity 101-2 (GLib: ok)
+  desktop-entry-lib: W  Name,Comment,Icon,Exec,Categories,Name@de_DE,Name@sr_RS@latin
+  freedesktop-desktop-entry (Rust): W  Categories
+  tslocum/desktop (Go): W  Type,Name,Comment,Icon,Exec
+
+configure-debian__configure-debian.desktop [] configure-debian 1.0.3+nmu3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+snapper-gui__snapper-gui.desktop [] snapper-gui 0git.960a94834f-6.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+jfractionlab__JFractionLab.desktop [] jfractionlab 0.92-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+jmol__jmol.desktop [] jmol 16.2.33+dfsg-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+pfm__pfm-postgresforms.desktop [] pfm 2.0.8-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+screenkey__screenkey.desktop [] screenkey 1:1.5-7 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+x-tile__x-tile.desktop [] x-tile 3.3+git20220708.9ec59c9-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+magnus__magnus.desktop [] magnus 1:1.0.3-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+devede__devede_ng.py.desktop [] devede 4.17.0-2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+darnwdl__darnwdl.desktop [] darnwdl 0.8-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+scilab__scilab-adv-cli.desktop [] scilab 2024.1.0+dfsg-6+deb13u1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+scilab__scilab.desktop [] scilab 2024.1.0+dfsg-6+deb13u1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+scilab__scinotes.desktop [] scilab 2024.1.0+dfsg-6+deb13u1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+scilab__xcos.desktop [] scilab 2024.1.0+dfsg-6+deb13u1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+fish-common__fish.desktop [] fish-common 4.0.2-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+mugshot__org.bluesabre.Mugshot.desktop [] mugshot 0.4.3-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+syncplay-server__syncplay-server.desktop [] syncplay-server 1.7.4+repack1-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+confy__net.kirgroup.confy.desktop [] confy 0.8.0-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+plakativ__de.mister-muffin.plakativ.desktop [] plakativ 0.5.3-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  MimeType
+
+laptop-mode-tools__laptop-mode-tools.desktop [] laptop-mode-tools 1.74-1.4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+kwartz-client__kwartz-cloud.desktop [] kwartz-client 3.0-17 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ledgerhelpers__addtrans.desktop [] ledgerhelpers 0.3.10-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ledgerhelpers__cleartrans-cli.desktop [] ledgerhelpers 0.3.10-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ledgerhelpers__sellstock-cli.desktop [] ledgerhelpers 0.3.10-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ledgerhelpers__sorttrans-cli.desktop [] ledgerhelpers 0.3.10-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+ledgerhelpers__withdraw-cli.desktop [] ledgerhelpers 0.3.10-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+photocollage__photocollage.desktop [] photocollage 1.4.8-0.1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+whichwayisup__whichwayisup.desktop [] whichwayisup 0.7.9-10 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+qrazercfg__razercfg.desktop [] qrazercfg 0.43-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+singularity__singularity.desktop [] singularity 1.0.0+git20241231-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+vim-gui-common__gvim.desktop [] vim-gui-common 2:9.1.1230-2+deb13u2 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+helpman__org.gnome.helpman.desktop [] helpman 2.4-1 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+gpsman__gpsman.desktop [] gpsman 6.4.4.2-9 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+rhinote__rhinote.desktop [] rhinote 0.7.4-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+quodlibet__io.github.quodlibet.QuodLibet.desktop [] quodlibet 4.6.0-6 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+gufw__gufw.desktop [] gufw 24.04.0-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories
+
+paperwork-gtk__work.openpaper.Paperwork.desktop [] paperwork-gtk 2.2.5-3 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories,MimeType
+
+solaar__solaar.desktop [] solaar 1.1.14-4 (GLib: ok)
+  freedesktop-desktop-entry (Rust): W  Categories

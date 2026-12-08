@@ -1,0 +1,6223 @@
+{
+ "agree": {
+  "desktop-entry-lib": 337,
+  "desktop-entry-parser (npm)": 346,
+  "freedesktop-desktop-entry (Rust)": 57,
+  "pyxdg": 362,
+  "tslocum/desktop (Go)": 330
+ },
+ "agree_if_trailing_empty_list_item_dropped": {
+  "desktop-entry-lib": 337,
+  "desktop-entry-parser (npm)": 346,
+  "freedesktop-desktop-entry (Rust)": 345,
+  "pyxdg": 362,
+  "tslocum/desktop (Go)": 330
+ },
+ "cases": 365,
+ "cases_with_any_deviation": 317,
+ "deviations": [
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec",
+      "Categories",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Type",
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "sugar-browse-activity__org.laptop.WebActivity.activity.desktop",
+   "note": "sugar-browse-activity 208-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ceni__ceni.desktop",
+   "note": "ceni 2.33-4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "sasview__org.sasview.sasview.desktop",
+   "note": "sasview 6.0.1-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "jedit__jedit.desktop",
+   "note": "jedit 5.5.0+dfsg-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "nwg-clipman__nwg-clipman.desktop",
+   "note": "nwg-clipman 0.2.4-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "screenruler__screenruler.desktop",
+   "note": "screenruler 1.2.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ferret__ferret.desktop",
+   "note": "ferret 0.7-4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "python3-navarp__navarp.desktop",
+   "note": "python3-navarp 1.6.0-4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "formiko__formiko-vim.desktop",
+   "note": "formiko 1.4.3-2.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "formiko__formiko.desktop",
+   "note": "formiko 1.4.3-2.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "jmeter__jmeter.desktop",
+   "note": "jmeter 2.13-5"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "redshift-gtk__redshift-gtk.desktop",
+   "note": "redshift-gtk 1.12-4.2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "mpdris2__mpdris2.desktop",
+   "note": "mpdris2 0.9.1-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: KeyDoesNotExist"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "reportbug-gtk__reportbug.desktop",
+   "note": "reportbug-gtk 13.2.0"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "isag__isag.desktop",
+   "note": "isag 12.7.5-2"
+  },
+  {
+   "dev": {
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "expeyes__Phoenix-ASM.desktop",
+   "note": "expeyes 5.3.3+repack-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "expeyes__expeyes-junior.desktop",
+   "note": "expeyes 5.3.3+repack-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "expeyes__expeyes.desktop",
+   "note": "expeyes 5.3.3+repack-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gtimelog__gtimelog.desktop",
+   "note": "gtimelog 0.12.0-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "etm__etm.desktop",
+   "note": "etm 3.2.39-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "umlet__umlet.desktop",
+   "note": "umlet 15.1+ds-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "xfce4-panel-profiles__org.xfce.PanelProfiles.desktop",
+   "note": "xfce4-panel-profiles 1.0.15-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ginga__ginga.desktop",
+   "note": "ginga 5.3.0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ftools-fv__fv.desktop",
+   "note": "ftools-fv 5.5.3+dfsg-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "catfish__org.xfce.Catfish.desktop",
+   "note": "catfish 4.20.0-2"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "MimeType",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "kupfer__kupfer-exec.desktop",
+   "note": "kupfer 328-1"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "kupfer__kupfer.desktop",
+   "note": "kupfer 328-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "terminator__terminator.desktop",
+   "note": "terminator 2.1.4-4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "pampi__pampi.desktop",
+   "note": "pampi 1.3+dfsg1-2"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "GenericName",
+      "Comment",
+      "Icon",
+      "Exec",
+      "Terminal",
+      "Categories",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Type",
+      "Name",
+      "GenericName",
+      "Comment",
+      "Icon",
+      "Exec",
+      "Terminal"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "colossal-cave-adventure__colossal-cave-adventure.desktop",
+   "note": "colossal-cave-adventure 1.6-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "clamtk__clamtk.desktop",
+   "note": "clamtk 6.07-1.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "policycoreutils-gui__selinux-polgengui.desktop",
+   "note": "policycoreutils-gui 3.8.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "policycoreutils-gui__sepolicy.desktop",
+   "note": "policycoreutils-gui 3.8.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "policycoreutils-gui__system-config-selinux.desktop",
+   "note": "policycoreutils-gui 3.8.1-1"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec",
+      "Categories",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Type",
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "sugar-imageviewer-activity__org.laptop.ImageViewerActivity.activity.desktop",
+   "note": "sugar-imageviewer-activity 65-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "voctomix-gui__voctogui.desktop",
+   "note": "voctomix-gui 1.3-6"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "accerciser__accerciser.desktop",
+   "note": "accerciser 3.46.2-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "pympress__io.github.pympress.desktop",
+   "note": "pympress 1.8.5-4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "onionshare__org.onionshare.OnionShare.desktop",
+   "note": "onionshare 2.6.3-1+deb13u2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "openlp__openlp.desktop",
+   "note": "openlp 3.1.7+ds-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "fccexam__fccexam.desktop",
+   "note": "fccexam 1.0.7-1.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "giara__org.gabmus.giara.desktop",
+   "note": "giara 1.1.0-0.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "bpython__org.bpython-interpreter.bpython.desktop",
+   "note": "bpython 0.25-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ticketbooth__me.iepure.Ticketbooth.desktop",
+   "note": "ticketbooth 1.1.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "mcomix__mcomix.desktop",
+   "note": "mcomix 3.1.0-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "rmlint-gui__shredder.desktop",
+   "note": "rmlint-gui 2.10.2-0.2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "idle__idle.desktop",
+   "note": "idle 3.13.5-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "backintime-qt__backintime-qt-root.desktop",
+   "note": "backintime-qt 1.5.5-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "backintime-qt__backintime-qt.desktop",
+   "note": "backintime-qt 1.5.5-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "python3-opensnitch-ui__opensnitch_ui.desktop",
+   "note": "python3-opensnitch-ui 1.6.9-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gdebi__gdebi.desktop",
+   "note": "gdebi 0.9.5.8"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gtg__org.gnome.GTG.desktop",
+   "note": "gtg 0.6-11"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Exec"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Exec"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: InvalidValue"
+    },
+    "pyxdg": {
+     "bad": [
+      "Exec"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Exec"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "angband-data__angband.desktop",
+   "note": "angband-data 1:4.2.5+dfsg1-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "screenie__screenie.desktop",
+   "note": "screenie 20120406-5"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "emboss-explorer__emboss-explorer.desktop",
+   "note": "emboss-explorer 2.2.0-12"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "pyzo__pyzo.desktop",
+   "note": "pyzo 4.15.0-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "drascula-french__drascula-french.desktop",
+   "note": "drascula-french 1.0+ds4-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "spyder__spyder.desktop",
+   "note": "spyder 6.0.5+ds-6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "variety__variety.desktop",
+   "note": "variety 0.8.13-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ibus-braille__ibus-braille-abbreviation-editor.desktop",
+   "note": "ibus-braille 0.3-9"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ibus-braille__ibus-braille-language-editor.desktop",
+   "note": "ibus-braille 0.3-9"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ibus-braille__ibus-braille-preferences.desktop",
+   "note": "ibus-braille 0.3-9"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "x2gothinclient-minidesktop__x2gothinclient-minidesktop.desktop",
+   "note": "x2gothinclient-minidesktop 1.5.0.1-10.2"
+  },
+  {
+   "dev": {
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "x2gothinclient-minidesktop__x2gothinclient-x-www-browser.desktop",
+   "note": "x2gothinclient-minidesktop 1.5.0.1-10.2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "idle-python3.13__idle-python3.13.desktop",
+   "note": "idle-python3.13 3.13.5-2+deb13u5"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "treeline__treeline.desktop",
+   "note": "treeline 3.1.5-1.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gosa-desktop__gosa-desktop.desktop",
+   "note": "gosa-desktop 2.8~git20230203.10abe45+dfsg-19+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "wavesurfer__net.sourceforge.wavesurfer.desktop",
+   "note": "wavesurfer 1.8.8p5-4"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "alacarte__alacarte.desktop",
+   "note": "alacarte 3.56.0-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "bleachbit__bleachbit-root.desktop",
+   "note": "bleachbit 4.6.2-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "bleachbit__org.bleachbit.BleachBit.desktop",
+   "note": "bleachbit 4.6.2-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "lios__Lios.desktop",
+   "note": "lios 2.7.2-8"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "lios__Tesseract-Trainer.desktop",
+   "note": "lios 2.7.2-8"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec",
+      "Categories",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Type",
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "sugar-memorize-activity__org.laptop.Memorize.activity.desktop",
+   "note": "sugar-memorize-activity 59-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "supercollider-emacs__scel.desktop",
+   "note": "supercollider-emacs 1:3.13.0+repack-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: InvalidValue"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gwakeonlan__gwakeonlan.desktop",
+   "note": "gwakeonlan 0.8.6-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gpsprune__gpsprune.desktop",
+   "note": "gpsprune 25.2-1"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: KeyError: 'Desktop Action '"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "fracatux__fracatux.desktop",
+   "note": "fracatux 1.5.2+dfsg1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gnome-kiosk-search-appliance__org.gnome.Kiosk.SearchApp.desktop",
+   "note": "gnome-kiosk-search-appliance 48.0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "vim-common__vim.desktop",
+   "note": "vim-common 2:9.1.1230-2+deb13u2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "poezio__io.poez.Poezio.desktop",
+   "note": "poezio 0.15.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "openstereogram__openstereogram.desktop",
+   "note": "openstereogram 0.1+20080921-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gtkman__gtkman.desktop",
+   "note": "gtkman 2.3.3-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "freecad__org.freecad.FreeCAD.desktop",
+   "note": "freecad 1.0.0+dfsg-8+deb13u3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "veusz__veusz.desktop",
+   "note": "veusz 3.6.2-1.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "openmotor__openmotor.desktop",
+   "note": "openmotor 0.6.0-3"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "soundconverter__soundconverter.desktop",
+   "note": "soundconverter 4.0.6-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "fastqc__fastqc.desktop",
+   "note": "fastqc 0.12.1+dfsg-4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "mailnag__mailnag-config.desktop",
+   "note": "mailnag 2.2.0-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "mailnag__mailnag.desktop",
+   "note": "mailnag 2.2.0-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "deluge-gtk__deluge.desktop",
+   "note": "deluge-gtk 2.2.0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "showtime__org.gnome.Showtime.desktop",
+   "note": "showtime 48.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "entagged__entagged.desktop",
+   "note": "entagged 0.35-6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "hsqldb-utils__hsqldb-databasemanager.desktop",
+   "note": "hsqldb-utils 2.7.4-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "nfoview__io.otsaloma.nfoview.desktop",
+   "note": "nfoview 2.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "shutter__shutter.desktop",
+   "note": "shutter 0.99.6-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "jaxe__jaxe.desktop",
+   "note": "jaxe 3.5-14"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "linux-show-player__linux-show-player.desktop",
+   "note": "linux-show-player 0.5.3-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "jupyter-qtconsole__jupyter-qtconsole.desktop",
+   "note": "jupyter-qtconsole 5.6.1-4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "scoary__scoary.desktop",
+   "note": "scoary 1.6.16-10"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "typecatcher__typecatcher.desktop",
+   "note": "typecatcher 0.4-0.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "python3-guidata__guidata-tests.desktop",
+   "note": "python3-guidata 3.6.2-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "units-master__units-master.desktop",
+   "note": "units-master 4.2.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ding__ding.desktop",
+   "note": "ding 1.9-9"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "wike__com.github.hugolabe.Wike.desktop",
+   "note": "wike 3.1.1-1+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "image-analyzer__image-analyzer.desktop",
+   "note": "image-analyzer 3.2.6-5"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "persepolis__com.github.persepolisdm.persepolis.desktop",
+   "note": "persepolis 5.1.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "chordpro__org.chordpro.desktop",
+   "note": "chordpro 6.070+ds-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "eartag__app.drey.EarTag.desktop",
+   "note": "eartag 0.6.5-2"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "mintstick__mintstick-format-kde.desktop",
+   "note": "mintstick 1.6.3-1"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "mintstick__mintstick-format.desktop",
+   "note": "mintstick 1.6.3-1"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "mintstick__mintstick-kde.desktop",
+   "note": "mintstick 1.6.3-1"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "mintstick__mintstick.desktop",
+   "note": "mintstick 1.6.3-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "pyacidobasic__pyacidobasic.desktop",
+   "note": "pyacidobasic 3.3-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "x2goserver-fmbindings__x2gofm.desktop",
+   "note": "x2goserver-fmbindings 4.1.0.6-1.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "winff__winff.desktop",
+   "note": "winff 1.6.4+dfsg-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "pdfsam__pdfsam.desktop",
+   "note": "pdfsam 4.3.4-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "icedtea-netx__icedtea-netx-javaws.desktop",
+   "note": "icedtea-netx 1.8.8-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "icedtea-netx__itweb-settings.desktop",
+   "note": "icedtea-netx 1.8.8-3"
+  },
+  {
+   "dev": {
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "qemu-system-data__qemu.desktop",
+   "note": "qemu-system-data 1:10.0.13+ds-0+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "freealchemist__freealchemist.desktop",
+   "note": "freealchemist 0.5-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "jupyter-notebook__jupyter-notebook.desktop",
+   "note": "jupyter-notebook 6.4.13-5"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gnome-kiosk-script-session__org.gnome.Kiosk.Script.desktop",
+   "note": "gnome-kiosk-script-session 48.0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gitso__gitso.desktop",
+   "note": "gitso 0.6.2+svn158+dfsg-4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "mantis-xray__mantis-xray.desktop",
+   "note": "mantis-xray 3.2.2-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "nwg-displays__nwg-displays.desktop",
+   "note": "nwg-displays 0.3.20-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "tuned-gtk__tuned-gui.desktop",
+   "note": "tuned-gtk 2.25.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "oneisenough__oneisenough.desktop",
+   "note": "oneisenough 0.40-6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "pytrainer__pytrainer.desktop",
+   "note": "pytrainer 2.2.1-6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "debian-reference-common__debian-reference-common.desktop",
+   "note": "debian-reference-common 2.127"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "graide__graide.desktop",
+   "note": "graide 1.1.0+dfsg-7"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gnome-mousetrap__gnome-mousetrap.desktop",
+   "note": "gnome-mousetrap 3.17.3-10"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ayatana-webmail__ayatana-webmail.desktop",
+   "note": "ayatana-webmail 24.5.17+dfsg-1"
+  },
+  {
+   "dev": {
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "kde-style-breeze-data__breezestyleconfig.desktop",
+   "note": "kde-style-breeze-data 4:6.3.5-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "font-downloader__org.gustavoperedo.FontDownloader.desktop",
+   "note": "font-downloader 10.0.0-4"
+  },
+  {
+   "dev": {
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ibus-avro__ibus-setup-ibus-avro.desktop",
+   "note": "ibus-avro 1.2+git20230914-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "errands__io.github.mrvladus.List.desktop",
+   "note": "errands 46.2.8-1+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "king__king.desktop",
+   "note": "king 2.24+dfsg2-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "carburetor__io.frama.tractor.carburetor.desktop",
+   "note": "carburetor 5.1.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "cyclograph-gtk3__cyclograph-gtk3.desktop",
+   "note": "cyclograph-gtk3 1.9.1-1.3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "fusion-icon__fusion-icon.desktop",
+   "note": "fusion-icon 0.2.4-9"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "doublecmd-common__doublecmd.desktop",
+   "note": "doublecmd-common 1.1.22-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "a2d__a2d.desktop",
+   "note": "a2d 2.0.5-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "thonny__org.thonny.Thonny.desktop",
+   "note": "thonny 4.1.7-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "oidc-agent-desktop__oidc-gen.desktop",
+   "note": "oidc-agent-desktop 4.2.6-1.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "pyspread__io.gitlab.pyspread.pyspread.desktop",
+   "note": "pyspread 2.4-2"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec",
+      "Categories",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Type",
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "sugar-pippy-activity__org.laptop.Pippy.activity.desktop",
+   "note": "sugar-pippy-activity 76-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "caffeine__caffeine-indicator.desktop",
+   "note": "caffeine 2.9.12-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "caffeine__caffeine.desktop",
+   "note": "caffeine 2.9.12-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "clawsker__clawsker.desktop",
+   "note": "clawsker 1.4.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "joe-jupp__org.mirbsd.Jupp.jmacs.desktop",
+   "note": "joe-jupp 3.1.41-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "joe-jupp__org.mirbsd.Jupp.joe.desktop",
+   "note": "joe-jupp 3.1.41-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "joe-jupp__org.mirbsd.Jupp.jpico.desktop",
+   "note": "joe-jupp 3.1.41-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "joe-jupp__org.mirbsd.Jupp.jstar.desktop",
+   "note": "joe-jupp 3.1.41-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "tunnelx__tunnelx.desktop",
+   "note": "tunnelx 20190701-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "plover__plover.desktop",
+   "note": "plover 4.0.0~rc5-0.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "neurodebian-desktop__neurodebian-caret.desktop",
+   "note": "neurodebian-desktop 0.42.2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "xhtml2ps__xhtml2ps.desktop",
+   "note": "xhtml2ps 1.0b7-6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "silx__org.silx.SilxView.desktop",
+   "note": "silx 2.2.1+dfsg-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "wxglade__wxGlade.desktop",
+   "note": "wxglade 1:1.1.1+repack-1"
+  },
+  {
+   "dev": {
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "openbox-lxde-session__lxde-logout.desktop",
+   "note": "openbox-lxde-session 0.99.3-1"
+  },
+  {
+   "dev": {
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "openbox-lxde-session__lxde-screenlock.desktop",
+   "note": "openbox-lxde-session 0.99.3-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "mopidy__mopidy.desktop",
+   "note": "mopidy 3.4.2-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "cyclograph-qt5__cyclograph-qt.desktop",
+   "note": "cyclograph-qt5 1.9.1-1.3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "secpanel__secpanel.desktop",
+   "note": "secpanel 1:0.6.1-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "tkremind__tkremind.desktop",
+   "note": "tkremind 05.03.07-1+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "saldo__org.tabos.saldo.desktop",
+   "note": "saldo 0.8.0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "autokey-gtk__autokey-gtk.desktop",
+   "note": "autokey-gtk 0.96.0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "minigalaxy__io.github.sharkwouter.Minigalaxy.desktop",
+   "note": "minigalaxy 1.2.6-3"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "meld__org.gnome.Meld.desktop",
+   "note": "meld 3.22.3-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "piper__org.freedesktop.Piper.desktop",
+   "note": "piper 0.8-1"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "planner-data__app.drey.Planner.desktop",
+   "note": "planner-data 0.14.92-1.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "solfege__solfege.desktop",
+   "note": "solfege 3.23.4-13"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "spview__org.spview.desktop",
+   "note": "spview 2.0.2-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gnome-browser-connector__org.gnome.BrowserConnector.desktop",
+   "note": "gnome-browser-connector 42.1-6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "stegosuite__org.stegosuite.desktop",
+   "note": "stegosuite 0.9.0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "nanovna-saver__NanoVNASaver.desktop",
+   "note": "nanovna-saver 0.7.3-1.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "topcat__topcat.desktop",
+   "note": "topcat 4.10.3-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gnome-activity-journal__org.gnome.ActivityJournal.desktop",
+   "note": "gnome-activity-journal 1.0.0.19.g1e469ff-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "tkcon__tkcon-console.desktop",
+   "note": "tkcon 2:2.7.11-6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "magicmaze__com.github.kentdahl.magic_maze.desktop",
+   "note": "magicmaze 1.5.0.0+dfsg-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gnome-keysign__org.gnome.Keysign.desktop",
+   "note": "gnome-keysign 1.3.0-5.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "portfolio-filemanager__dev.tchx84.Portfolio.desktop",
+   "note": "portfolio-filemanager 1.0.2-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "flatseal__com.github.tchx84.Flatseal.desktop",
+   "note": "flatseal 2.3.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "dpkg-www__dpkg-www.desktop",
+   "note": "dpkg-www 2.65"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec",
+      "Categories",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Type",
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "sugar-terminal-activity__org.laptop.Terminal.activity.desktop",
+   "note": "sugar-terminal-activity 47-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gnome-feeds__org.gabmus.gfeeds.desktop",
+   "note": "gnome-feeds 2.2.0-5"
+  },
+  {
+   "dev": {
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ibus-table__ibus-setup-table.desktop",
+   "note": "ibus-table 1.17.11-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "diffuse__io.github.mightycreak.Diffuse.desktop",
+   "note": "diffuse 0.9.0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ffado-mixer-qt4__org.ffado.FfadoMixer.desktop",
+   "note": "ffado-mixer-qt4 2.4.9-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "fcitx-data__fcitx-configtool.desktop",
+   "note": "fcitx-data 1:4.2.9.9-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "fcitx-data__fcitx-skin-installer.desktop",
+   "note": "fcitx-data 1:4.2.9.9-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "fcitx-data__fcitx.desktop",
+   "note": "fcitx-data 1:4.2.9.9-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "pdfarranger__com.github.jeromerobert.pdfarranger.desktop",
+   "note": "pdfarranger 1.11.1-3"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "lightdm-settings__lightdm-settings.desktop",
+   "note": "lightdm-settings 2.0.7-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "natbraille__natbraille.desktop",
+   "note": "natbraille 2.0rc3-15"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ibus-cangjie__org.freedesktop.cangjie.ibus.cangjie-setup.desktop",
+   "note": "ibus-cangjie 2.5-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ibus-cangjie__org.freedesktop.cangjie.ibus.quick-setup.desktop",
+   "note": "ibus-cangjie 2.5-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "rednotebook__rednotebook.desktop",
+   "note": "rednotebook 2.39+ds-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "hamster-time-tracker__org.gnome.Hamster.GUI.desktop",
+   "note": "hamster-time-tracker 3.0.3-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "controku__controku.desktop",
+   "note": "controku 1.1.0-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "autokey-qt__autokey-qt.desktop",
+   "note": "autokey-qt 0.96.0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "terraintool__terraintool.desktop",
+   "note": "terraintool 1.19-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "kanadic__kanadic-fullkatahira.desktop",
+   "note": "kanadic 6.5deb2-13.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "kanadic__kanadic-hira.desktop",
+   "note": "kanadic 6.5deb2-13.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "kanadic__kanadic-hiraplus.desktop",
+   "note": "kanadic 6.5deb2-13.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "kanadic__kanadic-kata.desktop",
+   "note": "kanadic 6.5deb2-13.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "kanadic__kanadic-kataplus.desktop",
+   "note": "kanadic 6.5deb2-13.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "twinvoicerecalc__twinvoicerecalc.desktop",
+   "note": "twinvoicerecalc 0.0.20170711-1.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "twinvoicerecalc__twinvoicerecalc_forward.desktop",
+   "note": "twinvoicerecalc 0.0.20170711-1.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "drascula-german__drascula-german.desktop",
+   "note": "drascula-german 1.0+ds4-2"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec",
+      "Categories",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Type",
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "sugar-log-activity__org.laptop.Log.activity.desktop",
+   "note": "sugar-log-activity 42-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "bambam__bambam.desktop",
+   "note": "bambam 1.4.1+dfsg-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gajim__org.gajim.Gajim.desktop",
+   "note": "gajim 2.1.1-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "nicotine__org.nicotine_plus.Nicotine.desktop",
+   "note": "nicotine 3.3.10-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "puredata-gui__org.puredata.pd-gui.desktop",
+   "note": "puredata-gui 0.55.2+ds-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "cozy__com.github.geigi.cozy.desktop",
+   "note": "cozy 1.3.0-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "zim__org.zim_wiki.Zim.desktop",
+   "note": "zim 0.76.3-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "bouncy__bouncy.desktop",
+   "note": "bouncy 0.6.20071104-10"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gnome-pass-search-provider__org.gnome.Pass.SearchProvider.desktop",
+   "note": "gnome-pass-search-provider 1.4.0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "yorick-cubeview__cubeview.desktop",
+   "note": "yorick-cubeview 2.2-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "lxqt-branding-debian__lxqt-xfwm-settings.desktop",
+   "note": "lxqt-branding-debian 0.14.0.6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "lxqt-branding-debian__lxqt-xfwm-workspaces.desktop",
+   "note": "lxqt-branding-debian 0.14.0.6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "lxqt-branding-debian__lxqt-xfwmtweaks.desktop",
+   "note": "lxqt-branding-debian 0.14.0.6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "needrestart-session__needrestart-session.desktop",
+   "note": "needrestart-session 0.3-12"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "needrestart-session__needrestart.desktop",
+   "note": "needrestart-session 0.3-12"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Type"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "pycirkuit__pycirkuit.desktop",
+   "note": "pycirkuit 0.5.1-3.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "lightyears__lightyears.desktop",
+   "note": "lightyears 1.5.0-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "dhelp__dhelp.desktop",
+   "note": "dhelp 0.6.31"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "mozo__mozo.desktop",
+   "note": "mozo 1.26.2-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "isenkram__isenkramd.desktop",
+   "note": "isenkram 0.69+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "cream__cream.desktop",
+   "note": "cream 0.43-4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "menulibre__menulibre.desktop",
+   "note": "menulibre 2.2.2-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "tkabber__tkabber.desktop",
+   "note": "tkabber 1.1.2+20250413-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gpodder__gpodder-url-handler.desktop",
+   "note": "gpodder 3.11.3-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gpodder__gpodder.desktop",
+   "note": "gpodder 3.11.3-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "tkcvs__tkcvs.desktop",
+   "note": "tkcvs 8.2.3-6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "imagej__imagej.desktop",
+   "note": "imagej 1.54g-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "perlprimer__perlprimer.desktop",
+   "note": "perlprimer 1.2.4-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "python3-dogtail__sniff.desktop",
+   "note": "python3-dogtail 1.0.0-6"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gnome-tweaks__org.gnome.tweaks.desktop",
+   "note": "gnome-tweaks 46.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "hplip-gui__hp-fab.desktop",
+   "note": "hplip-gui 3.22.10+dfsg0-8.1+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "hplip-gui__hp-sendfax.desktop",
+   "note": "hplip-gui 3.22.10+dfsg0-8.1+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "hplip-gui__hplip-kubuntu.desktop",
+   "note": "hplip-gui 3.22.10+dfsg0-8.1+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "hplip-gui__hplip.desktop",
+   "note": "hplip-gui 3.22.10+dfsg0-8.1+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "javamorph__javamorph.desktop",
+   "note": "javamorph 0.0.20100201-4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "printer-driver-foo2zjs-common__hplj1020.desktop",
+   "note": "printer-driver-foo2zjs-common 20200505dfsg0-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "jxplorer__jxplorer.desktop",
+   "note": "jxplorer 3.3.2+dfsg-7"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "lomiri-tfamanager-app__lomiri-tfamanager-app.desktop",
+   "note": "lomiri-tfamanager-app 1.7.3+dfsg-4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "sublime-music__sublime-music.desktop",
+   "note": "sublime-music 0.12.0-2"
+  },
+  {
+   "dev": {
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pyxdg": {
+     "bad": [
+      "Name",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Name"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "saods9__saods9.desktop",
+   "note": "saods9 8.6+repack-5"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "avahi-discover__avahi-discover.desktop",
+   "note": "avahi-discover 0.8-16"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "syncthing-gtk__syncthing-gtk.desktop",
+   "note": "syncthing-gtk 0.9.4.4+ds+git20221205+12a9702d29ab-6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "plasmidomics__plasmidomics.desktop",
+   "note": "plasmidomics 0.2.0-10"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec",
+      "Categories",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Type",
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "sugar-read-activity__org.laptop.sugar.ReadActivity.activity.desktop",
+   "note": "sugar-read-activity 124-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gameconqueror__org.scanmem.gameconqueror.desktop",
+   "note": "gameconqueror 0.17-5"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "qttinysa__qttinysa.desktop",
+   "note": "qttinysa 1.0.2+git20250424T094920-a2d39d0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "lybniz__lybniz.desktop",
+   "note": "lybniz 3.0.4-7"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "streamdeck-ui__streamdeck.desktop",
+   "note": "streamdeck-ui 2.0.15-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ghextris__ghextris.desktop",
+   "note": "ghextris 0.9.0-5"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "exaile__exaile.desktop",
+   "note": "exaile 4.1.4~beta1+dfsg-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "lynis__lynis.desktop",
+   "note": "lynis 3.1.4-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "davmail__davmail.desktop",
+   "note": "davmail 6.3.0.3627-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: KeyDoesNotExist"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "mapivi__mapivi.desktop",
+   "note": "mapivi 1.2+svn356-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gnumed-client__gnumed_client.desktop",
+   "note": "gnumed-client 1.8.21+dfsg-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "sweethome3d-textures-editor__sweethome3d-textures-editor.desktop",
+   "note": "sweethome3d-textures-editor 2.1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "cdemu-client__cdemu-client.desktop",
+   "note": "cdemu-client 3.2.5-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "tryton-client__tryton-client.desktop",
+   "note": "tryton-client 7.0.24-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "NIL: no entry returned"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "git-cola__git-cola-folder-handler.desktop",
+   "note": "git-cola 4.12.0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "git-cola__git-cola.desktop",
+   "note": "git-cola 4.12.0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "git-cola__git-dag.desktop",
+   "note": "git-cola 4.12.0-1"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "desktop-entry-parser (npm)": {
+     "bad": [
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "lollypop__org.gnome.Lollypop.desktop",
+   "note": "lollypop 1.4.41-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "simple-image-reducer__simple-image-reducer.desktop",
+   "note": "simple-image-reducer 1.0.2+git20191008-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "hdf-compass__HDFCompass.desktop",
+   "note": "hdf-compass 0.7~b15-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "calamares-settings-debian__calamares-install-debian.desktop",
+   "note": "calamares-settings-debian 13.0.13-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "apostrophe__org.gnome.gitlab.somas.Apostrophe.desktop",
+   "note": "apostrophe 3.2-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "slbackup-php__slbackup-php.desktop",
+   "note": "slbackup-php 0.4.5-6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "supercollider-vim__scvim.desktop",
+   "note": "supercollider-vim 1:3.13.0+repack-3"
+  },
+  {
+   "dev": {
+    "desktop-entry-lib": {
+     "bad": [
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec",
+      "Categories",
+      "Name@de_DE",
+      "Name@sr_RS@latin"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "tslocum/desktop (Go)": {
+     "bad": [
+      "Type",
+      "Name",
+      "Comment",
+      "Icon",
+      "Exec"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "sugar-write-activity__org.laptop.AbiWordActivity.activity.desktop",
+   "note": "sugar-write-activity 101-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "configure-debian__configure-debian.desktop",
+   "note": "configure-debian 1.0.3+nmu3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "snapper-gui__snapper-gui.desktop",
+   "note": "snapper-gui 0git.960a94834f-6.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "jfractionlab__JFractionLab.desktop",
+   "note": "jfractionlab 0.92-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "jmol__jmol.desktop",
+   "note": "jmol 16.2.33+dfsg-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "pfm__pfm-postgresforms.desktop",
+   "note": "pfm 2.0.8-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "screenkey__screenkey.desktop",
+   "note": "screenkey 1:1.5-7"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "x-tile__x-tile.desktop",
+   "note": "x-tile 3.3+git20220708.9ec59c9-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "magnus__magnus.desktop",
+   "note": "magnus 1:1.0.3-4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "devede__devede_ng.py.desktop",
+   "note": "devede 4.17.0-2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "darnwdl__darnwdl.desktop",
+   "note": "darnwdl 0.8-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "scilab__scilab-adv-cli.desktop",
+   "note": "scilab 2024.1.0+dfsg-6+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "scilab__scilab.desktop",
+   "note": "scilab 2024.1.0+dfsg-6+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "scilab__scinotes.desktop",
+   "note": "scilab 2024.1.0+dfsg-6+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "scilab__xcos.desktop",
+   "note": "scilab 2024.1.0+dfsg-6+deb13u1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "fish-common__fish.desktop",
+   "note": "fish-common 4.0.2-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "mugshot__org.bluesabre.Mugshot.desktop",
+   "note": "mugshot 0.4.3-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "syncplay-server__syncplay-server.desktop",
+   "note": "syncplay-server 1.7.4+repack1-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "confy__net.kirgroup.confy.desktop",
+   "note": "confy 0.8.0-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "plakativ__de.mister-muffin.plakativ.desktop",
+   "note": "plakativ 0.5.3-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "laptop-mode-tools__laptop-mode-tools.desktop",
+   "note": "laptop-mode-tools 1.74-1.4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "kwartz-client__kwartz-cloud.desktop",
+   "note": "kwartz-client 3.0-17"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ledgerhelpers__addtrans.desktop",
+   "note": "ledgerhelpers 0.3.10-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ledgerhelpers__cleartrans-cli.desktop",
+   "note": "ledgerhelpers 0.3.10-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ledgerhelpers__sellstock-cli.desktop",
+   "note": "ledgerhelpers 0.3.10-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ledgerhelpers__sorttrans-cli.desktop",
+   "note": "ledgerhelpers 0.3.10-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "ledgerhelpers__withdraw-cli.desktop",
+   "note": "ledgerhelpers 0.3.10-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "photocollage__photocollage.desktop",
+   "note": "photocollage 1.4.8-0.1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "whichwayisup__whichwayisup.desktop",
+   "note": "whichwayisup 0.7.9-10"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "qrazercfg__razercfg.desktop",
+   "note": "qrazercfg 0.43-4"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "singularity__singularity.desktop",
+   "note": "singularity 1.0.0+git20241231-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "vim-gui-common__gvim.desktop",
+   "note": "vim-gui-common 2:9.1.1230-2+deb13u2"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "helpman__org.gnome.helpman.desktop",
+   "note": "helpman 2.4-1"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gpsman__gpsman.desktop",
+   "note": "gpsman 6.4.4.2-9"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "rhinote__rhinote.desktop",
+   "note": "rhinote 0.7.4-6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "quodlibet__io.github.quodlibet.QuodLibet.desktop",
+   "note": "quodlibet 4.6.0-6"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "gufw__gufw.desktop",
+   "note": "gufw 24.04.0-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories",
+      "MimeType"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "paperwork-gtk__work.openpaper.Paperwork.desktop",
+   "note": "paperwork-gtk 2.2.5-3"
+  },
+  {
+   "dev": {
+    "freedesktop-desktop-entry (Rust)": {
+     "bad": [
+      "Categories"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "glib": null,
+   "glib_load": "ok",
+   "group": "",
+   "id": "solaar__solaar.desktop",
+   "note": "solaar 1.1.14-4"
+  }
+ ],
+ "glib_rejects": 0,
+ "key_differences": {
+  "desktop-entry-lib": {
+   "Categories": 9,
+   "Comment": 9,
+   "Exec": 10,
+   "GenericName": 1,
+   "Icon": 9,
+   "Name": 9,
+   "Name@de_DE": 9,
+   "Name@sr_RS@latin": 25,
+   "Terminal": 1,
+   "Type": 1
+  },
+  "desktop-entry-parser (npm)": {
+   "Categories": 1,
+   "Exec": 1,
+   "Name": 1,
+   "Name@de_DE": 1,
+   "Name@sr_RS@latin": 17
+  },
+  "freedesktop-desktop-entry (Rust)": {
+   "Categories": 295,
+   "MimeType": 80,
+   "Name@sr_RS@latin": 16
+  },
+  "pyxdg": {
+   "Categories": 1,
+   "Exec": 1,
+   "Name": 1,
+   "Name@de_DE": 1,
+   "Name@sr_RS@latin": 1
+  },
+  "tslocum/desktop (Go)": {
+   "Comment": 9,
+   "Exec": 10,
+   "GenericName": 1,
+   "Icon": 9,
+   "Name": 10,
+   "Terminal": 1,
+   "Type": 9
+  }
+ },
+ "per_group": {
+  "": {
+   "cases": 365,
+   "desktop-entry-lib": 337,
+   "desktop-entry-parser (npm)": 346,
+   "freedesktop-desktop-entry (Rust)": 57,
+   "pyxdg": 362,
+   "tslocum/desktop (Go)": 330
+  }
+ },
+ "spec_notes": {},
+ "tally": {
+  "desktop-entry-lib": {
+   "A": 337,
+   "R": 1,
+   "W": 27
+  },
+  "desktop-entry-parser (npm)": {
+   "A": 346,
+   "W": 19
+  },
+  "freedesktop-desktop-entry (Rust)": {
+   "A": 57,
+   "R": 4,
+   "W": 304
+  },
+  "pyxdg": {
+   "A": 362,
+   "W": 3
+  },
+  "tslocum/desktop (Go)": {
+   "A": 330,
+   "R": 24,
+   "W": 11
+  }
+ }
+}
