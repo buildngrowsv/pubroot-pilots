@@ -1,0 +1,434 @@
+cases 106 (192 path queries); cases where at least one library deviates: 68
+
+library                 cases: A    W    E    R  | paths: agree  differ  error  refused | missing extra state
+dulwich                         79   27    0    0 |          164      28      0        0 |      27    12     2
+git-attributes (npm)            63   41    0    2 |          141      48      0        3 |      28    24    11
+gix-attributes                 105    1    0    0 |          191       1      0        0 |       0     0     1
+go-git                          64   29    2   11 |          134      36      3       19 |      19     4    18
+pygit2                          86   20    0    0 |          170      22      0        0 |      10    13     2
+
+per group (cases where the library agrees / cases):
+  P ( 31): dulwich=31, git-attributes (npm)=27, gix-attributes=31, go-git=22, pygit2=29
+  S ( 18): dulwich=12, git-attributes (npm)=13, gix-attributes=17, go-git=12, pygit2=14
+  V ( 12): dulwich=11, git-attributes (npm)=9, gix-attributes=12, go-git=9, pygit2=9
+  M ( 19): dulwich=6, git-attributes (npm)=3, gix-attributes=19, go-git=8, pygit2=15
+  N ( 12): dulwich=12, git-attributes (npm)=1, gix-attributes=12, go-git=5, pygit2=12
+  I (  5): dulwich=5, git-attributes (npm)=4, gix-attributes=5, go-git=1, pygit2=5
+  Q (  9): dulwich=2, git-attributes (npm)=6, gix-attributes=9, go-git=7, pygit2=2
+
+deviations:
+
+P003 [P] slash in the middle anchors; * does not cross /
+  files: {".gitattributes": "d/*.c diff=cpp\n"}
+  git: {"d/a.c": {"diff": "value:cpp"}, "d/e/a.c": {}, "x/d/a.c": {}}
+  git-attributes (npm): W x/d/a.c: extra diff git=None lib=value:cpp
+
+P004 [P] /**/ matches zero or more directories
+  files: {".gitattributes": "d/**/*.c diff=cpp\n"}
+  git: {"d/a.c": {"diff": "value:cpp"}, "d/e/a.c": {"diff": "value:cpp"}, "d/e/f/a.c": {"diff": "value:cpp"}, "x/d/a.c": {}}
+  git-attributes (npm): W x/d/a.c: extra diff git=None lib=value:cpp
+
+P006 [P] trailing /**
+  files: {".gitattributes": "vendor/** linguist-vendored\n"}
+  git: {"vendor": {}, "vendor/a.js": {"linguist-vendored": "set"}, "vendor/b/c.js": {"linguist-vendored": "set"}, "x/vendor/a.js": {}}
+  git-attributes (npm): W x/vendor/a.js: extra linguist-vendored git=None lib=set
+
+P007 [P] trailing slash: directory-only pattern
+  files: {".gitattributes": "docs/ export-ignore\n"}
+  git: {"docs": {}, "docs/a.md": {}, "docs/b/c.md": {}}
+  go-git: E docs/a.md: ERROR PANIC: runtime error: index out of range [0] with length 0 ; docs/b/c.md: ERROR PANIC: runtime error: index out of range [0] with length 0
+
+P011 [P] ** not between slashes acts like *
+  files: {".gitattributes": "a**b x\n"}
+  git: {"a/b": {}, "a/x/b": {}, "ab": {"x": "set"}, "axxb": {"x": "set"}}
+  go-git: W ab: missing x git=set lib=None ; axxb: missing x git=set lib=None
+
+P013 [P] negated class with !
+  files: {".gitattributes": "[!a].txt x\n"}
+  git: {"a.txt": {}, "b.txt": {"x": "set"}}
+  go-git: W a.txt: extra x git=None lib=set ; b.txt: missing x git=set lib=None
+
+P016 [P] POSIX character class
+  files: {".gitattributes": "[[:digit:]].txt x\n"}
+  git: {"1.txt": {"x": "set"}, "a.txt": {}}
+  go-git: W 1.txt: missing x git=set lib=None
+
+P017 [P] ] first in class
+  files: {".gitattributes": "[]]x y\n"}
+  git: {"]x": {"y": "set"}, "x": {}}
+  go-git: W ]x: missing y git=set lib=None
+
+P018 [P] braces are literal in wildmatch
+  files: {".gitattributes": "*.{txt,md} x\n"}
+  git: {"a.md": {}, "a.txt": {}, "a.{txt,md}": {"x": "set"}}
+  git-attributes (npm): W a.txt: extra x git=None lib=set ; a.md: extra x git=None lib=set ; a.{txt,md}: missing x git=set lib=None
+
+P022 [P] repeated /**/
+  files: {".gitattributes": "a/**/**/b x\n"}
+  git: {"a/b": {"x": "set"}, "a/x/b": {"x": "set"}, "a/x/y/b": {"x": "set"}}
+  go-git: W a/b: missing x git=set lib=None ; a/x/b: missing x git=set lib=None ; a/x/y/b: missing x git=set lib=None
+
+P024 [P] last matching line in a file wins
+  files: {".gitattributes": "*.txt text\n*.txt -text\n"}
+  git: {"a.txt": {"text": "unset"}}
+  go-git: W a.txt: state text git=unset lib=set
+
+P025 [P] more specific later line wins
+  files: {".gitattributes": "*.txt -text\ndocs/*.txt text\n"}
+  git: {"a.txt": {"text": "unset"}, "docs/a.txt": {"text": "set"}}
+  go-git: W docs/a.txt: state text git=set lib=unset
+
+P026 [P] later general line wins over earlier specific line
+  files: {".gitattributes": "docs/*.txt text\n*.txt -text\n"}
+  git: {"docs/a.txt": {"text": "unset"}}
+  go-git: W docs/a.txt: state text git=unset lib=set
+
+P027 [P] negative pattern line is ignored by Git (warning)
+  files: {".gitattributes": "!*.txt x\n*.md y\n"}
+  git: {"a.md": {"y": "set"}, "a.txt": {}}
+  git warnings: warning: Negative patterns are ignored in git attributes | Use '\!' for literal leading exclamation.
+  pygit2: W a.md: extra x git=None lib=set
+
+P028 [P] negative pattern after a valid line
+  files: {".gitattributes": "*.md y\n!vendor/** x\n"}
+  git: {"a.md": {"y": "set"}, "src/a.md": {"y": "set"}, "vendor/a.md": {"y": "set"}}
+  git warnings: warning: Negative patterns are ignored in git attributes | Use '\!' for literal leading exclamation.
+  pygit2: W a.md: extra x git=None lib=set ; src/a.md: extra x git=None lib=set
+
+S039 [S] UTF-8 byte order mark
+  files: {".gitattributes": "﻿*.txt text\n*.md diff=md\n"}
+  git: {"a.md": {"diff": "value:md"}, "a.txt": {"text": "set"}}
+  dulwich: W a.txt: missing text git=set lib=None
+  go-git: W a.txt: missing text git=set lib=None
+
+S040 [S] # after attributes is not a comment
+  files: {".gitattributes": "*.txt text # trailing comment\n*.md diff=md\n"}
+  git: {"a.md": {"diff": "value:md"}, "a.txt": {}}
+  git warnings: # is not a valid attribute name: .gitattributes:1
+  dulwich: W a.txt: extra # git=None lib=set, extra comment git=None lib=set, extra text git=None lib=set, extra trailing git=None lib=set
+  git-attributes (npm): W a.txt: extra # git=None lib=set, extra comment git=None lib=set, extra text git=None lib=set, extra trailing git=None lib=set
+  go-git: R ERR: invalid attribute name
+  pygit2: W a.txt: extra text git=None lib=set
+
+S043 [S] invalid attribute name on one line
+  files: {".gitattributes": "*.md diff=md\n*.txt bad[name\n*.log diff=log\n"}
+  git: {"a.log": {"diff": "value:log"}, "a.md": {"diff": "value:md"}, "a.txt": {}}
+  git warnings: bad[name is not a valid attribute name: .gitattributes:2
+  dulwich: W a.txt: extra bad[name git=None lib=set
+  git-attributes (npm): W a.txt: extra bad[name git=None lib=set
+  go-git: R ERR: invalid attribute name
+  pygit2: W a.txt: extra bad[name git=None lib=set
+
+S044 [S] invalid name after a valid attribute
+  files: {".gitattributes": "*.txt diff=ok bad]\n*.log diff=log\n"}
+  git: {"a.log": {"diff": "value:log"}, "a.txt": {}}
+  git warnings: bad] is not a valid attribute name: .gitattributes:1
+  dulwich: W a.txt: extra bad] git=None lib=set, extra diff git=None lib=value:ok
+  git-attributes (npm): W a.txt: extra bad] git=None lib=set, extra diff git=None lib=value:ok
+  go-git: R ERR: invalid attribute name
+  pygit2: W a.txt: extra bad] git=None lib=set, extra diff git=None lib=value:ok
+
+S045 [S] empty attribute name
+  files: {".gitattributes": "*.txt =v\n*.log diff=log\n"}
+  git: {"a.log": {"diff": "value:log"}, "a.txt": {}}
+  git warnings:  is not a valid attribute name: .gitattributes:1
+  dulwich: W a.txt: extra  git=None lib=value:v
+  git-attributes (npm): W a.txt: extra  git=None lib=value:v
+  go-git: R ERR: invalid attribute name
+
+S048 [S] NUL byte inside a line
+  files: {".gitattributes": "*.txt diff=x\u0000*.md diff=y\n"}
+  git: {"a.md": {}, "a.txt": {"diff": "value:x"}}
+  dulwich: W a.txt: state diff git=value:x lib=value:y
+  git-attributes (npm): W a.txt: state diff git=value:x lib=value:y
+  gix-attributes: W a.txt: state diff git=value:x lib=value:y
+  go-git: W a.txt: state diff git=value:x lib=value:y
+
+S049 [S] backslash at end of line is not a continuation
+  files: {".gitattributes": "a\\\nb.txt diff=cont\n"}
+  git: {"a": {}, "b.txt": {"diff": "value:cont"}}
+  pygit2: W b.txt: missing diff git=value:cont lib=None
+
+V052 [V] unspecified after set
+  files: {".gitattributes": "*.txt text\n*.txt !text\n"}
+  git: {"a.txt": {}}
+  git-attributes (npm): W a.txt: extra !text git=None lib=set, extra text git=None lib=set
+  go-git: W a.txt: extra text git=None lib=set
+
+V054 [V] empty value
+  files: {".gitattributes": "*.txt diff=\n"}
+  git: {"a.txt": {"diff": "value:"}}
+  pygit2: W a.txt: state diff git=value: lib=set
+
+V056 [V] unset with a value
+  files: {".gitattributes": "*.txt -diff=x\n"}
+  git: {"a.txt": {"diff": "unset"}}
+  dulwich: W a.txt: missing diff git=unset lib=None, extra diff=x git=None lib=unset
+  git-attributes (npm): W a.txt: missing diff git=unset lib=None, extra diff=x git=None lib=unset
+  go-git: R ERR: invalid attribute name
+  pygit2: W a.txt: state diff git=unset lib=value:x
+
+V057 [V] unspecified with a value
+  files: {".gitattributes": "*.txt !diff=x\n"}
+  git: {"a.txt": {}}
+  git-attributes (npm): W a.txt: extra !diff git=None lib=value:x
+  go-git: R ERR: invalid attribute name
+  pygit2: W a.txt: extra diff git=None lib=value:x
+
+M062 [M] built-in binary macro
+  files: {".gitattributes": "*.png binary\n"}
+  git: {"a.png": {"binary": "set", "diff": "unset", "merge": "unset", "text": "unset"}}
+  dulwich: W a.png: missing diff git=unset lib=None, missing merge git=unset lib=None, missing text git=unset lib=None
+  git-attributes (npm): W a.png: missing merge git=unset lib=None, missing text git=unset lib=None
+  go-git: W a.png: missing diff git=unset lib=None, missing merge git=unset lib=None, missing text git=unset lib=None
+
+M063 [M] set diff after binary
+  files: {".gitattributes": "*.png binary\n*.png diff\n"}
+  git: {"a.png": {"binary": "set", "diff": "set", "merge": "unset", "text": "unset"}}
+  dulwich: W a.png: missing merge git=unset lib=None, missing text git=unset lib=None
+  git-attributes (npm): W a.png: missing merge git=unset lib=None, missing text git=unset lib=None
+  go-git: W a.png: missing merge git=unset lib=None, missing text git=unset lib=None
+
+M064 [M] binary after diff
+  files: {".gitattributes": "*.png diff\n*.png binary\n"}
+  git: {"a.png": {"binary": "set", "diff": "unset", "merge": "unset", "text": "unset"}}
+  dulwich: W a.png: state diff git=unset lib=set, missing merge git=unset lib=None, missing text git=unset lib=None
+  git-attributes (npm): W a.png: missing merge git=unset lib=None, missing text git=unset lib=None
+  go-git: W a.png: state diff git=unset lib=set, missing merge git=unset lib=None, missing text git=unset lib=None
+
+M066 [M] unspecify a macro
+  files: {".gitattributes": "*.png binary\n*.png !binary\n"}
+  git: {"a.png": {}}
+  git-attributes (npm): W a.png: extra !binary git=None lib=set, extra binary git=None lib=set, extra diff git=None lib=unset
+  go-git: W a.png: extra binary git=None lib=set
+  pygit2: W a.png: extra diff git=None lib=unset, extra merge git=None lib=unset, extra text git=None lib=unset
+
+M067 [M] custom macro
+  files: {".gitattributes": "[attr]mine -text diff=mine\n*.m mine\n"}
+  git: {"a.m": {"diff": "value:mine", "mine": "set", "text": "unset"}}
+  dulwich: W a.m: missing diff git=value:mine lib=None, missing text git=unset lib=None
+  git-attributes (npm): W a.m: missing diff git=value:mine lib=None, missing text git=unset lib=None
+
+M068 [M] macro defined after use
+  files: {".gitattributes": "*.m mine\n[attr]mine -text\n"}
+  git: {"a.m": {"mine": "set", "text": "unset"}}
+  dulwich: W a.m: missing text git=unset lib=None
+  git-attributes (npm): W a.m: missing text git=unset lib=None
+  pygit2: W a.m: missing text git=unset lib=None
+
+M069 [M] redefine binary
+  files: {".gitattributes": "[attr]binary diff\n*.png binary\n"}
+  git: {"a.png": {"binary": "set", "diff": "set"}}
+  dulwich: W a.png: missing diff git=set lib=None
+  git-attributes (npm): W a.png: state diff git=set lib=unset
+
+M070 [M] macro expanding to another macro
+  files: {".gitattributes": "[attr]a b\n[attr]b -diff\n*.x a\n"}
+  git: {"f.x": {"a": "set", "b": "set", "diff": "unset"}}
+  dulwich: W f.x: missing b git=set lib=None, missing diff git=unset lib=None
+  git-attributes (npm): W f.x: missing b git=set lib=None, missing diff git=unset lib=None
+  go-git: W f.x: missing diff git=unset lib=None
+  pygit2: W f.x: missing diff git=unset lib=None
+
+M071 [M] macro cycle
+  files: {".gitattributes": "[attr]a b\n[attr]b a\n*.x a\n"}
+  git: {"f.x": {"a": "set", "b": "set"}}
+  dulwich: W f.x: missing b git=set lib=None
+  git-attributes (npm): W f.x: missing b git=set lib=None
+
+M072 [M] plain attribute after macro
+  files: {".gitattributes": "[attr]z -merge diff=z\n*.txt z\n*.txt merge\n"}
+  git: {"a.txt": {"diff": "value:z", "merge": "set", "z": "set"}}
+  dulwich: W a.txt: missing diff git=value:z lib=None
+  git-attributes (npm): W a.txt: missing diff git=value:z lib=None
+  go-git: W a.txt: state merge git=set lib=unset
+
+M073 [M] macro listed twice
+  files: {".gitattributes": "[attr]m -text\n*.txt m m\n"}
+  git: {"a.txt": {"m": "set", "text": "unset"}}
+  dulwich: W a.txt: missing text git=unset lib=None
+  git-attributes (npm): W a.txt: missing text git=unset lib=None
+
+M074 [M] [attr] used as an attribute name
+  files: {".gitattributes": "*.c [attr]x\n"}
+  git: {"a.c": {}}
+  git warnings: [attr]x is not a valid attribute name: .gitattributes:1
+  dulwich: W a.c: extra [attr]x git=None lib=set
+  git-attributes (npm): W a.c: extra [attr]x git=None lib=set
+  go-git: R ERR: invalid attribute name
+  pygit2: W a.c: extra [attr]x git=None lib=set
+
+M075 [M] space after [attr]
+  files: {".gitattributes": "[attr] sp -diff\n*.c sp\n"}
+  git: {"a.c": {"sp": "set"}}
+  go-git: R ERR: invalid attribute name
+
+M076 [M] invalid macro name
+  files: {".gitattributes": "[attr]Bad=1 -diff\n*.c Bad\n"}
+  git: {"a.c": {"Bad": "set"}}
+  git warnings: Bad=1 is not a valid attribute name: .gitattributes:1
+  go-git: R ERR: invalid attribute name
+
+M077 [M] root macro used in a subdirectory file
+  files: {".gitattributes": "[attr]m -text\n", "sub/.gitattributes": "*.x m\n"}
+  git: {"sub/a.x": {"m": "set", "text": "unset"}}
+  dulwich: W sub/a.x: missing text git=unset lib=None
+  git-attributes (npm): W sub/a.x: missing m git=set lib=None, missing text git=unset lib=None
+
+M078 [M] macro in a subdirectory file is not allowed
+  files: {".gitattributes": "*.c diff=root\n", "sub/.gitattributes": "*.c diff=java\n[attr]subm -diff\n*.s subm\n"}
+  git: {"a.c": {"diff": "value:root"}, "sub/b.c": {"diff": "value:java"}, "sub/c.s": {"subm": "set"}}
+  git warnings: [attr]subm -diff not allowed: sub/.gitattributes:2
+  git-attributes (npm): W sub/b.c: state diff git=value:java lib=value:root ; sub/c.s: missing subm git=set lib=None
+  go-git: R ERR: macro not allowed
+
+M079 [M] disallowed macro on the first line of a subdirectory file
+  files: {".gitattributes": "*.c diff=root\n", "sub/.gitattributes": "[attr]subm -diff\n*.c diff=java\n"}
+  git: {"a.c": {"diff": "value:root"}, "sub/b.c": {"diff": "value:java"}}
+  git warnings: [attr]subm -diff not allowed: sub/.gitattributes:1
+  git-attributes (npm): W sub/b.c: state diff git=value:java lib=value:root
+  go-git: R ERR: macro not allowed
+
+M080 [M] macro defined in info/attributes
+  files: {".gitattributes": "*.x m\n", ".git/info/attributes": "[attr]m -text\n"}
+  git: {"a.x": {"m": "set", "text": "unset"}}
+  dulwich: W a.x: missing text git=unset lib=None
+  git-attributes (npm): W a.x: missing text git=unset lib=None
+
+N081 [N] deeper file wins
+  files: {".gitattributes": "*.txt diff=root\n", "sub/.gitattributes": "*.txt diff=sub\n"}
+  git: {"a.txt": {"diff": "value:root"}, "sub/a.txt": {"diff": "value:sub"}, "sub/d/a.txt": {"diff": "value:sub"}}
+  git-attributes (npm): W sub/a.txt: state diff git=value:sub lib=value:root ; sub/d/a.txt: state diff git=value:sub lib=value:root
+  go-git: W sub/a.txt: state diff git=value:sub lib=value:root ; sub/d/a.txt: state diff git=value:sub lib=value:root
+
+N082 [N] three levels
+  files: {".gitattributes": "*.txt diff=root\n", "sub/.gitattributes": "*.txt diff=sub\n", "sub/deep/.gitattributes": "*.txt diff=deep\n"}
+  git: {"a.txt": {"diff": "value:root"}, "sub/a.txt": {"diff": "value:sub"}, "sub/deep/a.txt": {"diff": "value:deep"}}
+  git-attributes (npm): W sub/a.txt: state diff git=value:sub lib=value:root ; sub/deep/a.txt: state diff git=value:deep lib=value:root
+  go-git: W sub/a.txt: state diff git=value:sub lib=value:root ; sub/deep/a.txt: state diff git=value:deep lib=value:root
+
+N083 [N] specific root line vs general sub line
+  files: {".gitattributes": "sub/*.txt diff=root\n", "sub/.gitattributes": "*.txt diff\n"}
+  git: {"sub/a.txt": {"diff": "set"}}
+  git-attributes (npm): W sub/a.txt: state diff git=set lib=value:root
+  go-git: W sub/a.txt: state diff git=set lib=value:root
+
+N084 [N] subdirectory unspecifies
+  files: {".gitattributes": "*.md diff=root\n", "sub/.gitattributes": "*.md !diff\n"}
+  git: {"sub/a.md": {}}
+  git-attributes (npm): W sub/a.md: extra diff git=None lib=value:root
+  go-git: W sub/a.md: extra diff git=None lib=value:root
+
+N085 [N] subdirectory re-sets
+  files: {".gitattributes": "* -text\n", "sub/.gitattributes": "*.md text\n"}
+  git: {"a.md": {"text": "unset"}, "sub/a.md": {"text": "set"}}
+  git-attributes (npm): W sub/a.md: state text git=set lib=unset
+  go-git: W sub/a.md: state text git=set lib=unset
+
+N086 [N] subdirectory file scope
+  files: {"sub/.gitattributes": "*.txt diff=sub\n"}
+  git: {"a.txt": {}, "other/a.txt": {}, "sub/a.txt": {"diff": "value:sub"}}
+  git-attributes (npm): W sub/a.txt: missing diff git=value:sub lib=None
+
+N087 [N] slash pattern relative to its directory
+  files: {"sub/.gitattributes": "deep/*.txt diff=sd\n"}
+  git: {"deep/a.txt": {}, "sub/deep/a.txt": {"diff": "value:sd"}}
+  git-attributes (npm): W sub/deep/a.txt: missing diff git=value:sd lib=None
+
+N088 [N] leading slash anchors to the subdirectory
+  files: {"sub/.gitattributes": "/x.txt diff=anch\n"}
+  git: {"sub/d/x.txt": {}, "sub/x.txt": {"diff": "value:anch"}, "x.txt": {}}
+  git-attributes (npm): W sub/x.txt: missing diff git=value:anch lib=None
+
+N089 [N] leading **/ inside a subdirectory
+  files: {"sub/.gitattributes": "**/x.txt diff=dd\n"}
+  git: {"sub/d/x.txt": {"diff": "value:dd"}, "sub/x.txt": {"diff": "value:dd"}, "x.txt": {}}
+  git-attributes (npm): W sub/x.txt: missing diff git=value:dd lib=None ; sub/d/x.txt: missing diff git=value:dd lib=None
+
+N090 [N] sibling directories with a common prefix
+  files: {"a/.gitattributes": "*.c diff=a\n", "ab/.gitattributes": "*.c diff=ab\n"}
+  git: {"a/x.c": {"diff": "value:a"}, "ab/x.c": {"diff": "value:ab"}}
+  git-attributes (npm): W a/x.c: missing diff git=value:a lib=None ; ab/x.c: missing diff git=value:ab lib=None
+
+N091 [N] directory pattern inside its own directory
+  files: {"docs/.gitattributes": "docs/ export-ignore\n"}
+  git: {"docs/docs/x": {}, "docs/x": {}}
+  go-git: E docs/docs/x: ERROR PANIC: runtime error: index out of range [0] with length 0
+
+N092 [N] directory name case
+  files: {".gitattributes": "*.txt diff=root\n", "Sub/.gitattributes": "*.txt diff=Sub\n"}
+  git: {"Sub/a.txt": {"diff": "value:Sub"}, "sub/a.txt": {"diff": "value:root"}}
+  git-attributes (npm): W Sub/a.txt: state diff git=value:Sub lib=value:root
+  go-git: W Sub/a.txt: state diff git=value:Sub lib=value:root
+
+I093 [I] info beats top-level
+  files: {".gitattributes": "*.md diff=root\n", ".git/info/attributes": "*.md diff=info\n"}
+  git: {"a.md": {"diff": "value:info"}}
+  go-git: W a.md: state diff git=value:info lib=value:root
+
+I094 [I] info beats subdirectory
+  files: {"sub/.gitattributes": "*.md diff=sub\n", ".git/info/attributes": "*.md diff=info\n"}
+  git: {"sub/a.md": {"diff": "value:info"}}
+  go-git: W sub/a.md: state diff git=value:info lib=value:sub
+
+I095 [I] info unsets everything
+  files: {".gitattributes": "*.txt text\n", ".git/info/attributes": "* -text\n"}
+  git: {"a.txt": {"text": "unset"}, "d/a.txt": {"text": "unset"}}
+  go-git: W a.txt: state text git=unset lib=set ; d/a.txt: state text git=unset lib=set
+
+I096 [I] info pattern with a slash
+  files: {"sub/.gitattributes": "*.txt diff=sub\n", ".git/info/attributes": "sub/*.txt diff=info\n"}
+  git: {"sub/a.txt": {"diff": "value:info"}, "sub/d/a.txt": {"diff": "value:sub"}}
+  git-attributes (npm): W sub/d/a.txt: missing diff git=value:sub lib=None
+  go-git: W sub/a.txt: state diff git=value:info lib=value:sub
+
+Q098 [Q] quoted pattern with a space
+  files: {".gitattributes": "\"quoted name.txt\" diff=q\n"}
+  git: {"quoted name.txt": {"diff": "value:q"}}
+  dulwich: W quoted name.txt: missing diff git=value:q lib=None
+  pygit2: W quoted name.txt: missing diff git=value:q lib=None
+
+Q099 [Q] C escape \t in quoted pattern
+  files: {".gitattributes": "\"a\\tb.txt\" diff=tab\n"}
+  git: {"a\tb.txt": {"diff": "value:tab"}}
+  dulwich: W a	b.txt: missing diff git=value:tab lib=None
+  go-git: W a	b.txt: missing diff git=value:tab lib=None
+  pygit2: W a	b.txt: missing diff git=value:tab lib=None
+
+Q100 [Q] escaped quote in quoted pattern
+  files: {".gitattributes": "\"a\\\"b.txt\" diff=qq\n"}
+  git: {"a\"b.txt": {"diff": "value:qq"}}
+  dulwich: W a"b.txt: missing diff git=value:qq lib=None
+  pygit2: W a"b.txt: missing diff git=value:qq lib=None
+
+Q101 [Q] octal escapes
+  files: {".gitattributes": "\"\\303\\251.txt\" diff=oct\n"}
+  git: {"é.txt": {"diff": "value:oct"}}
+  dulwich: W é.txt: missing diff git=value:oct lib=None
+  git-attributes (npm): R ERR: TypeError: Cannot read properties of undefined (reading 'replace')
+  go-git: W é.txt: missing diff git=value:oct lib=None
+  pygit2: W é.txt: missing diff git=value:oct lib=None
+
+Q102 [Q] quoted glob still globs
+  files: {".gitattributes": "\"*.txt\" diff=qlit\n"}
+  git: {"*.txt": {"diff": "value:qlit"}, "a.txt": {"diff": "value:qlit"}}
+  dulwich: W a.txt: missing diff git=value:qlit lib=None ; *.txt: missing diff git=value:qlit lib=None
+  pygit2: W a.txt: missing diff git=value:qlit lib=None ; *.txt: missing diff git=value:qlit lib=None
+
+Q103 [Q] quoted pattern with a slash
+  files: {".gitattributes": "\"a b/c.txt\" diff=x\n"}
+  git: {"a b/c.txt": {"diff": "value:x"}, "c.txt": {}}
+  dulwich: W a b/c.txt: missing diff git=value:x lib=None
+  pygit2: W a b/c.txt: missing diff git=value:x lib=None
+
+Q104 [Q] unterminated quote
+  files: {".gitattributes": "\"unterminated diff=q\n*.log diff=log\n"}
+  git: {"\"unterminated": {"diff": "value:q"}, "a.log": {"diff": "value:log"}}
+  git-attributes (npm): R ERR: TypeError: Cannot read properties of null (reading '0')
+
+Q105 [Q] backslash-space is not an escape in attribute files
+  files: {".gitattributes": "a\\ b.txt diff=bs\n"}
+  git: {"a b.txt": {}, "a\\": {}}
+  dulwich: W a\: extra b.txt git=None lib=set, extra diff git=None lib=value:bs
+  git-attributes (npm): W a\: extra b.txt git=None lib=set, extra diff git=None lib=value:bs
+  pygit2: W a b.txt: extra diff git=None lib=value:bs

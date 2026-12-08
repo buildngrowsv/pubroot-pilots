@@ -1,0 +1,1155 @@
+{
+"I093": {
+"paths": {
+"a.md": {
+"diff": "value:info"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"I094": {
+"paths": {
+"sub/a.md": {
+"diff": "value:info"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"I095": {
+"paths": {
+"a.txt": {
+"text": "unset"
+},
+"d/a.txt": {
+"text": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"I096": {
+"paths": {
+"sub/a.txt": {
+"diff": "value:info"
+},
+"sub/d/a.txt": {
+"diff": "value:sub"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"I097": {
+"paths": {
+"a.txt": {
+"text": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M062": {
+"paths": {
+"a.png": {
+"binary": "set",
+"diff": "unset",
+"merge": "unset",
+"text": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M063": {
+"paths": {
+"a.png": {
+"binary": "set",
+"diff": "set",
+"merge": "unset",
+"text": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M064": {
+"paths": {
+"a.png": {
+"binary": "set",
+"diff": "unset",
+"merge": "unset",
+"text": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M065": {
+"paths": {
+"a.png": {
+"binary": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M066": {
+"paths": {
+"a.png": {}
+},
+"rc": 0,
+"warnings": []
+},
+"M067": {
+"paths": {
+"a.m": {
+"diff": "value:mine",
+"mine": "set",
+"text": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M068": {
+"paths": {
+"a.m": {
+"mine": "set",
+"text": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M069": {
+"paths": {
+"a.png": {
+"binary": "set",
+"diff": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M070": {
+"paths": {
+"f.x": {
+"a": "set",
+"b": "set",
+"diff": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M071": {
+"paths": {
+"f.x": {
+"a": "set",
+"b": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M072": {
+"paths": {
+"a.txt": {
+"diff": "value:z",
+"merge": "set",
+"z": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M073": {
+"paths": {
+"a.txt": {
+"m": "set",
+"text": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M074": {
+"paths": {
+"a.c": {}
+},
+"rc": 0,
+"warnings": [
+"[attr]x is not a valid attribute name: .gitattributes:1"
+]
+},
+"M075": {
+"paths": {
+"a.c": {
+"sp": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M076": {
+"paths": {
+"a.c": {
+"Bad": "set"
+}
+},
+"rc": 0,
+"warnings": [
+"Bad=1 is not a valid attribute name: .gitattributes:1"
+]
+},
+"M077": {
+"paths": {
+"sub/a.x": {
+"m": "set",
+"text": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"M078": {
+"paths": {
+"a.c": {
+"diff": "value:root"
+},
+"sub/b.c": {
+"diff": "value:java"
+},
+"sub/c.s": {
+"subm": "set"
+}
+},
+"rc": 0,
+"warnings": [
+"[attr]subm -diff not allowed: sub/.gitattributes:2"
+]
+},
+"M079": {
+"paths": {
+"a.c": {
+"diff": "value:root"
+},
+"sub/b.c": {
+"diff": "value:java"
+}
+},
+"rc": 0,
+"warnings": [
+"[attr]subm -diff not allowed: sub/.gitattributes:1"
+]
+},
+"M080": {
+"paths": {
+"a.x": {
+"m": "set",
+"text": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"N081": {
+"paths": {
+"a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:sub"
+},
+"sub/d/a.txt": {
+"diff": "value:sub"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"N082": {
+"paths": {
+"a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:sub"
+},
+"sub/deep/a.txt": {
+"diff": "value:deep"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"N083": {
+"paths": {
+"sub/a.txt": {
+"diff": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"N084": {
+"paths": {
+"sub/a.md": {}
+},
+"rc": 0,
+"warnings": []
+},
+"N085": {
+"paths": {
+"a.md": {
+"text": "unset"
+},
+"sub/a.md": {
+"text": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"N086": {
+"paths": {
+"a.txt": {},
+"other/a.txt": {},
+"sub/a.txt": {
+"diff": "value:sub"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"N087": {
+"paths": {
+"deep/a.txt": {},
+"sub/deep/a.txt": {
+"diff": "value:sd"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"N088": {
+"paths": {
+"sub/d/x.txt": {},
+"sub/x.txt": {
+"diff": "value:anch"
+},
+"x.txt": {}
+},
+"rc": 0,
+"warnings": []
+},
+"N089": {
+"paths": {
+"sub/d/x.txt": {
+"diff": "value:dd"
+},
+"sub/x.txt": {
+"diff": "value:dd"
+},
+"x.txt": {}
+},
+"rc": 0,
+"warnings": []
+},
+"N090": {
+"paths": {
+"a/x.c": {
+"diff": "value:a"
+},
+"ab/x.c": {
+"diff": "value:ab"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"N091": {
+"paths": {
+"docs/docs/x": {},
+"docs/x": {}
+},
+"rc": 0,
+"warnings": []
+},
+"N092": {
+"paths": {
+"Sub/a.txt": {
+"diff": "value:Sub"
+},
+"sub/a.txt": {
+"diff": "value:root"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P001": {
+"paths": {
+"a.txt": {
+"text": "set"
+},
+"a.txt.bak": {},
+"d/a.txt": {
+"text": "set"
+},
+"d/e/a.txt": {
+"text": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P002": {
+"paths": {
+"d/top.txt": {},
+"top.txt": {
+"eol": "value:lf"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P003": {
+"paths": {
+"d/a.c": {
+"diff": "value:cpp"
+},
+"d/e/a.c": {},
+"x/d/a.c": {}
+},
+"rc": 0,
+"warnings": []
+},
+"P004": {
+"paths": {
+"d/a.c": {
+"diff": "value:cpp"
+},
+"d/e/a.c": {
+"diff": "value:cpp"
+},
+"d/e/f/a.c": {
+"diff": "value:cpp"
+},
+"x/d/a.c": {}
+},
+"rc": 0,
+"warnings": []
+},
+"P005": {
+"paths": {
+"gen/a.go": {
+"linguist-generated": "set"
+},
+"gen/z/a.go": {},
+"x/gen/a.go": {
+"linguist-generated": "set"
+},
+"x/y/gen/a.go": {
+"linguist-generated": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P006": {
+"paths": {
+"vendor": {},
+"vendor/a.js": {
+"linguist-vendored": "set"
+},
+"vendor/b/c.js": {
+"linguist-vendored": "set"
+},
+"x/vendor/a.js": {}
+},
+"rc": 0,
+"warnings": []
+},
+"P007": {
+"paths": {
+"docs": {},
+"docs/a.md": {},
+"docs/b/c.md": {}
+},
+"rc": 0,
+"warnings": []
+},
+"P008": {
+"paths": {
+"docs": {
+"export-ignore": "set"
+},
+"docs/a.md": {},
+"x/docs": {
+"export-ignore": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P009": {
+"paths": {
+"a/c.txt": {},
+"abc.txt": {
+"eol": "value:crlf"
+},
+"ac.txt": {}
+},
+"rc": 0,
+"warnings": []
+},
+"P010": {
+"paths": {
+"f/o": {},
+"fo": {
+"x": "set"
+},
+"foo": {
+"x": "set"
+},
+"fxyzo": {
+"x": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P011": {
+"paths": {
+"a/b": {},
+"a/x/b": {},
+"ab": {
+"x": "set"
+},
+"axxb": {
+"x": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P012": {
+"paths": {
+"a.[ch]": {},
+"a.c": {
+"diff": "value:c"
+},
+"a.h": {
+"diff": "value:c"
+},
+"a.o": {}
+},
+"rc": 0,
+"warnings": []
+},
+"P013": {
+"paths": {
+"a.txt": {},
+"b.txt": {
+"x": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P014": {
+"paths": {
+"a.txt": {},
+"b.txt": {
+"x": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P015": {
+"paths": {
+"a.txt": {
+"x": "set"
+},
+"b.txt": {
+"x": "set"
+},
+"d.txt": {}
+},
+"rc": 0,
+"warnings": []
+},
+"P016": {
+"paths": {
+"1.txt": {
+"x": "set"
+},
+"a.txt": {}
+},
+"rc": 0,
+"warnings": []
+},
+"P017": {
+"paths": {
+"]x": {
+"y": "set"
+},
+"x": {}
+},
+"rc": 0,
+"warnings": []
+},
+"P018": {
+"paths": {
+"a.md": {},
+"a.txt": {},
+"a.{txt,md}": {
+"x": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P019": {
+"paths": {
+"a.TXT": {
+"x": "set"
+},
+"a.txt": {}
+},
+"rc": 0,
+"warnings": []
+},
+"P020": {
+"paths": {
+"a": {
+"x": "set"
+},
+"d/a": {
+"x": "set"
+},
+"d/e/a": {
+"x": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P021": {
+"paths": {
+"a": {
+"x": "set"
+},
+"d/a": {
+"x": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P022": {
+"paths": {
+"a/b": {
+"x": "set"
+},
+"a/x/b": {
+"x": "set"
+},
+"a/x/y/b": {
+"x": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P023": {
+"paths": {
+".env": {
+"hidden": "set"
+},
+"a.txt": {},
+"d/.env": {
+"hidden": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P024": {
+"paths": {
+"a.txt": {
+"text": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P025": {
+"paths": {
+"a.txt": {
+"text": "unset"
+},
+"docs/a.txt": {
+"text": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P026": {
+"paths": {
+"docs/a.txt": {
+"text": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P027": {
+"paths": {
+"a.md": {
+"y": "set"
+},
+"a.txt": {}
+},
+"rc": 0,
+"warnings": [
+"warning: Negative patterns are ignored in git attributes",
+"Use '\\!' for literal leading exclamation."
+]
+},
+"P028": {
+"paths": {
+"a.md": {
+"y": "set"
+},
+"src/a.md": {
+"y": "set"
+},
+"vendor/a.md": {
+"y": "set"
+}
+},
+"rc": 0,
+"warnings": [
+"warning: Negative patterns are ignored in git attributes",
+"Use '\\!' for literal leading exclamation."
+]
+},
+"P029": {
+"paths": {
+"!bang.txt": {
+"x": "set"
+},
+"bang.txt": {}
+},
+"rc": 0,
+"warnings": []
+},
+"P030": {
+"paths": {
+"#hash.txt": {
+"x": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"P031": {
+"paths": {
+"foo*.c": {
+"x": "set"
+},
+"fooa.c": {}
+},
+"rc": 0,
+"warnings": []
+},
+"Q098": {
+"paths": {
+"quoted name.txt": {
+"diff": "value:q"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"Q099": {
+"paths": {
+"a\tb.txt": {
+"diff": "value:tab"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"Q100": {
+"paths": {
+"a\"b.txt": {
+"diff": "value:qq"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"Q101": {
+"paths": {
+"é.txt": {
+"diff": "value:oct"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"Q102": {
+"paths": {
+"*.txt": {
+"diff": "value:qlit"
+},
+"a.txt": {
+"diff": "value:qlit"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"Q103": {
+"paths": {
+"a b/c.txt": {
+"diff": "value:x"
+},
+"c.txt": {}
+},
+"rc": 0,
+"warnings": []
+},
+"Q104": {
+"paths": {
+"\"unterminated": {
+"diff": "value:q"
+},
+"a.log": {
+"diff": "value:log"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"Q105": {
+"paths": {
+"a b.txt": {},
+"a\\": {}
+},
+"rc": 0,
+"warnings": []
+},
+"Q106": {
+"paths": {
+"é.txt": {
+"diff": "value:u"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"S032": {
+"paths": {
+"a.txt": {
+"text": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"S033": {
+"paths": {
+"a.txt": {
+"text": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"S034": {
+"paths": {
+"a.txt": {
+"text": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"S035": {
+"paths": {
+"a.txt": {
+"diff": "value:t",
+"text": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"S036": {
+"paths": {
+"a.txt": {
+"diff": "value:t",
+"text": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"S037": {
+"paths": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"text": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"S038": {
+"paths": {
+"a.txt": {
+"diff": "value:last"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"S039": {
+"paths": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"text": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"S040": {
+"paths": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {}
+},
+"rc": 0,
+"warnings": [
+"# is not a valid attribute name: .gitattributes:1"
+]
+},
+"S041": {
+"paths": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {}
+},
+"rc": 0,
+"warnings": []
+},
+"S042": {
+"paths": {
+"a.txt": {
+"diff": "value:a"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"S043": {
+"paths": {
+"a.log": {
+"diff": "value:log"
+},
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {}
+},
+"rc": 0,
+"warnings": [
+"bad[name is not a valid attribute name: .gitattributes:2"
+]
+},
+"S044": {
+"paths": {
+"a.log": {
+"diff": "value:log"
+},
+"a.txt": {}
+},
+"rc": 0,
+"warnings": [
+"bad] is not a valid attribute name: .gitattributes:1"
+]
+},
+"S045": {
+"paths": {
+"a.log": {
+"diff": "value:log"
+},
+"a.txt": {}
+},
+"rc": 0,
+"warnings": [
+" is not a valid attribute name: .gitattributes:1"
+]
+},
+"S046": {
+"paths": {
+"a.txt": {
+"DIFF": "value:x",
+"Text": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"S047": {
+"paths": {
+"a.txt": {
+"diff": "value:b"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"S048": {
+"paths": {
+"a.md": {},
+"a.txt": {
+"diff": "value:x"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"S049": {
+"paths": {
+"a": {},
+"b.txt": {
+"diff": "value:cont"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"V050": {
+"paths": {
+"a.txt": {
+"text": "set"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"V051": {
+"paths": {
+"a.txt": {
+"text": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"V052": {
+"paths": {
+"a.txt": {}
+},
+"rc": 0,
+"warnings": []
+},
+"V053": {
+"paths": {
+"a.txt": {
+"diff": "value:cpp"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"V054": {
+"paths": {
+"a.txt": {
+"diff": "value:"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"V055": {
+"paths": {
+"a.txt": {
+"diff": "value:a=b=c"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"V056": {
+"paths": {
+"a.txt": {
+"diff": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"V057": {
+"paths": {
+"a.txt": {}
+},
+"rc": 0,
+"warnings": []
+},
+"V058": {
+"paths": {
+"a.txt": {
+"diff": "value:ü",
+"eol": "value:lf"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"V059": {
+"paths": {
+"a.txt": {
+"diff": "value:x\\\\"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"V060": {
+"paths": {
+"a.txt": {
+"diff": "unset"
+}
+},
+"rc": 0,
+"warnings": []
+},
+"V061": {
+"paths": {
+"a.txt": {
+"eol": "value:lf",
+"text": "value:auto",
+"whitespace": "value:trail,space"
+}
+},
+"rc": 0,
+"warnings": []
+}
+}

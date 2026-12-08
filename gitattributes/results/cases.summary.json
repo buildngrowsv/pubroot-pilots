@@ -1,0 +1,3450 @@
+{
+ "case_classes": {
+  "dulwich": {
+   "A": 79,
+   "W": 27
+  },
+  "git-attributes (npm)": {
+   "A": 63,
+   "R": 2,
+   "W": 41
+  },
+  "gix-attributes": {
+   "A": 105,
+   "W": 1
+  },
+  "go-git": {
+   "A": 64,
+   "E": 2,
+   "R": 11,
+   "W": 29
+  },
+  "pygit2": {
+   "A": 86,
+   "W": 20
+  }
+ },
+ "cases": 106,
+ "cases_with_any_deviation": 68,
+ "deviations": [
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "x/d/a.c": [
+       [
+        "extra",
+        "diff",
+        null,
+        "value:cpp"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "d/*.c diff=cpp\n"
+   },
+   "group": "P",
+   "id": "P003",
+   "note": "slash in the middle anchors; * does not cross /",
+   "ref": {
+    "d/a.c": {
+     "diff": "value:cpp"
+    },
+    "d/e/a.c": {},
+    "x/d/a.c": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "x/d/a.c": [
+       [
+        "extra",
+        "diff",
+        null,
+        "value:cpp"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "d/**/*.c diff=cpp\n"
+   },
+   "group": "P",
+   "id": "P004",
+   "note": "/**/ matches zero or more directories",
+   "ref": {
+    "d/a.c": {
+     "diff": "value:cpp"
+    },
+    "d/e/a.c": {
+     "diff": "value:cpp"
+    },
+    "d/e/f/a.c": {
+     "diff": "value:cpp"
+    },
+    "x/d/a.c": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "x/vendor/a.js": [
+       [
+        "extra",
+        "linguist-vendored",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "vendor/** linguist-vendored\n"
+   },
+   "group": "P",
+   "id": "P006",
+   "note": "trailing /**",
+   "ref": {
+    "vendor": {},
+    "vendor/a.js": {
+     "linguist-vendored": "set"
+    },
+    "vendor/b/c.js": {
+     "linguist-vendored": "set"
+    },
+    "x/vendor/a.js": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "bad": {},
+     "cls": "E",
+     "err": {
+      "docs/a.md": "PANIC: runtime error: index out of range [0] with length 0",
+      "docs/b/c.md": "PANIC: runtime error: index out of range [0] with length 0"
+     }
+    }
+   },
+   "files": {
+    ".gitattributes": "docs/ export-ignore\n"
+   },
+   "group": "P",
+   "id": "P007",
+   "note": "trailing slash: directory-only pattern",
+   "ref": {
+    "docs": {},
+    "docs/a.md": {},
+    "docs/b/c.md": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "bad": {
+      "ab": [
+       [
+        "missing",
+        "x",
+        "set",
+        null
+       ]
+      ],
+      "axxb": [
+       [
+        "missing",
+        "x",
+        "set",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "a**b x\n"
+   },
+   "group": "P",
+   "id": "P011",
+   "note": "** not between slashes acts like *",
+   "ref": {
+    "a/b": {},
+    "a/x/b": {},
+    "ab": {
+     "x": "set"
+    },
+    "axxb": {
+     "x": "set"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "x",
+        null,
+        "set"
+       ]
+      ],
+      "b.txt": [
+       [
+        "missing",
+        "x",
+        "set",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "[!a].txt x\n"
+   },
+   "group": "P",
+   "id": "P013",
+   "note": "negated class with !",
+   "ref": {
+    "a.txt": {},
+    "b.txt": {
+     "x": "set"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "bad": {
+      "1.txt": [
+       [
+        "missing",
+        "x",
+        "set",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "[[:digit:]].txt x\n"
+   },
+   "group": "P",
+   "id": "P016",
+   "note": "POSIX character class",
+   "ref": {
+    "1.txt": {
+     "x": "set"
+    },
+    "a.txt": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "bad": {
+      "]x": [
+       [
+        "missing",
+        "y",
+        "set",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "[]]x y\n"
+   },
+   "group": "P",
+   "id": "P017",
+   "note": "] first in class",
+   "ref": {
+    "]x": {
+     "y": "set"
+    },
+    "x": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "a.md": [
+       [
+        "extra",
+        "x",
+        null,
+        "set"
+       ]
+      ],
+      "a.txt": [
+       [
+        "extra",
+        "x",
+        null,
+        "set"
+       ]
+      ],
+      "a.{txt,md}": [
+       [
+        "missing",
+        "x",
+        "set",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.{txt,md} x\n"
+   },
+   "group": "P",
+   "id": "P018",
+   "note": "braces are literal in wildmatch",
+   "ref": {
+    "a.md": {},
+    "a.txt": {},
+    "a.{txt,md}": {
+     "x": "set"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "bad": {
+      "a/b": [
+       [
+        "missing",
+        "x",
+        "set",
+        null
+       ]
+      ],
+      "a/x/b": [
+       [
+        "missing",
+        "x",
+        "set",
+        null
+       ]
+      ],
+      "a/x/y/b": [
+       [
+        "missing",
+        "x",
+        "set",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "a/**/**/b x\n"
+   },
+   "group": "P",
+   "id": "P022",
+   "note": "repeated /**/",
+   "ref": {
+    "a/b": {
+     "x": "set"
+    },
+    "a/x/b": {
+     "x": "set"
+    },
+    "a/x/y/b": {
+     "x": "set"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "bad": {
+      "a.txt": [
+       [
+        "state",
+        "text",
+        "unset",
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.txt text\n*.txt -text\n"
+   },
+   "group": "P",
+   "id": "P024",
+   "note": "last matching line in a file wins",
+   "ref": {
+    "a.txt": {
+     "text": "unset"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "bad": {
+      "docs/a.txt": [
+       [
+        "state",
+        "text",
+        "set",
+        "unset"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.txt -text\ndocs/*.txt text\n"
+   },
+   "group": "P",
+   "id": "P025",
+   "note": "more specific later line wins",
+   "ref": {
+    "a.txt": {
+     "text": "unset"
+    },
+    "docs/a.txt": {
+     "text": "set"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "bad": {
+      "docs/a.txt": [
+       [
+        "state",
+        "text",
+        "unset",
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "docs/*.txt text\n*.txt -text\n"
+   },
+   "group": "P",
+   "id": "P026",
+   "note": "later general line wins over earlier specific line",
+   "ref": {
+    "docs/a.txt": {
+     "text": "unset"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "pygit2": {
+     "bad": {
+      "a.md": [
+       [
+        "extra",
+        "x",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "!*.txt x\n*.md y\n"
+   },
+   "group": "P",
+   "id": "P027",
+   "note": "negative pattern line is ignored by Git (warning)",
+   "ref": {
+    "a.md": {
+     "y": "set"
+    },
+    "a.txt": {}
+   },
+   "warnings": [
+    "warning: Negative patterns are ignored in git attributes",
+    "Use '\\!' for literal leading exclamation."
+   ]
+  },
+  {
+   "dev": {
+    "pygit2": {
+     "bad": {
+      "a.md": [
+       [
+        "extra",
+        "x",
+        null,
+        "set"
+       ]
+      ],
+      "src/a.md": [
+       [
+        "extra",
+        "x",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.md y\n!vendor/** x\n"
+   },
+   "group": "P",
+   "id": "P028",
+   "note": "negative pattern after a valid line",
+   "ref": {
+    "a.md": {
+     "y": "set"
+    },
+    "src/a.md": {
+     "y": "set"
+    },
+    "vendor/a.md": {
+     "y": "set"
+    }
+   },
+   "warnings": [
+    "warning: Negative patterns are ignored in git attributes",
+    "Use '\\!' for literal leading exclamation."
+   ]
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.txt": [
+       [
+        "missing",
+        "text",
+        "set",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "a.txt": [
+       [
+        "missing",
+        "text",
+        "set",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "﻿*.txt text\n*.md diff=md\n"
+   },
+   "group": "S",
+   "id": "S039",
+   "note": "UTF-8 byte order mark",
+   "ref": {
+    "a.md": {
+     "diff": "value:md"
+    },
+    "a.txt": {
+     "text": "set"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "#",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "comment",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "text",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "trailing",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "#",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "comment",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "text",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "trailing",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "cls": "R",
+     "status": "ERR: invalid attribute name"
+    },
+    "pygit2": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "text",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.txt text # trailing comment\n*.md diff=md\n"
+   },
+   "group": "S",
+   "id": "S040",
+   "note": "# after attributes is not a comment",
+   "ref": {
+    "a.md": {
+     "diff": "value:md"
+    },
+    "a.txt": {}
+   },
+   "warnings": [
+    "# is not a valid attribute name: .gitattributes:1"
+   ]
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "bad[name",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "bad[name",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "cls": "R",
+     "status": "ERR: invalid attribute name"
+    },
+    "pygit2": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "bad[name",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.md diff=md\n*.txt bad[name\n*.log diff=log\n"
+   },
+   "group": "S",
+   "id": "S043",
+   "note": "invalid attribute name on one line",
+   "ref": {
+    "a.log": {
+     "diff": "value:log"
+    },
+    "a.md": {
+     "diff": "value:md"
+    },
+    "a.txt": {}
+   },
+   "warnings": [
+    "bad[name is not a valid attribute name: .gitattributes:2"
+   ]
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "bad]",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "diff",
+        null,
+        "value:ok"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "bad]",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "diff",
+        null,
+        "value:ok"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "cls": "R",
+     "status": "ERR: invalid attribute name"
+    },
+    "pygit2": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "bad]",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "diff",
+        null,
+        "value:ok"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.txt diff=ok bad]\n*.log diff=log\n"
+   },
+   "group": "S",
+   "id": "S044",
+   "note": "invalid name after a valid attribute",
+   "ref": {
+    "a.log": {
+     "diff": "value:log"
+    },
+    "a.txt": {}
+   },
+   "warnings": [
+    "bad] is not a valid attribute name: .gitattributes:1"
+   ]
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "",
+        null,
+        "value:v"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "",
+        null,
+        "value:v"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "cls": "R",
+     "status": "ERR: invalid attribute name"
+    }
+   },
+   "files": {
+    ".gitattributes": "*.txt =v\n*.log diff=log\n"
+   },
+   "group": "S",
+   "id": "S045",
+   "note": "empty attribute name",
+   "ref": {
+    "a.log": {
+     "diff": "value:log"
+    },
+    "a.txt": {}
+   },
+   "warnings": [
+    " is not a valid attribute name: .gitattributes:1"
+   ]
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.txt": [
+       [
+        "state",
+        "diff",
+        "value:x",
+        "value:y"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.txt": [
+       [
+        "state",
+        "diff",
+        "value:x",
+        "value:y"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "gix-attributes": {
+     "bad": {
+      "a.txt": [
+       [
+        "state",
+        "diff",
+        "value:x",
+        "value:y"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "a.txt": [
+       [
+        "state",
+        "diff",
+        "value:x",
+        "value:y"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.txt diff=x\u0000*.md diff=y\n"
+   },
+   "group": "S",
+   "id": "S048",
+   "note": "NUL byte inside a line",
+   "ref": {
+    "a.md": {},
+    "a.txt": {
+     "diff": "value:x"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "pygit2": {
+     "bad": {
+      "b.txt": [
+       [
+        "missing",
+        "diff",
+        "value:cont",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "a\\\nb.txt diff=cont\n"
+   },
+   "group": "S",
+   "id": "S049",
+   "note": "backslash at end of line is not a continuation",
+   "ref": {
+    "a": {},
+    "b.txt": {
+     "diff": "value:cont"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "!text",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "text",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "text",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.txt text\n*.txt !text\n"
+   },
+   "group": "V",
+   "id": "V052",
+   "note": "unspecified after set",
+   "ref": {
+    "a.txt": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "pygit2": {
+     "bad": {
+      "a.txt": [
+       [
+        "state",
+        "diff",
+        "value:",
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.txt diff=\n"
+   },
+   "group": "V",
+   "id": "V054",
+   "note": "empty value",
+   "ref": {
+    "a.txt": {
+     "diff": "value:"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.txt": [
+       [
+        "missing",
+        "diff",
+        "unset",
+        null
+       ],
+       [
+        "extra",
+        "diff=x",
+        null,
+        "unset"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.txt": [
+       [
+        "missing",
+        "diff",
+        "unset",
+        null
+       ],
+       [
+        "extra",
+        "diff=x",
+        null,
+        "unset"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "cls": "R",
+     "status": "ERR: invalid attribute name"
+    },
+    "pygit2": {
+     "bad": {
+      "a.txt": [
+       [
+        "state",
+        "diff",
+        "unset",
+        "value:x"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.txt -diff=x\n"
+   },
+   "group": "V",
+   "id": "V056",
+   "note": "unset with a value",
+   "ref": {
+    "a.txt": {
+     "diff": "unset"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "!diff",
+        null,
+        "value:x"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "cls": "R",
+     "status": "ERR: invalid attribute name"
+    },
+    "pygit2": {
+     "bad": {
+      "a.txt": [
+       [
+        "extra",
+        "diff",
+        null,
+        "value:x"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.txt !diff=x\n"
+   },
+   "group": "V",
+   "id": "V057",
+   "note": "unspecified with a value",
+   "ref": {
+    "a.txt": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.png": [
+       [
+        "missing",
+        "diff",
+        "unset",
+        null
+       ],
+       [
+        "missing",
+        "merge",
+        "unset",
+        null
+       ],
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.png": [
+       [
+        "missing",
+        "merge",
+        "unset",
+        null
+       ],
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "a.png": [
+       [
+        "missing",
+        "diff",
+        "unset",
+        null
+       ],
+       [
+        "missing",
+        "merge",
+        "unset",
+        null
+       ],
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.png binary\n"
+   },
+   "group": "M",
+   "id": "M062",
+   "note": "built-in binary macro",
+   "ref": {
+    "a.png": {
+     "binary": "set",
+     "diff": "unset",
+     "merge": "unset",
+     "text": "unset"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.png": [
+       [
+        "missing",
+        "merge",
+        "unset",
+        null
+       ],
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.png": [
+       [
+        "missing",
+        "merge",
+        "unset",
+        null
+       ],
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "a.png": [
+       [
+        "missing",
+        "merge",
+        "unset",
+        null
+       ],
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.png binary\n*.png diff\n"
+   },
+   "group": "M",
+   "id": "M063",
+   "note": "set diff after binary",
+   "ref": {
+    "a.png": {
+     "binary": "set",
+     "diff": "set",
+     "merge": "unset",
+     "text": "unset"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.png": [
+       [
+        "state",
+        "diff",
+        "unset",
+        "set"
+       ],
+       [
+        "missing",
+        "merge",
+        "unset",
+        null
+       ],
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.png": [
+       [
+        "missing",
+        "merge",
+        "unset",
+        null
+       ],
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "a.png": [
+       [
+        "state",
+        "diff",
+        "unset",
+        "set"
+       ],
+       [
+        "missing",
+        "merge",
+        "unset",
+        null
+       ],
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.png diff\n*.png binary\n"
+   },
+   "group": "M",
+   "id": "M064",
+   "note": "binary after diff",
+   "ref": {
+    "a.png": {
+     "binary": "set",
+     "diff": "unset",
+     "merge": "unset",
+     "text": "unset"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "a.png": [
+       [
+        "extra",
+        "!binary",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "binary",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "diff",
+        null,
+        "unset"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "a.png": [
+       [
+        "extra",
+        "binary",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "pygit2": {
+     "bad": {
+      "a.png": [
+       [
+        "extra",
+        "diff",
+        null,
+        "unset"
+       ],
+       [
+        "extra",
+        "merge",
+        null,
+        "unset"
+       ],
+       [
+        "extra",
+        "text",
+        null,
+        "unset"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.png binary\n*.png !binary\n"
+   },
+   "group": "M",
+   "id": "M066",
+   "note": "unspecify a macro",
+   "ref": {
+    "a.png": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.m": [
+       [
+        "missing",
+        "diff",
+        "value:mine",
+        null
+       ],
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.m": [
+       [
+        "missing",
+        "diff",
+        "value:mine",
+        null
+       ],
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "[attr]mine -text diff=mine\n*.m mine\n"
+   },
+   "group": "M",
+   "id": "M067",
+   "note": "custom macro",
+   "ref": {
+    "a.m": {
+     "diff": "value:mine",
+     "mine": "set",
+     "text": "unset"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.m": [
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.m": [
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "pygit2": {
+     "bad": {
+      "a.m": [
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.m mine\n[attr]mine -text\n"
+   },
+   "group": "M",
+   "id": "M068",
+   "note": "macro defined after use",
+   "ref": {
+    "a.m": {
+     "mine": "set",
+     "text": "unset"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.png": [
+       [
+        "missing",
+        "diff",
+        "set",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.png": [
+       [
+        "state",
+        "diff",
+        "set",
+        "unset"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "[attr]binary diff\n*.png binary\n"
+   },
+   "group": "M",
+   "id": "M069",
+   "note": "redefine binary",
+   "ref": {
+    "a.png": {
+     "binary": "set",
+     "diff": "set"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "f.x": [
+       [
+        "missing",
+        "b",
+        "set",
+        null
+       ],
+       [
+        "missing",
+        "diff",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "f.x": [
+       [
+        "missing",
+        "b",
+        "set",
+        null
+       ],
+       [
+        "missing",
+        "diff",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "f.x": [
+       [
+        "missing",
+        "diff",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "pygit2": {
+     "bad": {
+      "f.x": [
+       [
+        "missing",
+        "diff",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "[attr]a b\n[attr]b -diff\n*.x a\n"
+   },
+   "group": "M",
+   "id": "M070",
+   "note": "macro expanding to another macro",
+   "ref": {
+    "f.x": {
+     "a": "set",
+     "b": "set",
+     "diff": "unset"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "f.x": [
+       [
+        "missing",
+        "b",
+        "set",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "f.x": [
+       [
+        "missing",
+        "b",
+        "set",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "[attr]a b\n[attr]b a\n*.x a\n"
+   },
+   "group": "M",
+   "id": "M071",
+   "note": "macro cycle",
+   "ref": {
+    "f.x": {
+     "a": "set",
+     "b": "set"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.txt": [
+       [
+        "missing",
+        "diff",
+        "value:z",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.txt": [
+       [
+        "missing",
+        "diff",
+        "value:z",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "a.txt": [
+       [
+        "state",
+        "merge",
+        "set",
+        "unset"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "[attr]z -merge diff=z\n*.txt z\n*.txt merge\n"
+   },
+   "group": "M",
+   "id": "M072",
+   "note": "plain attribute after macro",
+   "ref": {
+    "a.txt": {
+     "diff": "value:z",
+     "merge": "set",
+     "z": "set"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.txt": [
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.txt": [
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "[attr]m -text\n*.txt m m\n"
+   },
+   "group": "M",
+   "id": "M073",
+   "note": "macro listed twice",
+   "ref": {
+    "a.txt": {
+     "m": "set",
+     "text": "unset"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.c": [
+       [
+        "extra",
+        "[attr]x",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.c": [
+       [
+        "extra",
+        "[attr]x",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "cls": "R",
+     "status": "ERR: invalid attribute name"
+    },
+    "pygit2": {
+     "bad": {
+      "a.c": [
+       [
+        "extra",
+        "[attr]x",
+        null,
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.c [attr]x\n"
+   },
+   "group": "M",
+   "id": "M074",
+   "note": "[attr] used as an attribute name",
+   "ref": {
+    "a.c": {}
+   },
+   "warnings": [
+    "[attr]x is not a valid attribute name: .gitattributes:1"
+   ]
+  },
+  {
+   "dev": {
+    "go-git": {
+     "cls": "R",
+     "status": "ERR: invalid attribute name"
+    }
+   },
+   "files": {
+    ".gitattributes": "[attr] sp -diff\n*.c sp\n"
+   },
+   "group": "M",
+   "id": "M075",
+   "note": "space after [attr]",
+   "ref": {
+    "a.c": {
+     "sp": "set"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "cls": "R",
+     "status": "ERR: invalid attribute name"
+    }
+   },
+   "files": {
+    ".gitattributes": "[attr]Bad=1 -diff\n*.c Bad\n"
+   },
+   "group": "M",
+   "id": "M076",
+   "note": "invalid macro name",
+   "ref": {
+    "a.c": {
+     "Bad": "set"
+    }
+   },
+   "warnings": [
+    "Bad=1 is not a valid attribute name: .gitattributes:1"
+   ]
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "sub/a.x": [
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "sub/a.x": [
+       [
+        "missing",
+        "m",
+        "set",
+        null
+       ],
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "[attr]m -text\n",
+    "sub/.gitattributes": "*.x m\n"
+   },
+   "group": "M",
+   "id": "M077",
+   "note": "root macro used in a subdirectory file",
+   "ref": {
+    "sub/a.x": {
+     "m": "set",
+     "text": "unset"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "sub/b.c": [
+       [
+        "state",
+        "diff",
+        "value:java",
+        "value:root"
+       ]
+      ],
+      "sub/c.s": [
+       [
+        "missing",
+        "subm",
+        "set",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "cls": "R",
+     "status": "ERR: macro not allowed"
+    }
+   },
+   "files": {
+    ".gitattributes": "*.c diff=root\n",
+    "sub/.gitattributes": "*.c diff=java\n[attr]subm -diff\n*.s subm\n"
+   },
+   "group": "M",
+   "id": "M078",
+   "note": "macro in a subdirectory file is not allowed",
+   "ref": {
+    "a.c": {
+     "diff": "value:root"
+    },
+    "sub/b.c": {
+     "diff": "value:java"
+    },
+    "sub/c.s": {
+     "subm": "set"
+    }
+   },
+   "warnings": [
+    "[attr]subm -diff not allowed: sub/.gitattributes:2"
+   ]
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "sub/b.c": [
+       [
+        "state",
+        "diff",
+        "value:java",
+        "value:root"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "cls": "R",
+     "status": "ERR: macro not allowed"
+    }
+   },
+   "files": {
+    ".gitattributes": "*.c diff=root\n",
+    "sub/.gitattributes": "[attr]subm -diff\n*.c diff=java\n"
+   },
+   "group": "M",
+   "id": "M079",
+   "note": "disallowed macro on the first line of a subdirectory file",
+   "ref": {
+    "a.c": {
+     "diff": "value:root"
+    },
+    "sub/b.c": {
+     "diff": "value:java"
+    }
+   },
+   "warnings": [
+    "[attr]subm -diff not allowed: sub/.gitattributes:1"
+   ]
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a.x": [
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a.x": [
+       [
+        "missing",
+        "text",
+        "unset",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".git/info/attributes": "[attr]m -text\n",
+    ".gitattributes": "*.x m\n"
+   },
+   "group": "M",
+   "id": "M080",
+   "note": "macro defined in info/attributes",
+   "ref": {
+    "a.x": {
+     "m": "set",
+     "text": "unset"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "sub/a.txt": [
+       [
+        "state",
+        "diff",
+        "value:sub",
+        "value:root"
+       ]
+      ],
+      "sub/d/a.txt": [
+       [
+        "state",
+        "diff",
+        "value:sub",
+        "value:root"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "sub/a.txt": [
+       [
+        "state",
+        "diff",
+        "value:sub",
+        "value:root"
+       ]
+      ],
+      "sub/d/a.txt": [
+       [
+        "state",
+        "diff",
+        "value:sub",
+        "value:root"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.txt diff=root\n",
+    "sub/.gitattributes": "*.txt diff=sub\n"
+   },
+   "group": "N",
+   "id": "N081",
+   "note": "deeper file wins",
+   "ref": {
+    "a.txt": {
+     "diff": "value:root"
+    },
+    "sub/a.txt": {
+     "diff": "value:sub"
+    },
+    "sub/d/a.txt": {
+     "diff": "value:sub"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "sub/a.txt": [
+       [
+        "state",
+        "diff",
+        "value:sub",
+        "value:root"
+       ]
+      ],
+      "sub/deep/a.txt": [
+       [
+        "state",
+        "diff",
+        "value:deep",
+        "value:root"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "sub/a.txt": [
+       [
+        "state",
+        "diff",
+        "value:sub",
+        "value:root"
+       ]
+      ],
+      "sub/deep/a.txt": [
+       [
+        "state",
+        "diff",
+        "value:deep",
+        "value:root"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.txt diff=root\n",
+    "sub/.gitattributes": "*.txt diff=sub\n",
+    "sub/deep/.gitattributes": "*.txt diff=deep\n"
+   },
+   "group": "N",
+   "id": "N082",
+   "note": "three levels",
+   "ref": {
+    "a.txt": {
+     "diff": "value:root"
+    },
+    "sub/a.txt": {
+     "diff": "value:sub"
+    },
+    "sub/deep/a.txt": {
+     "diff": "value:deep"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "sub/a.txt": [
+       [
+        "state",
+        "diff",
+        "set",
+        "value:root"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "sub/a.txt": [
+       [
+        "state",
+        "diff",
+        "set",
+        "value:root"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "sub/*.txt diff=root\n",
+    "sub/.gitattributes": "*.txt diff\n"
+   },
+   "group": "N",
+   "id": "N083",
+   "note": "specific root line vs general sub line",
+   "ref": {
+    "sub/a.txt": {
+     "diff": "set"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "sub/a.md": [
+       [
+        "extra",
+        "diff",
+        null,
+        "value:root"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "sub/a.md": [
+       [
+        "extra",
+        "diff",
+        null,
+        "value:root"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.md diff=root\n",
+    "sub/.gitattributes": "*.md !diff\n"
+   },
+   "group": "N",
+   "id": "N084",
+   "note": "subdirectory unspecifies",
+   "ref": {
+    "sub/a.md": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "sub/a.md": [
+       [
+        "state",
+        "text",
+        "set",
+        "unset"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "sub/a.md": [
+       [
+        "state",
+        "text",
+        "set",
+        "unset"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "* -text\n",
+    "sub/.gitattributes": "*.md text\n"
+   },
+   "group": "N",
+   "id": "N085",
+   "note": "subdirectory re-sets",
+   "ref": {
+    "a.md": {
+     "text": "unset"
+    },
+    "sub/a.md": {
+     "text": "set"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "sub/a.txt": [
+       [
+        "missing",
+        "diff",
+        "value:sub",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    "sub/.gitattributes": "*.txt diff=sub\n"
+   },
+   "group": "N",
+   "id": "N086",
+   "note": "subdirectory file scope",
+   "ref": {
+    "a.txt": {},
+    "other/a.txt": {},
+    "sub/a.txt": {
+     "diff": "value:sub"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "sub/deep/a.txt": [
+       [
+        "missing",
+        "diff",
+        "value:sd",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    "sub/.gitattributes": "deep/*.txt diff=sd\n"
+   },
+   "group": "N",
+   "id": "N087",
+   "note": "slash pattern relative to its directory",
+   "ref": {
+    "deep/a.txt": {},
+    "sub/deep/a.txt": {
+     "diff": "value:sd"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "sub/x.txt": [
+       [
+        "missing",
+        "diff",
+        "value:anch",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    "sub/.gitattributes": "/x.txt diff=anch\n"
+   },
+   "group": "N",
+   "id": "N088",
+   "note": "leading slash anchors to the subdirectory",
+   "ref": {
+    "sub/d/x.txt": {},
+    "sub/x.txt": {
+     "diff": "value:anch"
+    },
+    "x.txt": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "sub/d/x.txt": [
+       [
+        "missing",
+        "diff",
+        "value:dd",
+        null
+       ]
+      ],
+      "sub/x.txt": [
+       [
+        "missing",
+        "diff",
+        "value:dd",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    "sub/.gitattributes": "**/x.txt diff=dd\n"
+   },
+   "group": "N",
+   "id": "N089",
+   "note": "leading **/ inside a subdirectory",
+   "ref": {
+    "sub/d/x.txt": {
+     "diff": "value:dd"
+    },
+    "sub/x.txt": {
+     "diff": "value:dd"
+    },
+    "x.txt": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "a/x.c": [
+       [
+        "missing",
+        "diff",
+        "value:a",
+        null
+       ]
+      ],
+      "ab/x.c": [
+       [
+        "missing",
+        "diff",
+        "value:ab",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    "a/.gitattributes": "*.c diff=a\n",
+    "ab/.gitattributes": "*.c diff=ab\n"
+   },
+   "group": "N",
+   "id": "N090",
+   "note": "sibling directories with a common prefix",
+   "ref": {
+    "a/x.c": {
+     "diff": "value:a"
+    },
+    "ab/x.c": {
+     "diff": "value:ab"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "bad": {},
+     "cls": "E",
+     "err": {
+      "docs/docs/x": "PANIC: runtime error: index out of range [0] with length 0"
+     }
+    }
+   },
+   "files": {
+    "docs/.gitattributes": "docs/ export-ignore\n"
+   },
+   "group": "N",
+   "id": "N091",
+   "note": "directory pattern inside its own directory",
+   "ref": {
+    "docs/docs/x": {},
+    "docs/x": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "Sub/a.txt": [
+       [
+        "state",
+        "diff",
+        "value:Sub",
+        "value:root"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "Sub/a.txt": [
+       [
+        "state",
+        "diff",
+        "value:Sub",
+        "value:root"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "*.txt diff=root\n",
+    "Sub/.gitattributes": "*.txt diff=Sub\n"
+   },
+   "group": "N",
+   "id": "N092",
+   "note": "directory name case",
+   "ref": {
+    "Sub/a.txt": {
+     "diff": "value:Sub"
+    },
+    "sub/a.txt": {
+     "diff": "value:root"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "bad": {
+      "a.md": [
+       [
+        "state",
+        "diff",
+        "value:info",
+        "value:root"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".git/info/attributes": "*.md diff=info\n",
+    ".gitattributes": "*.md diff=root\n"
+   },
+   "group": "I",
+   "id": "I093",
+   "note": "info beats top-level",
+   "ref": {
+    "a.md": {
+     "diff": "value:info"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "bad": {
+      "sub/a.md": [
+       [
+        "state",
+        "diff",
+        "value:info",
+        "value:sub"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".git/info/attributes": "*.md diff=info\n",
+    "sub/.gitattributes": "*.md diff=sub\n"
+   },
+   "group": "I",
+   "id": "I094",
+   "note": "info beats subdirectory",
+   "ref": {
+    "sub/a.md": {
+     "diff": "value:info"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-git": {
+     "bad": {
+      "a.txt": [
+       [
+        "state",
+        "text",
+        "unset",
+        "set"
+       ]
+      ],
+      "d/a.txt": [
+       [
+        "state",
+        "text",
+        "unset",
+        "set"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".git/info/attributes": "* -text\n",
+    ".gitattributes": "*.txt text\n"
+   },
+   "group": "I",
+   "id": "I095",
+   "note": "info unsets everything",
+   "ref": {
+    "a.txt": {
+     "text": "unset"
+    },
+    "d/a.txt": {
+     "text": "unset"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "bad": {
+      "sub/d/a.txt": [
+       [
+        "missing",
+        "diff",
+        "value:sub",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "sub/a.txt": [
+       [
+        "state",
+        "diff",
+        "value:info",
+        "value:sub"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".git/info/attributes": "sub/*.txt diff=info\n",
+    "sub/.gitattributes": "*.txt diff=sub\n"
+   },
+   "group": "I",
+   "id": "I096",
+   "note": "info pattern with a slash",
+   "ref": {
+    "sub/a.txt": {
+     "diff": "value:info"
+    },
+    "sub/d/a.txt": {
+     "diff": "value:sub"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "quoted name.txt": [
+       [
+        "missing",
+        "diff",
+        "value:q",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "pygit2": {
+     "bad": {
+      "quoted name.txt": [
+       [
+        "missing",
+        "diff",
+        "value:q",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "\"quoted name.txt\" diff=q\n"
+   },
+   "group": "Q",
+   "id": "Q098",
+   "note": "quoted pattern with a space",
+   "ref": {
+    "quoted name.txt": {
+     "diff": "value:q"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a\tb.txt": [
+       [
+        "missing",
+        "diff",
+        "value:tab",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "go-git": {
+     "bad": {
+      "a\tb.txt": [
+       [
+        "missing",
+        "diff",
+        "value:tab",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "pygit2": {
+     "bad": {
+      "a\tb.txt": [
+       [
+        "missing",
+        "diff",
+        "value:tab",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "\"a\\tb.txt\" diff=tab\n"
+   },
+   "group": "Q",
+   "id": "Q099",
+   "note": "C escape \\t in quoted pattern",
+   "ref": {
+    "a\tb.txt": {
+     "diff": "value:tab"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a\"b.txt": [
+       [
+        "missing",
+        "diff",
+        "value:qq",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "pygit2": {
+     "bad": {
+      "a\"b.txt": [
+       [
+        "missing",
+        "diff",
+        "value:qq",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "\"a\\\"b.txt\" diff=qq\n"
+   },
+   "group": "Q",
+   "id": "Q100",
+   "note": "escaped quote in quoted pattern",
+   "ref": {
+    "a\"b.txt": {
+     "diff": "value:qq"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "é.txt": [
+       [
+        "missing",
+        "diff",
+        "value:oct",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "cls": "R",
+     "status": "ERR: TypeError: Cannot read properties of undefined (reading 'replace')"
+    },
+    "go-git": {
+     "bad": {
+      "é.txt": [
+       [
+        "missing",
+        "diff",
+        "value:oct",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "pygit2": {
+     "bad": {
+      "é.txt": [
+       [
+        "missing",
+        "diff",
+        "value:oct",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "\"\\303\\251.txt\" diff=oct\n"
+   },
+   "group": "Q",
+   "id": "Q101",
+   "note": "octal escapes",
+   "ref": {
+    "é.txt": {
+     "diff": "value:oct"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "*.txt": [
+       [
+        "missing",
+        "diff",
+        "value:qlit",
+        null
+       ]
+      ],
+      "a.txt": [
+       [
+        "missing",
+        "diff",
+        "value:qlit",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "pygit2": {
+     "bad": {
+      "*.txt": [
+       [
+        "missing",
+        "diff",
+        "value:qlit",
+        null
+       ]
+      ],
+      "a.txt": [
+       [
+        "missing",
+        "diff",
+        "value:qlit",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "\"*.txt\" diff=qlit\n"
+   },
+   "group": "Q",
+   "id": "Q102",
+   "note": "quoted glob still globs",
+   "ref": {
+    "*.txt": {
+     "diff": "value:qlit"
+    },
+    "a.txt": {
+     "diff": "value:qlit"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a b/c.txt": [
+       [
+        "missing",
+        "diff",
+        "value:x",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "pygit2": {
+     "bad": {
+      "a b/c.txt": [
+       [
+        "missing",
+        "diff",
+        "value:x",
+        null
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "\"a b/c.txt\" diff=x\n"
+   },
+   "group": "Q",
+   "id": "Q103",
+   "note": "quoted pattern with a slash",
+   "ref": {
+    "a b/c.txt": {
+     "diff": "value:x"
+    },
+    "c.txt": {}
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "git-attributes (npm)": {
+     "cls": "R",
+     "status": "ERR: TypeError: Cannot read properties of null (reading '0')"
+    }
+   },
+   "files": {
+    ".gitattributes": "\"unterminated diff=q\n*.log diff=log\n"
+   },
+   "group": "Q",
+   "id": "Q104",
+   "note": "unterminated quote",
+   "ref": {
+    "\"unterminated": {
+     "diff": "value:q"
+    },
+    "a.log": {
+     "diff": "value:log"
+    }
+   },
+   "warnings": []
+  },
+  {
+   "dev": {
+    "dulwich": {
+     "bad": {
+      "a\\": [
+       [
+        "extra",
+        "b.txt",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "diff",
+        null,
+        "value:bs"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "git-attributes (npm)": {
+     "bad": {
+      "a\\": [
+       [
+        "extra",
+        "b.txt",
+        null,
+        "set"
+       ],
+       [
+        "extra",
+        "diff",
+        null,
+        "value:bs"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    },
+    "pygit2": {
+     "bad": {
+      "a b.txt": [
+       [
+        "extra",
+        "diff",
+        null,
+        "value:bs"
+       ]
+      ]
+     },
+     "cls": "W",
+     "err": {}
+    }
+   },
+   "files": {
+    ".gitattributes": "a\\ b.txt diff=bs\n"
+   },
+   "group": "Q",
+   "id": "Q105",
+   "note": "backslash-space is not an escape in attribute files",
+   "ref": {
+    "a b.txt": {},
+    "a\\": {}
+   },
+   "warnings": []
+  }
+ ],
+ "difference_kinds": {
+  "dulwich": {
+   "extra": 12,
+   "missing": 27,
+   "state": 2
+  },
+  "git-attributes (npm)": {
+   "extra": 24,
+   "missing": 28,
+   "state": 11
+  },
+  "gix-attributes": {
+   "state": 1
+  },
+  "go-git": {
+   "extra": 4,
+   "missing": 19,
+   "state": 18
+  },
+  "pygit2": {
+   "extra": 13,
+   "missing": 10,
+   "state": 2
+  }
+ },
+ "path_classes": {
+  "dulwich": {
+   "A": 164,
+   "W": 28
+  },
+  "git-attributes (npm)": {
+   "A": 141,
+   "R": 3,
+   "W": 48
+  },
+  "gix-attributes": {
+   "A": 191,
+   "W": 1
+  },
+  "go-git": {
+   "A": 134,
+   "E": 3,
+   "R": 19,
+   "W": 36
+  },
+  "pygit2": {
+   "A": 170,
+   "W": 22
+  }
+ },
+ "paths": 192,
+ "per_group": {
+  "I": {
+   "cases": 5,
+   "dulwich": 5,
+   "git-attributes (npm)": 4,
+   "gix-attributes": 5,
+   "go-git": 1,
+   "pygit2": 5
+  },
+  "M": {
+   "cases": 19,
+   "dulwich": 6,
+   "git-attributes (npm)": 3,
+   "gix-attributes": 19,
+   "go-git": 8,
+   "pygit2": 15
+  },
+  "N": {
+   "cases": 12,
+   "dulwich": 12,
+   "git-attributes (npm)": 1,
+   "gix-attributes": 12,
+   "go-git": 5,
+   "pygit2": 12
+  },
+  "P": {
+   "cases": 31,
+   "dulwich": 31,
+   "git-attributes (npm)": 27,
+   "gix-attributes": 31,
+   "go-git": 22,
+   "pygit2": 29
+  },
+  "Q": {
+   "cases": 9,
+   "dulwich": 2,
+   "git-attributes (npm)": 6,
+   "gix-attributes": 9,
+   "go-git": 7,
+   "pygit2": 2
+  },
+  "S": {
+   "cases": 18,
+   "dulwich": 12,
+   "git-attributes (npm)": 13,
+   "gix-attributes": 17,
+   "go-git": 12,
+   "pygit2": 14
+  },
+  "V": {
+   "cases": 12,
+   "dulwich": 11,
+   "git-attributes (npm)": 9,
+   "gix-attributes": 12,
+   "go-git": 9,
+   "pygit2": 9
+  }
+ }
+}

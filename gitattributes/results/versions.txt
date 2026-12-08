@@ -1,0 +1,7 @@
+git: 2.47.3
+dulwich: 1.2.22
+pygit2: 1.21.0 libgit2 1.9.7
+go-git: v5.19.4
+gix-attributes: 0.38.0
+git-attributes (npm): 1.0.1 (minimatch 9.0.9)
+go: go1.27.3 node: v24.22.1 toolchain: 1.100.1 python: 3.13.5

@@ -1,0 +1,5241 @@
+{
+"I093": {
+"dulwich": {
+"results": {
+"a.md": {
+"diff": "value:info"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.md": {
+"diff": "value:info"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.md": {
+"diff": "value:info"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.md": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.md": {
+"diff": "value:info"
+}
+},
+"status": "ok"
+}
+},
+"I094": {
+"dulwich": {
+"results": {
+"sub/a.md": {
+"diff": "value:info"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"sub/a.md": {
+"diff": "value:info"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"sub/a.md": {
+"diff": "value:info"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"sub/a.md": {
+"diff": "value:sub"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"sub/a.md": {
+"diff": "value:info"
+}
+},
+"status": "ok"
+}
+},
+"I095": {
+"dulwich": {
+"results": {
+"a.txt": {
+"text": "unset"
+},
+"d/a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"text": "unset"
+},
+"d/a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"text": "unset"
+},
+"d/a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"text": "set"
+},
+"d/a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"text": "unset"
+},
+"d/a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+}
+},
+"I096": {
+"dulwich": {
+"results": {
+"sub/a.txt": {
+"diff": "value:info"
+},
+"sub/d/a.txt": {
+"diff": "value:sub"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"sub/a.txt": {
+"diff": "value:info"
+},
+"sub/d/a.txt": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"sub/a.txt": {
+"diff": "value:info"
+},
+"sub/d/a.txt": {
+"diff": "value:sub"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"sub/a.txt": {
+"diff": "value:sub"
+},
+"sub/d/a.txt": {
+"diff": "value:sub"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"sub/a.txt": {
+"diff": "value:info"
+},
+"sub/d/a.txt": {
+"diff": "value:sub"
+}
+},
+"status": "ok"
+}
+},
+"I097": {
+"dulwich": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+}
+},
+"M062": {
+"dulwich": {
+"results": {
+"a.png": {
+"binary": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "unset"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "unset",
+"merge": "unset",
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.png": {
+"binary": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "unset",
+"merge": "unset",
+"text": "unset"
+}
+},
+"status": "ok"
+}
+},
+"M063": {
+"dulwich": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "set",
+"merge": "unset",
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "set",
+"merge": "unset",
+"text": "unset"
+}
+},
+"status": "ok"
+}
+},
+"M064": {
+"dulwich": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "unset"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "unset",
+"merge": "unset",
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "unset",
+"merge": "unset",
+"text": "unset"
+}
+},
+"status": "ok"
+}
+},
+"M065": {
+"dulwich": {
+"results": {
+"a.png": {
+"binary": "unset"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.png": {
+"binary": "unset"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.png": {
+"binary": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.png": {
+"binary": "unset"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.png": {
+"binary": "unset"
+}
+},
+"status": "ok"
+}
+},
+"M066": {
+"dulwich": {
+"results": {
+"a.png": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.png": {
+"!binary": "set",
+"binary": "set",
+"diff": "unset"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.png": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.png": {
+"binary": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.png": {
+"diff": "unset",
+"merge": "unset",
+"text": "unset"
+}
+},
+"status": "ok"
+}
+},
+"M067": {
+"dulwich": {
+"results": {
+"a.m": {
+"mine": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.m": {
+"mine": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.m": {
+"diff": "value:mine",
+"mine": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.m": {
+"diff": "value:mine",
+"mine": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.m": {
+"diff": "value:mine",
+"mine": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+}
+},
+"M068": {
+"dulwich": {
+"results": {
+"a.m": {
+"mine": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.m": {
+"mine": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.m": {
+"mine": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.m": {
+"mine": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.m": {
+"mine": "set"
+}
+},
+"status": "ok"
+}
+},
+"M069": {
+"dulwich": {
+"results": {
+"a.png": {
+"binary": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "unset"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.png": {
+"binary": "set",
+"diff": "set"
+}
+},
+"status": "ok"
+}
+},
+"M070": {
+"dulwich": {
+"results": {
+"f.x": {
+"a": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"f.x": {
+"a": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"f.x": {
+"a": "set",
+"b": "set",
+"diff": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"f.x": {
+"a": "set",
+"b": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"f.x": {
+"a": "set",
+"b": "set"
+}
+},
+"status": "ok"
+}
+},
+"M071": {
+"dulwich": {
+"results": {
+"f.x": {
+"a": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"f.x": {
+"a": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"f.x": {
+"a": "set",
+"b": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"f.x": {
+"a": "set",
+"b": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"f.x": {
+"a": "set",
+"b": "set"
+}
+},
+"status": "ok"
+}
+},
+"M072": {
+"dulwich": {
+"results": {
+"a.txt": {
+"merge": "set",
+"z": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"merge": "set",
+"z": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "value:z",
+"merge": "set",
+"z": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "value:z",
+"merge": "unset",
+"z": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:z",
+"merge": "set",
+"z": "set"
+}
+},
+"status": "ok"
+}
+},
+"M073": {
+"dulwich": {
+"results": {
+"a.txt": {
+"m": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"m": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"m": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"m": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"m": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+}
+},
+"M074": {
+"dulwich": {
+"results": {
+"a.c": {
+"[attr]x": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.c": {
+"[attr]x": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.c": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {},
+"status": "ERR: invalid attribute name"
+},
+"pygit2": {
+"results": {
+"a.c": {
+"[attr]x": "set"
+}
+},
+"status": "ok"
+}
+},
+"M075": {
+"dulwich": {
+"results": {
+"a.c": {
+"sp": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.c": {
+"sp": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.c": {
+"sp": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {},
+"status": "ERR: invalid attribute name"
+},
+"pygit2": {
+"results": {
+"a.c": {
+"sp": "set"
+}
+},
+"status": "ok"
+}
+},
+"M076": {
+"dulwich": {
+"results": {
+"a.c": {
+"Bad": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.c": {
+"Bad": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.c": {
+"Bad": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {},
+"status": "ERR: invalid attribute name"
+},
+"pygit2": {
+"results": {
+"a.c": {
+"Bad": "set"
+}
+},
+"status": "ok"
+}
+},
+"M077": {
+"dulwich": {
+"results": {
+"sub/a.x": {
+"m": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"sub/a.x": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"sub/a.x": {
+"m": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"sub/a.x": {
+"m": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"sub/a.x": {
+"m": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+}
+},
+"M078": {
+"dulwich": {
+"results": {
+"a.c": {
+"diff": "value:root"
+},
+"sub/b.c": {
+"diff": "value:java"
+},
+"sub/c.s": {
+"subm": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.c": {
+"diff": "value:root"
+},
+"sub/b.c": {
+"diff": "value:root"
+},
+"sub/c.s": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.c": {
+"diff": "value:root"
+},
+"sub/b.c": {
+"diff": "value:java"
+},
+"sub/c.s": {
+"subm": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {},
+"status": "ERR: macro not allowed"
+},
+"pygit2": {
+"results": {
+"a.c": {
+"diff": "value:root"
+},
+"sub/b.c": {
+"diff": "value:java"
+},
+"sub/c.s": {
+"subm": "set"
+}
+},
+"status": "ok"
+}
+},
+"M079": {
+"dulwich": {
+"results": {
+"a.c": {
+"diff": "value:root"
+},
+"sub/b.c": {
+"diff": "value:java"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.c": {
+"diff": "value:root"
+},
+"sub/b.c": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.c": {
+"diff": "value:root"
+},
+"sub/b.c": {
+"diff": "value:java"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {},
+"status": "ERR: macro not allowed"
+},
+"pygit2": {
+"results": {
+"a.c": {
+"diff": "value:root"
+},
+"sub/b.c": {
+"diff": "value:java"
+}
+},
+"status": "ok"
+}
+},
+"M080": {
+"dulwich": {
+"results": {
+"a.x": {
+"m": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.x": {
+"m": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.x": {
+"m": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.x": {
+"m": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.x": {
+"m": "set",
+"text": "unset"
+}
+},
+"status": "ok"
+}
+},
+"N081": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:sub"
+},
+"sub/d/a.txt": {
+"diff": "value:sub"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:root"
+},
+"sub/d/a.txt": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:sub"
+},
+"sub/d/a.txt": {
+"diff": "value:sub"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:root"
+},
+"sub/d/a.txt": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:sub"
+},
+"sub/d/a.txt": {
+"diff": "value:sub"
+}
+},
+"status": "ok"
+}
+},
+"N082": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:sub"
+},
+"sub/deep/a.txt": {
+"diff": "value:deep"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:root"
+},
+"sub/deep/a.txt": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:sub"
+},
+"sub/deep/a.txt": {
+"diff": "value:deep"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:root"
+},
+"sub/deep/a.txt": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:sub"
+},
+"sub/deep/a.txt": {
+"diff": "value:deep"
+}
+},
+"status": "ok"
+}
+},
+"N083": {
+"dulwich": {
+"results": {
+"sub/a.txt": {
+"diff": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"sub/a.txt": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"sub/a.txt": {
+"diff": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"sub/a.txt": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"sub/a.txt": {
+"diff": "set"
+}
+},
+"status": "ok"
+}
+},
+"N084": {
+"dulwich": {
+"results": {
+"sub/a.md": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"sub/a.md": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"sub/a.md": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"sub/a.md": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"sub/a.md": {}
+},
+"status": "ok"
+}
+},
+"N085": {
+"dulwich": {
+"results": {
+"a.md": {
+"text": "unset"
+},
+"sub/a.md": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.md": {
+"text": "unset"
+},
+"sub/a.md": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.md": {
+"text": "unset"
+},
+"sub/a.md": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.md": {
+"text": "unset"
+},
+"sub/a.md": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.md": {
+"text": "unset"
+},
+"sub/a.md": {
+"text": "set"
+}
+},
+"status": "ok"
+}
+},
+"N086": {
+"dulwich": {
+"results": {
+"a.txt": {},
+"other/a.txt": {},
+"sub/a.txt": {
+"diff": "value:sub"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {},
+"other/a.txt": {},
+"sub/a.txt": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {},
+"other/a.txt": {},
+"sub/a.txt": {
+"diff": "value:sub"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {},
+"other/a.txt": {},
+"sub/a.txt": {
+"diff": "value:sub"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {},
+"other/a.txt": {},
+"sub/a.txt": {
+"diff": "value:sub"
+}
+},
+"status": "ok"
+}
+},
+"N087": {
+"dulwich": {
+"results": {
+"deep/a.txt": {},
+"sub/deep/a.txt": {
+"diff": "value:sd"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"deep/a.txt": {},
+"sub/deep/a.txt": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"deep/a.txt": {},
+"sub/deep/a.txt": {
+"diff": "value:sd"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"deep/a.txt": {},
+"sub/deep/a.txt": {
+"diff": "value:sd"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"deep/a.txt": {},
+"sub/deep/a.txt": {
+"diff": "value:sd"
+}
+},
+"status": "ok"
+}
+},
+"N088": {
+"dulwich": {
+"results": {
+"sub/d/x.txt": {},
+"sub/x.txt": {
+"diff": "value:anch"
+},
+"x.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"sub/d/x.txt": {},
+"sub/x.txt": {},
+"x.txt": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"sub/d/x.txt": {},
+"sub/x.txt": {
+"diff": "value:anch"
+},
+"x.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"sub/d/x.txt": {},
+"sub/x.txt": {
+"diff": "value:anch"
+},
+"x.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"sub/d/x.txt": {},
+"sub/x.txt": {
+"diff": "value:anch"
+},
+"x.txt": {}
+},
+"status": "ok"
+}
+},
+"N089": {
+"dulwich": {
+"results": {
+"sub/d/x.txt": {
+"diff": "value:dd"
+},
+"sub/x.txt": {
+"diff": "value:dd"
+},
+"x.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"sub/d/x.txt": {},
+"sub/x.txt": {},
+"x.txt": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"sub/d/x.txt": {
+"diff": "value:dd"
+},
+"sub/x.txt": {
+"diff": "value:dd"
+},
+"x.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"sub/d/x.txt": {
+"diff": "value:dd"
+},
+"sub/x.txt": {
+"diff": "value:dd"
+},
+"x.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"sub/d/x.txt": {
+"diff": "value:dd"
+},
+"sub/x.txt": {
+"diff": "value:dd"
+},
+"x.txt": {}
+},
+"status": "ok"
+}
+},
+"N090": {
+"dulwich": {
+"results": {
+"a/x.c": {
+"diff": "value:a"
+},
+"ab/x.c": {
+"diff": "value:ab"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a/x.c": {},
+"ab/x.c": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a/x.c": {
+"diff": "value:a"
+},
+"ab/x.c": {
+"diff": "value:ab"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a/x.c": {
+"diff": "value:a"
+},
+"ab/x.c": {
+"diff": "value:ab"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a/x.c": {
+"diff": "value:a"
+},
+"ab/x.c": {
+"diff": "value:ab"
+}
+},
+"status": "ok"
+}
+},
+"N091": {
+"dulwich": {
+"results": {
+"docs/docs/x": {},
+"docs/x": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"docs/docs/x": {},
+"docs/x": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"docs/docs/x": {},
+"docs/x": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"docs/docs/x": {
+"__error__": "PANIC: runtime error: index out of range [0] with length 0"
+},
+"docs/x": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"docs/docs/x": {},
+"docs/x": {}
+},
+"status": "ok"
+}
+},
+"N092": {
+"dulwich": {
+"results": {
+"Sub/a.txt": {
+"diff": "value:Sub"
+},
+"sub/a.txt": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"Sub/a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"Sub/a.txt": {
+"diff": "value:Sub"
+},
+"sub/a.txt": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"Sub/a.txt": {
+"diff": "value:root"
+},
+"sub/a.txt": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"Sub/a.txt": {
+"diff": "value:Sub"
+},
+"sub/a.txt": {
+"diff": "value:root"
+}
+},
+"status": "ok"
+}
+},
+"P001": {
+"dulwich": {
+"results": {
+"a.txt": {
+"text": "set"
+},
+"a.txt.bak": {},
+"d/a.txt": {
+"text": "set"
+},
+"d/e/a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"text": "set"
+},
+"a.txt.bak": {},
+"d/a.txt": {
+"text": "set"
+},
+"d/e/a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"text": "set"
+},
+"a.txt.bak": {},
+"d/a.txt": {
+"text": "set"
+},
+"d/e/a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"text": "set"
+},
+"a.txt.bak": {},
+"d/a.txt": {
+"text": "set"
+},
+"d/e/a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"text": "set"
+},
+"a.txt.bak": {},
+"d/a.txt": {
+"text": "set"
+},
+"d/e/a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+}
+},
+"P002": {
+"dulwich": {
+"results": {
+"d/top.txt": {},
+"top.txt": {
+"eol": "value:lf"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"d/top.txt": {},
+"top.txt": {
+"eol": "value:lf"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"d/top.txt": {},
+"top.txt": {
+"eol": "value:lf"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"d/top.txt": {},
+"top.txt": {
+"eol": "value:lf"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"d/top.txt": {},
+"top.txt": {
+"eol": "value:lf"
+}
+},
+"status": "ok"
+}
+},
+"P003": {
+"dulwich": {
+"results": {
+"d/a.c": {
+"diff": "value:cpp"
+},
+"d/e/a.c": {},
+"x/d/a.c": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"d/a.c": {
+"diff": "value:cpp"
+},
+"d/e/a.c": {},
+"x/d/a.c": {
+"diff": "value:cpp"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"d/a.c": {
+"diff": "value:cpp"
+},
+"d/e/a.c": {},
+"x/d/a.c": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"d/a.c": {
+"diff": "value:cpp"
+},
+"d/e/a.c": {},
+"x/d/a.c": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"d/a.c": {
+"diff": "value:cpp"
+},
+"d/e/a.c": {},
+"x/d/a.c": {}
+},
+"status": "ok"
+}
+},
+"P004": {
+"dulwich": {
+"results": {
+"d/a.c": {
+"diff": "value:cpp"
+},
+"d/e/a.c": {
+"diff": "value:cpp"
+},
+"d/e/f/a.c": {
+"diff": "value:cpp"
+},
+"x/d/a.c": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"d/a.c": {
+"diff": "value:cpp"
+},
+"d/e/a.c": {
+"diff": "value:cpp"
+},
+"d/e/f/a.c": {
+"diff": "value:cpp"
+},
+"x/d/a.c": {
+"diff": "value:cpp"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"d/a.c": {
+"diff": "value:cpp"
+},
+"d/e/a.c": {
+"diff": "value:cpp"
+},
+"d/e/f/a.c": {
+"diff": "value:cpp"
+},
+"x/d/a.c": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"d/a.c": {
+"diff": "value:cpp"
+},
+"d/e/a.c": {
+"diff": "value:cpp"
+},
+"d/e/f/a.c": {
+"diff": "value:cpp"
+},
+"x/d/a.c": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"d/a.c": {
+"diff": "value:cpp"
+},
+"d/e/a.c": {
+"diff": "value:cpp"
+},
+"d/e/f/a.c": {
+"diff": "value:cpp"
+},
+"x/d/a.c": {}
+},
+"status": "ok"
+}
+},
+"P005": {
+"dulwich": {
+"results": {
+"gen/a.go": {
+"linguist-generated": "set"
+},
+"gen/z/a.go": {},
+"x/gen/a.go": {
+"linguist-generated": "set"
+},
+"x/y/gen/a.go": {
+"linguist-generated": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"gen/a.go": {
+"linguist-generated": "set"
+},
+"gen/z/a.go": {},
+"x/gen/a.go": {
+"linguist-generated": "set"
+},
+"x/y/gen/a.go": {
+"linguist-generated": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"gen/a.go": {
+"linguist-generated": "set"
+},
+"gen/z/a.go": {},
+"x/gen/a.go": {
+"linguist-generated": "set"
+},
+"x/y/gen/a.go": {
+"linguist-generated": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"gen/a.go": {
+"linguist-generated": "set"
+},
+"gen/z/a.go": {},
+"x/gen/a.go": {
+"linguist-generated": "set"
+},
+"x/y/gen/a.go": {
+"linguist-generated": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"gen/a.go": {
+"linguist-generated": "set"
+},
+"gen/z/a.go": {},
+"x/gen/a.go": {
+"linguist-generated": "set"
+},
+"x/y/gen/a.go": {
+"linguist-generated": "set"
+}
+},
+"status": "ok"
+}
+},
+"P006": {
+"dulwich": {
+"results": {
+"vendor": {},
+"vendor/a.js": {
+"linguist-vendored": "set"
+},
+"vendor/b/c.js": {
+"linguist-vendored": "set"
+},
+"x/vendor/a.js": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"vendor": {},
+"vendor/a.js": {
+"linguist-vendored": "set"
+},
+"vendor/b/c.js": {
+"linguist-vendored": "set"
+},
+"x/vendor/a.js": {
+"linguist-vendored": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"vendor": {},
+"vendor/a.js": {
+"linguist-vendored": "set"
+},
+"vendor/b/c.js": {
+"linguist-vendored": "set"
+},
+"x/vendor/a.js": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"vendor": {},
+"vendor/a.js": {
+"linguist-vendored": "set"
+},
+"vendor/b/c.js": {
+"linguist-vendored": "set"
+},
+"x/vendor/a.js": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"vendor": {},
+"vendor/a.js": {
+"linguist-vendored": "set"
+},
+"vendor/b/c.js": {
+"linguist-vendored": "set"
+},
+"x/vendor/a.js": {}
+},
+"status": "ok"
+}
+},
+"P007": {
+"dulwich": {
+"results": {
+"docs": {},
+"docs/a.md": {},
+"docs/b/c.md": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"docs": {},
+"docs/a.md": {},
+"docs/b/c.md": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"docs": {},
+"docs/a.md": {},
+"docs/b/c.md": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"docs": {},
+"docs/a.md": {
+"__error__": "PANIC: runtime error: index out of range [0] with length 0"
+},
+"docs/b/c.md": {
+"__error__": "PANIC: runtime error: index out of range [0] with length 0"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"docs": {},
+"docs/a.md": {},
+"docs/b/c.md": {}
+},
+"status": "ok"
+}
+},
+"P008": {
+"dulwich": {
+"results": {
+"docs": {
+"export-ignore": "set"
+},
+"docs/a.md": {},
+"x/docs": {
+"export-ignore": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"docs": {
+"export-ignore": "set"
+},
+"docs/a.md": {},
+"x/docs": {
+"export-ignore": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"docs": {
+"export-ignore": "set"
+},
+"docs/a.md": {},
+"x/docs": {
+"export-ignore": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"docs": {
+"export-ignore": "set"
+},
+"docs/a.md": {},
+"x/docs": {
+"export-ignore": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"docs": {
+"export-ignore": "set"
+},
+"docs/a.md": {},
+"x/docs": {
+"export-ignore": "set"
+}
+},
+"status": "ok"
+}
+},
+"P009": {
+"dulwich": {
+"results": {
+"a/c.txt": {},
+"abc.txt": {
+"eol": "value:crlf"
+},
+"ac.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a/c.txt": {},
+"abc.txt": {
+"eol": "value:crlf"
+},
+"ac.txt": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a/c.txt": {},
+"abc.txt": {
+"eol": "value:crlf"
+},
+"ac.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a/c.txt": {},
+"abc.txt": {
+"eol": "value:crlf"
+},
+"ac.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a/c.txt": {},
+"abc.txt": {
+"eol": "value:crlf"
+},
+"ac.txt": {}
+},
+"status": "ok"
+}
+},
+"P010": {
+"dulwich": {
+"results": {
+"f/o": {},
+"fo": {
+"x": "set"
+},
+"foo": {
+"x": "set"
+},
+"fxyzo": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"f/o": {},
+"fo": {
+"x": "set"
+},
+"foo": {
+"x": "set"
+},
+"fxyzo": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"f/o": {},
+"fo": {
+"x": "set"
+},
+"foo": {
+"x": "set"
+},
+"fxyzo": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"f/o": {},
+"fo": {
+"x": "set"
+},
+"foo": {
+"x": "set"
+},
+"fxyzo": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"f/o": {},
+"fo": {
+"x": "set"
+},
+"foo": {
+"x": "set"
+},
+"fxyzo": {
+"x": "set"
+}
+},
+"status": "ok"
+}
+},
+"P011": {
+"dulwich": {
+"results": {
+"a/b": {},
+"a/x/b": {},
+"ab": {
+"x": "set"
+},
+"axxb": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a/b": {},
+"a/x/b": {},
+"ab": {
+"x": "set"
+},
+"axxb": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a/b": {},
+"a/x/b": {},
+"ab": {
+"x": "set"
+},
+"axxb": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a/b": {},
+"a/x/b": {},
+"ab": {},
+"axxb": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a/b": {},
+"a/x/b": {},
+"ab": {
+"x": "set"
+},
+"axxb": {
+"x": "set"
+}
+},
+"status": "ok"
+}
+},
+"P012": {
+"dulwich": {
+"results": {
+"a.[ch]": {},
+"a.c": {
+"diff": "value:c"
+},
+"a.h": {
+"diff": "value:c"
+},
+"a.o": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.[ch]": {},
+"a.c": {
+"diff": "value:c"
+},
+"a.h": {
+"diff": "value:c"
+},
+"a.o": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.[ch]": {},
+"a.c": {
+"diff": "value:c"
+},
+"a.h": {
+"diff": "value:c"
+},
+"a.o": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.[ch]": {},
+"a.c": {
+"diff": "value:c"
+},
+"a.h": {
+"diff": "value:c"
+},
+"a.o": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.[ch]": {},
+"a.c": {
+"diff": "value:c"
+},
+"a.h": {
+"diff": "value:c"
+},
+"a.o": {}
+},
+"status": "ok"
+}
+},
+"P013": {
+"dulwich": {
+"results": {
+"a.txt": {},
+"b.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {},
+"b.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {},
+"b.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"x": "set"
+},
+"b.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {},
+"b.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+}
+},
+"P014": {
+"dulwich": {
+"results": {
+"a.txt": {},
+"b.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {},
+"b.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {},
+"b.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {},
+"b.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {},
+"b.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+}
+},
+"P015": {
+"dulwich": {
+"results": {
+"a.txt": {
+"x": "set"
+},
+"b.txt": {
+"x": "set"
+},
+"d.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"x": "set"
+},
+"b.txt": {
+"x": "set"
+},
+"d.txt": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"x": "set"
+},
+"b.txt": {
+"x": "set"
+},
+"d.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"x": "set"
+},
+"b.txt": {
+"x": "set"
+},
+"d.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"x": "set"
+},
+"b.txt": {
+"x": "set"
+},
+"d.txt": {}
+},
+"status": "ok"
+}
+},
+"P016": {
+"dulwich": {
+"results": {
+"1.txt": {
+"x": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"1.txt": {
+"x": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"1.txt": {
+"x": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"1.txt": {},
+"a.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"1.txt": {
+"x": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+}
+},
+"P017": {
+"dulwich": {
+"results": {
+"]x": {
+"y": "set"
+},
+"x": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"]x": {
+"y": "set"
+},
+"x": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"]x": {
+"y": "set"
+},
+"x": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"]x": {},
+"x": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"]x": {
+"y": "set"
+},
+"x": {}
+},
+"status": "ok"
+}
+},
+"P018": {
+"dulwich": {
+"results": {
+"a.md": {},
+"a.txt": {},
+"a.{txt,md}": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.md": {
+"x": "set"
+},
+"a.txt": {
+"x": "set"
+},
+"a.{txt,md}": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.md": {},
+"a.txt": {},
+"a.{txt,md}": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.md": {},
+"a.txt": {},
+"a.{txt,md}": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.md": {},
+"a.txt": {},
+"a.{txt,md}": {
+"x": "set"
+}
+},
+"status": "ok"
+}
+},
+"P019": {
+"dulwich": {
+"results": {
+"a.TXT": {
+"x": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.TXT": {
+"x": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.TXT": {
+"x": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.TXT": {
+"x": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.TXT": {
+"x": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+}
+},
+"P020": {
+"dulwich": {
+"results": {
+"a": {
+"x": "set"
+},
+"d/a": {
+"x": "set"
+},
+"d/e/a": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a": {
+"x": "set"
+},
+"d/a": {
+"x": "set"
+},
+"d/e/a": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a": {
+"x": "set"
+},
+"d/a": {
+"x": "set"
+},
+"d/e/a": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a": {
+"x": "set"
+},
+"d/a": {
+"x": "set"
+},
+"d/e/a": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a": {
+"x": "set"
+},
+"d/a": {
+"x": "set"
+},
+"d/e/a": {
+"x": "set"
+}
+},
+"status": "ok"
+}
+},
+"P021": {
+"dulwich": {
+"results": {
+"a": {
+"x": "set"
+},
+"d/a": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a": {
+"x": "set"
+},
+"d/a": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a": {
+"x": "set"
+},
+"d/a": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a": {
+"x": "set"
+},
+"d/a": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a": {
+"x": "set"
+},
+"d/a": {
+"x": "set"
+}
+},
+"status": "ok"
+}
+},
+"P022": {
+"dulwich": {
+"results": {
+"a/b": {
+"x": "set"
+},
+"a/x/b": {
+"x": "set"
+},
+"a/x/y/b": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a/b": {
+"x": "set"
+},
+"a/x/b": {
+"x": "set"
+},
+"a/x/y/b": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a/b": {
+"x": "set"
+},
+"a/x/b": {
+"x": "set"
+},
+"a/x/y/b": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a/b": {},
+"a/x/b": {},
+"a/x/y/b": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a/b": {
+"x": "set"
+},
+"a/x/b": {
+"x": "set"
+},
+"a/x/y/b": {
+"x": "set"
+}
+},
+"status": "ok"
+}
+},
+"P023": {
+"dulwich": {
+"results": {
+".env": {
+"hidden": "set"
+},
+"a.txt": {},
+"d/.env": {
+"hidden": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+".env": {
+"hidden": "set"
+},
+"a.txt": {},
+"d/.env": {
+"hidden": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+".env": {
+"hidden": "set"
+},
+"a.txt": {},
+"d/.env": {
+"hidden": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+".env": {
+"hidden": "set"
+},
+"a.txt": {},
+"d/.env": {
+"hidden": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+".env": {
+"hidden": "set"
+},
+"a.txt": {},
+"d/.env": {
+"hidden": "set"
+}
+},
+"status": "ok"
+}
+},
+"P024": {
+"dulwich": {
+"results": {
+"a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+}
+},
+"P025": {
+"dulwich": {
+"results": {
+"a.txt": {
+"text": "unset"
+},
+"docs/a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"text": "unset"
+},
+"docs/a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"text": "unset"
+},
+"docs/a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"text": "unset"
+},
+"docs/a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"text": "unset"
+},
+"docs/a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+}
+},
+"P026": {
+"dulwich": {
+"results": {
+"docs/a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"docs/a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"docs/a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"docs/a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"docs/a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+}
+},
+"P027": {
+"dulwich": {
+"results": {
+"a.md": {
+"y": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.md": {
+"y": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.md": {
+"y": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.md": {
+"y": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.md": {
+"x": "set",
+"y": "set"
+},
+"a.txt": {}
+},
+"status": "ok"
+}
+},
+"P028": {
+"dulwich": {
+"results": {
+"a.md": {
+"y": "set"
+},
+"src/a.md": {
+"y": "set"
+},
+"vendor/a.md": {
+"y": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.md": {
+"y": "set"
+},
+"src/a.md": {
+"y": "set"
+},
+"vendor/a.md": {
+"y": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.md": {
+"y": "set"
+},
+"src/a.md": {
+"y": "set"
+},
+"vendor/a.md": {
+"y": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.md": {
+"y": "set"
+},
+"src/a.md": {
+"y": "set"
+},
+"vendor/a.md": {
+"y": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.md": {
+"x": "set",
+"y": "set"
+},
+"src/a.md": {
+"x": "set",
+"y": "set"
+},
+"vendor/a.md": {
+"y": "set"
+}
+},
+"status": "ok"
+}
+},
+"P029": {
+"dulwich": {
+"results": {
+"!bang.txt": {
+"x": "set"
+},
+"bang.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"!bang.txt": {
+"x": "set"
+},
+"bang.txt": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"!bang.txt": {
+"x": "set"
+},
+"bang.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"!bang.txt": {
+"x": "set"
+},
+"bang.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"!bang.txt": {
+"x": "set"
+},
+"bang.txt": {}
+},
+"status": "ok"
+}
+},
+"P030": {
+"dulwich": {
+"results": {
+"#hash.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"#hash.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"#hash.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"#hash.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"#hash.txt": {
+"x": "set"
+}
+},
+"status": "ok"
+}
+},
+"P031": {
+"dulwich": {
+"results": {
+"foo*.c": {
+"x": "set"
+},
+"fooa.c": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"foo*.c": {
+"x": "set"
+},
+"fooa.c": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"foo*.c": {
+"x": "set"
+},
+"fooa.c": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"foo*.c": {
+"x": "set"
+},
+"fooa.c": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"foo*.c": {
+"x": "set"
+},
+"fooa.c": {}
+},
+"status": "ok"
+}
+},
+"Q098": {
+"dulwich": {
+"results": {
+"quoted name.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"quoted name.txt": {
+"diff": "value:q"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"quoted name.txt": {
+"diff": "value:q"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"quoted name.txt": {
+"diff": "value:q"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"quoted name.txt": {}
+},
+"status": "ok"
+}
+},
+"Q099": {
+"dulwich": {
+"results": {
+"a\tb.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a\tb.txt": {
+"diff": "value:tab"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a\tb.txt": {
+"diff": "value:tab"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a\tb.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a\tb.txt": {}
+},
+"status": "ok"
+}
+},
+"Q100": {
+"dulwich": {
+"results": {
+"a\"b.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a\"b.txt": {
+"diff": "value:qq"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a\"b.txt": {
+"diff": "value:qq"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a\"b.txt": {
+"diff": "value:qq"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a\"b.txt": {}
+},
+"status": "ok"
+}
+},
+"Q101": {
+"dulwich": {
+"results": {
+"é.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {},
+"status": "ERR: TypeError: Cannot read properties of undefined (reading 'replace')"
+},
+"gix-attributes": {
+"results": {
+"é.txt": {
+"diff": "value:oct"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"é.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"é.txt": {}
+},
+"status": "ok"
+}
+},
+"Q102": {
+"dulwich": {
+"results": {
+"*.txt": {},
+"a.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"*.txt": {
+"diff": "value:qlit"
+},
+"a.txt": {
+"diff": "value:qlit"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"*.txt": {
+"diff": "value:qlit"
+},
+"a.txt": {
+"diff": "value:qlit"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"*.txt": {
+"diff": "value:qlit"
+},
+"a.txt": {
+"diff": "value:qlit"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"*.txt": {},
+"a.txt": {}
+},
+"status": "ok"
+}
+},
+"Q103": {
+"dulwich": {
+"results": {
+"a b/c.txt": {},
+"c.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a b/c.txt": {
+"diff": "value:x"
+},
+"c.txt": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a b/c.txt": {
+"diff": "value:x"
+},
+"c.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a b/c.txt": {
+"diff": "value:x"
+},
+"c.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a b/c.txt": {},
+"c.txt": {}
+},
+"status": "ok"
+}
+},
+"Q104": {
+"dulwich": {
+"results": {
+"\"unterminated": {
+"diff": "value:q"
+},
+"a.log": {
+"diff": "value:log"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {},
+"status": "ERR: TypeError: Cannot read properties of null (reading '0')"
+},
+"gix-attributes": {
+"results": {
+"\"unterminated": {
+"diff": "value:q"
+},
+"a.log": {
+"diff": "value:log"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"\"unterminated": {
+"diff": "value:q"
+},
+"a.log": {
+"diff": "value:log"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"\"unterminated": {
+"diff": "value:q"
+},
+"a.log": {
+"diff": "value:log"
+}
+},
+"status": "ok"
+}
+},
+"Q105": {
+"dulwich": {
+"results": {
+"a b.txt": {},
+"a\\": {
+"b.txt": "set",
+"diff": "value:bs"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a b.txt": {},
+"a\\": {
+"b.txt": "set",
+"diff": "value:bs"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a b.txt": {},
+"a\\": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a b.txt": {},
+"a\\": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a b.txt": {
+"diff": "value:bs"
+},
+"a\\": {}
+},
+"status": "ok"
+}
+},
+"Q106": {
+"dulwich": {
+"results": {
+"é.txt": {
+"diff": "value:u"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"é.txt": {
+"diff": "value:u"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"é.txt": {
+"diff": "value:u"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"é.txt": {
+"diff": "value:u"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"é.txt": {
+"diff": "value:u"
+}
+},
+"status": "ok"
+}
+},
+"S032": {
+"dulwich": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+}
+},
+"S033": {
+"dulwich": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+}
+},
+"S034": {
+"dulwich": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+}
+},
+"S035": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff": "value:t",
+"text": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff": "value:t",
+"text": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "value:t",
+"text": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "value:t",
+"text": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:t",
+"text": "set"
+}
+},
+"status": "ok"
+}
+},
+"S036": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff": "value:t",
+"text": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff": "value:t",
+"text": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "value:t",
+"text": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "value:t",
+"text": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:t",
+"text": "set"
+}
+},
+"status": "ok"
+}
+},
+"S037": {
+"dulwich": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+}
+},
+"S038": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff": "value:last"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff": "value:last"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "value:last"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "value:last"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:last"
+}
+},
+"status": "ok"
+}
+},
+"S039": {
+"dulwich": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+}
+},
+"S040": {
+"dulwich": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"#": "set",
+"comment": "set",
+"text": "set",
+"trailing": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"#": "set",
+"comment": "set",
+"text": "set",
+"trailing": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {},
+"status": "ERR: invalid attribute name"
+},
+"pygit2": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+}
+},
+"S041": {
+"dulwich": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {}
+},
+"status": "ok"
+}
+},
+"S042": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff": "value:a"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff": "value:a"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "value:a"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "value:a"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:a"
+}
+},
+"status": "ok"
+}
+},
+"S043": {
+"dulwich": {
+"results": {
+"a.log": {
+"diff": "value:log"
+},
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"bad[name": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.log": {
+"diff": "value:log"
+},
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"bad[name": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.log": {
+"diff": "value:log"
+},
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {},
+"status": "ERR: invalid attribute name"
+},
+"pygit2": {
+"results": {
+"a.log": {
+"diff": "value:log"
+},
+"a.md": {
+"diff": "value:md"
+},
+"a.txt": {
+"bad[name": "set"
+}
+},
+"status": "ok"
+}
+},
+"S044": {
+"dulwich": {
+"results": {
+"a.log": {
+"diff": "value:log"
+},
+"a.txt": {
+"bad]": "set",
+"diff": "value:ok"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.log": {
+"diff": "value:log"
+},
+"a.txt": {
+"bad]": "set",
+"diff": "value:ok"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.log": {
+"diff": "value:log"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {},
+"status": "ERR: invalid attribute name"
+},
+"pygit2": {
+"results": {
+"a.log": {
+"diff": "value:log"
+},
+"a.txt": {
+"bad]": "set",
+"diff": "value:ok"
+}
+},
+"status": "ok"
+}
+},
+"S045": {
+"dulwich": {
+"results": {
+"a.log": {
+"diff": "value:log"
+},
+"a.txt": {
+"": "value:v"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.log": {
+"diff": "value:log"
+},
+"a.txt": {
+"": "value:v"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.log": {
+"diff": "value:log"
+},
+"a.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {},
+"status": "ERR: invalid attribute name"
+},
+"pygit2": {
+"results": {
+"a.log": {
+"diff": "value:log"
+},
+"a.txt": {}
+},
+"status": "ok"
+}
+},
+"S046": {
+"dulwich": {
+"results": {
+"a.txt": {
+"DIFF": "value:x",
+"Text": "unset"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"DIFF": "value:x",
+"Text": "unset"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"DIFF": "value:x",
+"Text": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"DIFF": "value:x",
+"Text": "unset"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"DIFF": "value:x",
+"Text": "unset"
+}
+},
+"status": "ok"
+}
+},
+"S047": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff": "value:b"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff": "value:b"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "value:b"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "value:b"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:b"
+}
+},
+"status": "ok"
+}
+},
+"S048": {
+"dulwich": {
+"results": {
+"a.md": {},
+"a.txt": {
+"diff": "value:y"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.md": {},
+"a.txt": {
+"diff": "value:y"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.md": {},
+"a.txt": {
+"diff": "value:y"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.md": {},
+"a.txt": {
+"diff": "value:y"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.md": {},
+"a.txt": {
+"diff": "value:x"
+}
+},
+"status": "ok"
+}
+},
+"S049": {
+"dulwich": {
+"results": {
+"a": {},
+"b.txt": {
+"diff": "value:cont"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a": {},
+"b.txt": {
+"diff": "value:cont"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a": {},
+"b.txt": {
+"diff": "value:cont"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a": {},
+"b.txt": {
+"diff": "value:cont"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a": {},
+"b.txt": {}
+},
+"status": "ok"
+}
+},
+"V050": {
+"dulwich": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+}
+},
+"V051": {
+"dulwich": {
+"results": {
+"a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"text": "unset"
+}
+},
+"status": "ok"
+}
+},
+"V052": {
+"dulwich": {
+"results": {
+"a.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"!text": "set",
+"text": "set"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"text": "set"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {}
+},
+"status": "ok"
+}
+},
+"V053": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff": "value:cpp"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff": "value:cpp"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "value:cpp"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "value:cpp"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:cpp"
+}
+},
+"status": "ok"
+}
+},
+"V054": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff": "value:"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff": "value:"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "value:"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "value:"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "set"
+}
+},
+"status": "ok"
+}
+},
+"V055": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff": "value:a=b=c"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff": "value:a=b=c"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "value:a=b=c"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "value:a=b=c"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:a=b=c"
+}
+},
+"status": "ok"
+}
+},
+"V056": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff=x": "unset"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff=x": "unset"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {},
+"status": "ERR: invalid attribute name"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:x"
+}
+},
+"status": "ok"
+}
+},
+"V057": {
+"dulwich": {
+"results": {
+"a.txt": {}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"!diff": "value:x"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {},
+"status": "ERR: invalid attribute name"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:x"
+}
+},
+"status": "ok"
+}
+},
+"V058": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff": "value:ü",
+"eol": "value:lf"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff": "value:ü",
+"eol": "value:lf"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "value:ü",
+"eol": "value:lf"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "value:ü",
+"eol": "value:lf"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:ü",
+"eol": "value:lf"
+}
+},
+"status": "ok"
+}
+},
+"V059": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff": "value:x\\\\"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff": "value:x\\\\"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "value:x\\\\"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "value:x\\\\"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "value:x\\\\"
+}
+},
+"status": "ok"
+}
+},
+"V060": {
+"dulwich": {
+"results": {
+"a.txt": {
+"diff": "unset"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"diff": "unset"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"diff": "unset"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"diff": "unset"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"diff": "unset"
+}
+},
+"status": "ok"
+}
+},
+"V061": {
+"dulwich": {
+"results": {
+"a.txt": {
+"eol": "value:lf",
+"text": "value:auto",
+"whitespace": "value:trail,space"
+}
+},
+"status": "ok"
+},
+"git-attributes (npm)": {
+"results": {
+"a.txt": {
+"eol": "value:lf",
+"text": "value:auto",
+"whitespace": "value:trail,space"
+}
+},
+"status": "ok"
+},
+"gix-attributes": {
+"results": {
+"a.txt": {
+"eol": "value:lf",
+"text": "value:auto",
+"whitespace": "value:trail,space"
+}
+},
+"status": "ok"
+},
+"go-git": {
+"results": {
+"a.txt": {
+"eol": "value:lf",
+"text": "value:auto",
+"whitespace": "value:trail,space"
+}
+},
+"status": "ok"
+},
+"pygit2": {
+"results": {
+"a.txt": {
+"eol": "value:lf",
+"text": "value:auto",
+"whitespace": "value:trail,space"
+}
+},
+"status": "ok"
+}
+}
+}

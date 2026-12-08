@@ -1,0 +1,1270 @@
+[
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "*.txt text\n"
+  },
+  "paths": [
+   "a.txt",
+   "d/a.txt",
+   "d/e/a.txt",
+   "a.txt.bak"
+  ],
+  "note": "basename glob matches at any depth",
+  "id": "P001"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "/top.txt eol=lf\n"
+  },
+  "paths": [
+   "top.txt",
+   "d/top.txt"
+  ],
+  "note": "leading slash anchors to the root",
+  "id": "P002"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "d/*.c diff=cpp\n"
+  },
+  "paths": [
+   "d/a.c",
+   "d/e/a.c",
+   "x/d/a.c"
+  ],
+  "note": "slash in the middle anchors; * does not cross /",
+  "id": "P003"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "d/**/*.c diff=cpp\n"
+  },
+  "paths": [
+   "d/a.c",
+   "d/e/a.c",
+   "d/e/f/a.c",
+   "x/d/a.c"
+  ],
+  "note": "/**/ matches zero or more directories",
+  "id": "P004"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "**/gen/*.go linguist-generated\n"
+  },
+  "paths": [
+   "gen/a.go",
+   "x/gen/a.go",
+   "x/y/gen/a.go",
+   "gen/z/a.go"
+  ],
+  "note": "leading **/",
+  "id": "P005"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "vendor/** linguist-vendored\n"
+  },
+  "paths": [
+   "vendor/a.js",
+   "vendor/b/c.js",
+   "vendor",
+   "x/vendor/a.js"
+  ],
+  "note": "trailing /**",
+  "id": "P006"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "docs/ export-ignore\n"
+  },
+  "paths": [
+   "docs/a.md",
+   "docs/b/c.md",
+   "docs"
+  ],
+  "note": "trailing slash: directory-only pattern",
+  "id": "P007"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "docs export-ignore\n"
+  },
+  "paths": [
+   "docs",
+   "docs/a.md",
+   "x/docs"
+  ],
+  "note": "bare directory name",
+  "id": "P008"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "a?c.txt eol=crlf\n"
+  },
+  "paths": [
+   "abc.txt",
+   "a/c.txt",
+   "ac.txt"
+  ],
+  "note": "? matches one character but not /",
+  "id": "P009"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "f*o x\n"
+  },
+  "paths": [
+   "foo",
+   "fo",
+   "f/o",
+   "fxyzo"
+  ],
+  "note": "* does not cross /",
+  "id": "P010"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "a**b x\n"
+  },
+  "paths": [
+   "ab",
+   "axxb",
+   "a/b",
+   "a/x/b"
+  ],
+  "note": "** not between slashes acts like *",
+  "id": "P011"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "*.[ch] diff=c\n"
+  },
+  "paths": [
+   "a.c",
+   "a.h",
+   "a.o",
+   "a.[ch]"
+  ],
+  "note": "bracket class",
+  "id": "P012"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "[!a].txt x\n"
+  },
+  "paths": [
+   "a.txt",
+   "b.txt"
+  ],
+  "note": "negated class with !",
+  "id": "P013"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "[^a].txt x\n"
+  },
+  "paths": [
+   "a.txt",
+   "b.txt"
+  ],
+  "note": "negated class with ^",
+  "id": "P014"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "[a-c].txt x\n"
+  },
+  "paths": [
+   "a.txt",
+   "b.txt",
+   "d.txt"
+  ],
+  "note": "range",
+  "id": "P015"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "[[:digit:]].txt x\n"
+  },
+  "paths": [
+   "1.txt",
+   "a.txt"
+  ],
+  "note": "POSIX character class",
+  "id": "P016"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "[]]x y\n"
+  },
+  "paths": [
+   "]x",
+   "x"
+  ],
+  "note": "] first in class",
+  "id": "P017"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "*.{txt,md} x\n"
+  },
+  "paths": [
+   "a.txt",
+   "a.md",
+   "a.{txt,md}"
+  ],
+  "note": "braces are literal in wildmatch",
+  "id": "P018"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "*.TXT x\n"
+  },
+  "paths": [
+   "a.txt",
+   "a.TXT"
+  ],
+  "note": "matching is case-sensitive",
+  "id": "P019"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "* x\n"
+  },
+  "paths": [
+   "a",
+   "d/a",
+   "d/e/a"
+  ],
+  "note": "lone *",
+  "id": "P020"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "** x\n"
+  },
+  "paths": [
+   "a",
+   "d/a"
+  ],
+  "note": "lone **",
+  "id": "P021"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "a/**/**/b x\n"
+  },
+  "paths": [
+   "a/b",
+   "a/x/b",
+   "a/x/y/b"
+  ],
+  "note": "repeated /**/",
+  "id": "P022"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": ".* hidden\n"
+  },
+  "paths": [
+   ".env",
+   "d/.env",
+   "a.txt"
+  ],
+  "note": "dotfiles: * matches a leading dot",
+  "id": "P023"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "*.txt text\n*.txt -text\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "last matching line in a file wins",
+  "id": "P024"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "*.txt -text\ndocs/*.txt text\n"
+  },
+  "paths": [
+   "a.txt",
+   "docs/a.txt"
+  ],
+  "note": "more specific later line wins",
+  "id": "P025"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "docs/*.txt text\n*.txt -text\n"
+  },
+  "paths": [
+   "docs/a.txt"
+  ],
+  "note": "later general line wins over earlier specific line",
+  "id": "P026"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "!*.txt x\n*.md y\n"
+  },
+  "paths": [
+   "a.txt",
+   "a.md"
+  ],
+  "note": "negative pattern line is ignored by Git (warning)",
+  "id": "P027"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "*.md y\n!vendor/** x\n"
+  },
+  "paths": [
+   "a.md",
+   "vendor/a.md",
+   "src/a.md"
+  ],
+  "note": "negative pattern after a valid line",
+  "id": "P028"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "\\!bang.txt x\n"
+  },
+  "paths": [
+   "!bang.txt",
+   "bang.txt"
+  ],
+  "note": "escaped leading ! is a literal",
+  "id": "P029"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "\\#hash.txt x\n"
+  },
+  "paths": [
+   "#hash.txt"
+  ],
+  "note": "escaped leading # is a literal",
+  "id": "P030"
+ },
+ {
+  "group": "P",
+  "files": {
+   ".gitattributes": "foo\\*.c x\n"
+  },
+  "paths": [
+   "foo*.c",
+   "fooa.c"
+  ],
+  "note": "escaped * is literal",
+  "id": "P031"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "# comment\n\n*.txt text\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "comment and blank line",
+  "id": "S032"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "   # indented comment\n*.txt text\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "indented comment",
+  "id": "S033"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "  *.txt text\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "leading whitespace before pattern",
+  "id": "S034"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "*.txt\ttext\tdiff=t\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "tab separators",
+  "id": "S035"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "*.txt    text     diff=t   \n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "runs of spaces and trailing spaces",
+  "id": "S036"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "*.txt text\r\n*.md diff=md\r\n"
+  },
+  "paths": [
+   "a.txt",
+   "a.md"
+  ],
+  "note": "CRLF line endings",
+  "id": "S037"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "*.txt diff=last"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "no final newline",
+  "id": "S038"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "﻿*.txt text\n*.md diff=md\n"
+  },
+  "paths": [
+   "a.txt",
+   "a.md"
+  ],
+  "note": "UTF-8 byte order mark",
+  "id": "S039"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "*.txt text # trailing comment\n*.md diff=md\n"
+  },
+  "paths": [
+   "a.txt",
+   "a.md"
+  ],
+  "note": "# after attributes is not a comment",
+  "id": "S040"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "*.txt\n*.md diff=md\n"
+  },
+  "paths": [
+   "a.txt",
+   "a.md"
+  ],
+  "note": "pattern with no attributes",
+  "id": "S041"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "*.txt diff=a\n*.txt\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "pattern-only line does not reset",
+  "id": "S042"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "*.md diff=md\n*.txt bad[name\n*.log diff=log\n"
+  },
+  "paths": [
+   "a.md",
+   "a.txt",
+   "a.log"
+  ],
+  "note": "invalid attribute name on one line",
+  "id": "S043"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "*.txt diff=ok bad]\n*.log diff=log\n"
+  },
+  "paths": [
+   "a.txt",
+   "a.log"
+  ],
+  "note": "invalid name after a valid attribute",
+  "id": "S044"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "*.txt =v\n*.log diff=log\n"
+  },
+  "paths": [
+   "a.txt",
+   "a.log"
+  ],
+  "note": "empty attribute name",
+  "id": "S045"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "*.txt -Text DIFF=x\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "attribute names are case-sensitive",
+  "id": "S046"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "*.txt diff=a diff=b\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "same attribute twice on a line",
+  "id": "S047"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "*.txt diff=x\u0000*.md diff=y\n"
+  },
+  "paths": [
+   "a.txt",
+   "a.md"
+  ],
+  "note": "NUL byte inside a line",
+  "id": "S048"
+ },
+ {
+  "group": "S",
+  "files": {
+   ".gitattributes": "a\\\nb.txt diff=cont\n"
+  },
+  "paths": [
+   "b.txt",
+   "a"
+  ],
+  "note": "backslash at end of line is not a continuation",
+  "id": "S049"
+ },
+ {
+  "group": "V",
+  "files": {
+   ".gitattributes": "*.txt text\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "set",
+  "id": "V050"
+ },
+ {
+  "group": "V",
+  "files": {
+   ".gitattributes": "*.txt -text\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "unset",
+  "id": "V051"
+ },
+ {
+  "group": "V",
+  "files": {
+   ".gitattributes": "*.txt text\n*.txt !text\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "unspecified after set",
+  "id": "V052"
+ },
+ {
+  "group": "V",
+  "files": {
+   ".gitattributes": "*.txt diff=cpp\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "string value",
+  "id": "V053"
+ },
+ {
+  "group": "V",
+  "files": {
+   ".gitattributes": "*.txt diff=\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "empty value",
+  "id": "V054"
+ },
+ {
+  "group": "V",
+  "files": {
+   ".gitattributes": "*.txt diff=a=b=c\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "value containing =",
+  "id": "V055"
+ },
+ {
+  "group": "V",
+  "files": {
+   ".gitattributes": "*.txt -diff=x\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "unset with a value",
+  "id": "V056"
+ },
+ {
+  "group": "V",
+  "files": {
+   ".gitattributes": "*.txt !diff=x\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "unspecified with a value",
+  "id": "V057"
+ },
+ {
+  "group": "V",
+  "files": {
+   ".gitattributes": "*.txt diff=ü eol=lf\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "non-ASCII value",
+  "id": "V058"
+ },
+ {
+  "group": "V",
+  "files": {
+   ".gitattributes": "*.txt diff=x\\\\\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "value ending in backslashes",
+  "id": "V059"
+ },
+ {
+  "group": "V",
+  "files": {
+   ".gitattributes": "*.txt -diff\n*.txt diff=x\n*.txt -diff\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "toggle across lines",
+  "id": "V060"
+ },
+ {
+  "group": "V",
+  "files": {
+   ".gitattributes": "*.txt text=auto eol=lf whitespace=trail,space\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "common real-world values",
+  "id": "V061"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "*.png binary\n"
+  },
+  "paths": [
+   "a.png"
+  ],
+  "note": "built-in binary macro",
+  "id": "M062"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "*.png binary\n*.png diff\n"
+  },
+  "paths": [
+   "a.png"
+  ],
+  "note": "set diff after binary",
+  "id": "M063"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "*.png diff\n*.png binary\n"
+  },
+  "paths": [
+   "a.png"
+  ],
+  "note": "binary after diff",
+  "id": "M064"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "*.png -binary\n"
+  },
+  "paths": [
+   "a.png"
+  ],
+  "note": "unset a macro",
+  "id": "M065"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "*.png binary\n*.png !binary\n"
+  },
+  "paths": [
+   "a.png"
+  ],
+  "note": "unspecify a macro",
+  "id": "M066"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "[attr]mine -text diff=mine\n*.m mine\n"
+  },
+  "paths": [
+   "a.m"
+  ],
+  "note": "custom macro",
+  "id": "M067"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "*.m mine\n[attr]mine -text\n"
+  },
+  "paths": [
+   "a.m"
+  ],
+  "note": "macro defined after use",
+  "id": "M068"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "[attr]binary diff\n*.png binary\n"
+  },
+  "paths": [
+   "a.png"
+  ],
+  "note": "redefine binary",
+  "id": "M069"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "[attr]a b\n[attr]b -diff\n*.x a\n"
+  },
+  "paths": [
+   "f.x"
+  ],
+  "note": "macro expanding to another macro",
+  "id": "M070"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "[attr]a b\n[attr]b a\n*.x a\n"
+  },
+  "paths": [
+   "f.x"
+  ],
+  "note": "macro cycle",
+  "id": "M071"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "[attr]z -merge diff=z\n*.txt z\n*.txt merge\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "plain attribute after macro",
+  "id": "M072"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "[attr]m -text\n*.txt m m\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "macro listed twice",
+  "id": "M073"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "*.c [attr]x\n"
+  },
+  "paths": [
+   "a.c"
+  ],
+  "note": "[attr] used as an attribute name",
+  "id": "M074"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "[attr] sp -diff\n*.c sp\n"
+  },
+  "paths": [
+   "a.c"
+  ],
+  "note": "space after [attr]",
+  "id": "M075"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "[attr]Bad=1 -diff\n*.c Bad\n"
+  },
+  "paths": [
+   "a.c"
+  ],
+  "note": "invalid macro name",
+  "id": "M076"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "[attr]m -text\n",
+   "sub/.gitattributes": "*.x m\n"
+  },
+  "paths": [
+   "sub/a.x"
+  ],
+  "note": "root macro used in a subdirectory file",
+  "id": "M077"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "*.c diff=root\n",
+   "sub/.gitattributes": "*.c diff=java\n[attr]subm -diff\n*.s subm\n"
+  },
+  "paths": [
+   "sub/b.c",
+   "sub/c.s",
+   "a.c"
+  ],
+  "note": "macro in a subdirectory file is not allowed",
+  "id": "M078"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "*.c diff=root\n",
+   "sub/.gitattributes": "[attr]subm -diff\n*.c diff=java\n"
+  },
+  "paths": [
+   "sub/b.c",
+   "a.c"
+  ],
+  "note": "disallowed macro on the first line of a subdirectory file",
+  "id": "M079"
+ },
+ {
+  "group": "M",
+  "files": {
+   ".gitattributes": "*.x m\n",
+   ".git/info/attributes": "[attr]m -text\n"
+  },
+  "paths": [
+   "a.x"
+  ],
+  "note": "macro defined in info/attributes",
+  "id": "M080"
+ },
+ {
+  "group": "N",
+  "files": {
+   ".gitattributes": "*.txt diff=root\n",
+   "sub/.gitattributes": "*.txt diff=sub\n"
+  },
+  "paths": [
+   "a.txt",
+   "sub/a.txt",
+   "sub/d/a.txt"
+  ],
+  "note": "deeper file wins",
+  "id": "N081"
+ },
+ {
+  "group": "N",
+  "files": {
+   ".gitattributes": "*.txt diff=root\n",
+   "sub/.gitattributes": "*.txt diff=sub\n",
+   "sub/deep/.gitattributes": "*.txt diff=deep\n"
+  },
+  "paths": [
+   "a.txt",
+   "sub/a.txt",
+   "sub/deep/a.txt"
+  ],
+  "note": "three levels",
+  "id": "N082"
+ },
+ {
+  "group": "N",
+  "files": {
+   ".gitattributes": "sub/*.txt diff=root\n",
+   "sub/.gitattributes": "*.txt diff\n"
+  },
+  "paths": [
+   "sub/a.txt"
+  ],
+  "note": "specific root line vs general sub line",
+  "id": "N083"
+ },
+ {
+  "group": "N",
+  "files": {
+   ".gitattributes": "*.md diff=root\n",
+   "sub/.gitattributes": "*.md !diff\n"
+  },
+  "paths": [
+   "sub/a.md"
+  ],
+  "note": "subdirectory unspecifies",
+  "id": "N084"
+ },
+ {
+  "group": "N",
+  "files": {
+   ".gitattributes": "* -text\n",
+   "sub/.gitattributes": "*.md text\n"
+  },
+  "paths": [
+   "sub/a.md",
+   "a.md"
+  ],
+  "note": "subdirectory re-sets",
+  "id": "N085"
+ },
+ {
+  "group": "N",
+  "files": {
+   "sub/.gitattributes": "*.txt diff=sub\n"
+  },
+  "paths": [
+   "a.txt",
+   "sub/a.txt",
+   "other/a.txt"
+  ],
+  "note": "subdirectory file scope",
+  "id": "N086"
+ },
+ {
+  "group": "N",
+  "files": {
+   "sub/.gitattributes": "deep/*.txt diff=sd\n"
+  },
+  "paths": [
+   "sub/deep/a.txt",
+   "deep/a.txt"
+  ],
+  "note": "slash pattern relative to its directory",
+  "id": "N087"
+ },
+ {
+  "group": "N",
+  "files": {
+   "sub/.gitattributes": "/x.txt diff=anch\n"
+  },
+  "paths": [
+   "sub/x.txt",
+   "sub/d/x.txt",
+   "x.txt"
+  ],
+  "note": "leading slash anchors to the subdirectory",
+  "id": "N088"
+ },
+ {
+  "group": "N",
+  "files": {
+   "sub/.gitattributes": "**/x.txt diff=dd\n"
+  },
+  "paths": [
+   "sub/x.txt",
+   "sub/d/x.txt",
+   "x.txt"
+  ],
+  "note": "leading **/ inside a subdirectory",
+  "id": "N089"
+ },
+ {
+  "group": "N",
+  "files": {
+   "a/.gitattributes": "*.c diff=a\n",
+   "ab/.gitattributes": "*.c diff=ab\n"
+  },
+  "paths": [
+   "a/x.c",
+   "ab/x.c"
+  ],
+  "note": "sibling directories with a common prefix",
+  "id": "N090"
+ },
+ {
+  "group": "N",
+  "files": {
+   "docs/.gitattributes": "docs/ export-ignore\n"
+  },
+  "paths": [
+   "docs/x",
+   "docs/docs/x"
+  ],
+  "note": "directory pattern inside its own directory",
+  "id": "N091"
+ },
+ {
+  "group": "N",
+  "files": {
+   ".gitattributes": "*.txt diff=root\n",
+   "Sub/.gitattributes": "*.txt diff=Sub\n"
+  },
+  "paths": [
+   "sub/a.txt",
+   "Sub/a.txt"
+  ],
+  "note": "directory name case",
+  "id": "N092"
+ },
+ {
+  "group": "I",
+  "files": {
+   ".gitattributes": "*.md diff=root\n",
+   ".git/info/attributes": "*.md diff=info\n"
+  },
+  "paths": [
+   "a.md"
+  ],
+  "note": "info beats top-level",
+  "id": "I093"
+ },
+ {
+  "group": "I",
+  "files": {
+   "sub/.gitattributes": "*.md diff=sub\n",
+   ".git/info/attributes": "*.md diff=info\n"
+  },
+  "paths": [
+   "sub/a.md"
+  ],
+  "note": "info beats subdirectory",
+  "id": "I094"
+ },
+ {
+  "group": "I",
+  "files": {
+   ".gitattributes": "*.txt text\n",
+   ".git/info/attributes": "* -text\n"
+  },
+  "paths": [
+   "a.txt",
+   "d/a.txt"
+  ],
+  "note": "info unsets everything",
+  "id": "I095"
+ },
+ {
+  "group": "I",
+  "files": {
+   "sub/.gitattributes": "*.txt diff=sub\n",
+   ".git/info/attributes": "sub/*.txt diff=info\n"
+  },
+  "paths": [
+   "sub/a.txt",
+   "sub/d/a.txt"
+  ],
+  "note": "info pattern with a slash",
+  "id": "I096"
+ },
+ {
+  "group": "I",
+  "files": {
+   ".git/info/attributes": "*.txt text\n"
+  },
+  "paths": [
+   "a.txt"
+  ],
+  "note": "info only",
+  "id": "I097"
+ },
+ {
+  "group": "Q",
+  "files": {
+   ".gitattributes": "\"quoted name.txt\" diff=q\n"
+  },
+  "paths": [
+   "quoted name.txt"
+  ],
+  "note": "quoted pattern with a space",
+  "id": "Q098"
+ },
+ {
+  "group": "Q",
+  "files": {
+   ".gitattributes": "\"a\\tb.txt\" diff=tab\n"
+  },
+  "paths": [
+   "a\tb.txt"
+  ],
+  "note": "C escape \\t in quoted pattern",
+  "id": "Q099"
+ },
+ {
+  "group": "Q",
+  "files": {
+   ".gitattributes": "\"a\\\"b.txt\" diff=qq\n"
+  },
+  "paths": [
+   "a\"b.txt"
+  ],
+  "note": "escaped quote in quoted pattern",
+  "id": "Q100"
+ },
+ {
+  "group": "Q",
+  "files": {
+   ".gitattributes": "\"\\303\\251.txt\" diff=oct\n"
+  },
+  "paths": [
+   "é.txt"
+  ],
+  "note": "octal escapes",
+  "id": "Q101"
+ },
+ {
+  "group": "Q",
+  "files": {
+   ".gitattributes": "\"*.txt\" diff=qlit\n"
+  },
+  "paths": [
+   "a.txt",
+   "*.txt"
+  ],
+  "note": "quoted glob still globs",
+  "id": "Q102"
+ },
+ {
+  "group": "Q",
+  "files": {
+   ".gitattributes": "\"a b/c.txt\" diff=x\n"
+  },
+  "paths": [
+   "a b/c.txt",
+   "c.txt"
+  ],
+  "note": "quoted pattern with a slash",
+  "id": "Q103"
+ },
+ {
+  "group": "Q",
+  "files": {
+   ".gitattributes": "\"unterminated diff=q\n*.log diff=log\n"
+  },
+  "paths": [
+   "\"unterminated",
+   "a.log"
+  ],
+  "note": "unterminated quote",
+  "id": "Q104"
+ },
+ {
+  "group": "Q",
+  "files": {
+   ".gitattributes": "a\\ b.txt diff=bs\n"
+  },
+  "paths": [
+   "a b.txt",
+   "a\\"
+  ],
+  "note": "backslash-space is not an escape in attribute files",
+  "id": "Q105"
+ },
+ {
+  "group": "Q",
+  "files": {
+   ".gitattributes": "é.txt diff=u\n"
+  },
+  "paths": [
+   "é.txt"
+  ],
+  "note": "unquoted UTF-8 pattern",
+  "id": "Q106"
+ }
+]
