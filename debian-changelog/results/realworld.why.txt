@@ -1,0 +1,13 @@
+go-debian refuses 70 changelogs. Date shapes it cannot parse (files containing the shape / dated entries with it):
+  day padded with a space (Mon,  1 Jan): 64 files / 391 entries
+  one-digit day, no padding (Mon, 1 Jan): 9 files / 22 entries
+  other: 3 files / 6 entries
+  full month name: 1 files / 2 entries
+
+deb-changelog (npm) refusals: the header and trailer shapes present in the file that its pattern cannot match (450 files):
+  maintainer not two ASCII words, source name has - . or +: 193
+  source name has - . or +: 171
+  maintainer not two ASCII words: 76
+  other: 7
+  distribution has - or several, maintainer not two ASCII words: 2
+  distribution has - or several, maintainer not two ASCII words, source name has - . or +: 1

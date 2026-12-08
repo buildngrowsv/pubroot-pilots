@@ -1,0 +1,6 @@
+dpkg-parsechangelog 1.22.22
+python-debian 1.1.1
+pault.ag/go/debian v0.21.4
+debian-changelog (crate) 0.2.26
+deb-changelog (npm) 1.0.9
+go1.27.3, node v24.22.1, toolchain 1.100.1, perl v5.40.1, python 3.13.5

@@ -1,0 +1,3057 @@
+{
+ "agree": {
+  "deb-changelog (npm)": 55,
+  "debian-changelog (Rust)": 63,
+  "go-debian": 50,
+  "python-debian": 88
+ },
+ "cases": 95,
+ "cases_with_any_deviation": 63,
+ "deviations": [
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "H",
+   "id": "H003",
+   "note": "epoch",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "2:1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "H",
+   "id": "H005",
+   "note": "security upload",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "bookworm-security",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "high",
+     "version": "1.0-1+deb12u1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "H",
+   "id": "H006",
+   "note": "backport",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "bookworm-backports",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1~bpo12+1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "H",
+   "id": "H010",
+   "note": "long version",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "experimental",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "low",
+     "version": "1:2.3.4+git20240101.abc123-0.1~exp1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "H",
+   "id": "H011",
+   "note": "two distributions",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable experimental",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: unexpected text after metadata value\n"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       0,
+       [
+        "urgency"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "timestamp": "1704110400",
+       "urgency": "medium (HIGH for users of foo)",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H016",
+   "note": "urgency with comment",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "H",
+   "id": "H017",
+   "note": "extra keyword binary-only",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "H",
+   "id": "H018",
+   "note": "user-defined keyword",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l1): unknown key-value X-Custom",
+    "LINE: foo (1.0-1) unstable; urgency=medium, x-custom=1"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "H",
+   "id": "H019",
+   "note": "two spaces before urgency",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "H",
+   "id": "H020",
+   "note": "no space before urgency",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "H",
+   "id": "H021",
+   "note": "two spaces before distribution",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": null,
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "timestamp": "1704110400",
+       "urgency": "",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "python-debian": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "date": null,
+       "distribution": null,
+       "maintainer": null,
+       "source": null,
+       "urgency": "unknown",
+       "version": null
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H022",
+   "note": "no keywords",
+   "ref": [],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l2): found end of file where expected first heading",
+    "dpkg-parsechangelog: error: fatal error occurred while parsing <file>"
+   ]
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       0,
+       [
+        "urgency"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": null,
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H023",
+   "note": "trailing spaces on header",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: expected VERSION, got Some(ERROR)\nexpected distribution or semicolon\nexpected semicolon or newline\nexpected NEWLINE, got Some(SEMICOLON)\nunexpected token Some(WHITESPACE)\nexpected VERSION, got So"
+    }
+   },
+   "group": "H",
+   "id": "H024",
+   "note": "package name with - . +",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo-bar.baz+qux",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": null,
+       "distribution": null,
+       "maintainer": null,
+       "source": null,
+       "urgency": null,
+       "version": null
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: version string has embedded spaces"
+    },
+    "python-debian": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": null,
+       "distribution": null,
+       "maintainer": null,
+       "source": null,
+       "urgency": "unknown",
+       "version": null
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H027",
+   "note": "space inside version",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "unknown",
+     "timestamp": "1704110400",
+     "urgency": "unknown",
+     "version": "unknown"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l1): badly formatted heading line",
+    "LINE: foo (1.0 -1) unstable; urgency=medium",
+    "dpkg-parsechangelog: warning: <file>(l2): found blank line where expected first heading",
+    "dpkg-parsechangelog: warning: <file>(l3): found change data where expected first heading",
+    "LINE:   * Change.",
+    "dpkg-parsechangelog: warning: unknown information field '' in input data in parsed version of changelog"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       0,
+       [
+        "source",
+        "version",
+        "distribution",
+        "urgency"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       0,
+       [
+        "source",
+        "version",
+        "distribution",
+        "urgency"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "timestamp": "1704110400",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "python-debian": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": null,
+       "distribution": null,
+       "maintainer": null,
+       "source": null,
+       "urgency": "unknown",
+       "version": null
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H028",
+   "note": "no space before parenthesis",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "unknown",
+     "timestamp": "1704110400",
+     "urgency": "unknown",
+     "version": "unknown"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l1): badly formatted heading line",
+    "LINE: foo(1.0-1) unstable; urgency=medium",
+    "dpkg-parsechangelog: warning: <file>(l2): found blank line where expected first heading",
+    "dpkg-parsechangelog: warning: <file>(l3): found change data where expected first heading",
+    "LINE:   * Change.",
+    "dpkg-parsechangelog: warning: unknown information field '' in input data in parsed version of changelog"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       0,
+       [
+        "source",
+        "version",
+        "distribution",
+        "urgency"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: unexpected token Some(INDENT)\nunexpected token Some(DETAIL)\nunexpected token Some(INDENT)\nunexpected token Some(DETAIL)\nunexpected token Some(INDENT)\nunexpected token Some(TEXT)\nunexpected token "
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Unexpected line:   foo (1.0-1) unstable; urgency=medium\n"
+    },
+    "python-debian": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": null,
+       "distribution": null,
+       "maintainer": null,
+       "source": null,
+       "urgency": "unknown",
+       "version": null
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H029",
+   "note": "indented header",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "unknown",
+     "timestamp": "1704110400",
+     "urgency": "unknown",
+     "version": "unknown"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l1): found change data where expected first heading",
+    "LINE:   foo (1.0-1) unstable; urgency=medium",
+    "dpkg-parsechangelog: warning: unknown information field '' in input data in parsed version of changelog"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "H",
+   "id": "H030",
+   "note": "hyphenated distribution",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "stable-security",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "high",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: expected two spaces\n"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"\": parsing time \"\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"\" as \"Mon\""
+    }
+   },
+   "group": "T",
+   "id": "T031",
+   "note": "one space between address and date",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+    "LINE:  -- Jane Roe <jane@example.org> Mon, 01 Jan 2024 12:00:00 +0000"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: expected two spaces\n"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "timestamp": "1704110400",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "T",
+   "id": "T032",
+   "note": "three spaces between address and date",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+    "LINE:  -- Jane Roe <jane@example.org>   Mon, 01 Jan 2024 12:00:00 +0000",
+    "dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       "count",
+       "1->2"
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": null,
+       "distribution": "unstable",
+       "maintainer": null,
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      },
+      {
+       "date": null,
+       "distribution": null,
+       "maintainer": null,
+       "source": null,
+       "urgency": null,
+       "version": null
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Error! Didn't get ending line!"
+    }
+   },
+   "group": "T",
+   "id": "T033",
+   "note": "no leading space",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): badly formatted heading line",
+    "LINE: -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000",
+    "dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       "count",
+       "1->0"
+      ]
+     ],
+     "cls": "W",
+     "got": [],
+     "status": "ok"
+    }
+   },
+   "group": "T",
+   "id": "T034",
+   "note": "two leading spaces",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\\n\": parsing time \"Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\" as \"Mon\""
+    }
+   },
+   "group": "T",
+   "id": "T035",
+   "note": "two spaces after --",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "T",
+   "id": "T036",
+   "note": "three-word name",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Q. Public Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "T",
+   "id": "T037",
+   "note": "comma in name",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Roe, Jane <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "T",
+   "id": "T038",
+   "note": "team address with +",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Debian Example Team <team+foo@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": null,
+       "distribution": "unstable",
+       "maintainer": "jane@example.org  Mon, 01 Jan 2024 12:00:00 +0000",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "distribution": "unstable",
+       "maintainer": "jane@example.org",
+       "source": "foo",
+       "timestamp": "1704110400",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "T",
+   "id": "T039",
+   "note": "address only",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+    "LINE:  -- jane@example.org  Mon, 01 Jan 2024 12:00:00 +0000",
+    "dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": null,
+       "distribution": "unstable",
+       "maintainer": "Jane Roe  Mon, 01 Jan 2024 12:00:00 +0000",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "distribution": "unstable",
+       "maintainer": "Jane Roe",
+       "source": "foo",
+       "timestamp": "1704110400",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "T",
+   "id": "T040",
+   "note": "name only",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+    "LINE:  -- Jane Roe  Mon, 01 Jan 2024 12:00:00 +0000",
+    "dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "(uploader)  Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: expected two spaces\n"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org> (uploader)",
+       "source": "foo",
+       "timestamp": "1704110400",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "T",
+   "id": "T041",
+   "note": "comment after address",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+    "LINE:  -- Jane Roe <jane@example.org> (uploader)  Mon, 01 Jan 2024 12:00:00 +0000",
+    "dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: unexpected token Some(INDENT)\nunexpected token Some(DETAIL)\n"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Error! Didn't get ending line!"
+    }
+   },
+   "group": "T",
+   "id": "T043",
+   "note": "tab before --",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): unrecognized line",
+    "LINE: \t-- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000",
+    "dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "T",
+   "id": "T044",
+   "note": "non-ASCII name",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jané Röe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"Mon,  1 Jan 2024 12:00:00 +0000\\n\": parsing time \"Mon,  1 Jan 2024 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"1 Jan 2024 12:00:00 +0000\" as \"02\""
+    }
+   },
+   "group": "D",
+   "id": "D045",
+   "note": "one-digit day padded with space",
+   "ref": [
+    {
+     "date": "Mon,  1 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"Mon, 1 Jan 2024 12:00:00 +0000\\n\": parsing time \"Mon, 1 Jan 2024 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"1 Jan 2024 12:00:00 +0000\" as \"02\""
+    }
+   },
+   "group": "D",
+   "id": "D046",
+   "note": "one-digit day unpadded",
+   "ref": [
+    {
+     "date": "Mon, 1 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000 (UTC)",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"Mon, 01 Jan 2024 12:00:00 +0000 (UTC)\\n\": parsing time \"Mon, 01 Jan 2024 12:00:00 +0000 (UTC)\": extra text: \" (UTC)\""
+    }
+   },
+   "group": "D",
+   "id": "D049",
+   "note": "zone comment",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+    "LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000 (UTC)",
+    "dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       "count",
+       "1->0"
+      ]
+     ],
+     "cls": "W",
+     "got": [],
+     "status": "ok"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 UTC",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"Mon, 01 Jan 2024 12:00:00 UTC\\n\": parsing time \"Mon, 01 Jan 2024 12:00:00 UTC\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"UTC\" as \"-0700\""
+    }
+   },
+   "group": "D",
+   "id": "D050",
+   "note": "zone name",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+    "LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 UTC",
+    "dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       "count",
+       "1->0"
+      ]
+     ],
+     "cls": "W",
+     "got": [],
+     "status": "ok"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 GMT",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"Mon, 01 Jan 2024 12:00:00 GMT\\n\": parsing time \"Mon, 01 Jan 2024 12:00:00 GMT\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"GMT\" as \"-0700\""
+    }
+   },
+   "group": "D",
+   "id": "D051",
+   "note": "GMT",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+    "LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 GMT",
+    "dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"01 Jan 2024 12:00:00 +0000\\n\": parsing time \"01 Jan 2024 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"01 Jan 2024 12:00:00 +0000\" as \"Mon\""
+    }
+   },
+   "group": "D",
+   "id": "D052",
+   "note": "no day of week",
+   "ref": [
+    {
+     "date": "01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"Monday, 01 Jan 2024 12:00:00 +0000\\n\": parsing time \"Monday, 01 Jan 2024 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"day, 01 Jan 2024 12:00:00 +0000\" as \", \""
+    }
+   },
+   "group": "D",
+   "id": "D054",
+   "note": "full day name",
+   "ref": [
+    {
+     "date": "Monday, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): ignoring invalid week day 'Monday'",
+    "LINE:  -- Jane Roe <jane@example.org>  Monday, 01 Jan 2024 12:00:00 +0000"
+   ]
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"Mon, 01 January 2024 12:00:00 +0000\\n\": parsing time \"Mon, 01 January 2024 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"uary 2024 12:00:00 +0000\" as \" \""
+    }
+   },
+   "group": "D",
+   "id": "D055",
+   "note": "full month name",
+   "ref": [
+    {
+     "date": "Mon, 01 January 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): uses full 'January' instead of abbreviated month name 'Jan'",
+    "LINE:  -- Jane Roe <jane@example.org>  Mon, 01 January 2024 12:00:00 +0000",
+    "dpkg-parsechangelog: warning: <file>(l5): cannot parse non-conformant date '01 January 2024 12:00:00 +0000'",
+    "LINE:  -- Jane Roe <jane@example.org>  Mon, 01 January 2024 12:00:00 +0000"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"Mon, 01 Jan 2024 12:00 +0000\\n\": parsing time \"Mon, 01 Jan 2024 12:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \" +0000\" as \":\""
+    }
+   },
+   "group": "D",
+   "id": "D056",
+   "note": "no seconds",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+    "LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00 +0000",
+    "dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"Sat, 31 Dec 2016 23:59:60 +0000\\n\": parsing time \"Sat, 31 Dec 2016 23:59:60 +0000\": second out of range"
+    }
+   },
+   "group": "D",
+   "id": "D057",
+   "note": "leap second",
+   "ref": [
+    {
+     "date": "Sat, 31 Dec 2016 23:59:60 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): cannot parse non-conformant date '31 Dec 2016 23:59:60 +0000'",
+    "LINE:  -- Jane Roe <jane@example.org>  Sat, 31 Dec 2016 23:59:60 +0000"
+   ]
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"Mon, 01 Jan 2024 24:00:00 +0000\\n\": parsing time \"Mon, 01 Jan 2024 24:00:00 +0000\": hour out of range"
+    }
+   },
+   "group": "D",
+   "id": "D058",
+   "note": "hour 24",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 24:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): cannot parse non-conformant date '01 Jan 2024 24:00:00 +0000'",
+    "LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 24:00:00 +0000"
+   ]
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"Fri, 29 Feb 2023 12:00:00 +0000\\n\": parsing time \"Fri, 29 Feb 2023 12:00:00 +0000\": day out of range"
+    }
+   },
+   "group": "D",
+   "id": "D060",
+   "note": "invalid date 29 Feb 2023",
+   "ref": [
+    {
+     "date": "Fri, 29 Feb 2023 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1677672000",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 24 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 24 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"Mon, 01 Jan 24 12:00:00 +0000\\n\": parsing time \"Mon, 01 Jan 24 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"24 12:00:00 +0000\" as \"2006\""
+    }
+   },
+   "group": "D",
+   "id": "D061",
+   "note": "two-digit year",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+    "LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 24 12:00:00 +0000",
+    "dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       "count",
+       "1->0"
+      ]
+     ],
+     "cls": "W",
+     "got": [],
+     "status": "ok"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "2024-01-01T12:00:00Z",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"2024-01-01T12:00:00Z\\n\": parsing time \"2024-01-01T12:00:00Z\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"2024-01-01T12:00:00Z\" as \"Mon\""
+    }
+   },
+   "group": "D",
+   "id": "D062",
+   "note": "ISO 8601 date",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+    "LINE:  -- Jane Roe <jane@example.org>  2024-01-01T12:00:00Z",
+    "dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: unexpected token Some(INDENT)\nunexpected token Some(TEXT)\nunexpected token Some(WHITESPACE)\nunexpected token Some(TEXT)\nunexpected token Some(WHITESPACE)\nunexpected token Some(EMAIL)\nunexpected t"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"\": parsing time \"\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"\" as \"Mon\""
+    }
+   },
+   "group": "B",
+   "id": "B065",
+   "note": "-- inside body",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l4): badly formatted trailer line",
+    "LINE:  -- not a trailer, inside body"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       1,
+       [
+        "source"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      },
+      {
+       "date": "Sun, 31 Dec 2023 08:30:00 +0100",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "oo",
+       "urgency": "low",
+       "version": "0.9-1"
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "B",
+   "id": "B068",
+   "note": "no blank line between entries",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    },
+    {
+     "date": "Sun, 31 Dec 2023 08:30:00 +0100",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704007800",
+     "urgency": "low",
+     "version": "0.9-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: unexpected token Some(INDENT)\nunexpected token Some(DETAIL)\nunexpected token Some(INDENT)\nunexpected token Some(TEXT)\nunexpected token Some(WHITESPACE)\nunexpected token Some(TEXT)\nunexpected toke"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Error! Didn't get ending line!"
+    }
+   },
+   "group": "B",
+   "id": "B070",
+   "note": "tab-indented body",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l3): unrecognized line",
+    "LINE: \t* Tab-indented change.",
+    "dpkg-parsechangelog: warning: <file>(l5): found trailer where expected start of change data",
+    "LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000"
+   ]
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: unexpected token Some(ERROR)\nunexpected token Some(INDENT)\nunexpected token Some(TEXT)\nunexpected token Some(WHITESPACE)\nunexpected token Some(TEXT)\nunexpected token Some(INDENT)\nunexpected token"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Error! Didn't get ending line!"
+    }
+   },
+   "group": "B",
+   "id": "B071",
+   "note": "unindented body line",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l3): badly formatted heading line",
+    "LINE: * Unindented change.",
+    "dpkg-parsechangelog: warning: <file>(l5): found trailer where expected start of change data",
+    "LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000"
+   ]
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       "count",
+       "1->4"
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      },
+      {
+       "date": null,
+       "distribution": null,
+       "maintainer": null,
+       "source": null,
+       "urgency": null,
+       "version": null
+      },
+      {
+       "date": null,
+       "distribution": null,
+       "maintainer": null,
+       "source": null,
+       "urgency": null,
+       "version": null
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: version string is empty"
+    }
+   },
+   "group": "F",
+   "id": "F074",
+   "note": "Emacs local variables footer",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: version string is empty"
+    }
+   },
+   "group": "F",
+   "id": "F075",
+   "note": "vim modeline comment",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: version string is empty"
+    }
+   },
+   "group": "F",
+   "id": "F076",
+   "note": "comment line before first entry",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: expected VERSION, got Some(IDENTIFIER)\n"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: version string is empty"
+    }
+   },
+   "group": "F",
+   "id": "F078",
+   "note": "text before first entry",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l1): badly formatted heading line",
+    "LINE: Some preamble text",
+    "dpkg-parsechangelog: warning: <file>(l2): found blank line where expected first heading"
+   ]
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: expected NEWLINE, got None\n"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       "count",
+       "1->0"
+      ]
+     ],
+     "cls": "W",
+     "got": [],
+     "status": "ok"
+    }
+   },
+   "group": "F",
+   "id": "F079",
+   "note": "no final newline",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       0,
+       [
+        "source",
+        "version",
+        "distribution",
+        "urgency"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: unexpected token Some(ERROR)\n"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       0,
+       [
+        "source",
+        "version",
+        "distribution",
+        "urgency"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "﻿foo",
+       "timestamp": "1704110400",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "python-debian": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer",
+        "date"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": null,
+       "distribution": null,
+       "maintainer": null,
+       "source": null,
+       "urgency": "unknown",
+       "version": null
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "F",
+   "id": "F081",
+   "note": "UTF-8 byte order mark",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "unknown",
+     "timestamp": "1704110400",
+     "urgency": "unknown",
+     "version": "unknown"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l1): badly formatted heading line",
+    "LINE: ﻿foo (1.0-1) unstable; urgency=medium",
+    "dpkg-parsechangelog: warning: <file>(l2): found blank line where expected first heading",
+    "dpkg-parsechangelog: warning: <file>(l3): found change data where expected first heading",
+    "LINE:   * Change.",
+    "dpkg-parsechangelog: warning: unknown information field '' in input data in parsed version of changelog"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       "count",
+       "1->0"
+      ]
+     ],
+     "cls": "W",
+     "got": [],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       "count",
+       "1->0"
+      ]
+     ],
+     "cls": "W",
+     "got": [],
+     "status": "ok"
+    }
+   },
+   "group": "F",
+   "id": "F083",
+   "note": "missing trailer",
+   "ref": [
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l4): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       "count",
+       "2->1"
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       "count",
+       "2->1"
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "timestamp": "1704110400",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "F",
+   "id": "F084",
+   "note": "last entry missing trailer",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    },
+    {
+     "distribution": "unstable",
+     "source": "foo",
+     "urgency": "low",
+     "version": "0.9-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l9): found end of file where expected more change data or trailer"
+   ]
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       "count",
+       "2->4"
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      },
+      {
+       "date": "Sun, 31 Dec 2023 08:30:00 +0100",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "low",
+       "version": "0.9-1"
+      },
+      {
+       "date": null,
+       "distribution": null,
+       "maintainer": null,
+       "source": null,
+       "urgency": null,
+       "version": null
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: version string is empty"
+    }
+   },
+   "group": "O",
+   "id": "O088",
+   "note": "Old Changelog marker",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    },
+    {
+     "date": "Sun, 31 Dec 2023 08:30:00 +0100",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704007800",
+     "urgency": "low",
+     "version": "0.9-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       "count",
+       "1->2"
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      },
+      {
+       "date": "Sun, 31 Dec 2023 08:30:00 +0100",
+       "distribution": "",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "low",
+       "version": "0.1-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       "count",
+       "1->2"
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "timestamp": "1704110400",
+       "urgency": "medium",
+       "version": "1.0-1"
+      },
+      {
+       "distribution": "",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "timestamp": "1704007800",
+       "urgency": "low",
+       "version": "0.1-1"
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "O",
+   "id": "O090",
+   "note": "entry without distribution",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       "count",
+       "1->2"
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      },
+      {
+       "date": null,
+       "distribution": null,
+       "maintainer": null,
+       "source": null,
+       "urgency": null,
+       "version": null
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: version string is empty"
+    }
+   },
+   "group": "O",
+   "id": "O091",
+   "note": "GNU ChangeLog-style entry without marker",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: expected two spaces\n"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Failed parsing When \"\": parsing time \"\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"\" as \"Mon\""
+    }
+   },
+   "group": "O",
+   "id": "O092",
+   "note": "old entry with one-space trailer",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    },
+    {
+     "date": "Sun, 02 Apr 1995 12:00:00 +0100",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "796820400",
+     "urgency": "low",
+     "version": "0.1-1"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l11): badly formatted trailer line",
+    "LINE:  -- Jane Roe <jane@example.org> Sun, 02 Apr 1995 12:00:00 +0100"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [
+      [
+       "count",
+       "2->1"
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: version string is empty"
+    },
+    "python-debian": {
+     "bad": [
+      [
+       "count",
+       "2->1"
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Roe <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "O",
+   "id": "O093",
+   "note": "very old unstructured entry",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Roe <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    },
+    {
+     "source": "unknown",
+     "urgency": "unknown",
+     "version": "unknown"
+    }
+   ],
+   "warnings": [
+    "dpkg-parsechangelog: warning: <file>(l7): badly formatted heading line",
+    "LINE: 0.1 Sun Apr  2 1995 Jane Roe <jane@example.org>",
+    "dpkg-parsechangelog: warning: <file>(l8): found change data where expected next heading or end of file",
+    "LINE:   * Very old style.",
+    "dpkg-parsechangelog: warning: <file>(l8): found end of file where expected more change data or trailer",
+    "dpkg-parsechangelog: warning: unknown information field '' in input data in parsed version of changelog"
+   ]
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+       "distribution": "unstable",
+       "maintainer": "Jane Ro� <jane@example.org>",
+       "source": "foo",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       0,
+       [
+        "maintainer"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "distribution": "unstable",
+       "maintainer": "Jane Ro� <jane@example.org>",
+       "source": "foo",
+       "timestamp": "1704110400",
+       "urgency": "medium",
+       "version": "1.0-1"
+      }
+     ],
+     "status": "ok"
+    },
+    "python-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe9 in position 62: invalid continuation byte"
+    }
+   },
+   "group": "E",
+   "id": "E094",
+   "note": "Latin-1 encoded name (bytes)",
+   "ref": [
+    {
+     "date": "Mon, 01 Jan 2024 12:00:00 +0000",
+     "distribution": "unstable",
+     "maintainer": "Jane Ro\\xe9 <jane@example.org>",
+     "source": "foo",
+     "timestamp": "1704110400",
+     "urgency": "medium",
+     "version": "1.0-1"
+    }
+   ],
+   "warnings": []
+  }
+ ],
+ "dpkg_entries": 104,
+ "entries_agree": {
+  "deb-changelog (npm)": 64,
+  "debian-changelog (Rust)": 77,
+  "go-debian": 58,
+  "python-debian": 98
+ },
+ "field_differences": {
+  "deb-changelog (npm)": {
+   "date": 8,
+   "distribution": 2,
+   "entry count": 6,
+   "maintainer": 8,
+   "source": 3,
+   "urgency": 2,
+   "version": 2
+  },
+  "debian-changelog (Rust)": {
+   "date": 7,
+   "distribution": 1,
+   "entry count": 5,
+   "maintainer": 10,
+   "source": 1,
+   "urgency": 2,
+   "version": 1
+  },
+  "go-debian": {
+   "date": 4,
+   "distribution": 2,
+   "entry count": 5,
+   "maintainer": 5,
+   "source": 2,
+   "urgency": 3,
+   "version": 2
+  },
+  "python-debian": {
+   "date": 4,
+   "entry count": 1,
+   "maintainer": 4
+  }
+ },
+ "per_group": {
+  "B": {
+   "cases": 11,
+   "deb-changelog (npm)": 10,
+   "debian-changelog (Rust)": 8,
+   "go-debian": 8,
+   "python-debian": 11
+  },
+  "D": {
+   "cases": 18,
+   "deb-changelog (npm)": 12,
+   "debian-changelog (Rust)": 12,
+   "go-debian": 4,
+   "python-debian": 18
+  },
+  "E": {
+   "cases": 2,
+   "deb-changelog (npm)": 1,
+   "debian-changelog (Rust)": 1,
+   "go-debian": 1,
+   "python-debian": 1
+  },
+  "F": {
+   "cases": 14,
+   "deb-changelog (npm)": 11,
+   "debian-changelog (Rust)": 10,
+   "go-debian": 6,
+   "python-debian": 13
+  },
+  "H": {
+   "cases": 30,
+   "deb-changelog (npm)": 15,
+   "debian-changelog (Rust)": 23,
+   "go-debian": 25,
+   "python-debian": 26
+  },
+  "O": {
+   "cases": 6,
+   "deb-changelog (npm)": 4,
+   "debian-changelog (Rust)": 2,
+   "go-debian": 1,
+   "python-debian": 5
+  },
+  "T": {
+   "cases": 14,
+   "deb-changelog (npm)": 2,
+   "debian-changelog (Rust)": 7,
+   "go-debian": 5,
+   "python-debian": 14
+  }
+ },
+ "tally": {
+  "deb-changelog (npm)": {
+   "A": 52,
+   "B": 2,
+   "D": 1,
+   "R": 23,
+   "W": 17
+  },
+  "debian-changelog (Rust)": {
+   "A": 62,
+   "B": 1,
+   "L": 1,
+   "R": 14,
+   "W": 17
+  },
+  "go-debian": {
+   "A": 48,
+   "B": 1,
+   "D": 1,
+   "L": 1,
+   "R": 31,
+   "W": 13
+  },
+  "python-debian": {
+   "A": 86,
+   "B": 1,
+   "D": 1,
+   "L": 1,
+   "R": 1,
+   "W": 5
+  }
+ }
+}

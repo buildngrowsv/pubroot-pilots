@@ -1,0 +1,8 @@
+[package]
+name = "dc_rs"
+version = "0.1.0"
+edition = "2021"
+publish = false
+[dependencies]
+debian-changelog = "=0.2.26"
+serde_json = "1"

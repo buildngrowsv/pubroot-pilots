@@ -1,0 +1,1 @@
+{ "name": "debian-changelog-js", "private": true, "type": "module", "dependencies": { "deb-changelog": "1.0.9" } }

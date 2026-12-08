@@ -1,0 +1,7445 @@
+{
+ "agree": {
+  "deb-changelog (npm)": 50,
+  "debian-changelog (Rust)": 488,
+  "go-debian": 428,
+  "python-debian": 500
+ },
+ "cases": 500,
+ "cases_with_any_deviation": 458,
+ "deviations": [
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-heterocephalus",
+   "note": "1.0.5.7-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "emacs-cmake-mode",
+   "note": "4.0.1+ds-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "hut",
+   "note": "0.6.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "cppdap",
+   "note": "1.58.0a-6",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "pytorch-cluster",
+   "note": "1.6.3-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libtemplate-plugin-json-escape-perl",
+   "note": "0.2-1.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "tao-pegtl",
+   "note": "3.2.7-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-rdiscount",
+   "note": "2.2.7.3-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-bioc-xvector",
+   "note": "0.46.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "bppphyview",
+   "note": "0.6.1-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libjbcrypt-java",
+   "note": "0.4-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "vim-solarized",
+   "note": "0~git110509-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "librelaxng-datatype-java",
+   "note": "1.0+ds1-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-aiovodafone",
+   "note": "0.9.0-1.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "taktuk",
+   "note": "3.7.7-3.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "dh-sysuser",
+   "note": "1.6.0",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       13,
+       [
+        "maintainer"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"<canberkkoc@gmail.com>  Sat, 25 Jun 2016 19:22:28 +0300\\n\": parsing time \"<canberkkoc@gmail.com>  Sat, 25 Jun 2016 19:22:28 +0300\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"<canberkkoc@gmail.com>  Sat, 25 Jun 2016 19:22:28 +0300\" as \"Mon\""
+    }
+   },
+   "group": "",
+   "id": "t-coffee",
+   "note": "13.45.0.4846264+really13.41.0.28bdc39+dfsg-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-contravariant-extras",
+   "note": "0.3.5.4-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Wed,  6 Oct 2004 16:16:50 -0500\\n\": parsing time \"Wed,  6 Oct 2004 16:16:50 -0500\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"6 Oct 2004 16:16:50 -0500\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "haskell-devscripts",
+   "note": "0.16.34",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-pipeline",
+   "note": "0.5.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Tue,  9 Mar 2004 21:37:14 -0800\\n\": parsing time \"Tue,  9 Mar 2004 21:37:14 -0800\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"9 Mar 2004 21:37:14 -0800\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libogg-vorbis-decoder-perl",
+   "note": "0.9-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-clash-prelude",
+   "note": "1.8.1-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "x11-touchscreen-calibrator",
+   "note": "0.2-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "sugar-browse-activity",
+   "note": "208-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       "count",
+       "34->37"
+      ]
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sat,  9 Jul 2005 15:30:15 +0100\\n\": parsing time \"Sat,  9 Jul 2005 15:30:15 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"9 Jul 2005 15:30:15 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libapache-asp-perl",
+   "note": "2.63-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-twpayne-go-vfs",
+   "note": "4.1.0-1.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-railroad-diagrams",
+   "note": "3.0.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "reglookup",
+   "note": "1.0.1+svn296-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-uri-bytestring",
+   "note": "0.3.3.1-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sat,  6 Jan 2007 18:33:42 +0100\\n\": parsing time \"Sat,  6 Jan 2007 18:33:42 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"6 Jan 2007 18:33:42 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "openbsd-inetd",
+   "note": "0.20221205-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-cran-rlist",
+   "note": "0.4.6.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "chess.app",
+   "note": "2.8-6",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-control-monad-loop",
+   "note": "0.1-14",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-cran-adegenet",
+   "note": "2.1.11-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-sassoftware-go-rpmutils",
+   "note": "0.2.0-1.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-thousands",
+   "note": "0.2.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Mon,  5 Jan 2004 17:17:55 +0100\\n\": parsing time \"Mon,  5 Jan 2004 17:17:55 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"5 Jan 2004 17:17:55 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "gtkatlantic",
+   "note": "0.6.3-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-cran-diagnosismed",
+   "note": "0.2.3-7",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ceni",
+   "note": "2.33-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Wed,  6 Dec 2006 17:59:51 +0100\\n\": parsing time \"Wed,  6 Dec 2006 17:59:51 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"6 Dec 2006 17:59:51 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "merkaartor",
+   "note": "0.20.0+ds-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-coriolisclient",
+   "note": "1.0.9-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-faraday-middleware-aws-sigv4",
+   "note": "1.0.1-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  9 Jul 2006 02:47:08 +0200\\n\": parsing time \"Sun,  9 Jul 2006 02:47:08 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"9 Jul 2006 02:47:08 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "mt-st",
+   "note": "1.8-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libsambox-java",
+   "note": "2.4.24-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-arpy",
+   "note": "1.1.1-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "opensmtpd-filter-senderscore",
+   "note": "0.1.1-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-bioc-sparsearray",
+   "note": "1.6.2+dfsg-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libhttp-request-params-perl",
+   "note": "1.02-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "commons-vfs",
+   "note": "2.1-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ufoai-music",
+   "note": "2.5-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-mattn-go-xmpp",
+   "note": "0.2.14-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-ivf",
+   "note": "0.1.3-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "barcode",
+   "note": "0.99-9",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "fathom",
+   "note": "1.0+git.20190811.97fb5c-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-peterhellberg-link",
+   "note": "1.0.0-6",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "erlang-p1-eimp",
+   "note": "1.0.23-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-as-slice",
+   "note": "0.2.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-to-regexp",
+   "note": "0.2.1-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sat,  8 Apr 2006 13:20:56 +0200\\n\": parsing time \"Sat,  8 Apr 2006 13:20:56 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"8 Apr 2006 13:20:56 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libcrypt-passwdmd5-perl",
+   "note": "1.42-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "db5.3",
+   "note": "5.3.28+dfsg2-9",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "amberol",
+   "note": "2025.1-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "simulate-event.js",
+   "note": "1.4.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libstruct-dumb-perl",
+   "note": "0.14-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Bastien ROUCARIÈS <roucaries.bastien+debian@gmail.com>  Wed, 14 Oct 2009 14:56:50 +0200\\n\": parsing time \"Bastien ROUCARI\\xc3\\x88S <roucaries.bastien+debian@gmail.com>  Wed, 14 Oct 2009 14:56:50 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"Bastien ROUCARI\\xc3\\x88S <roucaries.bastien+debian@gmail.com>  Wed, 14 Oct 2009 14:56:50 +0200\" as \"Mon\""
+    }
+   },
+   "group": "",
+   "id": "cfortran",
+   "note": "20210827-1.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ppx-deriving",
+   "note": "6.0.3-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: unexpected token Some(INDENT)\nunexpected token Some(INDENT)\nunexpected token Some(DETAIL)\nunexpected token Some(INDENT)\nunexpected token Some(DETAIL)\nunexpected token Some(INDENT)\nunexpected toke"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Fri,  6 Jan 2006 14:39:50 +0100\\n\": parsing time \"Fri,  6 Jan 2006 14:39:50 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"6 Jan 2006 14:39:50 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "min12xxw",
+   "note": "0.0.9-11",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ktrip",
+   "note": "25.04.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       "count",
+       "37->40"
+      ]
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  6 Feb 2005 13:20:27 +0000\\n\": parsing time \"Sun,  6 Feb 2005 13:20:27 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"6 Feb 2005 13:20:27 +0000\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "ftnchek",
+   "note": "3.3.1-7",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-regenerate",
+   "note": "1.4.2-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "fonts-lohit-taml-classical",
+   "note": "2.5.4-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-group",
+   "note": "0.13.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "lomiri-ui-extras",
+   "note": "0.7.0-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Wed,  1 Nov 2006 17:58:38 +0100\\n\": parsing time \"Wed,  1 Nov 2006 17:58:38 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"1 Nov 2006 17:58:38 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "gdb-avr",
+   "note": "15.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-lexical-parse-integer",
+   "note": "0.8.6-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-scanner",
+   "note": "0.3.1-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-cython-blis",
+   "note": "1.0.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "udevil",
+   "note": "0.4.4-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "pmbootstrap",
+   "note": "3.1.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  8 Feb 2004 20:01:07 +0100\\n\": parsing time \"Sun,  8 Feb 2004 20:01:07 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"8 Feb 2004 20:01:07 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "welcome2l",
+   "note": "3.05-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-gophercloud-utils",
+   "note": "0.0~git20231010.80377ec-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-zyedidia-terminal",
+   "note": "0.0~git20230315.4b3bcf6-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "paho.mqtt.cpp",
+   "note": "1.5.2-1.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libtext-csv-unicode-perl",
+   "note": "0.400-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "dh-vim-addon",
+   "note": "0.5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "desktop-autoloader",
+   "note": "0.0.4-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-debtcollector",
+   "note": "3.0.0-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-cran-timechange",
+   "note": "0.3.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       "count",
+       "17->20"
+      ]
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: version string is empty"
+    }
+   },
+   "group": "",
+   "id": "acorn-fdisk",
+   "note": "3.0.6-13",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "octave-data-smoothing",
+   "note": "1.3.0-9",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "gr-gsm",
+   "note": "1.0.0~20220727-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Wed,  6 Oct 2004 01:04:05 -0400\\n\": parsing time \"Wed,  6 Oct 2004 01:04:05 -0400\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"6 Oct 2004 01:04:05 -0400\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libpod-coverage-perl",
+   "note": "0.23-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "kf6-kstatusnotifieritem",
+   "note": "6.13.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-nebulouslabs-fastrand",
+   "note": "0.0~git20170512.60b6156-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-component-emitter",
+   "note": "1.3.0+~1.2.11-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libwebsockets",
+   "note": "4.3.5-1+deb13u3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-pion-rtp",
+   "note": "1.7.13-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-docker-libtrust",
+   "note": "0.0~git20160708.aabc10e-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libxml-semanticdiff-perl",
+   "note": "1.0007-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Wed,  9 Feb 2005 23:22:05 +0100\\n\": parsing time \"Wed,  9 Feb 2005 23:22:05 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"9 Feb 2005 23:22:05 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libcdk5",
+   "note": "5.0.20250116-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: unexpected text after metadata value\n"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  6 Nov 2005 04:12:39 +1000\\n\": parsing time \"Sun,  6 Nov 2005 04:12:39 +1000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"6 Nov 2005 04:12:39 +1000\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "debootstrap",
+   "note": "1.0.141",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-ase",
+   "note": "3.24.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Fri,  7 Apr 2006 15:54:33 +0100\\n\": parsing time \"Fri,  7 Apr 2006 15:54:33 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"7 Apr 2006 15:54:33 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "kluppe",
+   "note": "0.6.20-1.3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-streaming-iterator",
+   "note": "0.1.9-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sat,  9 Sep 2006 13:55:10 +0400\\n\": parsing time \"Sat,  9 Sep 2006 13:55:10 +0400\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"9 Sep 2006 13:55:10 +0400\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "tinycdb",
+   "note": "0.81-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-lsp-server",
+   "note": "1.12.0-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-dgryski-go-bitstream",
+   "note": "0.0~git20180412.3522498-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-ctr",
+   "note": "0.9.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rime-cangjie",
+   "note": "0.0~git20240325.0ac8452-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-go.gearno-encoding-base58",
+   "note": "0.1.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "shotwell",
+   "note": "0.32.10-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-git-testament",
+   "note": "0.2.6-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-gvisor-gvisor",
+   "note": "0.0~20240729.0-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-go-macaroon-bakery-macaroon-bakery",
+   "note": "3.0.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "fonts-lohit-orya",
+   "note": "2.91.2-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libfile-slurp-unicode-perl",
+   "note": "0.7.1-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-lestrrat-go-httprc",
+   "note": "1.0.6-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libreligion-islam-prayertimes-perl",
+   "note": "1.02-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-multi-json",
+   "note": "1.15.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libnet-ldap-server-perl",
+   "note": "0.43-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "mdp",
+   "note": "3.6-10",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "sonnet",
+   "note": "5.116.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-solve",
+   "note": "4.0.4-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-droid-juicer",
+   "note": "0.4.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-code.cloudfoundry-bytefmt",
+   "note": "0.0~git20190818.854d396-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Tue,  1 Feb 2005 00:49:52 -0500\\n\": parsing time \"Tue,  1 Feb 2005 00:49:52 -0500\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"1 Feb 2005 00:49:52 -0500\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "xfce4-netload-plugin",
+   "note": "1.4.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "gr-funcube",
+   "note": "3.10.0~rc3-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "clj-digest-clojure",
+   "note": "1.4.9+dfsg-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-freesasa",
+   "note": "2.1.0-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libjogl2-java",
+   "note": "2.5.0+dfsg-3.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "php-invoker",
+   "note": "5.0.1-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "git-build-recipe",
+   "note": "0.3.7",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "hcxtools",
+   "note": "6.3.5-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-pyaudio",
+   "note": "0.2.13-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-enumerize",
+   "note": "2.8.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-uinput",
+   "note": "1.0.1-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-random-number-macro-impl",
+   "note": "0.1.7-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-enabled",
+   "note": "2.0.0-6",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-value-bag-sval2",
+   "note": "1.9.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "bazel-platforms",
+   "note": "0.0.2-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  5 Nov 2006 08:51:32 +0100\\n\": parsing time \"Sun,  5 Nov 2006 08:51:32 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"5 Nov 2006 08:51:32 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "metar",
+   "note": "20190227.1-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-pkg-term",
+   "note": "1.1.0-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Tue, 1 Apr 2025 16:03:04 +0200\\n\": parsing time \"Tue, 1 Apr 2025 16:03:04 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"1 Apr 2025 16:03:04 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "rheolef",
+   "note": "7.2-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "voluptuous",
+   "note": "0.14.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [
+      [
+       "count",
+       "27->30"
+      ]
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Tue,  1 Oct 2002 17:55:47 +0900\\n\": parsing time \"Tue,  1 Oct 2002 17:55:47 +0900\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"1 Oct 2002 17:55:47 +0900\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "liboro-java",
+   "note": "2.0.8a-15",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-bioc-bsgenome",
+   "note": "1.74.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Tue,  3 Feb 2009 23:30:00 +0000\\n\": parsing time \"Tue,  3 Feb 2009 23:30:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"3 Feb 2009 23:30:00 +0000\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "sqlmap",
+   "note": "1.9.6-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Fri,  7 Jan 2005 22:44:23 -0500\\n\": parsing time \"Fri,  7 Jan 2005 22:44:23 -0500\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"7 Jan 2005 22:44:23 -0500\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "fondu",
+   "note": "0.0.20060102-7",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-unicode-ident",
+   "note": "1.0.13-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libhttp-throwable-perl",
+   "note": "0.028-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "tryton-modules-timesheet",
+   "note": "7.0.1-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-shlex",
+   "note": "1.3.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Fri,  8 Oct 2004 00:06:32 -0500\\n\": parsing time \"Fri,  8 Oct 2004 00:06:32 -0500\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"8 Oct 2004 00:06:32 -0500\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "r-cran-psy",
+   "note": "1.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-av-metrics",
+   "note": "0.9.1-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-codepage-437",
+   "note": "0.1.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-zlib-bindings",
+   "note": "0.1.1.5-13",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-superagent",
+   "note": "9.0.1-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Wed,  8 Feb 2006 14:40:57 +0100\\n\": parsing time \"Wed,  8 Feb 2006 14:40:57 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"8 Feb 2006 14:40:57 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "fwanalog",
+   "note": "0.6.9-11",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "bernhard",
+   "note": "0.2.6-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libanyevent-forkobject-perl",
+   "note": "0.09-1.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libauthen-sasl-xs-perl",
+   "note": "1.00-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "asdf-transform-schemas",
+   "note": "0.5.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Mon,  9 Jan 2006 23:13:15 +0100\\n\": parsing time \"Mon,  9 Jan 2006 23:13:15 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"9 Jan 2006 23:13:15 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "x11vnc",
+   "note": "0.9.17-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libsequence-library-java",
+   "note": "1.0.4+dfsg-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-shell-escape",
+   "note": "0.1.5-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "elixir-ex-doc",
+   "note": "0.35.1+dfsg-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libcrypt-openssl-pkcs10-perl",
+   "note": "0.26-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libdata-phrasebook-perl",
+   "note": "0.35-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-rust-embed",
+   "note": "8.7.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-jmespath",
+   "note": "0.15.0+dfsg-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "move-text-el",
+   "note": "2.0.10-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  8 Oct 2006 18:07:34 +0200\\n\": parsing time \"Sun,  8 Oct 2006 18:07:34 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"8 Oct 2006 18:07:34 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libmail-box-perl",
+   "note": "3.011-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  2 Mar 2008 13:22:06 +0000\\n\": parsing time \"Sun,  2 Mar 2008 13:22:06 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"2 Mar 2008 13:22:06 +0000\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libsnowball-norwegian-perl",
+   "note": "1.2-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libcatmandu-wikidata-perl",
+   "note": "0.06-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "lammps",
+   "note": "20250204+dfsg.1-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-cookiejar",
+   "note": "0.3.4-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-async-tungstenite",
+   "note": "0.28.0-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ros-genmsg",
+   "note": "0.6.0-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "yubico-pam",
+   "note": "2.27-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libxs-parse-sublike-perl",
+   "note": "0.37-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "gnome-connections",
+   "note": "48.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-gzip-header",
+   "note": "1.0.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-pelletier-go-toml.v2",
+   "note": "2.2.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-box-drawing",
+   "note": "0.1.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "yaml-el",
+   "note": "1.2.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-sylabs-json-resp",
+   "note": "0.6.0-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Thu,  4 Mar 2004 00:46:25 -0500\\n\": parsing time \"Thu,  4 Mar 2004 00:46:25 -0500\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"4 Mar 2004 00:46:25 -0500\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libxml-handler-printevents-perl",
+   "note": "0.01-8.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-containers-libtrust",
+   "note": "0.0~git20230121.c1716e8-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libcotp",
+   "note": "3.1.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sat,  7 Aug 2004 19:52:31 -0700\\n\": parsing time \"Sat,  7 Aug 2004 19:52:31 -0700\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"7 Aug 2004 19:52:31 -0700\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libbusiness-creditcard-perl",
+   "note": "0.39-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "skiboot",
+   "note": "7.0+dfsg-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libdevel-declare-parser-perl",
+   "note": "0.021-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-parsec-tool",
+   "note": "0.7.0-7",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "dwz",
+   "note": "0.15-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-detective",
+   "note": "5.2.1+~5.1.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libjs-autonumeric",
+   "note": "1.9.12-1.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "dde-account-faces",
+   "note": "1.0.17-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "skrooge",
+   "note": "25.4.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libsoptions-java",
+   "note": "0.0~svn141-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-lazycell",
+   "note": "1.3.0-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "py-macaroon-bakery",
+   "note": "1.3.4-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-mockery",
+   "note": "0.3.5-7",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libtest-without-module-perl",
+   "note": "0.23-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "hunspell-dict-ko",
+   "note": "0.7.94-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  4 Mar 2007 10:56:55 -0500\\n\": parsing time \"Sun,  4 Mar 2007 10:56:55 -0500\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"4 Mar 2007 10:56:55 -0500\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "fakeroot",
+   "note": "1.37.1.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "glycin",
+   "note": "1.2.1+ds-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-struct-patch",
+   "note": "0.9.3-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ebook-tools",
+   "note": "0.2.2-6",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-pam-sys",
+   "note": "0.5.6-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-dashdash",
+   "note": "2.0.0-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Mon,  5 Jun 2006 11:13:56 +0900\\n\": parsing time \"Mon,  5 Jun 2006 11:13:56 +0900\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"5 Jun 2006 11:13:56 +0900\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "racc",
+   "note": "1.8.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-dpotapov-go-spnego",
+   "note": "0.0~git20190506.c2c6091-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-primitive-addr",
+   "note": "0.1.0.3-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-onig-sys",
+   "note": "69.8.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "pd-xsample",
+   "note": "0.3.2+git20170905.1.4441ae5-7",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-device-detector",
+   "note": "1.0.1-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "tinymembench",
+   "note": "0.4+git20231218+ds-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "django-haystack-redis",
+   "note": "0.0.1-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "hebcal",
+   "note": "4.31-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-find-cache-dir",
+   "note": "3.3.2+~3.2.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Thu,  1 Jun 2006 05:07:14 +0200\\n\": parsing time \"Thu,  1 Jun 2006 05:07:14 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"1 Jun 2006 05:07:14 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "hashalot",
+   "note": "0.3-11",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Wed,  3 Apr 2002 15:20:55 +0200\\n\": parsing time \"Wed,  3 Apr 2002 15:20:55 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"3 Apr 2002 15:20:55 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "hp-ppd",
+   "note": "0.9+nmu2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-train",
+   "note": "3.12.6-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libmoosex-followpbp-perl",
+   "note": "0.05-2.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-urlocator",
+   "note": "0.1.4-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libconfig-ini-reader-ordered-perl",
+   "note": "0.022-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libreflectasm-java",
+   "note": "1.11.9+dfsg-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "cl-local-time",
+   "note": "20180228-1.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sat,  4 Sep 2004 02:45:30 +0300\\n\": parsing time \"Sat,  4 Sep 2004 02:45:30 +0300\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"4 Sep 2004 02:45:30 +0300\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "metacam",
+   "note": "1.2-14",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  2 Oct 2005 22:12:06 -0600\\n\": parsing time \"Sun,  2 Oct 2005 22:12:06 -0600\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"2 Oct 2005 22:12:06 -0600\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libapache2-mod-encoding",
+   "note": "20040616-9",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sat,  8 Jul 2006 16:12:00 +0200\\n\": parsing time \"Sat,  8 Jul 2006 16:12:00 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"8 Jul 2006 16:12:00 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "chardet",
+   "note": "5.2.0+dfsg-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "tilt-ble",
+   "note": "0.2.4-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-model-tokenizer",
+   "note": "1.0.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-cli-safeexec",
+   "note": "1.0.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-configurator",
+   "note": "0.3.0.0-12",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-unic-ucd-category",
+   "note": "0.9.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Wed,  8 Nov 2006 08:40:35 +0100\\n\": parsing time \"Wed,  8 Nov 2006 08:40:35 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"8 Nov 2006 08:40:35 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "xdx",
+   "note": "2.91-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libweasel-widgets-dojo-perl",
+   "note": "0.07-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libequihash",
+   "note": "1.0.10-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-wai-app-static",
+   "note": "3.1.9-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "dssp",
+   "note": "4.4.10-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "gosa-plugins-systems",
+   "note": "2.8~git20211027.5741b8f-9+deb13u1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-google-renameio",
+   "note": "2.0.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-ghc-typelits-knownnat",
+   "note": "0.7.12-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "pygithub",
+   "note": "2.6.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "boxes",
+   "note": "2.3.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "junos-eznc",
+   "note": "2.7.3-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "pg-show-plans",
+   "note": "2.1.5-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "check-patroni",
+   "note": "2.2.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libtpms",
+   "note": "0.9.2-3.2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-bioc-rhdf5",
+   "note": "2.50.2+dfsg-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "jupyter-packaging",
+   "note": "0.12.3-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-unleash",
+   "note": "3.2.5-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-cty",
+   "note": "0.2.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-sync-wrapper-0.1",
+   "note": "0.1.2-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libjs-term.js",
+   "note": "0.0.7-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-generic-lens",
+   "note": "2.2.2.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "fonts-materialdesignicons-webfont",
+   "note": "1.6.50-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-phpdave11-gofpdi",
+   "note": "1.0.13-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  6 Feb 2000 21:01:55 +0100\\n\": parsing time \"Sun,  6 Feb 2000 21:01:55 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"6 Feb 2000 21:01:55 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "wmtime",
+   "note": "1.4-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ofono",
+   "note": "2.16-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "indi-avalon",
+   "note": "1.12+20221223132122-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "jiconfont-font-awesome",
+   "note": "4.7.0.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libjs-requirejs-text",
+   "note": "2.0.12-1.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "pcl",
+   "note": "1.15.0+dfsg-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "git-publish",
+   "note": "1.8.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-bioc-experimenthub",
+   "note": "2.14.0+ds-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "django-polymodels",
+   "note": "1.8.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-crontab",
+   "note": "3.2.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "fonts-b612",
+   "note": "1.008-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-zlib",
+   "note": "0.6.3.0-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "qmidiroute",
+   "note": "0.4.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libime-jyutping",
+   "note": "1.0.13-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-ionos-cloud-sdk-go",
+   "note": "6.3.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "django-iconify",
+   "note": "0.4.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libthread-queue-any-perl",
+   "note": "1.17-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-google-btree",
+   "note": "1.0.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "lomiri-calculator-app",
+   "note": "4.1.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "indi-aagcloudwatcher-ng",
+   "note": "1.7+20230106180155-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "xeus-python",
+   "note": "0.17.2+~0.6.3-0.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-cran-tinytex",
+   "note": "0.56-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "gcolor3",
+   "note": "2.4.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-prawn-icon",
+   "note": "3.1.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "tinydb",
+   "note": "4.8.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "tryton-modules-web-shop-vue-storefront",
+   "note": "7.0.0-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Wed,  9 Oct 2002 15:22:31 -0400\\n\": parsing time \"Wed,  9 Oct 2002 15:22:31 -0400\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"9 Oct 2002 15:22:31 -0400\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "dict-foldoc",
+   "note": "20250211-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-js-sdsl",
+   "note": "4.1.4-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "pdm",
+   "note": "2.20.1+ds1-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-id",
+   "note": "1.5.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-jacobsa-crypto",
+   "note": "0.0~git20190317.9f44e2d+dfsg1-4.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-spreadsheet",
+   "note": "1.3.3-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-ruby-openai",
+   "note": "3.7.0-2.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "plasma-firewall",
+   "note": "6.3.4-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-aiolifx",
+   "note": "1.0.6-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libparse-pmfile-perl",
+   "note": "0.47-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-rtmidi",
+   "note": "1.5.8-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libmodule-build-cleaninstall-perl",
+   "note": "0.5-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-cran-lsd",
+   "note": "4.1-0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-geopandas",
+   "note": "1.0.1-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-wayland-backend",
+   "note": "0.3.8-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Thu,  8 May 2008 22:55:27 +0100\\n\": parsing time \"Thu,  8 May 2008 22:55:27 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"8 May 2008 22:55:27 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "ragel",
+   "note": "6.10-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-go-llsqlite-crawshaw",
+   "note": "0.5.5-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "thefuck",
+   "note": "3.32-0.3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "jsmath-fonts",
+   "note": "1.3-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sat, 9 Jan 2010 17:56:11 -0500\\n\": parsing time \"Sat, 9 Jan 2010 17:56:11 -0500\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"9 Jan 2010 17:56:11 -0500\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libcrypt-x509-perl",
+   "note": "0.55-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-asdf",
+   "note": "4.1.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "drat-trim",
+   "note": "0.0~git20240428.effa1dc-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "fonts-elusive-icons",
+   "note": "2.0.0-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-bitcoinlib",
+   "note": "0.12.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-oauth2",
+   "note": "4.4.1-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-hashicorp-logutils",
+   "note": "1.0.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "activemq",
+   "note": "5.17.6+dfsg-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "gvars3",
+   "note": "0.0~git20220105194034.62f5a78-4.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-annotate-snippets",
+   "note": "0.11.4-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Fri,  7 Jul 2006 11:25:44 +0000\\n\": parsing time \"Fri,  7 Jul 2006 11:25:44 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"7 Jul 2006 11:25:44 +0000\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "icecc",
+   "note": "1.4-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-text-show",
+   "note": "3.10.5-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: unexpected text after metadata value\nexpected metadata key\nexpected metadata key\nunexpected text after metadata value\n"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       4,
+       [
+        "urgency"
+       ]
+      ],
+      [
+       5,
+       [
+        "urgency"
+       ]
+      ],
+      [
+       6,
+       [
+        "urgency"
+       ]
+      ],
+      [
+       9,
+       [
+        "urgency"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "yubico-piv-tool",
+   "note": "2.7.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "java-string-similarity",
+   "note": "2.0.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  5 Aug 2007 23:39:40 +0100\\n\": parsing time \"Sun,  5 Aug 2007 23:39:40 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"5 Aug 2007 23:39:40 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "dbus-java",
+   "note": "2.8-11",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-cran-medadherence",
+   "note": "1.03-6",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "imbalanced-learn",
+   "note": "0.12.4-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Mon,  7 Mar 2005 17:15:31 -0600\\n\": parsing time \"Mon,  7 Mar 2005 17:15:31 -0600\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"7 Mar 2005 17:15:31 -0600\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libapache-dbilogger-perl",
+   "note": "0.93-14",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Thu,  3 Apr 2008 18:25:47 +0200\\n\": parsing time \"Thu,  3 Apr 2008 18:25:47 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"3 Apr 2008 18:25:47 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "courier",
+   "note": "1.4.1-3+deb13u2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "polyline",
+   "note": "2.0.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: unexpected token Some(INDENT)\nunexpected token Some(INDENT)\nunexpected token Some(DETAIL)\nunexpected token Some(INDENT)\nunexpected token Some(DETAIL)\nunexpected token Some(INDENT)\nunexpected toke"
+    }
+   },
+   "group": "",
+   "id": "storymaps",
+   "note": "1.0+dfsg-3.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Mon, 2 Jun 2008 19:18:33 +0200\\n\": parsing time \"Mon, 2 Jun 2008 19:18:33 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"2 Jun 2008 19:18:33 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "fonts-linex",
+   "note": "2.2-9",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libtitanium-perl",
+   "note": "1.04-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-iovec",
+   "note": "0.1.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "bibledit-cloud",
+   "note": "5.1.023-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-asn1-rs-derive",
+   "note": "0.6.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-pretty-hex",
+   "note": "0.4.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-i3ipc",
+   "note": "2.2.1-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-infinite-list",
+   "note": "0.1.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-exit-hook",
+   "note": "3.1.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  8 Jan 2006 18:50:37 +0100\\n\": parsing time \"Sun,  8 Jan 2006 18:50:37 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"8 Jan 2006 18:50:37 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "pidgin-blinklight",
+   "note": "0.11.1-6",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "asgi-csrf",
+   "note": "0.11-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-static-alloc",
+   "note": "0.2.5-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-preserve",
+   "note": "0.2.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-nvml-wrapper-sys",
+   "note": "0.8.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "dmucs",
+   "note": "0.6.1+dfsg-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "deepin-shortcut-viewer",
+   "note": "5.0.9-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Tue,  4 Oct 2005 14:11:38 +0200\\n\": parsing time \"Tue,  4 Oct 2005 14:11:38 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"4 Oct 2005 14:11:38 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libjdepend-java",
+   "note": "2.10-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libbssolv-perl",
+   "note": "0.17+git20250403+fc787703f7f6-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libtree-rb-perl",
+   "note": "0.500006-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libunicode-linebreak-perl",
+   "note": "0.0.20190101-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-stats-webpack-plugin",
+   "note": "0.7.0-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "dehydrated-hook-ddns-tsig",
+   "note": "0.1.4-8",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Thu,  5 Dec 2002 13:01:05 -0500\\n\": parsing time \"Thu,  5 Dec 2002 13:01:05 -0500\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"5 Dec 2002 13:01:05 -0500\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "tzc",
+   "note": "2.6.16.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-cran-wk",
+   "note": "0.9.4-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libtest-regexp-perl",
+   "note": "2017040101-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-md5.js",
+   "note": "1.3.5-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "raku-file-find",
+   "note": "0.2.0-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Mon,  1 Sep 2003 11:14:54 -0500\\n\": parsing time \"Mon,  1 Sep 2003 11:14:54 -0500\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"1 Sep 2003 11:14:54 -0500\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libxml-csv-perl",
+   "note": "0.15-10",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-babel-plugin-array-includes",
+   "note": "2.0.3-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "lombok-patcher",
+   "note": "0.50-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "commons-configuration",
+   "note": "1.10-7",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-elasticsearch",
+   "note": "8.17.2-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libjs-jquery-scrollto",
+   "note": "2.1.3+dfsg-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "lua-inifile",
+   "note": "1.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "pd-motex",
+   "note": "1.1.4-9",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rally",
+   "note": "4.1.0-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-dir-test",
+   "note": "0.4.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Tue,  6 Feb 2007 13:15:05 +0100\\n\": parsing time \"Tue,  6 Feb 2007 13:15:05 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"6 Feb 2007 13:15:05 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "ftpmirror",
+   "note": "1.96+dfsg-16.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-pgp",
+   "note": "0.15.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "pacparser",
+   "note": "1.4.5-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "orage",
+   "note": "4.18.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "nagios-plugin-check-multi",
+   "note": "0.26-6",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "epson-inkjet-printer-escpr",
+   "note": "1.7.17-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "google-glog",
+   "note": "0.6.0-2.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libdbd-multi-perl",
+   "note": "1.02-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-monoid-subclasses",
+   "note": "1.2.5.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-lambdabot-misc-plugins",
+   "note": "5.3.1.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-remark-slide",
+   "note": "0.15.0+ds-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "lamassemble",
+   "note": "1.7.2-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "liblzf",
+   "note": "3.6-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "indi-beefocus",
+   "note": "0.1+20221222010828-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-hitimes",
+   "note": "1.3.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "pcb-rnd",
+   "note": "3.1.6-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libatteanx-compatibility-trine-perl",
+   "note": "0.002-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-aom-sys",
+   "note": "0.3.3-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libquazip1-qt6",
+   "note": "1.4-1.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Tue,  5 Dec 2006 18:20:44 +0100\\n\": parsing time \"Tue,  5 Dec 2006 18:20:44 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"5 Dec 2006 18:20:44 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "gweled",
+   "note": "1.0~beta1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "haskell-concurrent-extra",
+   "note": "0.7.0.12-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "umtp-responder",
+   "note": "1.3.10-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "pd-lua",
+   "note": "0.12.23+ds-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-bioc-progeny",
+   "note": "1.28.0+ds-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libzmq-ffi-perl",
+   "note": "1.19-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "lua-markdown",
+   "note": "0.32-10",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libcatalyst-authentication-credential-authen-simple-perl",
+   "note": "0.09-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "fis-gtm",
+   "note": "7.1-006-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-fast-stemmer",
+   "note": "1.0.2-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: expected VERSION, got Some(IDENTIFIER)\nexpected distribution or semicolon\nexpected semicolon or newline\nexpected NEWLINE, got Some(ERROR)\nexpected VERSION, got Some(IDENTIFIER)\nexpected distribut"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  7 Jan 2007 18:10:32 -0500\\n\": parsing time \"Sun,  7 Jan 2007 18:10:32 -0500\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"7 Jan 2007 18:10:32 -0500\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "adjtimex",
+   "note": "1.29-12",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: unexpected token Some(INDENT)\nunexpected token Some(INDENT)\nunexpected token Some(DETAIL)\nunexpected token Some(INDENT)\nunexpected token Some(DETAIL)\n"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  9 Sep 2001 16:49:48 +1000\\n\": parsing time \"Sun,  9 Sep 2001 16:49:48 +1000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"9 Sep 2001 16:49:48 +1000\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "meschach",
+   "note": "1.2b-18",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "mudita24",
+   "note": "1.0.3+svn13-7",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-whey-pth",
+   "note": "0.0.6-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "qt6-imageformats",
+   "note": "6.8.2-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "logswan",
+   "note": "2.1.15-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libclipboard-perl",
+   "note": "0.32-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-pkcs11",
+   "note": "0.7.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libmath-matrixreal-perl",
+   "note": "2.13-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-tui-react",
+   "note": "0.23.2-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "freeipa",
+   "note": "4.12.4-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sat,  4 Nov 2006 10:47:48 +0100\\n\": parsing time \"Sat,  4 Nov 2006 10:47:48 +0100\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"4 Nov 2006 10:47:48 +0100\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libemail-find-perl",
+   "note": "0.10-dfsg-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-cran-rwave",
+   "note": "2.6-5-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "forensic-artifacts",
+   "note": "20230928-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-cran-dfoptim",
+   "note": "2023.1.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libdmapsharing",
+   "note": "3.9.13-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sat,  4 Mar 2006 18:13:36 -0800\\n\": parsing time \"Sat,  4 Mar 2006 18:13:36 -0800\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"4 Mar 2006 18:13:36 -0800\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "raptor2",
+   "note": "2.0.16-6",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  1 Jun 2008 20:54:10 +0200\\n\": parsing time \"Sun,  1 Jun 2008 20:54:10 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"1 Jun 2008 20:54:10 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "pptp-linux",
+   "note": "1.10.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ros-std-msgs",
+   "note": "0.5.13-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-setprototypeof",
+   "note": "1.2.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libdbix-abstract-perl",
+   "note": "1.040-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-getch",
+   "note": "0.3.1-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "tryton-proteus",
+   "note": "7.0.1-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Mon,  9 Jan 2006 14:50:24 +0000\\n\": parsing time \"Mon,  9 Jan 2006 14:50:24 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"9 Jan 2006 14:50:24 +0000\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "bluemon",
+   "note": "1.4-10",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libjide-oss-java",
+   "note": "3.7.6+dfsg-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-d3-polygon",
+   "note": "1.0.6+~1.0.8-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Mon,  2 Oct 2006 17:31:23 -0500\\n\": parsing time \"Mon,  2 Oct 2006 17:31:23 -0500\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"2 Oct 2006 17:31:23 -0500\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "debian-policy",
+   "note": "4.7.2.0",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-cran-readr",
+   "note": "2.1.5-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-cran-lisreltor",
+   "note": "0.3-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Mon, 8 Dec 2014 15:30:01 +0200\\n\": parsing time \"Mon, 8 Dec 2014 15:30:01 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"8 Dec 2014 15:30:01 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libxml-compacttree-perl",
+   "note": "0.03-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-redis-clustering",
+   "note": "5.3.0-1.1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-browserify-sign",
+   "note": "4.2.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libtap-formatter-html-perl",
+   "note": "0.13+dfsg-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "compass-blend-modes-plugin",
+   "note": "0.0.3+20150331~dfsg-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Thu,  7 Sep 2000 13:17:47 -0700\\n\": parsing time \"Thu,  7 Sep 2000 13:17:47 -0700\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"7 Sep 2000 13:17:47 -0700\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "icmake",
+   "note": "13.02.00-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "mando",
+   "note": "0.8.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "crowdsec-firewall-bouncer",
+   "note": "0.0.25-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libcss-minifier-perl",
+   "note": "0.01-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Thu,  5 Oct 2006 21:03:19 +0200\\n\": parsing time \"Thu,  5 Oct 2006 21:03:19 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"5 Oct 2006 21:03:19 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "cron",
+   "note": "3.0pl1-197",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-pion-turn.v2",
+   "note": "2.1.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-sha2-asm",
+   "note": "0.6.2-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "erlang-p1-xml",
+   "note": "1.1.55-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "qt-qml-models",
+   "note": "0~0.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "node-load-grunt-tasks",
+   "note": "4.0.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "emacs-desktop-notification-center",
+   "note": "0.2-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "opm-common",
+   "note": "2024.10+ds-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-ole",
+   "note": "1.2.12.2-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Mon,  6 Feb 2006 18:41:07 +0000\\n\": parsing time \"Mon,  6 Feb 2006 18:41:07 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"6 Feb 2006 18:41:07 +0000\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "ipsvd",
+   "note": "1.0.0-12",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-stripe",
+   "note": "12.0.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Wed,  4 Oct 2006 18:36:52 -0700\\n\": parsing time \"Wed,  4 Oct 2006 18:36:52 -0700\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"4 Oct 2006 18:36:52 -0700\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "miscfiles",
+   "note": "1.5+dfsg-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "rust-cursor-icon",
+   "note": "1.1.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-cran-tokenizers",
+   "note": "0.3.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "ruby-google-apis-sqladmin-v1beta4",
+   "note": "0.41.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Mon,  5 Jun 2006 17:53:41 +0200\\n\": parsing time \"Mon,  5 Jun 2006 17:53:41 +0200\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"5 Jun 2006 17:53:41 +0200\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "mffm-fftw",
+   "note": "1.7-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "prometheus-node-exporter",
+   "note": "1.9.0-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "golang-github-gobuffalo-envy",
+   "note": "1.6.4-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-googlemaps",
+   "note": "4.10.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libgoby-java",
+   "note": "3.3.1+dfsg2-11",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libmarc-file-marcmaker-perl",
+   "note": "0.05-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "physamp",
+   "note": "1.1.0-5",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libpath-router-perl",
+   "note": "0.15-4",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "debian-changelog (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: unexpected text after metadata value\n"
+    },
+    "go-debian": {
+     "bad": [
+      [
+       3,
+       [
+        "urgency"
+       ]
+      ]
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "lphdisk",
+   "note": "0.9.1.ds1-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "pydicom",
+   "note": "2.4.3-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    },
+    "go-debian": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: Failed parsing When \"Sun,  3 Dec 2006 23:21:51 -0500\\n\": parsing time \"Sun,  3 Dec 2006 23:21:51 -0500\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"3 Dec 2006 23:21:51 -0500\" as \"02\""
+    }
+   },
+   "group": "",
+   "id": "libclass-date-perl",
+   "note": "1.1.17-3",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "libcatalyst-plugin-configloader-perl",
+   "note": "0.35-1",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "python-certbot-nginx",
+   "note": "4.0.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "r-bioc-biocparallel",
+   "note": "1.40.0-2",
+   "ref": null,
+   "warnings": null
+  },
+  {
+   "dev": {
+    "deb-changelog (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+    }
+   },
+   "group": "",
+   "id": "django-dynamic-preferences",
+   "note": "1.17.0-1",
+   "ref": null,
+   "warnings": null
+  }
+ ],
+ "dpkg_entries": 8743,
+ "entries_agree": {
+  "deb-changelog (npm)": 937,
+  "debian-changelog (Rust)": 8312,
+  "go-debian": 5538,
+  "python-debian": 8743
+ },
+ "field_differences": {
+  "deb-changelog (npm)": {},
+  "debian-changelog (Rust)": {
+   "entry count": 4,
+   "maintainer": 1
+  },
+  "go-debian": {
+   "urgency": 5
+  },
+  "python-debian": {}
+ },
+ "per_group": {
+  "": {
+   "cases": 500,
+   "deb-changelog (npm)": 50,
+   "debian-changelog (Rust)": 488,
+   "go-debian": 428,
+   "python-debian": 500
+  }
+ },
+ "tally": {
+  "deb-changelog (npm)": {
+   "A": 50,
+   "R": 450
+  },
+  "debian-changelog (Rust)": {
+   "A": 488,
+   "R": 7,
+   "W": 5
+  },
+  "go-debian": {
+   "A": 427,
+   "D": 1,
+   "R": 70,
+   "W": 2
+  },
+  "python-debian": {
+   "A": 496,
+   "D": 4
+  }
+ }
+}

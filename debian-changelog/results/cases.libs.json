@@ -1,0 +1,4763 @@
+{
+"B063": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"B064": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"B065": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: unexpected token Some(INDENT)\nunexpected token Some(TEXT)\nunexpected token Some(WHITESPACE)\nunexpected token Some(TEXT)\nunexpected token Some(WHITESPACE)\nunexpected token Some(EMAIL)\nunexpected t"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"\": parsing time \"\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"\" as \"Mon\""
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"B066": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"B067": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"B068": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "oo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704007800",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+}
+},
+"B069": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704007800",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+}
+},
+"B070": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: unexpected token Some(INDENT)\nunexpected token Some(DETAIL)\nunexpected token Some(INDENT)\nunexpected token Some(TEXT)\nunexpected token Some(WHITESPACE)\nunexpected token Some(TEXT)\nunexpected toke"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Error! Didn't get ending line!"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"B071": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: unexpected token Some(ERROR)\nunexpected token Some(INDENT)\nunexpected token Some(TEXT)\nunexpected token Some(WHITESPACE)\nunexpected token Some(TEXT)\nunexpected token Some(INDENT)\nunexpected token"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Error! Didn't get ending line!"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"B072": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"B073": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D045": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon,  1 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon,  1 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"Mon,  1 Jan 2024 12:00:00 +0000\\n\": parsing time \"Mon,  1 Jan 2024 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"1 Jan 2024 12:00:00 +0000\" as \"02\""
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon,  1 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D046": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 1 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 1 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"Mon, 1 Jan 2024 12:00:00 +0000\\n\": parsing time \"Mon, 1 Jan 2024 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"1 Jan 2024 12:00:00 +0000\" as \"02\""
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 1 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D047": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 -0500",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 -0500",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704128400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 -0500",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D048": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0530",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0530",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704090600",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0530",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D049": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000 (UTC)",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"Mon, 01 Jan 2024 12:00:00 +0000 (UTC)\\n\": parsing time \"Mon, 01 Jan 2024 12:00:00 +0000 (UTC)\": extra text: \" (UTC)\""
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D050": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 UTC",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"Mon, 01 Jan 2024 12:00:00 UTC\\n\": parsing time \"Mon, 01 Jan 2024 12:00:00 UTC\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"UTC\" as \"-0700\""
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D051": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 GMT",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"Mon, 01 Jan 2024 12:00:00 GMT\\n\": parsing time \"Mon, 01 Jan 2024 12:00:00 GMT\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"GMT\" as \"-0700\""
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D052": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"01 Jan 2024 12:00:00 +0000\\n\": parsing time \"01 Jan 2024 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"01 Jan 2024 12:00:00 +0000\" as \"Mon\""
+},
+"python-debian": {
+"entries": [
+{
+"date": "01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D053": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Tue, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Tue, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Tue, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D054": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Monday, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Monday, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"Monday, 01 Jan 2024 12:00:00 +0000\\n\": parsing time \"Monday, 01 Jan 2024 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"day, 01 Jan 2024 12:00:00 +0000\" as \", \""
+},
+"python-debian": {
+"entries": [
+{
+"date": "Monday, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D055": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 January 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 January 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"Mon, 01 January 2024 12:00:00 +0000\\n\": parsing time \"Mon, 01 January 2024 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"uary 2024 12:00:00 +0000\" as \" \""
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 January 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D056": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"Mon, 01 Jan 2024 12:00 +0000\\n\": parsing time \"Mon, 01 Jan 2024 12:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \" +0000\" as \":\""
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D057": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Sat, 31 Dec 2016 23:59:60 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Sat, 31 Dec 2016 23:59:60 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"Sat, 31 Dec 2016 23:59:60 +0000\\n\": parsing time \"Sat, 31 Dec 2016 23:59:60 +0000\": second out of range"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Sat, 31 Dec 2016 23:59:60 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D058": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 24:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 24:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"Mon, 01 Jan 2024 24:00:00 +0000\\n\": parsing time \"Mon, 01 Jan 2024 24:00:00 +0000\": hour out of range"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 24:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D059": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Thu, 29 Feb 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Thu, 29 Feb 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1709208000",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Thu, 29 Feb 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D060": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Fri, 29 Feb 2023 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Fri, 29 Feb 2023 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"Fri, 29 Feb 2023 12:00:00 +0000\\n\": parsing time \"Fri, 29 Feb 2023 12:00:00 +0000\": day out of range"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Fri, 29 Feb 2023 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D061": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 24 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 24 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"Mon, 01 Jan 24 12:00:00 +0000\\n\": parsing time \"Mon, 01 Jan 24 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"24 12:00:00 +0000\" as \"2006\""
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"D062": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "2024-01-01T12:00:00Z",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"2024-01-01T12:00:00Z\\n\": parsing time \"2024-01-01T12:00:00Z\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"2024-01-01T12:00:00Z\" as \"Mon\""
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"E094": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Ro� <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Ro� <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [],
+"status": "ERR: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe9 in position 62: invalid continuation byte"
+}
+},
+"E095": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"F074": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": null,
+"version": null
+},
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": null,
+"version": null
+},
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": null,
+"version": null
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: version string is empty"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"F075": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: version string is empty"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"F076": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: version string is empty"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"F077": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"F078": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: expected VERSION, got Some(IDENTIFIER)\n"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: version string is empty"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"F079": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: expected NEWLINE, got None\n"
+},
+"go-debian": {
+"entries": [],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"F080": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"F081": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: unexpected token Some(ERROR)\n"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "﻿foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": "unknown",
+"version": null
+}
+],
+"status": "ok"
+}
+},
+"F082": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ok"
+},
+"python-debian": {
+"entries": [],
+"status": "ok"
+}
+},
+"F083": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"F084": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+}
+},
+"F085": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "bar",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "bar",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "bar",
+"timestamp": "1704007800",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "bar",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+}
+},
+"F086": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+},
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+},
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704007800",
+"urgency": "low",
+"version": "0.9-1"
+},
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+},
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"F087": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H001": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H002": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704007800",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+}
+},
+"H003": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "2:1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "2:1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "2:1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H004": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0~rc1-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0~rc1-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0~rc1-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0~rc1-1"
+}
+],
+"status": "ok"
+}
+},
+"H005": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "bookworm-security",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "high",
+"version": "1.0-1+deb12u1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "bookworm-security",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "high",
+"version": "1.0-1+deb12u1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "bookworm-security",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "high",
+"version": "1.0-1+deb12u1"
+}
+],
+"status": "ok"
+}
+},
+"H006": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "bookworm-backports",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1~bpo12+1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "bookworm-backports",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1~bpo12+1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "bookworm-backports",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1~bpo12+1"
+}
+],
+"status": "ok"
+}
+},
+"H007": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0"
+}
+],
+"status": "ok"
+}
+},
+"H008": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1.1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1.1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1.1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1.1"
+}
+],
+"status": "ok"
+}
+},
+"H009": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0+dfsg-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0+dfsg-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0+dfsg-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0+dfsg-1"
+}
+],
+"status": "ok"
+}
+},
+"H010": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "experimental",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "1:2.3.4+git20240101.abc123-0.1~exp1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "experimental",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "low",
+"version": "1:2.3.4+git20240101.abc123-0.1~exp1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "experimental",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "1:2.3.4+git20240101.abc123-0.1~exp1"
+}
+],
+"status": "ok"
+}
+},
+"H011": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable experimental",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable experimental",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable experimental",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H012": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "UNRELEASED",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "UNRELEASED",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "UNRELEASED",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "UNRELEASED",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H013": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "MEDIUM",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "MEDIUM",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "MEDIUM",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H014": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "emergency",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "emergency",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "emergency",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "emergency",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H015": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "critical",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "critical",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "critical",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "critical",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H016": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: unexpected text after metadata value\n"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium (HIGH for users of foo)",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H017": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H018": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H019": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H020": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H021": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H022": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": null,
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": "unknown",
+"version": null
+}
+],
+"status": "ok"
+}
+},
+"H023": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": null,
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H024": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: expected VERSION, got Some(ERROR)\nexpected distribution or semicolon\nexpected semicolon or newline\nexpected NEWLINE, got Some(SEMICOLON)\nunexpected token Some(WHITESPACE)\nexpected VERSION, got So"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo-bar.baz+qux",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo-bar.baz+qux",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H025": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "libfoo2",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "libfoo2",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "libfoo2",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "libfoo2",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H026": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "Foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "Foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "Foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "Foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"H027": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": null,
+"version": null
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: version string has embedded spaces"
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": "unknown",
+"version": null
+}
+],
+"status": "ok"
+}
+},
+"H028": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": "unknown",
+"version": null
+}
+],
+"status": "ok"
+}
+},
+"H029": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: unexpected token Some(INDENT)\nunexpected token Some(DETAIL)\nunexpected token Some(INDENT)\nunexpected token Some(DETAIL)\nunexpected token Some(INDENT)\nunexpected token Some(TEXT)\nunexpected token "
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Unexpected line:   foo (1.0-1) unstable; urgency=medium\n"
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": "unknown",
+"version": null
+}
+],
+"status": "ok"
+}
+},
+"H030": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "stable-security",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "high",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "stable-security",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "high",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "stable-security",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "high",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"O088": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+},
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": null,
+"version": null
+},
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": null,
+"version": null
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: version string is empty"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"status": "ok"
+}
+},
+"O089": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 02 Apr 1995 12:00:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.1-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 02 Apr 1995 12:00:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.1-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "796820400",
+"urgency": "low",
+"version": "0.1-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 02 Apr 1995 12:00:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.1-1"
+}
+],
+"status": "ok"
+}
+},
+"O090": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.1-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"distribution": "",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704007800",
+"urgency": "low",
+"version": "0.1-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"O091": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": null,
+"version": null
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: version string is empty"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"O092": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 02 Apr 1995 12:00:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.1-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: expected two spaces\n"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"\": parsing time \"\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"\" as \"Mon\""
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 02 Apr 1995 12:00:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "low",
+"version": "0.1-1"
+}
+],
+"status": "ok"
+}
+},
+"O093": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": null,
+"version": null
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: version string is empty"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T031": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: expected two spaces\n"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"\": parsing time \"\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"\" as \"Mon\""
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T032": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: expected two spaces\n"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T033": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": null,
+"distribution": null,
+"maintainer": null,
+"source": null,
+"urgency": null,
+"version": null
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Error! Didn't get ending line!"
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T034": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T035": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": " Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Failed parsing When \"Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\\n\": parsing time \"Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\" as \"Mon, 02 Jan 2006 15:04:05 -0700\": cannot parse \"Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\" as \"Mon\""
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": " Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T036": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Q. Public Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Q. Public Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Q. Public Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T037": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Roe, Jane <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Roe, Jane <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Roe, Jane <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T038": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Debian Example Team <team+foo@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Debian Example Team <team+foo@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Debian Example Team <team+foo@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T039": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": "jane@example.org  Mon, 01 Jan 2024 12:00:00 +0000",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "jane@example.org",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T040": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": "Jane Roe  Mon, 01 Jan 2024 12:00:00 +0000",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T041": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "(uploader)  Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: expected two spaces\n"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org> (uploader)",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T042": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000   ",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000   ",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T043": {
+"deb-changelog (npm)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"debian-changelog (Rust)": {
+"entries": [],
+"status": "ERR: unexpected token Some(INDENT)\nunexpected token Some(DETAIL)\n"
+},
+"go-debian": {
+"entries": [],
+"status": "ERR: Error! Didn't get ending line!"
+},
+"python-debian": {
+"entries": [
+{
+"date": null,
+"distribution": "unstable",
+"maintainer": null,
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+},
+"T044": {
+"deb-changelog (npm)": {
+"entries": [],
+"status": "ERR: TypeError: Cannot read properties of null (reading 'pkgname')"
+},
+"debian-changelog (Rust)": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jané Röe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"go-debian": {
+"entries": [
+{
+"distribution": "unstable",
+"maintainer": "Jané Röe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+},
+"python-debian": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jané Röe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"status": "ok"
+}
+}
+}

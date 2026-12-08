@@ -1,0 +1,667 @@
+[
+ {
+  "group": "H",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "baseline single entry",
+  "id": "H001",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n\nfoo (0.9-1) unstable; urgency=low\n\n  * Older change.\n\n -- Jane Roe <jane@example.org>  Sun, 31 Dec 2023 08:30:00 +0100\n",
+  "note": "baseline two entries",
+  "id": "H002",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (2:1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "epoch",
+  "id": "H003",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0~rc1-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "tilde",
+  "id": "H004",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1+deb12u1) bookworm-security; urgency=high\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "security upload",
+  "id": "H005",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1~bpo12+1) bookworm-backports; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "backport",
+  "id": "H006",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "native version",
+  "id": "H007",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1.1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "NMU revision",
+  "id": "H008",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0+dfsg-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "+dfsg",
+  "id": "H009",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1:2.3.4+git20240101.abc123-0.1~exp1) experimental; urgency=low\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "long version",
+  "id": "H010",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) unstable experimental; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "two distributions",
+  "id": "H011",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) UNRELEASED; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "UNRELEASED",
+  "id": "H012",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) unstable; urgency=MEDIUM\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "upper-case urgency",
+  "id": "H013",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) unstable; urgency=emergency\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "emergency urgency",
+  "id": "H014",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) unstable; urgency=critical\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "critical urgency",
+  "id": "H015",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) unstable; urgency=medium (HIGH for users of foo)\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "urgency with comment",
+  "id": "H016",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) unstable; urgency=medium, binary-only=yes\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "extra keyword binary-only",
+  "id": "H017",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) unstable; urgency=medium, x-custom=1\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "user-defined keyword",
+  "id": "H018",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) unstable;  urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "two spaces before urgency",
+  "id": "H019",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) unstable;urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "no space before urgency",
+  "id": "H020",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1)  unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "two spaces before distribution",
+  "id": "H021",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) unstable\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "no keywords",
+  "id": "H022",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) unstable; urgency=medium   \n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "trailing spaces on header",
+  "id": "H023",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo-bar.baz+qux (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "package name with - . +",
+  "id": "H024",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "libfoo2 (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "package name with digits",
+  "id": "H025",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "Foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "upper-case package name (invalid)",
+  "id": "H026",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0 -1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "space inside version",
+  "id": "H027",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo(1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "no space before parenthesis",
+  "id": "H028",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "  foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "indented header",
+  "id": "H029",
+  "latin1": false
+ },
+ {
+  "group": "H",
+  "text": "foo (1.0-1) stable-security; urgency=high\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "hyphenated distribution",
+  "id": "H030",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org> Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "one space between address and date",
+  "id": "T031",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>   Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "three spaces between address and date",
+  "id": "T032",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n-- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "no leading space",
+  "id": "T033",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "two leading spaces",
+  "id": "T034",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n --  Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "two spaces after --",
+  "id": "T035",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Q. Public Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "three-word name",
+  "id": "T036",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Roe, Jane <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "comma in name",
+  "id": "T037",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Debian Example Team <team+foo@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "team address with +",
+  "id": "T038",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- jane@example.org  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "address only",
+  "id": "T039",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "name only",
+  "id": "T040",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org> (uploader)  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "comment after address",
+  "id": "T041",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000   \n",
+  "note": "trailing spaces on trailer",
+  "id": "T042",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n\t-- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "tab before --",
+  "id": "T043",
+  "latin1": false
+ },
+ {
+  "group": "T",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jané Röe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "non-ASCII name",
+  "id": "T044",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon,  1 Jan 2024 12:00:00 +0000\n",
+  "note": "one-digit day padded with space",
+  "id": "D045",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 1 Jan 2024 12:00:00 +0000\n",
+  "note": "one-digit day unpadded",
+  "id": "D046",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 -0500\n",
+  "note": "negative offset",
+  "id": "D047",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0530\n",
+  "note": "half-hour offset",
+  "id": "D048",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000 (UTC)\n",
+  "note": "zone comment",
+  "id": "D049",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 UTC\n",
+  "note": "zone name",
+  "id": "D050",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 GMT\n",
+  "note": "GMT",
+  "id": "D051",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  01 Jan 2024 12:00:00 +0000\n",
+  "note": "no day of week",
+  "id": "D052",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Tue, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "wrong day of week",
+  "id": "D053",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Monday, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "full day name",
+  "id": "D054",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 January 2024 12:00:00 +0000\n",
+  "note": "full month name",
+  "id": "D055",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00 +0000\n",
+  "note": "no seconds",
+  "id": "D056",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Sat, 31 Dec 2016 23:59:60 +0000\n",
+  "note": "leap second",
+  "id": "D057",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 24:00:00 +0000\n",
+  "note": "hour 24",
+  "id": "D058",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Thu, 29 Feb 2024 12:00:00 +0000\n",
+  "note": "leap day",
+  "id": "D059",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Fri, 29 Feb 2023 12:00:00 +0000\n",
+  "note": "invalid date 29 Feb 2023",
+  "id": "D060",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 24 12:00:00 +0000\n",
+  "note": "two-digit year",
+  "id": "D061",
+  "latin1": false
+ },
+ {
+  "group": "D",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  2024-01-01T12:00:00Z\n",
+  "note": "ISO 8601 date",
+  "id": "D062",
+  "latin1": false
+ },
+ {
+  "group": "B",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * One.\n\n  * Two after blank line.\n  [ Jane Roe ]\n  * Three.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "blank line and author section",
+  "id": "B063",
+  "latin1": false
+ },
+ {
+  "group": "B",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Fix crash. (Closes: #123456, #234567)\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "Closes field",
+  "id": "B064",
+  "latin1": false
+ },
+ {
+  "group": "B",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change -- with dashes.\n -- not a trailer, inside body\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "-- inside body",
+  "id": "B065",
+  "latin1": false
+ },
+ {
+  "group": "B",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change with a * star\n    continued.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "star inside text",
+  "id": "B066",
+  "latin1": false
+ },
+ {
+  "group": "B",
+  "text": "foo (1.0-1) unstable; urgency=medium\n  * No blank line after header.\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "no blank lines",
+  "id": "B067",
+  "latin1": false
+ },
+ {
+  "group": "B",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * A.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\nfoo (0.9-1) unstable; urgency=low\n\n  * B.\n\n -- Jane Roe <jane@example.org>  Sun, 31 Dec 2023 08:30:00 +0100\n",
+  "note": "no blank line between entries",
+  "id": "B068",
+  "latin1": false
+ },
+ {
+  "group": "B",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n\n\n\nfoo (0.9-1) unstable; urgency=low\n\n  * B.\n\n -- Jane Roe <jane@example.org>  Sun, 31 Dec 2023 08:30:00 +0100\n",
+  "note": "several blank lines between entries",
+  "id": "B069",
+  "latin1": false
+ },
+ {
+  "group": "B",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n\t* Tab-indented change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "tab-indented body",
+  "id": "B070",
+  "latin1": false
+ },
+ {
+  "group": "B",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n* Unindented change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "unindented body line",
+  "id": "B071",
+  "latin1": false
+ },
+ {
+  "group": "B",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "empty body",
+  "id": "B072",
+  "latin1": false
+ },
+ {
+  "group": "B",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "very long line",
+  "id": "B073",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n\nLocal variables:\nmode: debian-changelog\nEnd:\n",
+  "note": "Emacs local variables footer",
+  "id": "F074",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n\n# vim: set ft=debchangelog:\n",
+  "note": "vim modeline comment",
+  "id": "F075",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "# leading comment\nfoo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "comment line before first entry",
+  "id": "F076",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "\n\nfoo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "blank lines before first entry",
+  "id": "F077",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "Some preamble text\n\nfoo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "text before first entry",
+  "id": "F078",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000",
+  "note": "no final newline",
+  "id": "F079",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "foo (1.0-1) unstable; urgency=medium\r\n\r\n  * Change.\r\n\r\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\r\n",
+  "note": "CRLF line endings",
+  "id": "F080",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "﻿foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "UTF-8 byte order mark",
+  "id": "F081",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "",
+  "note": "empty file",
+  "id": "F082",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n",
+  "note": "missing trailer",
+  "id": "F083",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n\nfoo (0.9-1) unstable; urgency=low\n\n  * Old.\n",
+  "note": "last entry missing trailer",
+  "id": "F084",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n\nbar (0.9-1) unstable; urgency=low\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Sun, 31 Dec 2023 08:30:00 +0100\n",
+  "note": "package renamed between entries",
+  "id": "F085",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "foo (0.9-1) unstable; urgency=low\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Sun, 31 Dec 2023 08:30:00 +0100\n\nfoo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "versions out of order",
+  "id": "F086",
+  "latin1": false
+ },
+ {
+  "group": "F",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n\nfoo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "duplicate entry",
+  "id": "F087",
+  "latin1": false
+ },
+ {
+  "group": "O",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n\nfoo (0.9-1) unstable; urgency=low\n\n  * Older change.\n\n -- Jane Roe <jane@example.org>  Sun, 31 Dec 2023 08:30:00 +0100\n\nOld Changelog:\n\nSun Apr  2 12:00:00 1995  Jane Roe  <jane@example.org>\n\n\t* Initial release.\n",
+  "note": "Old Changelog marker",
+  "id": "O088",
+  "latin1": false
+ },
+ {
+  "group": "O",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n\nfoo (0.1-1) unstable; urgency=low\n\n  * Ancient.\n\n -- Jane Roe <jane@example.org>  Sun, 02 Apr 1995 12:00:00 +0100\n",
+  "note": "1990s date",
+  "id": "O089",
+  "latin1": false
+ },
+ {
+  "group": "O",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n\nfoo (0.1-1); urgency=low\n\n  * No distribution.\n\n -- Jane Roe <jane@example.org>  Sun, 31 Dec 2023 08:30:00 +0100\n",
+  "note": "entry without distribution",
+  "id": "O090",
+  "latin1": false
+ },
+ {
+  "group": "O",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n\nSun Apr  2 12:00:00 1995  Jane Roe  <jane@example.org>\n\n\t* GNU-style entry.\n",
+  "note": "GNU ChangeLog-style entry without marker",
+  "id": "O091",
+  "latin1": false
+ },
+ {
+  "group": "O",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n\nfoo (0.1-1) unstable; urgency=low\n\n  * Old trailer.\n\n -- Jane Roe <jane@example.org> Sun, 02 Apr 1995 12:00:00 +0100\n",
+  "note": "old entry with one-space trailer",
+  "id": "O092",
+  "latin1": false
+ },
+ {
+  "group": "O",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n\n0.1 Sun Apr  2 1995 Jane Roe <jane@example.org>\n  * Very old style.\n",
+  "note": "very old unstructured entry",
+  "id": "O093",
+  "latin1": false
+ },
+ {
+  "group": "E",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * Change.\n\n -- Jane Roé <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "Latin-1 encoded name (bytes)",
+  "id": "E094",
+  "latin1": true
+ },
+ {
+  "group": "E",
+  "text": "foo (1.0-1) unstable; urgency=medium\n\n  * 中文 change.\n\n -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n",
+  "note": "CJK in body",
+  "id": "E095",
+  "latin1": false
+ }
+]

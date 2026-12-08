@@ -1,0 +1,1487 @@
+cases 500 (8743 dpkg entries); cases where at least one library deviates: 458
+
+library                    agree   A   D   W   R   L   B | entries agreeing | field differences
+deb-changelog (npm)           50  50   0   0 450   0   0 |     937/8743    | 
+debian-changelog (Rust)      488 488   0   5   7   0   0 |    8312/8743    | entry count 4, maintainer 1
+go-debian                    428 427   1   2  70   0   0 |    5538/8743    | urgency 5
+python-debian                500 496   4   0   0   0   0 |    8743/8743    | 
+
+deviations:
+
+haskell-heterocephalus [] 1.0.5.7-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+emacs-cmake-mode [] 4.0.1+ds-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+hut [] 0.6.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+cppdap [] 1.58.0a-6
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+pytorch-cluster [] 1.6.3-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libtemplate-plugin-json-escape-perl [] 0.2-1.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+tao-pegtl [] 3.2.7-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-rdiscount [] 2.2.7.3-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-bioc-xvector [] 0.46.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+bppphyview [] 0.6.1-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libjbcrypt-java [] 0.4-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+vim-solarized [] 0~git110509-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+librelaxng-datatype-java [] 1.0+ds1-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-aiovodafone [] 0.9.0-1.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+taktuk [] 3.7.7-3.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+dh-sysuser [] 1.6.0
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+t-coffee [] 13.45.0.4846264+really13.41.0.28bdc39+dfsg-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  debian-changelog (Rust): W  [[13, ["maintainer"]]]
+  go-debian: R ERR: Failed parsing When "<canberkkoc@gmail.com>  Sat, 25 Jun 2016 19:22:28 +0300\n": parsing time "<canberkkoc@gmail.com>  Sat, 25 Jun 2016 19:22:28 +0300" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "<canberkkoc@gmail.com>  Sat, 25 Jun 2016 19:22:28 +0300" as "Mon" []
+
+haskell-contravariant-extras [] 0.3.5.4-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-devscripts [] 0.16.34
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Wed,  6 Oct 2004 16:16:50 -0500\n": parsing time "Wed,  6 Oct 2004 16:16:50 -0500" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "6 Oct 2004 16:16:50 -0500" as "02" []
+
+rust-pipeline [] 0.5.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libogg-vorbis-decoder-perl [] 0.9-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Tue,  9 Mar 2004 21:37:14 -0800\n": parsing time "Tue,  9 Mar 2004 21:37:14 -0800" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "9 Mar 2004 21:37:14 -0800" as "02" []
+
+haskell-clash-prelude [] 1.8.1-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+x11-touchscreen-calibrator [] 0.2-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+sugar-browse-activity [] 208-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libapache-asp-perl [] 2.63-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  debian-changelog (Rust): W  [["count", "34->37"]]
+  go-debian: R ERR: Failed parsing When "Sat,  9 Jul 2005 15:30:15 +0100\n": parsing time "Sat,  9 Jul 2005 15:30:15 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "9 Jul 2005 15:30:15 +0100" as "02" []
+
+golang-github-twpayne-go-vfs [] 4.1.0-1.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-railroad-diagrams [] 3.0.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+reglookup [] 1.0.1+svn296-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-uri-bytestring [] 0.3.3.1-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+openbsd-inetd [] 0.20221205-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sat,  6 Jan 2007 18:33:42 +0100\n": parsing time "Sat,  6 Jan 2007 18:33:42 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "6 Jan 2007 18:33:42 +0100" as "02" []
+
+r-cran-rlist [] 0.4.6.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+chess.app [] 2.8-6
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-control-monad-loop [] 0.1-14
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-cran-adegenet [] 2.1.11-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-sassoftware-go-rpmutils [] 0.2.0-1.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-thousands [] 0.2.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+gtkatlantic [] 0.6.3-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Mon,  5 Jan 2004 17:17:55 +0100\n": parsing time "Mon,  5 Jan 2004 17:17:55 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "5 Jan 2004 17:17:55 +0100" as "02" []
+
+r-cran-diagnosismed [] 0.2.3-7
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ceni [] 2.33-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+merkaartor [] 0.20.0+ds-1
+  go-debian: R ERR: Failed parsing When "Wed,  6 Dec 2006 17:59:51 +0100\n": parsing time "Wed,  6 Dec 2006 17:59:51 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "6 Dec 2006 17:59:51 +0100" as "02" []
+
+python-coriolisclient [] 1.0.9-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-faraday-middleware-aws-sigv4 [] 1.0.1-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+mt-st [] 1.8-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sun,  9 Jul 2006 02:47:08 +0200\n": parsing time "Sun,  9 Jul 2006 02:47:08 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "9 Jul 2006 02:47:08 +0200" as "02" []
+
+libsambox-java [] 2.4.24-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-arpy [] 1.1.1-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+opensmtpd-filter-senderscore [] 0.1.1-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-bioc-sparsearray [] 1.6.2+dfsg-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libhttp-request-params-perl [] 1.02-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+commons-vfs [] 2.1-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ufoai-music [] 2.5-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-mattn-go-xmpp [] 0.2.14-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-ivf [] 0.1.3-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+barcode [] 0.99-9
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+fathom [] 1.0+git.20190811.97fb5c-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-peterhellberg-link [] 1.0.0-6
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+erlang-p1-eimp [] 1.0.23-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-as-slice [] 0.2.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-to-regexp [] 0.2.1-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libcrypt-passwdmd5-perl [] 1.42-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sat,  8 Apr 2006 13:20:56 +0200\n": parsing time "Sat,  8 Apr 2006 13:20:56 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "8 Apr 2006 13:20:56 +0200" as "02" []
+
+db5.3 [] 5.3.28+dfsg2-9
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+amberol [] 2025.1-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+simulate-event.js [] 1.4.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libstruct-dumb-perl [] 0.14-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+cfortran [] 20210827-1.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Bastien ROUCARIÈS <roucaries.bastien+debian@gmail.com>  Wed, 14 Oct 2009 14:56:50 +0200\n": parsing time "Bastien ROUCARI\xc3\x88S <roucaries.bastien+debian@gmail.com>  Wed, 14 Oct 2009 14:56:50 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "Bastien ROUCARI\xc3\x88S <roucaries.bastien+debian@gmail.com>  Wed, 14 Oct 2009 14:56:50 +0200" as "Mon" []
+
+ppx-deriving [] 6.0.3-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+min12xxw [] 0.0.9-11
+  debian-changelog (Rust): R ERR: unexpected token Some(INDENT)
+unexpected token Some(INDENT)
+unexpected token Some(DETAIL)
+unexpected token Some(INDENT)
+unexpected token Some(DETAIL)
+unexpected token Some(INDENT)
+unexpected toke []
+  go-debian: R ERR: Failed parsing When "Fri,  6 Jan 2006 14:39:50 +0100\n": parsing time "Fri,  6 Jan 2006 14:39:50 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "6 Jan 2006 14:39:50 +0100" as "02" []
+
+ktrip [] 25.04.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ftnchek [] 3.3.1-7
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  debian-changelog (Rust): W  [["count", "37->40"]]
+  go-debian: R ERR: Failed parsing When "Sun,  6 Feb 2005 13:20:27 +0000\n": parsing time "Sun,  6 Feb 2005 13:20:27 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "6 Feb 2005 13:20:27 +0000" as "02" []
+
+node-regenerate [] 1.4.2-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+fonts-lohit-taml-classical [] 2.5.4-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-group [] 0.13.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+lomiri-ui-extras [] 0.7.0-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+gdb-avr [] 15.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Wed,  1 Nov 2006 17:58:38 +0100\n": parsing time "Wed,  1 Nov 2006 17:58:38 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "1 Nov 2006 17:58:38 +0100" as "02" []
+
+rust-lexical-parse-integer [] 0.8.6-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-scanner [] 0.3.1-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-cython-blis [] 1.0.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+udevil [] 0.4.4-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+pmbootstrap [] 3.1.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+welcome2l [] 3.05-2
+  go-debian: R ERR: Failed parsing When "Sun,  8 Feb 2004 20:01:07 +0100\n": parsing time "Sun,  8 Feb 2004 20:01:07 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "8 Feb 2004 20:01:07 +0100" as "02" []
+
+golang-github-gophercloud-utils [] 0.0~git20231010.80377ec-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-zyedidia-terminal [] 0.0~git20230315.4b3bcf6-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+paho.mqtt.cpp [] 1.5.2-1.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libtext-csv-unicode-perl [] 0.400-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+dh-vim-addon [] 0.5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+desktop-autoloader [] 0.0.4-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-debtcollector [] 3.0.0-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-cran-timechange [] 0.3.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+acorn-fdisk [] 3.0.6-13
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  debian-changelog (Rust): W  [["count", "17->20"]]
+  go-debian: R ERR: version string is empty []
+
+octave-data-smoothing [] 1.3.0-9
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+gr-gsm [] 1.0.0~20220727-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libpod-coverage-perl [] 0.23-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Wed,  6 Oct 2004 01:04:05 -0400\n": parsing time "Wed,  6 Oct 2004 01:04:05 -0400" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "6 Oct 2004 01:04:05 -0400" as "02" []
+
+kf6-kstatusnotifieritem [] 6.13.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-nebulouslabs-fastrand [] 0.0~git20170512.60b6156-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-component-emitter [] 1.3.0+~1.2.11-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libwebsockets [] 4.3.5-1+deb13u3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-pion-rtp [] 1.7.13-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-docker-libtrust [] 0.0~git20160708.aabc10e-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libxml-semanticdiff-perl [] 1.0007-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libcdk5 [] 5.0.20250116-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Wed,  9 Feb 2005 23:22:05 +0100\n": parsing time "Wed,  9 Feb 2005 23:22:05 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "9 Feb 2005 23:22:05 +0100" as "02" []
+
+debootstrap [] 1.0.141
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  debian-changelog (Rust): R ERR: unexpected text after metadata value
+ []
+  go-debian: R ERR: Failed parsing When "Sun,  6 Nov 2005 04:12:39 +1000\n": parsing time "Sun,  6 Nov 2005 04:12:39 +1000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "6 Nov 2005 04:12:39 +1000" as "02" []
+
+python-ase [] 3.24.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+kluppe [] 0.6.20-1.3
+  go-debian: R ERR: Failed parsing When "Fri,  7 Apr 2006 15:54:33 +0100\n": parsing time "Fri,  7 Apr 2006 15:54:33 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "7 Apr 2006 15:54:33 +0100" as "02" []
+
+rust-streaming-iterator [] 0.1.9-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+tinycdb [] 0.81-2
+  go-debian: R ERR: Failed parsing When "Sat,  9 Sep 2006 13:55:10 +0400\n": parsing time "Sat,  9 Sep 2006 13:55:10 +0400" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "9 Sep 2006 13:55:10 +0400" as "02" []
+
+python-lsp-server [] 1.12.0-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-dgryski-go-bitstream [] 0.0~git20180412.3522498-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-ctr [] 0.9.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rime-cangjie [] 0.0~git20240325.0ac8452-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-go.gearno-encoding-base58 [] 0.1.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+shotwell [] 0.32.10-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-git-testament [] 0.2.6-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-gvisor-gvisor [] 0.0~20240729.0-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-go-macaroon-bakery-macaroon-bakery [] 3.0.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+fonts-lohit-orya [] 2.91.2-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libfile-slurp-unicode-perl [] 0.7.1-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-lestrrat-go-httprc [] 1.0.6-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libreligion-islam-prayertimes-perl [] 1.02-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-multi-json [] 1.15.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libnet-ldap-server-perl [] 0.43-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+mdp [] 3.6-10
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+sonnet [] 5.116.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-solve [] 4.0.4-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-droid-juicer [] 0.4.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-code.cloudfoundry-bytefmt [] 0.0~git20190818.854d396-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+xfce4-netload-plugin [] 1.4.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Tue,  1 Feb 2005 00:49:52 -0500\n": parsing time "Tue,  1 Feb 2005 00:49:52 -0500" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "1 Feb 2005 00:49:52 -0500" as "02" []
+
+gr-funcube [] 3.10.0~rc3-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+clj-digest-clojure [] 1.4.9+dfsg-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-freesasa [] 2.1.0-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libjogl2-java [] 2.5.0+dfsg-3.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+php-invoker [] 5.0.1-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+git-build-recipe [] 0.3.7
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+hcxtools [] 6.3.5-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-pyaudio [] 0.2.13-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-enumerize [] 2.8.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-uinput [] 1.0.1-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-random-number-macro-impl [] 0.1.7-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-enabled [] 2.0.0-6
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-value-bag-sval2 [] 1.9.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+bazel-platforms [] 0.0.2-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+metar [] 20190227.1-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sun,  5 Nov 2006 08:51:32 +0100\n": parsing time "Sun,  5 Nov 2006 08:51:32 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "5 Nov 2006 08:51:32 +0100" as "02" []
+
+golang-github-pkg-term [] 1.1.0-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rheolef [] 7.2-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Tue, 1 Apr 2025 16:03:04 +0200\n": parsing time "Tue, 1 Apr 2025 16:03:04 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "1 Apr 2025 16:03:04 +0200" as "02" []
+
+voluptuous [] 0.14.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+liboro-java [] 2.0.8a-15
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  debian-changelog (Rust): W  [["count", "27->30"]]
+  go-debian: R ERR: Failed parsing When "Tue,  1 Oct 2002 17:55:47 +0900\n": parsing time "Tue,  1 Oct 2002 17:55:47 +0900" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "1 Oct 2002 17:55:47 +0900" as "02" []
+
+r-bioc-bsgenome [] 1.74.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+sqlmap [] 1.9.6-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Tue,  3 Feb 2009 23:30:00 +0000\n": parsing time "Tue,  3 Feb 2009 23:30:00 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "3 Feb 2009 23:30:00 +0000" as "02" []
+
+fondu [] 0.0.20060102-7
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Fri,  7 Jan 2005 22:44:23 -0500\n": parsing time "Fri,  7 Jan 2005 22:44:23 -0500" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "7 Jan 2005 22:44:23 -0500" as "02" []
+
+rust-unicode-ident [] 1.0.13-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libhttp-throwable-perl [] 0.028-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+tryton-modules-timesheet [] 7.0.1-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-shlex [] 1.3.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-cran-psy [] 1.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Fri,  8 Oct 2004 00:06:32 -0500\n": parsing time "Fri,  8 Oct 2004 00:06:32 -0500" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "8 Oct 2004 00:06:32 -0500" as "02" []
+
+rust-av-metrics [] 0.9.1-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-codepage-437 [] 0.1.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-zlib-bindings [] 0.1.1.5-13
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-superagent [] 9.0.1-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+fwanalog [] 0.6.9-11
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Wed,  8 Feb 2006 14:40:57 +0100\n": parsing time "Wed,  8 Feb 2006 14:40:57 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "8 Feb 2006 14:40:57 +0100" as "02" []
+
+bernhard [] 0.2.6-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libanyevent-forkobject-perl [] 0.09-1.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libauthen-sasl-xs-perl [] 1.00-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+asdf-transform-schemas [] 0.5.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+x11vnc [] 0.9.17-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Mon,  9 Jan 2006 23:13:15 +0100\n": parsing time "Mon,  9 Jan 2006 23:13:15 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "9 Jan 2006 23:13:15 +0100" as "02" []
+
+libsequence-library-java [] 1.0.4+dfsg-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-shell-escape [] 0.1.5-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+elixir-ex-doc [] 0.35.1+dfsg-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libcrypt-openssl-pkcs10-perl [] 0.26-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libdata-phrasebook-perl [] 0.35-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-rust-embed [] 8.7.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-jmespath [] 0.15.0+dfsg-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+move-text-el [] 2.0.10-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libmail-box-perl [] 3.011-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sun,  8 Oct 2006 18:07:34 +0200\n": parsing time "Sun,  8 Oct 2006 18:07:34 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "8 Oct 2006 18:07:34 +0200" as "02" []
+
+libsnowball-norwegian-perl [] 1.2-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sun,  2 Mar 2008 13:22:06 +0000\n": parsing time "Sun,  2 Mar 2008 13:22:06 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "2 Mar 2008 13:22:06 +0000" as "02" []
+
+libcatmandu-wikidata-perl [] 0.06-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+lammps [] 20250204+dfsg.1-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-cookiejar [] 0.3.4-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-async-tungstenite [] 0.28.0-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ros-genmsg [] 0.6.0-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+yubico-pam [] 2.27-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libxs-parse-sublike-perl [] 0.37-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+gnome-connections [] 48.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-gzip-header [] 1.0.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-pelletier-go-toml.v2 [] 2.2.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-box-drawing [] 0.1.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+yaml-el [] 1.2.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-sylabs-json-resp [] 0.6.0-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libxml-handler-printevents-perl [] 0.01-8.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Thu,  4 Mar 2004 00:46:25 -0500\n": parsing time "Thu,  4 Mar 2004 00:46:25 -0500" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "4 Mar 2004 00:46:25 -0500" as "02" []
+
+golang-github-containers-libtrust [] 0.0~git20230121.c1716e8-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libcotp [] 3.1.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libbusiness-creditcard-perl [] 0.39-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sat,  7 Aug 2004 19:52:31 -0700\n": parsing time "Sat,  7 Aug 2004 19:52:31 -0700" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "7 Aug 2004 19:52:31 -0700" as "02" []
+
+skiboot [] 7.0+dfsg-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libdevel-declare-parser-perl [] 0.021-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-parsec-tool [] 0.7.0-7
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+dwz [] 0.15-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-detective [] 5.2.1+~5.1.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libjs-autonumeric [] 1.9.12-1.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+dde-account-faces [] 1.0.17-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+skrooge [] 25.4.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libsoptions-java [] 0.0~svn141-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-lazycell [] 1.3.0-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+py-macaroon-bakery [] 1.3.4-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-mockery [] 0.3.5-7
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libtest-without-module-perl [] 0.23-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+hunspell-dict-ko [] 0.7.94-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+fakeroot [] 1.37.1.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sun,  4 Mar 2007 10:56:55 -0500\n": parsing time "Sun,  4 Mar 2007 10:56:55 -0500" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "4 Mar 2007 10:56:55 -0500" as "02" []
+
+glycin [] 1.2.1+ds-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-struct-patch [] 0.9.3-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ebook-tools [] 0.2.2-6
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-pam-sys [] 0.5.6-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-dashdash [] 2.0.0-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+racc [] 1.8.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Mon,  5 Jun 2006 11:13:56 +0900\n": parsing time "Mon,  5 Jun 2006 11:13:56 +0900" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "5 Jun 2006 11:13:56 +0900" as "02" []
+
+golang-github-dpotapov-go-spnego [] 0.0~git20190506.c2c6091-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-primitive-addr [] 0.1.0.3-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-onig-sys [] 69.8.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+pd-xsample [] 0.3.2+git20170905.1.4441ae5-7
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-device-detector [] 1.0.1-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+tinymembench [] 0.4+git20231218+ds-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+django-haystack-redis [] 0.0.1-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+hebcal [] 4.31-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-find-cache-dir [] 3.3.2+~3.2.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+hashalot [] 0.3-11
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Thu,  1 Jun 2006 05:07:14 +0200\n": parsing time "Thu,  1 Jun 2006 05:07:14 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "1 Jun 2006 05:07:14 +0200" as "02" []
+
+hp-ppd [] 0.9+nmu2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Wed,  3 Apr 2002 15:20:55 +0200\n": parsing time "Wed,  3 Apr 2002 15:20:55 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "3 Apr 2002 15:20:55 +0200" as "02" []
+
+ruby-train [] 3.12.6-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libmoosex-followpbp-perl [] 0.05-2.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-urlocator [] 0.1.4-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libconfig-ini-reader-ordered-perl [] 0.022-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libreflectasm-java [] 1.11.9+dfsg-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+cl-local-time [] 20180228-1.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+metacam [] 1.2-14
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sat,  4 Sep 2004 02:45:30 +0300\n": parsing time "Sat,  4 Sep 2004 02:45:30 +0300" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "4 Sep 2004 02:45:30 +0300" as "02" []
+
+libapache2-mod-encoding [] 20040616-9
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sun,  2 Oct 2005 22:12:06 -0600\n": parsing time "Sun,  2 Oct 2005 22:12:06 -0600" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "2 Oct 2005 22:12:06 -0600" as "02" []
+
+chardet [] 5.2.0+dfsg-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sat,  8 Jul 2006 16:12:00 +0200\n": parsing time "Sat,  8 Jul 2006 16:12:00 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "8 Jul 2006 16:12:00 +0200" as "02" []
+
+tilt-ble [] 0.2.4-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-model-tokenizer [] 1.0.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-cli-safeexec [] 1.0.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-configurator [] 0.3.0.0-12
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-unic-ucd-category [] 0.9.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+xdx [] 2.91-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Wed,  8 Nov 2006 08:40:35 +0100\n": parsing time "Wed,  8 Nov 2006 08:40:35 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "8 Nov 2006 08:40:35 +0100" as "02" []
+
+libweasel-widgets-dojo-perl [] 0.07-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libequihash [] 1.0.10-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-wai-app-static [] 3.1.9-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+dssp [] 4.4.10-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+gosa-plugins-systems [] 2.8~git20211027.5741b8f-9+deb13u1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-google-renameio [] 2.0.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-ghc-typelits-knownnat [] 0.7.12-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+pygithub [] 2.6.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+boxes [] 2.3.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+junos-eznc [] 2.7.3-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+pg-show-plans [] 2.1.5-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+check-patroni [] 2.2.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libtpms [] 0.9.2-3.2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-bioc-rhdf5 [] 2.50.2+dfsg-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+jupyter-packaging [] 0.12.3-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-unleash [] 3.2.5-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-cty [] 0.2.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-sync-wrapper-0.1 [] 0.1.2-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libjs-term.js [] 0.0.7-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-generic-lens [] 2.2.2.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+fonts-materialdesignicons-webfont [] 1.6.50-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-phpdave11-gofpdi [] 1.0.13-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+wmtime [] 1.4-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sun,  6 Feb 2000 21:01:55 +0100\n": parsing time "Sun,  6 Feb 2000 21:01:55 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "6 Feb 2000 21:01:55 +0100" as "02" []
+
+ofono [] 2.16-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+indi-avalon [] 1.12+20221223132122-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+jiconfont-font-awesome [] 4.7.0.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libjs-requirejs-text [] 2.0.12-1.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+pcl [] 1.15.0+dfsg-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+git-publish [] 1.8.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-bioc-experimenthub [] 2.14.0+ds-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+django-polymodels [] 1.8.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-crontab [] 3.2.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+fonts-b612 [] 1.008-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-zlib [] 0.6.3.0-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+qmidiroute [] 0.4.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libime-jyutping [] 1.0.13-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-ionos-cloud-sdk-go [] 6.3.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+django-iconify [] 0.4.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libthread-queue-any-perl [] 1.17-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-google-btree [] 1.0.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+lomiri-calculator-app [] 4.1.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+indi-aagcloudwatcher-ng [] 1.7+20230106180155-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+xeus-python [] 0.17.2+~0.6.3-0.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-cran-tinytex [] 0.56-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+gcolor3 [] 2.4.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-prawn-icon [] 3.1.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+tinydb [] 4.8.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+tryton-modules-web-shop-vue-storefront [] 7.0.0-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+dict-foldoc [] 20250211-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Wed,  9 Oct 2002 15:22:31 -0400\n": parsing time "Wed,  9 Oct 2002 15:22:31 -0400" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "9 Oct 2002 15:22:31 -0400" as "02" []
+
+node-js-sdsl [] 4.1.4-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+pdm [] 2.20.1+ds1-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-id [] 1.5.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-jacobsa-crypto [] 0.0~git20190317.9f44e2d+dfsg1-4.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-spreadsheet [] 1.3.3-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-ruby-openai [] 3.7.0-2.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+plasma-firewall [] 6.3.4-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-aiolifx [] 1.0.6-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libparse-pmfile-perl [] 0.47-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-rtmidi [] 1.5.8-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libmodule-build-cleaninstall-perl [] 0.5-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-cran-lsd [] 4.1-0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-geopandas [] 1.0.1-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-wayland-backend [] 0.3.8-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ragel [] 6.10-5
+  go-debian: R ERR: Failed parsing When "Thu,  8 May 2008 22:55:27 +0100\n": parsing time "Thu,  8 May 2008 22:55:27 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "8 May 2008 22:55:27 +0100" as "02" []
+
+golang-github-go-llsqlite-crawshaw [] 0.5.5-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+thefuck [] 3.32-0.3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+jsmath-fonts [] 1.3-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libcrypt-x509-perl [] 0.55-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sat, 9 Jan 2010 17:56:11 -0500\n": parsing time "Sat, 9 Jan 2010 17:56:11 -0500" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "9 Jan 2010 17:56:11 -0500" as "02" []
+
+python-asdf [] 4.1.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+drat-trim [] 0.0~git20240428.effa1dc-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+fonts-elusive-icons [] 2.0.0-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-bitcoinlib [] 0.12.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-oauth2 [] 4.4.1-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-hashicorp-logutils [] 1.0.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+activemq [] 5.17.6+dfsg-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+gvars3 [] 0.0~git20220105194034.62f5a78-4.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-annotate-snippets [] 0.11.4-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+icecc [] 1.4-1
+  go-debian: R ERR: Failed parsing When "Fri,  7 Jul 2006 11:25:44 +0000\n": parsing time "Fri,  7 Jul 2006 11:25:44 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "7 Jul 2006 11:25:44 +0000" as "02" []
+
+haskell-text-show [] 3.10.5-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+yubico-piv-tool [] 2.7.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  debian-changelog (Rust): R ERR: unexpected text after metadata value
+expected metadata key
+expected metadata key
+unexpected text after metadata value
+ []
+  go-debian: W  [[4, ["urgency"]], [5, ["urgency"]], [6, ["urgency"]], [9, ["urgency"]]]
+
+java-string-similarity [] 2.0.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+dbus-java [] 2.8-11
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sun,  5 Aug 2007 23:39:40 +0100\n": parsing time "Sun,  5 Aug 2007 23:39:40 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "5 Aug 2007 23:39:40 +0100" as "02" []
+
+r-cran-medadherence [] 1.03-6
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+imbalanced-learn [] 0.12.4-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libapache-dbilogger-perl [] 0.93-14
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Mon,  7 Mar 2005 17:15:31 -0600\n": parsing time "Mon,  7 Mar 2005 17:15:31 -0600" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "7 Mar 2005 17:15:31 -0600" as "02" []
+
+courier [] 1.4.1-3+deb13u2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Thu,  3 Apr 2008 18:25:47 +0200\n": parsing time "Thu,  3 Apr 2008 18:25:47 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "3 Apr 2008 18:25:47 +0200" as "02" []
+
+polyline [] 2.0.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+storymaps [] 1.0+dfsg-3.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  debian-changelog (Rust): R ERR: unexpected token Some(INDENT)
+unexpected token Some(INDENT)
+unexpected token Some(DETAIL)
+unexpected token Some(INDENT)
+unexpected token Some(DETAIL)
+unexpected token Some(INDENT)
+unexpected toke []
+
+fonts-linex [] 2.2-9
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Mon, 2 Jun 2008 19:18:33 +0200\n": parsing time "Mon, 2 Jun 2008 19:18:33 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "2 Jun 2008 19:18:33 +0200" as "02" []
+
+libtitanium-perl [] 1.04-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-iovec [] 0.1.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+bibledit-cloud [] 5.1.023-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-asn1-rs-derive [] 0.6.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-pretty-hex [] 0.4.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-i3ipc [] 2.2.1-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-infinite-list [] 0.1.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-exit-hook [] 3.1.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+pidgin-blinklight [] 0.11.1-6
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sun,  8 Jan 2006 18:50:37 +0100\n": parsing time "Sun,  8 Jan 2006 18:50:37 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "8 Jan 2006 18:50:37 +0100" as "02" []
+
+asgi-csrf [] 0.11-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-static-alloc [] 0.2.5-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-preserve [] 0.2.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-nvml-wrapper-sys [] 0.8.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+dmucs [] 0.6.1+dfsg-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+deepin-shortcut-viewer [] 5.0.9-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libjdepend-java [] 2.10-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Tue,  4 Oct 2005 14:11:38 +0200\n": parsing time "Tue,  4 Oct 2005 14:11:38 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "4 Oct 2005 14:11:38 +0200" as "02" []
+
+libbssolv-perl [] 0.17+git20250403+fc787703f7f6-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libtree-rb-perl [] 0.500006-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libunicode-linebreak-perl [] 0.0.20190101-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-stats-webpack-plugin [] 0.7.0-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+dehydrated-hook-ddns-tsig [] 0.1.4-8
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+tzc [] 2.6.16.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Thu,  5 Dec 2002 13:01:05 -0500\n": parsing time "Thu,  5 Dec 2002 13:01:05 -0500" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "5 Dec 2002 13:01:05 -0500" as "02" []
+
+r-cran-wk [] 0.9.4-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libtest-regexp-perl [] 2017040101-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-md5.js [] 1.3.5-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+raku-file-find [] 0.2.0-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libxml-csv-perl [] 0.15-10
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Mon,  1 Sep 2003 11:14:54 -0500\n": parsing time "Mon,  1 Sep 2003 11:14:54 -0500" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "1 Sep 2003 11:14:54 -0500" as "02" []
+
+node-babel-plugin-array-includes [] 2.0.3-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+lombok-patcher [] 0.50-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+commons-configuration [] 1.10-7
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-elasticsearch [] 8.17.2-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libjs-jquery-scrollto [] 2.1.3+dfsg-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+lua-inifile [] 1.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+pd-motex [] 1.1.4-9
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rally [] 4.1.0-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-dir-test [] 0.4.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ftpmirror [] 1.96+dfsg-16.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Tue,  6 Feb 2007 13:15:05 +0100\n": parsing time "Tue,  6 Feb 2007 13:15:05 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "6 Feb 2007 13:15:05 +0100" as "02" []
+
+rust-pgp [] 0.15.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+pacparser [] 1.4.5-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+orage [] 4.18.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+nagios-plugin-check-multi [] 0.26-6
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+epson-inkjet-printer-escpr [] 1.7.17-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+google-glog [] 0.6.0-2.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libdbd-multi-perl [] 1.02-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-monoid-subclasses [] 1.2.5.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+haskell-lambdabot-misc-plugins [] 5.3.1.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-remark-slide [] 0.15.0+ds-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+lamassemble [] 1.7.2-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+liblzf [] 3.6-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+indi-beefocus [] 0.1+20221222010828-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-hitimes [] 1.3.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+pcb-rnd [] 3.1.6-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libatteanx-compatibility-trine-perl [] 0.002-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-aom-sys [] 0.3.3-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libquazip1-qt6 [] 1.4-1.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+gweled [] 1.0~beta1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Tue,  5 Dec 2006 18:20:44 +0100\n": parsing time "Tue,  5 Dec 2006 18:20:44 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "5 Dec 2006 18:20:44 +0100" as "02" []
+
+haskell-concurrent-extra [] 0.7.0.12-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+umtp-responder [] 1.3.10-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+pd-lua [] 0.12.23+ds-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-bioc-progeny [] 1.28.0+ds-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libzmq-ffi-perl [] 1.19-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+lua-markdown [] 0.32-10
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libcatalyst-authentication-credential-authen-simple-perl [] 0.09-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+fis-gtm [] 7.1-006-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-fast-stemmer [] 1.0.2-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+adjtimex [] 1.29-12
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  debian-changelog (Rust): R ERR: expected VERSION, got Some(IDENTIFIER)
+expected distribution or semicolon
+expected semicolon or newline
+expected NEWLINE, got Some(ERROR)
+expected VERSION, got Some(IDENTIFIER)
+expected distribut []
+  go-debian: R ERR: Failed parsing When "Sun,  7 Jan 2007 18:10:32 -0500\n": parsing time "Sun,  7 Jan 2007 18:10:32 -0500" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "7 Jan 2007 18:10:32 -0500" as "02" []
+
+meschach [] 1.2b-18
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  debian-changelog (Rust): R ERR: unexpected token Some(INDENT)
+unexpected token Some(INDENT)
+unexpected token Some(DETAIL)
+unexpected token Some(INDENT)
+unexpected token Some(DETAIL)
+ []
+  go-debian: R ERR: Failed parsing When "Sun,  9 Sep 2001 16:49:48 +1000\n": parsing time "Sun,  9 Sep 2001 16:49:48 +1000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "9 Sep 2001 16:49:48 +1000" as "02" []
+
+mudita24 [] 1.0.3+svn13-7
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-whey-pth [] 0.0.6-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+qt6-imageformats [] 6.8.2-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+logswan [] 2.1.15-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libclipboard-perl [] 0.32-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-pkcs11 [] 0.7.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libmath-matrixreal-perl [] 2.13-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-tui-react [] 0.23.2-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+freeipa [] 4.12.4-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libemail-find-perl [] 0.10-dfsg-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sat,  4 Nov 2006 10:47:48 +0100\n": parsing time "Sat,  4 Nov 2006 10:47:48 +0100" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "4 Nov 2006 10:47:48 +0100" as "02" []
+
+r-cran-rwave [] 2.6-5-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+forensic-artifacts [] 20230928-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-cran-dfoptim [] 2023.1.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libdmapsharing [] 3.9.13-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+raptor2 [] 2.0.16-6
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sat,  4 Mar 2006 18:13:36 -0800\n": parsing time "Sat,  4 Mar 2006 18:13:36 -0800" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "4 Mar 2006 18:13:36 -0800" as "02" []
+
+pptp-linux [] 1.10.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sun,  1 Jun 2008 20:54:10 +0200\n": parsing time "Sun,  1 Jun 2008 20:54:10 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "1 Jun 2008 20:54:10 +0200" as "02" []
+
+ros-std-msgs [] 0.5.13-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-setprototypeof [] 1.2.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libdbix-abstract-perl [] 1.040-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-getch [] 0.3.1-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+tryton-proteus [] 7.0.1-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+bluemon [] 1.4-10
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Mon,  9 Jan 2006 14:50:24 +0000\n": parsing time "Mon,  9 Jan 2006 14:50:24 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "9 Jan 2006 14:50:24 +0000" as "02" []
+
+libjide-oss-java [] 3.7.6+dfsg-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-d3-polygon [] 1.0.6+~1.0.8-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+debian-policy [] 4.7.2.0
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Mon,  2 Oct 2006 17:31:23 -0500\n": parsing time "Mon,  2 Oct 2006 17:31:23 -0500" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "2 Oct 2006 17:31:23 -0500" as "02" []
+
+r-cran-readr [] 2.1.5-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-cran-lisreltor [] 0.3-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libxml-compacttree-perl [] 0.03-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Mon, 8 Dec 2014 15:30:01 +0200\n": parsing time "Mon, 8 Dec 2014 15:30:01 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "8 Dec 2014 15:30:01 +0200" as "02" []
+
+ruby-redis-clustering [] 5.3.0-1.1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-browserify-sign [] 4.2.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libtap-formatter-html-perl [] 0.13+dfsg-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+compass-blend-modes-plugin [] 0.0.3+20150331~dfsg-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+icmake [] 13.02.00-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Thu,  7 Sep 2000 13:17:47 -0700\n": parsing time "Thu,  7 Sep 2000 13:17:47 -0700" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "7 Sep 2000 13:17:47 -0700" as "02" []
+
+mando [] 0.8.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+crowdsec-firewall-bouncer [] 0.0.25-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libcss-minifier-perl [] 0.01-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+cron [] 3.0pl1-197
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Thu,  5 Oct 2006 21:03:19 +0200\n": parsing time "Thu,  5 Oct 2006 21:03:19 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "5 Oct 2006 21:03:19 +0200" as "02" []
+
+golang-github-pion-turn.v2 [] 2.1.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+rust-sha2-asm [] 0.6.2-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+erlang-p1-xml [] 1.1.55-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+qt-qml-models [] 0~0.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+node-load-grunt-tasks [] 4.0.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+emacs-desktop-notification-center [] 0.2-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+opm-common [] 2024.10+ds-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-ole [] 1.2.12.2-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ipsvd [] 1.0.0-12
+  go-debian: R ERR: Failed parsing When "Mon,  6 Feb 2006 18:41:07 +0000\n": parsing time "Mon,  6 Feb 2006 18:41:07 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "6 Feb 2006 18:41:07 +0000" as "02" []
+
+python-stripe [] 12.0.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+miscfiles [] 1.5+dfsg-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Wed,  4 Oct 2006 18:36:52 -0700\n": parsing time "Wed,  4 Oct 2006 18:36:52 -0700" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "4 Oct 2006 18:36:52 -0700" as "02" []
+
+rust-cursor-icon [] 1.1.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-cran-tokenizers [] 0.3.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+ruby-google-apis-sqladmin-v1beta4 [] 0.41.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+mffm-fftw [] 1.7-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Mon,  5 Jun 2006 17:53:41 +0200\n": parsing time "Mon,  5 Jun 2006 17:53:41 +0200" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "5 Jun 2006 17:53:41 +0200" as "02" []
+
+prometheus-node-exporter [] 1.9.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+golang-github-gobuffalo-envy [] 1.6.4-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-googlemaps [] 4.10.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libgoby-java [] 3.3.1+dfsg2-11
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libmarc-file-marcmaker-perl [] 0.05-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+physamp [] 1.1.0-5
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libpath-router-perl [] 0.15-4
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+lphdisk [] 0.9.1.ds1-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  debian-changelog (Rust): R ERR: unexpected text after metadata value
+ []
+  go-debian: W  [[3, ["urgency"]]]
+
+pydicom [] 2.4.3-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+libclass-date-perl [] 1.1.17-3
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+  go-debian: R ERR: Failed parsing When "Sun,  3 Dec 2006 23:21:51 -0500\n": parsing time "Sun,  3 Dec 2006 23:21:51 -0500" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "3 Dec 2006 23:21:51 -0500" as "02" []
+
+libcatalyst-plugin-configloader-perl [] 0.35-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+python-certbot-nginx [] 4.0.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+r-bioc-biocparallel [] 1.40.0-2
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []
+
+django-dynamic-preferences [] 1.17.0-1
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') []

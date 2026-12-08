@@ -1,0 +1,371 @@
+cases 95 (104 dpkg entries); cases where at least one library deviates: 63
+
+library                    agree   A   D   W   R   L   B | entries agreeing | field differences
+deb-changelog (npm)           55  52   1  17  23   0   2 |      64/104     | date 8, distribution 2, entry count 6, maintainer 8, source 3, urgency 2, version 2
+debian-changelog (Rust)       63  62   0  17  14   1   1 |      77/104     | date 7, distribution 1, entry count 5, maintainer 10, source 1, urgency 2, version 1
+go-debian                     50  48   1  13  31   1   1 |      58/104     | date 4, distribution 2, entry count 5, maintainer 5, source 2, urgency 3, version 2
+python-debian                 88  86   1   5   1   1   1 |      98/104     | date 4, entry count 1, maintainer 4
+
+per group (agree / cases):
+  H (30): deb-changelog (npm)=15, debian-changelog (Rust)=23, go-debian=25, python-debian=26
+  T (14): deb-changelog (npm)=2, debian-changelog (Rust)=7, go-debian=5, python-debian=14
+  D (18): deb-changelog (npm)=12, debian-changelog (Rust)=12, go-debian=4, python-debian=18
+  B (11): deb-changelog (npm)=10, debian-changelog (Rust)=8, go-debian=8, python-debian=11
+  F (14): deb-changelog (npm)=11, debian-changelog (Rust)=10, go-debian=6, python-debian=13
+  O ( 6): deb-changelog (npm)=4, debian-changelog (Rust)=2, go-debian=1, python-debian=5
+  E ( 2): deb-changelog (npm)=1, debian-changelog (Rust)=1, go-debian=1, python-debian=1
+
+deviations:
+
+H003 [H] epoch
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "2:1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+H005 [H] security upload
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "bookworm-security", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "high", "version": "1.0-1+deb12u1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+H006 [H] backport
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "bookworm-backports", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1~bpo12+1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+H010 [H] long version
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "experimental", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "low", "version": "1:2.3.4+git20240101.abc123-0.1~exp1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+H011 [H] two distributions
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable experimental", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+H016 [H] urgency with comment
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): R ERR: unexpected text after metadata value
+ [] got=[]
+  go-debian: W  [[0, ["urgency"]]] got=[{"distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium (HIGH for users of foo)", "version": "1.0-1"}]
+
+H017 [H] extra keyword binary-only
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+H018 [H] user-defined keyword
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+H019 [H] two spaces before urgency
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+H020 [H] no space before urgency
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+H021 [H] two spaces before distribution
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+H022 [H] no keywords
+  dpkg: []
+  debian-changelog (Rust): L  [] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": null, "version": "1.0-1"}]
+  go-debian: L  [] got=[{"distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "", "version": "1.0-1"}]
+  python-debian: L  [] got=[{"date": null, "distribution": null, "maintainer": null, "source": null, "urgency": "unknown", "version": null}]
+
+H023 [H] trailing spaces on header
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): W  [[0, ["urgency"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": null, "version": "1.0-1"}]
+
+H024 [H] package name with - . +
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo-bar.baz+qux", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+  debian-changelog (Rust): R ERR: expected VERSION, got Some(ERROR)
+expected distribution or semicolon
+expected semicolon or newline
+expected NEWLINE, got Some(SEMICOLON)
+unexpected token Some(WHITESPACE)
+expected VERSION, got So [] got=[]
+
+H027 [H] space inside version
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "maintainer": "Jane Roe <jane@example.org>", "source": "unknown", "timestamp": "1704110400", "urgency": "unknown", "version": "unknown"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+  debian-changelog (Rust): W  [[0, ["maintainer", "date"]]] got=[{"date": null, "distribution": null, "maintainer": null, "source": null, "urgency": null, "version": null}]
+  go-debian: R ERR: version string has embedded spaces [] got=[]
+  python-debian: W  [[0, ["maintainer", "date"]]] got=[{"date": null, "distribution": null, "maintainer": null, "source": null, "urgency": "unknown", "version": null}]
+
+H028 [H] no space before parenthesis
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "maintainer": "Jane Roe <jane@example.org>", "source": "unknown", "timestamp": "1704110400", "urgency": "unknown", "version": "unknown"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+  debian-changelog (Rust): W  [[0, ["source", "version", "distribution", "urgency"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: W  [[0, ["source", "version", "distribution", "urgency"]]] got=[{"distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  python-debian: W  [[0, ["maintainer", "date"]]] got=[{"date": null, "distribution": null, "maintainer": null, "source": null, "urgency": "unknown", "version": null}]
+
+H029 [H] indented header
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "maintainer": "Jane Roe <jane@example.org>", "source": "unknown", "timestamp": "1704110400", "urgency": "unknown", "version": "unknown"}]
+  deb-changelog (npm): W  [[0, ["source", "version", "distribution", "urgency"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): R ERR: unexpected token Some(INDENT)
+unexpected token Some(DETAIL)
+unexpected token Some(INDENT)
+unexpected token Some(DETAIL)
+unexpected token Some(INDENT)
+unexpected token Some(TEXT)
+unexpected token  [] got=[]
+  go-debian: R ERR: Unexpected line:   foo (1.0-1) unstable; urgency=medium
+ [] got=[]
+  python-debian: W  [[0, ["maintainer", "date"]]] got=[{"date": null, "distribution": null, "maintainer": null, "source": null, "urgency": "unknown", "version": null}]
+
+H030 [H] hyphenated distribution
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "stable-security", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "high", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+T031 [T] one space between address and date
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): R ERR: expected two spaces
+ [] got=[]
+  go-debian: R ERR: Failed parsing When "": parsing time "" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "" as "Mon" [] got=[]
+
+T032 [T] three spaces between address and date
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): W  [[0, ["maintainer", "date"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): R ERR: expected two spaces
+ [] got=[]
+  go-debian: W  [[0, ["maintainer", "date"]]] got=[{"distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+
+T033 [T] no leading space
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): W  [[0, ["maintainer", "date"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): W  [["count", "1->2"]] got=[{"date": null, "distribution": "unstable", "maintainer": null, "source": "foo", "urgency": "medium", "version": "1.0-1"}, {"date": null, "distribution": null, "maintainer": null, "source": null, "urgency": null, "version": null}]
+  go-debian: R ERR: Error! Didn't get ending line! [] got=[]
+
+T034 [T] two leading spaces
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): W  [[0, ["maintainer", "date"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: W  [["count", "1->0"]] got=[]
+
+T035 [T] two spaces after --
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+  go-debian: R ERR: Failed parsing When "Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000\n": parsing time "Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000" as "Mon" [] got=[]
+
+T036 [T] three-word name
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Q. Public Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+T037 [T] comma in name
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Roe, Jane <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+T038 [T] team address with +
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Debian Example Team <team+foo@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+T039 [T] address only
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+  debian-changelog (Rust): W  [[0, ["maintainer"]]] got=[{"date": null, "distribution": "unstable", "maintainer": "jane@example.org  Mon, 01 Jan 2024 12:00:00 +0000", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: W  [[0, ["maintainer", "date"]]] got=[{"distribution": "unstable", "maintainer": "jane@example.org", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+
+T040 [T] name only
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+  debian-changelog (Rust): W  [[0, ["maintainer"]]] got=[{"date": null, "distribution": "unstable", "maintainer": "Jane Roe  Mon, 01 Jan 2024 12:00:00 +0000", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: W  [[0, ["maintainer", "date"]]] got=[{"distribution": "unstable", "maintainer": "Jane Roe", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+
+T041 [T] comment after address
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): W  [[0, ["maintainer", "date"]]] got=[{"date": "(uploader)  Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): R ERR: expected two spaces
+ [] got=[]
+  go-debian: W  [[0, ["maintainer", "date"]]] got=[{"distribution": "unstable", "maintainer": "Jane Roe <jane@example.org> (uploader)", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+
+T043 [T] tab before --
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): W  [[0, ["maintainer", "date"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): R ERR: unexpected token Some(INDENT)
+unexpected token Some(DETAIL)
+ [] got=[]
+  go-debian: R ERR: Error! Didn't get ending line! [] got=[]
+
+T044 [T] non-ASCII name
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jané Röe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+
+D045 [D] one-digit day padded with space
+  dpkg: [{"date": "Mon,  1 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "Mon,  1 Jan 2024 12:00:00 +0000\n": parsing time "Mon,  1 Jan 2024 12:00:00 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "1 Jan 2024 12:00:00 +0000" as "02" [] got=[]
+
+D046 [D] one-digit day unpadded
+  dpkg: [{"date": "Mon, 1 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "Mon, 1 Jan 2024 12:00:00 +0000\n": parsing time "Mon, 1 Jan 2024 12:00:00 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "1 Jan 2024 12:00:00 +0000" as "02" [] got=[]
+
+D049 [D] zone comment
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): W  [[0, ["maintainer", "date"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): W  [[0, ["maintainer", "date"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000 (UTC)", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "Mon, 01 Jan 2024 12:00:00 +0000 (UTC)\n": parsing time "Mon, 01 Jan 2024 12:00:00 +0000 (UTC)": extra text: " (UTC)" [] got=[]
+
+D050 [D] zone name
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): W  [["count", "1->0"]] got=[]
+  debian-changelog (Rust): W  [[0, ["maintainer", "date"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 UTC", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "Mon, 01 Jan 2024 12:00:00 UTC\n": parsing time "Mon, 01 Jan 2024 12:00:00 UTC" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "UTC" as "-0700" [] got=[]
+
+D051 [D] GMT
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): W  [["count", "1->0"]] got=[]
+  debian-changelog (Rust): W  [[0, ["maintainer", "date"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 GMT", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "Mon, 01 Jan 2024 12:00:00 GMT\n": parsing time "Mon, 01 Jan 2024 12:00:00 GMT" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "GMT" as "-0700" [] got=[]
+
+D052 [D] no day of week
+  dpkg: [{"date": "01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "01 Jan 2024 12:00:00 +0000\n": parsing time "01 Jan 2024 12:00:00 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "01 Jan 2024 12:00:00 +0000" as "Mon" [] got=[]
+
+D054 [D] full day name
+  dpkg: [{"date": "Monday, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "Monday, 01 Jan 2024 12:00:00 +0000\n": parsing time "Monday, 01 Jan 2024 12:00:00 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "day, 01 Jan 2024 12:00:00 +0000" as ", " [] got=[]
+
+D055 [D] full month name
+  dpkg: [{"date": "Mon, 01 January 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "Mon, 01 January 2024 12:00:00 +0000\n": parsing time "Mon, 01 January 2024 12:00:00 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "uary 2024 12:00:00 +0000" as " " [] got=[]
+
+D056 [D] no seconds
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): W  [[0, ["maintainer", "date"]]] got=[{"date": "Mon, 01 Jan 2024 12:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): W  [[0, ["maintainer", "date"]]] got=[{"date": "Mon, 01 Jan 2024 12:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "Mon, 01 Jan 2024 12:00 +0000\n": parsing time "Mon, 01 Jan 2024 12:00 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse " +0000" as ":" [] got=[]
+
+D057 [D] leap second
+  dpkg: [{"date": "Sat, 31 Dec 2016 23:59:60 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "Sat, 31 Dec 2016 23:59:60 +0000\n": parsing time "Sat, 31 Dec 2016 23:59:60 +0000": second out of range [] got=[]
+
+D058 [D] hour 24
+  dpkg: [{"date": "Mon, 01 Jan 2024 24:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "Mon, 01 Jan 2024 24:00:00 +0000\n": parsing time "Mon, 01 Jan 2024 24:00:00 +0000": hour out of range [] got=[]
+
+D060 [D] invalid date 29 Feb 2023
+  dpkg: [{"date": "Fri, 29 Feb 2023 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1677672000", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "Fri, 29 Feb 2023 12:00:00 +0000\n": parsing time "Fri, 29 Feb 2023 12:00:00 +0000": day out of range [] got=[]
+
+D061 [D] two-digit year
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): W  [[0, ["maintainer", "date"]]] got=[{"date": "Mon, 01 Jan 24 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): W  [[0, ["maintainer", "date"]]] got=[{"date": "Mon, 01 Jan 24 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "Mon, 01 Jan 24 12:00:00 +0000\n": parsing time "Mon, 01 Jan 24 12:00:00 +0000" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "24 12:00:00 +0000" as "2006" [] got=[]
+
+D062 [D] ISO 8601 date
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): W  [["count", "1->0"]] got=[]
+  debian-changelog (Rust): W  [[0, ["maintainer", "date"]]] got=[{"date": "2024-01-01T12:00:00Z", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: Failed parsing When "2024-01-01T12:00:00Z\n": parsing time "2024-01-01T12:00:00Z" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "2024-01-01T12:00:00Z" as "Mon" [] got=[]
+
+B065 [B] -- inside body
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): R ERR: unexpected token Some(INDENT)
+unexpected token Some(TEXT)
+unexpected token Some(WHITESPACE)
+unexpected token Some(TEXT)
+unexpected token Some(WHITESPACE)
+unexpected token Some(EMAIL)
+unexpected t [] got=[]
+  go-debian: R ERR: Failed parsing When "": parsing time "" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "" as "Mon" [] got=[]
+
+B068 [B] no blank line between entries
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}, {"date": "Sun, 31 Dec 2023 08:30:00 +0100", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704007800", "urgency": "low", "version": "0.9-1"}]
+  deb-changelog (npm): W  [[1, ["source"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}, {"date": "Sun, 31 Dec 2023 08:30:00 +0100", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "oo", "urgency": "low", "version": "0.9-1"}]
+
+B070 [B] tab-indented body
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): R ERR: unexpected token Some(INDENT)
+unexpected token Some(DETAIL)
+unexpected token Some(INDENT)
+unexpected token Some(TEXT)
+unexpected token Some(WHITESPACE)
+unexpected token Some(TEXT)
+unexpected toke [] got=[]
+  go-debian: R ERR: Error! Didn't get ending line! [] got=[]
+
+B071 [B] unindented body line
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): R ERR: unexpected token Some(ERROR)
+unexpected token Some(INDENT)
+unexpected token Some(TEXT)
+unexpected token Some(WHITESPACE)
+unexpected token Some(TEXT)
+unexpected token Some(INDENT)
+unexpected token [] got=[]
+  go-debian: R ERR: Error! Didn't get ending line! [] got=[]
+
+F074 [F] Emacs local variables footer
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): W  [["count", "1->4"]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}, {"date": null, "distribution": null, "maintainer": null, "source": null, "urgency": null, "version": null}, {"date": null, "distribution": null, "maintainer": null, "source": null, "urgency": null, "version": null}]
+  go-debian: R ERR: version string is empty [] got=[]
+
+F075 [F] vim modeline comment
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: version string is empty [] got=[]
+
+F076 [F] comment line before first entry
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: version string is empty [] got=[]
+
+F078 [F] text before first entry
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): R ERR: expected VERSION, got Some(IDENTIFIER)
+ [] got=[]
+  go-debian: R ERR: version string is empty [] got=[]
+
+F079 [F] no final newline
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): R ERR: expected NEWLINE, got None
+ [] got=[]
+  go-debian: W  [["count", "1->0"]] got=[]
+
+F081 [F] UTF-8 byte order mark
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "maintainer": "Jane Roe <jane@example.org>", "source": "unknown", "timestamp": "1704110400", "urgency": "unknown", "version": "unknown"}]
+  deb-changelog (npm): W  [[0, ["source", "version", "distribution", "urgency"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): R ERR: unexpected token Some(ERROR)
+ [] got=[]
+  go-debian: W  [[0, ["source", "version", "distribution", "urgency"]]] got=[{"distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "﻿foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  python-debian: W  [[0, ["maintainer", "date"]]] got=[{"date": null, "distribution": null, "maintainer": null, "source": null, "urgency": "unknown", "version": null}]
+
+F083 [F] missing trailer
+  dpkg: [{"distribution": "unstable", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): W  [["count", "1->0"]] got=[]
+  go-debian: W  [["count", "1->0"]] got=[]
+
+F084 [F] last entry missing trailer
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}, {"distribution": "unstable", "source": "foo", "urgency": "low", "version": "0.9-1"}]
+  deb-changelog (npm): W  [["count", "2->1"]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: W  [["count", "2->1"]] got=[{"distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+
+O088 [O] Old Changelog marker
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}, {"date": "Sun, 31 Dec 2023 08:30:00 +0100", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704007800", "urgency": "low", "version": "0.9-1"}]
+  debian-changelog (Rust): W  [["count", "2->4"]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}, {"date": "Sun, 31 Dec 2023 08:30:00 +0100", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "low", "version": "0.9-1"}, {"date": null, "distribution": null, "maintainer": null, "source": null, "urgency": null, "version": null}]
+  go-debian: R ERR: version string is empty [] got=[]
+
+O090 [O] entry without distribution
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+  debian-changelog (Rust): W  [["count", "1->2"]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}, {"date": "Sun, 31 Dec 2023 08:30:00 +0100", "distribution": "", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "low", "version": "0.1-1"}]
+  go-debian: W  [["count", "1->2"]] got=[{"distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}, {"distribution": "", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704007800", "urgency": "low", "version": "0.1-1"}]
+
+O091 [O] GNU ChangeLog-style entry without marker
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  debian-changelog (Rust): W  [["count", "1->2"]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}, {"date": null, "distribution": null, "maintainer": null, "source": null, "urgency": null, "version": null}]
+  go-debian: R ERR: version string is empty [] got=[]
+
+O092 [O] old entry with one-space trailer
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}, {"date": "Sun, 02 Apr 1995 12:00:00 +0100", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "796820400", "urgency": "low", "version": "0.1-1"}]
+  debian-changelog (Rust): R ERR: expected two spaces
+ [] got=[]
+  go-debian: R ERR: Failed parsing When "": parsing time "" as "Mon, 02 Jan 2006 15:04:05 -0700": cannot parse "" as "Mon" [] got=[]
+
+O093 [O] very old unstructured entry
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}, {"source": "unknown", "urgency": "unknown", "version": "unknown"}]
+  deb-changelog (npm): W  [["count", "2->1"]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: R ERR: version string is empty [] got=[]
+  python-debian: W  [["count", "2->1"]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Roe <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+
+E094 [E] Latin-1 encoded name (bytes)
+  dpkg: [{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Ro\\xe9 <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  deb-changelog (npm): R ERR: TypeError: Cannot read properties of null (reading 'pkgname') [] got=[]
+  debian-changelog (Rust): W  [[0, ["maintainer"]]] got=[{"date": "Mon, 01 Jan 2024 12:00:00 +0000", "distribution": "unstable", "maintainer": "Jane Ro� <jane@example.org>", "source": "foo", "urgency": "medium", "version": "1.0-1"}]
+  go-debian: W  [[0, ["maintainer"]]] got=[{"distribution": "unstable", "maintainer": "Jane Ro� <jane@example.org>", "source": "foo", "timestamp": "1704110400", "urgency": "medium", "version": "1.0-1"}]
+  python-debian: R ERR: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe9 in position 62: invalid continuation byte [] got=[]

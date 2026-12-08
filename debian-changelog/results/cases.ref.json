@@ -1,0 +1,1588 @@
+{
+"B063": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"B064": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"B065": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l4): badly formatted trailer line",
+"LINE:  -- not a trailer, inside body"
+]
+},
+"B066": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"B067": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"B068": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704007800",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"B069": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704007800",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"B070": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l3): unrecognized line",
+"LINE: \t* Tab-indented change.",
+"dpkg-parsechangelog: warning: <file>(l5): found trailer where expected start of change data",
+"LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000"
+]
+},
+"B071": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l3): badly formatted heading line",
+"LINE: * Unindented change.",
+"dpkg-parsechangelog: warning: <file>(l5): found trailer where expected start of change data",
+"LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000"
+]
+},
+"B072": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): found trailer where expected start of change data",
+"LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000"
+]
+},
+"B073": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"D045": {
+"entries": [
+{
+"date": "Mon,  1 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"D046": {
+"entries": [
+{
+"date": "Mon, 1 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"D047": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 -0500",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704128400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"D048": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0530",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704090600",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"D049": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+"LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000 (UTC)",
+"dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+]
+},
+"D050": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+"LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 UTC",
+"dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+]
+},
+"D051": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+"LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 GMT",
+"dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+]
+},
+"D052": {
+"entries": [
+{
+"date": "01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"D053": {
+"entries": [
+{
+"date": "Tue, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"D054": {
+"entries": [
+{
+"date": "Monday, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): ignoring invalid week day 'Monday'",
+"LINE:  -- Jane Roe <jane@example.org>  Monday, 01 Jan 2024 12:00:00 +0000"
+]
+},
+"D055": {
+"entries": [
+{
+"date": "Mon, 01 January 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): uses full 'January' instead of abbreviated month name 'Jan'",
+"LINE:  -- Jane Roe <jane@example.org>  Mon, 01 January 2024 12:00:00 +0000",
+"dpkg-parsechangelog: warning: <file>(l5): cannot parse non-conformant date '01 January 2024 12:00:00 +0000'",
+"LINE:  -- Jane Roe <jane@example.org>  Mon, 01 January 2024 12:00:00 +0000"
+]
+},
+"D056": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+"LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00 +0000",
+"dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+]
+},
+"D057": {
+"entries": [
+{
+"date": "Sat, 31 Dec 2016 23:59:60 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): cannot parse non-conformant date '31 Dec 2016 23:59:60 +0000'",
+"LINE:  -- Jane Roe <jane@example.org>  Sat, 31 Dec 2016 23:59:60 +0000"
+]
+},
+"D058": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 24:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): cannot parse non-conformant date '01 Jan 2024 24:00:00 +0000'",
+"LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 24:00:00 +0000"
+]
+},
+"D059": {
+"entries": [
+{
+"date": "Thu, 29 Feb 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1709208000",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"D060": {
+"entries": [
+{
+"date": "Fri, 29 Feb 2023 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1677672000",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"D061": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+"LINE:  -- Jane Roe <jane@example.org>  Mon, 01 Jan 24 12:00:00 +0000",
+"dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+]
+},
+"D062": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+"LINE:  -- Jane Roe <jane@example.org>  2024-01-01T12:00:00Z",
+"dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+]
+},
+"E094": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Ro\\xe9 <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"E095": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"F074": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"F075": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"F076": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"F077": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l1): found blank line where expected first heading",
+"dpkg-parsechangelog: warning: <file>(l2): found blank line where expected first heading"
+]
+},
+"F078": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l1): badly formatted heading line",
+"LINE: Some preamble text",
+"dpkg-parsechangelog: warning: <file>(l2): found blank line where expected first heading"
+]
+},
+"F079": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"F080": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"F081": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "unknown",
+"timestamp": "1704110400",
+"urgency": "unknown",
+"version": "unknown"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l1): badly formatted heading line",
+"LINE: ﻿foo (1.0-1) unstable; urgency=medium",
+"dpkg-parsechangelog: warning: <file>(l2): found blank line where expected first heading",
+"dpkg-parsechangelog: warning: <file>(l3): found change data where expected first heading",
+"LINE:   * Change.",
+"dpkg-parsechangelog: warning: unknown information field '' in input data in parsed version of changelog"
+]
+},
+"F082": {
+"entries": [],
+"rc": 25,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l0): found end of file where expected first heading",
+"dpkg-parsechangelog: error: fatal error occurred while parsing <file>"
+]
+},
+"F083": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l4): found end of file where expected more change data or trailer"
+]
+},
+"F084": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l9): found end of file where expected more change data or trailer"
+]
+},
+"F085": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "bar",
+"timestamp": "1704007800",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"F086": {
+"entries": [
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704007800",
+"urgency": "low",
+"version": "0.9-1"
+},
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"F087": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H001": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H002": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704007800",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H003": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "2:1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H004": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0~rc1-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H005": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "bookworm-security",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "high",
+"version": "1.0-1+deb12u1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H006": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "bookworm-backports",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1~bpo12+1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H007": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H008": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1.1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H009": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0+dfsg-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H010": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "experimental",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "low",
+"version": "1:2.3.4+git20240101.abc123-0.1~exp1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H011": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable experimental",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H012": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "UNRELEASED",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H013": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H014": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "emergency",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H015": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "critical",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H016": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H017": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H018": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l1): unknown key-value X-Custom",
+"LINE: foo (1.0-1) unstable; urgency=medium, x-custom=1"
+]
+},
+"H019": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H020": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H021": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H022": {
+"entries": [],
+"rc": 25,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l2): found end of file where expected first heading",
+"dpkg-parsechangelog: error: fatal error occurred while parsing <file>"
+]
+},
+"H023": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H024": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo-bar.baz+qux",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H025": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "libfoo2",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H026": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "Foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"H027": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "unknown",
+"timestamp": "1704110400",
+"urgency": "unknown",
+"version": "unknown"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l1): badly formatted heading line",
+"LINE: foo (1.0 -1) unstable; urgency=medium",
+"dpkg-parsechangelog: warning: <file>(l2): found blank line where expected first heading",
+"dpkg-parsechangelog: warning: <file>(l3): found change data where expected first heading",
+"LINE:   * Change.",
+"dpkg-parsechangelog: warning: unknown information field '' in input data in parsed version of changelog"
+]
+},
+"H028": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "unknown",
+"timestamp": "1704110400",
+"urgency": "unknown",
+"version": "unknown"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l1): badly formatted heading line",
+"LINE: foo(1.0-1) unstable; urgency=medium",
+"dpkg-parsechangelog: warning: <file>(l2): found blank line where expected first heading",
+"dpkg-parsechangelog: warning: <file>(l3): found change data where expected first heading",
+"LINE:   * Change.",
+"dpkg-parsechangelog: warning: unknown information field '' in input data in parsed version of changelog"
+]
+},
+"H029": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "unknown",
+"timestamp": "1704110400",
+"urgency": "unknown",
+"version": "unknown"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l1): found change data where expected first heading",
+"LINE:   foo (1.0-1) unstable; urgency=medium",
+"dpkg-parsechangelog: warning: unknown information field '' in input data in parsed version of changelog"
+]
+},
+"H030": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "stable-security",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "high",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"O088": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 31 Dec 2023 08:30:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704007800",
+"urgency": "low",
+"version": "0.9-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"O089": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 02 Apr 1995 12:00:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "796820400",
+"urgency": "low",
+"version": "0.1-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"O090": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"O091": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"O092": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"date": "Sun, 02 Apr 1995 12:00:00 +0100",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "796820400",
+"urgency": "low",
+"version": "0.1-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l11): badly formatted trailer line",
+"LINE:  -- Jane Roe <jane@example.org> Sun, 02 Apr 1995 12:00:00 +0100"
+]
+},
+"O093": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+},
+{
+"source": "unknown",
+"urgency": "unknown",
+"version": "unknown"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l7): badly formatted heading line",
+"LINE: 0.1 Sun Apr  2 1995 Jane Roe <jane@example.org>",
+"dpkg-parsechangelog: warning: <file>(l8): found change data where expected next heading or end of file",
+"LINE:   * Very old style.",
+"dpkg-parsechangelog: warning: <file>(l8): found end of file where expected more change data or trailer",
+"dpkg-parsechangelog: warning: unknown information field '' in input data in parsed version of changelog"
+]
+},
+"T031": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+"LINE:  -- Jane Roe <jane@example.org> Mon, 01 Jan 2024 12:00:00 +0000"
+]
+},
+"T032": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+"LINE:  -- Jane Roe <jane@example.org>   Mon, 01 Jan 2024 12:00:00 +0000",
+"dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+]
+},
+"T033": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): badly formatted heading line",
+"LINE: -- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000",
+"dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+]
+},
+"T034": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+]
+},
+"T035": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"T036": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Q. Public Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"T037": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Roe, Jane <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"T038": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Debian Example Team <team+foo@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"T039": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+"LINE:  -- jane@example.org  Mon, 01 Jan 2024 12:00:00 +0000",
+"dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+]
+},
+"T040": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+"LINE:  -- Jane Roe  Mon, 01 Jan 2024 12:00:00 +0000",
+"dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+]
+},
+"T041": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): badly formatted trailer line",
+"LINE:  -- Jane Roe <jane@example.org> (uploader)  Mon, 01 Jan 2024 12:00:00 +0000",
+"dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+]
+},
+"T042": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jane Roe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+},
+"T043": {
+"entries": [
+{
+"distribution": "unstable",
+"source": "foo",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": [
+"dpkg-parsechangelog: warning: <file>(l5): unrecognized line",
+"LINE: \t-- Jane Roe <jane@example.org>  Mon, 01 Jan 2024 12:00:00 +0000",
+"dpkg-parsechangelog: warning: <file>(l5): found end of file where expected more change data or trailer"
+]
+},
+"T044": {
+"entries": [
+{
+"date": "Mon, 01 Jan 2024 12:00:00 +0000",
+"distribution": "unstable",
+"maintainer": "Jané Röe <jane@example.org>",
+"source": "foo",
+"timestamp": "1704110400",
+"urgency": "medium",
+"version": "1.0-1"
+}
+],
+"rc": 0,
+"warnings": []
+}
+}
