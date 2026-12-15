@@ -1,0 +1,511 @@
+[
+{
+"id": "B01",
+"group": "B",
+"desc": "plain interpreter",
+"b64": "IyEvYmluL3NoCmVjaG8gaGkK"
+},
+{
+"id": "B02",
+"group": "B",
+"desc": "interpreter under /usr/bin",
+"b64": "IyEvdXNyL2Jpbi9weXRob24zCmVjaG8gaGkK"
+},
+{
+"id": "B03",
+"group": "B",
+"desc": "one argument",
+"b64": "IyEvYmluL3NoIC1lCmVjaG8gaGkK"
+},
+{
+"id": "B04",
+"group": "B",
+"desc": "space after #!",
+"b64": "IyEgL2Jpbi9zaAplY2hvIGhpCg=="
+},
+{
+"id": "B05",
+"group": "B",
+"desc": "tab after #!",
+"b64": "IyEJL2Jpbi9zaAplY2hvIGhpCg=="
+},
+{
+"id": "B06",
+"group": "B",
+"desc": "extra spaces around and after the argument",
+"b64": "IyEgICAvYmluL3NoICAgLWUgIAplY2hvIGhpCg=="
+},
+{
+"id": "B07",
+"group": "B",
+"desc": "two arguments",
+"b64": "IyEvYmluL3NoIC1lIC14CmVjaG8gaGkK"
+},
+{
+"id": "B08",
+"group": "B",
+"desc": "perl with two switches",
+"b64": "IyEvdXNyL2Jpbi9wZXJsIC13IC1UCmVjaG8gaGkK"
+},
+{
+"id": "B09",
+"group": "B",
+"desc": "tab between interpreter and argument",
+"b64": "IyEvYmluL3NoCS1lCmVjaG8gaGkK"
+},
+{
+"id": "B10",
+"group": "B",
+"desc": "trailing tab after argument",
+"b64": "IyEvYmluL3NoIC1lCQplY2hvIGhpCg=="
+},
+{
+"id": "B11",
+"group": "B",
+"desc": "awk -f",
+"b64": "IyEvdXNyL2Jpbi9hd2sgLWYKZWNobyBoaQo="
+},
+{
+"id": "B12",
+"group": "B",
+"desc": "versioned interpreter name",
+"b64": "IyEvdXNyL2Jpbi9weXRob24zLjEyCmVjaG8gaGkK"
+},
+{
+"id": "B13",
+"group": "B",
+"desc": "long option",
+"b64": "IyEvYmluL2Jhc2ggLS1ub3JjCmVjaG8gaGkK"
+},
+{
+"id": "B14",
+"group": "B",
+"desc": "no newline, interpreter only",
+"b64": "IyEvYmluL3No"
+},
+{
+"id": "B15",
+"group": "B",
+"desc": "no newline, with argument",
+"b64": "IyEvYmluL3NoIC1l"
+},
+{
+"id": "B16",
+"group": "B",
+"desc": "make -f",
+"b64": "IyEvdXNyL2Jpbi9tYWtlIC1mCmVjaG8gaGkK"
+},
+{
+"id": "B17",
+"group": "B",
+"desc": "argument with equals sign",
+"b64": "IyEvdXNyL2Jpbi9weXRob24zIC1XaWdub3JlPXgKZWNobyBoaQo="
+},
+{
+"id": "B18",
+"group": "B",
+"desc": "interpreter path with ..",
+"b64": "IyEvdXNyL2xpYi8uLi9iaW4vcHl0aG9uMwplY2hvIGhpCg=="
+},
+{
+"id": "B19",
+"group": "B",
+"desc": "double slash in path",
+"b64": "IyEvL2Jpbi8vc2gKZWNobyBoaQo="
+},
+{
+"id": "Q01",
+"group": "Q",
+"desc": "comment after interpreter",
+"b64": "IyEvYmluL3NoICMgY29tbWVudAplY2hvIGhpCg=="
+},
+{
+"id": "Q02",
+"group": "Q",
+"desc": "double-quoted argument",
+"b64": "IyEvYmluL3NoICJhIGIiCmVjaG8gaGkK"
+},
+{
+"id": "Q03",
+"group": "Q",
+"desc": "single-quoted argument",
+"b64": "IyEvYmluL3NoICdhIGInCmVjaG8gaGkK"
+},
+{
+"id": "Q04",
+"group": "Q",
+"desc": "backslash-escaped space",
+"b64": "IyEvYmluL3NoIGFcIGIKZWNobyBoaQo="
+},
+{
+"id": "Q05",
+"group": "Q",
+"desc": "unterminated quote",
+"b64": "IyEvYmluL3NoICJhCmVjaG8gaGkK"
+},
+{
+"id": "Q06",
+"group": "Q",
+"desc": "empty quoted argument",
+"b64": "IyEvYmluL3NoICcnCmVjaG8gaGkK"
+},
+{
+"id": "X01",
+"group": "X",
+"desc": "#! alone",
+"b64": "IyEKZWNobyBoaQo="
+},
+{
+"id": "X02",
+"group": "X",
+"desc": "#! and a space",
+"b64": "IyEgCmVjaG8gaGkK"
+},
+{
+"id": "X03",
+"group": "X",
+"desc": "CRLF line end",
+"b64": "IyEvYmluL3NoDQplY2hvIGhpCg=="
+},
+{
+"id": "X04",
+"group": "X",
+"desc": "CRLF after argument",
+"b64": "IyEvYmluL3NoIC1lDQplY2hvIGhpCg=="
+},
+{
+"id": "X05",
+"group": "X",
+"desc": "UTF-8 byte order mark",
+"b64": "77u/IyEvYmluL3NoCmVjaG8gaGkK"
+},
+{
+"id": "X06",
+"group": "X",
+"desc": "space before #!",
+"b64": "ICMhL2Jpbi9zaAplY2hvIGhpCg=="
+},
+{
+"id": "X07",
+"group": "X",
+"desc": "space between # and !",
+"b64": "IyAhL2Jpbi9zaAplY2hvIGhpCg=="
+},
+{
+"id": "X08",
+"group": "X",
+"desc": "relative interpreter",
+"b64": "IyFzaAplY2hvIGhpCg=="
+},
+{
+"id": "X09",
+"group": "X",
+"desc": "dot-relative interpreter",
+"b64": "IyEuL3NoCmVjaG8gaGkK"
+},
+{
+"id": "X10",
+"group": "X",
+"desc": "NUL inside the line",
+"b64": "IyEvYmluL3NoAC1lCmVjaG8gaGkK"
+},
+{
+"id": "X11",
+"group": "X",
+"desc": "quoted interpreter path",
+"b64": "IyEiL2Jpbi9zaCIKZWNobyBoaQo="
+},
+{
+"id": "X12",
+"group": "X",
+"desc": "non-ASCII interpreter name",
+"b64": "IyEvdXNyL2Jpbi9weXRow7ZuMwplY2hvIGhpCg=="
+},
+{
+"id": "X13",
+"group": "X",
+"desc": "vertical tab as separator",
+"b64": "IyEvYmluL3NoCy1lCmVjaG8gaGkK"
+},
+{
+"id": "X14",
+"group": "X",
+"desc": "interpreter does not exist",
+"b64": "IyEvb3B0L25vbmUvaW50ZXJwCmVjaG8gaGkK",
+"noprov": true
+},
+{
+"id": "X15",
+"group": "X",
+"desc": "form feed as separator",
+"b64": "IyEvYmluL3NoDC1lCmVjaG8gaGkK"
+},
+{
+"id": "X16",
+"group": "X",
+"desc": "Latin-1 byte in argument",
+"b64": "IyEvYmluL3NoIC3pCmVjaG8gaGkK"
+},
+{
+"id": "X17",
+"group": "X",
+"desc": "#!/ only",
+"b64": "IyEvCmVjaG8gaGkK"
+},
+{
+"id": "L01",
+"group": "L",
+"desc": "interpreter 240 bytes plus argument, line fits in 256",
+"b64": "IyEvZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkL2VlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZS9mZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmYvaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWkgLWUKZWNobyBoaQo="
+},
+{
+"id": "L02",
+"group": "L",
+"desc": "interpreter 250 bytes, argument crosses byte 256",
+"b64": "IyEvZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkL2VlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZS9mZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmYvaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpIC1hYmNkZWZnaGlqCmVjaG8gaGkK"
+},
+{
+"id": "L03",
+"group": "L",
+"desc": "interpreter crosses byte 256",
+"b64": "IyEvZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkL2VlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZS9mZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmYvaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaQplY2hvIGhpCg=="
+},
+{
+"id": "L04",
+"group": "L",
+"desc": "interpreter ends at byte 255, newline at 256",
+"b64": "IyEvZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkL2VlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZS9mZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmYvaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpCmVjaG8gaGkK"
+},
+{
+"id": "L05",
+"group": "L",
+"desc": "short interpreter, 300-byte argument",
+"b64": "IyEvYmluL3NoIC14eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHgKZWNobyBoaQo="
+},
+{
+"id": "L06",
+"group": "L",
+"desc": "interpreter ends exactly at byte 256, space after",
+"b64": "IyEvZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkL2VlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZS9mZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmYvaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaSAtZQplY2hvIGhpCg=="
+},
+{
+"id": "L07",
+"group": "L",
+"desc": "interpreter ends at byte 256, newline after",
+"b64": "IyEvZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkL2VlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZS9mZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmYvaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaQplY2hvIGhpCg=="
+},
+{
+"id": "L08",
+"group": "L",
+"desc": "spaces fill the buffer before the interpreter",
+"b64": "IyEgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC9iaW4vc2gKZWNobyBoaQo="
+},
+{
+"id": "N01",
+"group": "N",
+"desc": "interpreter is itself a script",
+"b64": "IyEvdXNyL2xvY2FsL2Jpbi93cmFwCmVjaG8gaGkK",
+"files": {
+"/usr/local/bin/wrap": "IyEvYmluL3NoIC14Cg=="
+}
+},
+{
+"id": "N02",
+"group": "N",
+"desc": "interpreter script with argument",
+"b64": "IyEvdXNyL2xvY2FsL2Jpbi93cmFwIC1xCmVjaG8gaGkK",
+"files": {
+"/usr/local/bin/wrap": "IyEvdXNyL2Jpbi9weXRob24zCg=="
+}
+},
+{
+"id": "N03",
+"group": "N",
+"desc": "five nested interpreter scripts",
+"b64": "IyEvdXNyL2xvY2FsL2Jpbi93MQplY2hvIGhpCg==",
+"files": {
+"/usr/local/bin/w1": "IyEvdXNyL2xvY2FsL2Jpbi93Mgo=",
+"/usr/local/bin/w2": "IyEvdXNyL2xvY2FsL2Jpbi93Mwo=",
+"/usr/local/bin/w3": "IyEvdXNyL2xvY2FsL2Jpbi93NAo=",
+"/usr/local/bin/w4": "IyEvdXNyL2xvY2FsL2Jpbi93NQo=",
+"/usr/local/bin/w5": "IyEvYmluL3NoCg=="
+}
+},
+{
+"id": "N04",
+"group": "N",
+"desc": "nested script through env",
+"b64": "IyEvdXNyL2Jpbi9lbnYgd3JhcAplY2hvIGhpCg==",
+"files": {
+"/usr/bin/wrap": "IyEvYmluL3NoIC14Cg=="
+}
+},
+{
+"id": "E01",
+"group": "E",
+"desc": "env python3",
+"b64": "IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwplY2hvIGhpCg=="
+},
+{
+"id": "E02",
+"group": "E",
+"desc": "env python3 -u",
+"b64": "IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMyAtdQplY2hvIGhpCg=="
+},
+{
+"id": "E03",
+"group": "E",
+"desc": "env -S python3 -u",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLVMgcHl0aG9uMyAtdQplY2hvIGhpCg=="
+},
+{
+"id": "E04",
+"group": "E",
+"desc": "env -S with four words",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLVMgcHl0aG9uMyAtdSAtVyBpZ25vcmUKZWNobyBoaQo="
+},
+{
+"id": "E05",
+"group": "E",
+"desc": "/bin/env",
+"b64": "IyEvYmluL2VudiBweXRob24zCmVjaG8gaGkK"
+},
+{
+"id": "E06",
+"group": "E",
+"desc": "two spaces after env",
+"b64": "IyEvdXNyL2Jpbi9lbnYgIHB5dGhvbjMKZWNobyBoaQo="
+},
+{
+"id": "E07",
+"group": "E",
+"desc": "tab after env",
+"b64": "IyEvdXNyL2Jpbi9lbnYJcHl0aG9uMwplY2hvIGhpCg=="
+},
+{
+"id": "E08",
+"group": "E",
+"desc": "env -i python3",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLWkgcHl0aG9uMwplY2hvIGhpCg=="
+},
+{
+"id": "E09",
+"group": "E",
+"desc": "env VAR=1 python3",
+"b64": "IyEvdXNyL2Jpbi9lbnYgVkFSPTEgcHl0aG9uMwplY2hvIGhpCg=="
+},
+{
+"id": "E10",
+"group": "E",
+"desc": "env -S VAR=1 python3",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLVMgVkFSPTEgcHl0aG9uMwplY2hvIGhpCg=="
+},
+{
+"id": "E11",
+"group": "E",
+"desc": "env -S with quotes",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLVMgcHl0aG9uMyAiLWMiICdwcmludCgxKScKZWNobyBoaQo="
+},
+{
+"id": "E12",
+"group": "E",
+"desc": "env -S with # comment",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLVMgcHl0aG9uMyAtdSAjIGNvbW1lbnQKZWNobyBoaQo="
+},
+{
+"id": "E13",
+"group": "E",
+"desc": "env -S with \\_ escape",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLVMgcHl0aG9uM1xfLXUKZWNobyBoaQo="
+},
+{
+"id": "E14",
+"group": "E",
+"desc": "env alone",
+"b64": "IyEvdXNyL2Jpbi9lbnYKZWNobyBoaQo="
+},
+{
+"id": "E15",
+"group": "E",
+"desc": "env -S alone",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLVMKZWNobyBoaQo="
+},
+{
+"id": "E16",
+"group": "E",
+"desc": "env -- python3",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLS0gcHl0aG9uMwplY2hvIGhpCg=="
+},
+{
+"id": "E17",
+"group": "E",
+"desc": "env -Spython3 (no space)",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLVNweXRob24zIC11CmVjaG8gaGkK"
+},
+{
+"id": "E18",
+"group": "E",
+"desc": "env -vS python3",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLXZTIHB5dGhvbjMKZWNobyBoaQo="
+},
+{
+"id": "E19",
+"group": "E",
+"desc": "env node",
+"b64": "IyEvdXNyL2Jpbi9lbnYgbm9kZQplY2hvIGhpCg=="
+},
+{
+"id": "E20",
+"group": "E",
+"desc": "env python3 with CRLF",
+"b64": "IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMw0KZWNobyBoaQo="
+},
+{
+"id": "E21",
+"group": "E",
+"desc": "env in /usr/local/bin",
+"b64": "IyEvdXNyL2xvY2FsL2Jpbi9lbnYgcHl0aG9uMwplY2hvIGhpCg=="
+},
+{
+"id": "E22",
+"group": "E",
+"desc": "env -S with tab",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLVMgcHl0aG9uMyAtdQktTwplY2hvIGhpCg=="
+},
+{
+"id": "E23",
+"group": "E",
+"desc": "env python3 # comment",
+"b64": "IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMyAjIGNvbW1lbnQKZWNobyBoaQo="
+},
+{
+"id": "E24",
+"group": "E",
+"desc": "env -S -i python3",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLVMgLWkgcHl0aG9uMwplY2hvIGhpCg=="
+},
+{
+"id": "E25",
+"group": "E",
+"desc": "env with absolute command",
+"b64": "IyEvdXNyL2Jpbi9lbnYgL3Vzci9iaW4vcHl0aG9uMwplY2hvIGhpCg=="
+},
+{
+"id": "E26",
+"group": "E",
+"desc": "env -S with ${VAR}",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLVMgcHl0aG9uMyAke1VOU0VUfS11CmVjaG8gaGkK"
+},
+{
+"id": "E27",
+"group": "E",
+"desc": "env, space after #!",
+"b64": "IyEgL3Vzci9iaW4vZW52IHB5dGhvbjMKZWNobyBoaQo="
+},
+{
+"id": "E28",
+"group": "E",
+"desc": "env -S, extra spaces",
+"b64": "IyEvdXNyL2Jpbi9lbnYgLVMgIHB5dGhvbjMgICAtdSAgCmVjaG8gaGkK"
+}
+]

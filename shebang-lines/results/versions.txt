@@ -1,0 +1,7 @@
+Linux 6.12.115+ (kernel binfmt_script), GNU coreutils env 9.7 (coreutils 9.7-3, libc6 2.41-12+deb13u5, Debian trixie)
+identify 2.6.20
+file-identify (Rust) 0.5.0
+shebang-command (npm) 2.0.0
+mvdan.cc/sh/v3 v3.15.0
+github.com/go-enry/go-enry/v2 v2.9.6
+go1.27.3, node v24.22.3, toolchain 1.88.0, python 3.13.5

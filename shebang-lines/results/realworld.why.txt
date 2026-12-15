@@ -1,0 +1,7 @@
+400 files. What ran: python3 202, perl 92, sh 45, bash 28, ruby 27, python3.13 1, Rscript 1, lua 1, wish 1, tarantool 1, zsh 1
+outcomes: ok 400
+shapes: env form 10; one argument word 39; trailing whitespace 6; whitespace after #! 78
+
+go-enry (Go): deviates on 2 files (W 2)
+  what ran in them: sh 2
+  shapes in them: 

@@ -1,0 +1,634 @@
+cases 200; reference outcomes: env-error 5, ok 195; cases where at least one library deviates: 196
+
+library                      agree   A   P   W   N   L   B   R
+file-identify (Rust)           185 185   2   8   0   5   0   0
+go-enry (Go)                   197 165   0   0   0   3  32   0
+identify (Python)              185 185   2   8   0   5   0   0
+mvdan.cc/sh fileutil (Go)      197  18   0   0   3   0 179   0
+shebang-command (npm)            4   4   0 191   0   5   0   0
+
+deviations:
+
+spacelatte/static-docker:clustercontrol.dockerfile [] 7fc24630a0d0 (ran: ok)
+  shebang-command (npm): W
+
+gvillarroel/plugins:plugins/visual-effects/skills/kornia-artistic-transforms/scripts/techniques.py [] 471e6333e4a9 (ran: ok)
+  shebang-command (npm): W
+
+dhaneshdutta/hyprdots:quickshell/shell/Bin/dev/notifications-test.sh [] 1eaf475e9c32 (ran: ok)
+  shebang-command (npm): W
+
+nooges/advent-of-code:2023/day24.fsx [] 965726edbb4f (ran: ok)
+  shebang-command (npm): W
+
+genomoncology/biomcp:benchmarks/output-footprint/run.py [] 561d3fe06d9d (ran: ok)
+  shebang-command (npm): W
+
+Pleune/nixflakes:pkgs/pi-token-speed/update.sh [] f5e12cccbe01 (ran: ok)
+  shebang-command (npm): W
+
+FebriCahyaa/HiCo:stock/rom/lineageos/xiaomi__peridot/extract-files.py [] a61cad023aa6 (ran: ok)
+  file-identify (Rust): W
+  identify (Python): W
+  shebang-command (npm): W
+
+semantius/semantius:pgdocker/test_session_trust.ts [] 73e4848094ac (ran: ok)
+  shebang-command (npm): W
+
+londonaicentre/FLIP:docs/scripts/freeze_docs_gifs.py [] e137dfdbe830 (ran: ok)
+  shebang-command (npm): W
+
+johnkueh/agent-skills:plugins/agent-skills/skills/media-image-gen/cli.ts [] 8e8a928d2841 (ran: ok)
+  shebang-command (npm): W
+
+drocsid-pw/drocsid:frontend/docker/entrypoint.sh [] 8e4c9a797670 (ran: ok)
+  shebang-command (npm): W
+
+jwynia/agent-skills:context-network/meta/templates/deno-script-template.ts [] e02ec7e226a6 (ran: ok)
+  shebang-command (npm): W
+
+projectious-work/processkit:archive/processkit-install-20261101/context/skills/processkit/model-recommender/mcp/server.py [] ee2efce44209 (ran: ok)
+  shebang-command (npm): W
+
+PSI-edu/spectroscopy-tetracorder:tetracorder.cmds/tetracorder5.27g.cmds/cmds.color.support/old/davinci.make.1micron-mins.color.a [] 615d6ba015cd (ran: ok)
+  shebang-command (npm): W
+
+Manjeet-Yadav-777/Gym-Management-System:Backend/migrations/app/20261213T1452_add_leads_table/migration.ts [] 2863ac72f768 (ran: ok)
+  shebang-command (npm): W
+
+Matthias-Fauconneau/iso-hex-renderer:assets/river/bab_84.ulam [] dd5aacc46eed (ran: ok)
+  shebang-command (npm): W
+
+ithinkihaveacat/dotfiles:skills/agent-config/scripts/skill [] 9c83704f4612 (ran: ok)
+  shebang-command (npm): W
+
+corejslib/ext:build/bin/build.js [] fcb83609849a (ran: ok)
+  shebang-command (npm): W
+
+robertcprice/orcha:.claude/hooks/send_event.py [] 4176bd5b8dfb (ran: ok)
+  shebang-command (npm): W
+
+kuuote/dotvim:f [] a522b18d59b0 (ran: ok)
+  shebang-command (npm): W
+
+felipenoris/AWS-DataScience:scripts/check-copies.py [] 5d71e428a576 (ran: ok)
+  shebang-command (npm): W
+
+ms-jpq/lab:tofu.sh [] cd7fe5833d32 (ran: ok)
+  file-identify (Rust): W
+  identify (Python): W
+  mvdan.cc/sh fileutil (Go): N
+  shebang-command (npm): W
+
+David-Li0406/meta-skill-evloving:skill-flow/data/skills-refined-36k/skillsmp/story-zoom/scripts/watcher.ts [] ca3a33562898 (ran: ok)
+  shebang-command (npm): W
+
+greenmtnboy/tree_reporting:data/raw/nlutr/utrechtse_heuvelrug_landmarks.py [] 20639d4d4725 (ran: ok)
+  shebang-command (npm): W
+
+alexjx/skills:skills/herdr-orchestrator/scripts/hc_job.py [] c238deaae07c (ran: ok)
+  shebang-command (npm): W
+
+bobyu89/skill-bank:skills/animation-video/openmontage/beautiful-mermaid/scripts/create-html.ts [] 5b200d4b9482 (ran: ok)
+  shebang-command (npm): W
+
+gvillarroel/skills:skills/repository-reviewer-creator/scripts/test_validate_reviewer.py [] fb646f1f648b (ran: ok)
+  shebang-command (npm): W
+
+evanpurkhiser/dots-personal:machines/server/bash/bin/solidcore [] ee2e459cedec (ran: ok)
+  shebang-command (npm): W
+
+TonyHuangtohu/Matter_10:scripts/build/build_darwin_framework.py [] 18e0186a67a2 (ran: ok)
+  shebang-command (npm): W
+
+AtawurRahmanTanvir/motion-showcase:skill-collection/github/garrytan--gstack/bin/gstack-modules [] 8b3c031117e3 (ran: ok)
+  shebang-command (npm): W
+
+sickn33/agentic-awesome-skills:skills/hugging-face-paper-publisher/scripts/paper_manager.py [] 0a7264cf3e0d (ran: ok)
+  shebang-command (npm): W
+
+Krysztal112233/aptrepo:packages/zellij/build.ts [] a33f1d68cebc (ran: ok)
+  shebang-command (npm): W
+
+guico52/ts-grm-patches:scripts/wait-for-databases.ts [] cc626f3e1a49 (ran: ok)
+  shebang-command (npm): W
+
+quachphu/YC-Gbrain:bin/gstack-review-bots [] c72c88c58623 (ran: ok)
+  shebang-command (npm): W
+
+Mr-Nobody-Anonymous/All-skills:awesome_skills/chemical-engineering/two-phase-flow/scripts/two_phase.py [] 19a7ca6e2556 (ran: ok)
+  shebang-command (npm): W
+
+Freely-Given-org/BibleBooksCodes:Python/BibleBooksCodesConverter.py [] 11ffa080e329 (ran: ok)
+  shebang-command (npm): W
+
+kevinheavey/bald:scripts/verify-coff-relocs.py [] 45ba53b2046d (ran: ok)
+  shebang-command (npm): W
+
+thetemplateblog/reefbeat-mcp:server.py [] 2d2288631886 (ran: ok)
+  shebang-command (npm): W
+
+Ryukijano/agent-skills:.cursor/skills/huggingface-llm-trainer/scripts/hf_benchmarks.py [] 47836e7e9e6d (ran: ok)
+  shebang-command (npm): W
+
+Sameer8191/Pos-System:migrations/app/20261210T0921_add_financial_ledgers_and_idempotency/migration.ts [] d8f8214ade1f (ran: ok)
+  shebang-command (npm): W
+
+andrewbrey/dotfiles:script/lib/apps/snapd/remove.ts [] a387d785b3dd (ran: ok)
+  shebang-command (npm): W
+
+ilyannn/github-streamlined:justfile [] c68135edbc22 (ran: ok)
+  shebang-command (npm): W
+
+ykhirao/tech-blog-natural-ja:scripts/long_trend.py [] 4c39f7f94dfd (ran: ok)
+  shebang-command (npm): W
+
+loadingalias/rscrypto:scripts/ct/binsec.py [] 0a6a9d4b8ac9 (ran: ok)
+  shebang-command (npm): W
+
+yakaboskic/reveal-mechanisms:data/dapper/2026-09-24-v8-initial/snapshot/schema/lint/lint_dig_ancestry.py [] 1686520e2d5e (ran: ok)
+  shebang-command (npm): W
+
+rjmunro/traintrackr:python/examples/gradient.py [] a5934e6a0c31 (ran: ok)
+  shebang-command (npm): W
+
+princess-pi/wtft:tests/wtft-15-read-path-doc-claims.test.ts [] 9d5d278f4d95 (ran: ok)
+  shebang-command (npm): W
+
+pidhii/opium:t/test-string.osl [] 858bf545ee97 (ran: env-error)
+  file-identify (Rust): L
+  identify (Python): L
+  shebang-command (npm): L
+
+MythTV/ansible:README.md [] f44252d16929 (ran: ok)
+  shebang-command (npm): W
+
+jeff-hykin/survivor_buddy:support/cliffy/examples/prompt/secret_hidden.ts [] fe805b61bc21 (ran: ok)
+  shebang-command (npm): W
+
+tezra-io/fermix:benchmark/suites/capability/checkers/tool_discovery_ledger.py [] f7391b0fa96a (ran: ok)
+  shebang-command (npm): W
+
+Gabriel-Kahen/cachy-asahi:scripts/integration/arm16k_rust_stage0_vm/prepare.py [] 773ade1e6be9 (ran: ok)
+  shebang-command (npm): W
+
+code-yeongyu/opinionated-basic-cc-setup:hooks/stop/check_todos_completed.py [] 785defb00ad2 (ran: ok)
+  shebang-command (npm): W
+
+ramSeraph/indian_facilities:soi_cors/fetch_cors_stations.py [] 2afb2449bcc8 (ran: ok)
+  shebang-command (npm): W
+
+bertrandamobi/serenity:Ports/glib/package.sh [] 6e7806f2eaaf (ran: ok)
+  shebang-command (npm): W
+
+ferrocene/ferrocene:ferrocene/ci/scripts/detect-unused-cargo-patches.py [] 07746a615d61 (ran: ok)
+  shebang-command (npm): W
+
+BbgnsurfTech/claude-skills-collection:community/jamie-bitflight-claude-skills/holistic-linting/scripts/install-agents.py [] 01d3fafeca11 (ran: ok)
+  shebang-command (npm): W
+
+haydenrear/tla-spec-dev-plugin:skills/git-epic-workflow/scripts/tests/test_validate_epic_plan.py [] 8385e51769e8 (ran: ok)
+  shebang-command (npm): W
+
+obs-rust/obs-studio:ci/test_native_cache_identity.py [] 7705807f0d57 (ran: ok)
+  shebang-command (npm): W
+
+vrevyuk/deezer-gnome-extension:helper/deezer-player-helper.js [] 482a35ffe824 (ran: ok)
+  shebang-command (npm): W
+
+inhere/kite:script/hello.gop [] bfbf9c977df4 (ran: ok)
+  shebang-command (npm): W
+
+gabrielsgit26/serenity:Ports/glib/package.sh [] 974ee1e7215f (ran: ok)
+  shebang-command (npm): W
+
+Sunwood-ai-labs/svg-header-layout-checker-skill:scripts/check_svg_header_layout.py [] 193732f43d4a (ran: ok)
+  shebang-command (npm): W
+
+gaoqiangks/vimtex_lua_AI:web/scripts/render-docs.py [] c07a59d0fb02 (ran: ok)
+  shebang-command (npm): W
+
+multicam/ikigai-rev:project/archive/.agents/skills/task-db/next.ts [] 83b410e38340 (ran: ok)
+  shebang-command (npm): W
+
+arimanyus/uhhtest:venv/bin/tqdm [] 035eded2e0da (ran: env-error)
+  file-identify (Rust): L
+  go-enry (Go): L
+  identify (Python): L
+  shebang-command (npm): L
+
+qiangli/bashy:examples/api-rods/replicate-media.bsh [] a82f94544c44 (ran: ok)
+  shebang-command (npm): W
+
+Prslc/WayRun-Plugins:examples/lua/kde.lua [] d7ee29fdb631 (ran: ok)
+  shebang-command (npm): W
+
+yogthos/revenant:scripts/augment_training_data.py [] 66b9d307f622 (ran: ok)
+  shebang-command (npm): W
+
+CodyWan1990/paw2-shell:tools/notifications-test.sh [] f9e370e8dade (ran: ok)
+  shebang-command (npm): W
+
+LineageOS/android_device_xiaomi_gauguin:extract-files.py [] 40eb9c59a99c (ran: ok)
+  file-identify (Rust): W
+  identify (Python): W
+  shebang-command (npm): W
+
+OP4E9F-Dev/android_device_oppo_ciri:extract-files.py [] 108fc4072bdf (ran: ok)
+  file-identify (Rust): W
+  identify (Python): W
+  shebang-command (npm): W
+
+dzhioev/bro:dev/bro/workflow/hooks/post-commit [] a155f16fd381 (ran: ok)
+  shebang-command (npm): W
+
+edithatogo/CallTrack:scripts/qualify_parity_provider.py [] 5d9d50137aff (ran: ok)
+  shebang-command (npm): W
+
+peacock0803sz/dotfiles:dot_config/agents/scripts/refresh-credentials/claude [] e5c6a9fa0cf3 (ran: ok)
+  shebang-command (npm): W
+
+0x4007/codex-mid-task-stop:backtest/queuev3.ts [] 79b03b80b7d6 (ran: ok)
+  shebang-command (npm): W
+
+rashil2000/scripts:notifs.ps1 [] b133f1d6a016 (ran: ok)
+  shebang-command (npm): W
+
+filiphanes/awk-pta:tags [] 5a4fdafbff6e (ran: ok)
+  shebang-command (npm): W
+
+Mingla-LLC/mingla-main:scripts/issue-1644/reencode-collages.ts [] a9311969c115 (ran: ok)
+  shebang-command (npm): W
+
+Emasoft/ai-maestro-janitor:scripts/hooks/pre-tool-wikimem-write-path.py [] 6056327aa494 (ran: ok)
+  shebang-command (npm): W
+
+lgarron/dotfiles:scripts/system/fix-disk-names-macos.ts [] c043bc8fc50d (ran: ok)
+  shebang-command (npm): W
+
+ecohydro/llava_shot:.claude/hooks/pre_tool_use.py [] 5917cea72475 (ran: ok)
+  shebang-command (npm): W
+
+blyxyas/clippy-triager:issues_repros/triaged/id14017.rs [] f7d6d380b16d (ran: ok)
+  shebang-command (npm): W
+
+Newbluecake/pi-toolkit:scripts/web-hub/dev-hub.ts [] c8fb52ee8b74 (ran: ok)
+  shebang-command (npm): W
+
+Freely-Given-org/Biblelator:Biblelator/Settings/BiblelatorSettingsFunctions.py [] 3518f3589e54 (ran: ok)
+  shebang-command (npm): W
+
+ConradMearns/without-objective:Structured-Log-Pipes/scan_partition.py [] 4bc84fedfb3e (ran: ok)
+  shebang-command (npm): W
+
+hyoretsu/zaimu:packages/sql/migrations/app/20261114T1727_institution_cascade_rules/migration.ts [] 1eef41ed06cc (ran: ok)
+  shebang-command (npm): W
+
+depthbomb/weathergoat:prisma/v8-migrations/app/20260905T0307_postgresql_baseline/migration.ts [] 40aec6f5ef51 (ran: ok)
+  shebang-command (npm): W
+
+Hateem-Hussain-01/codebettle.web:codebettle/migrations/app/20261111T1900_phase2_roles_recruitment/migration.ts [] 5c89cede0834 (ran: ok)
+  shebang-command (npm): W
+
+sapslaj/valkey-leader:justfile [] 8c6bed4a661a (ran: ok)
+  shebang-command (npm): W
+
+googleapis/gapic-generator-ruby:gapic-generator-cloud/bin/protoc-gen-ruby_cloud [] 8165791add45 (ran: ok)
+  shebang-command (npm): W
+
+PradHolla/LLM-Inference-Engine:tools/curve.py [] 4e565d2e483d (ran: ok)
+  shebang-command (npm): W
+
+xcvzmoon/electronuxt:.agents/skills/liteparse/scripts/search.py [] 1368259bb094 (ran: ok)
+  shebang-command (npm): W
+
+BattModels/mist:opt/BayesianScaling/scripts/dec_3_sweep.jl [] 9e1cb32bea0f (ran: ok)
+  shebang-command (npm): W
+
+voxlet/aoc-2022:day-22/2.ts [] b4deda2c5ba0 (ran: ok)
+  shebang-command (npm): W
+
+girishn/rag-platform-eks:scripts/lint.py [] 056503d24058 (ran: ok)
+  shebang-command (npm): W
+
+alphawizards/Propequitylab:claude-code-hooks-mastery/.claude/hooks/validators/validate_new_file.py [] 4e174ee41e55 (ran: ok)
+  shebang-command (npm): W
+
+adamdruppe/arsd:gr.d [] 9d14208c603e (ran: ok)
+  shebang-command (npm): W
+
+ernolf/ebtb:wrapper/nc-cron-logger [] 146396c11bd0 (ran: ok)
+  file-identify (Rust): W
+  identify (Python): W
+  shebang-command (npm): W
+
+chrschmidt/aoc:2022/20/part1.awk [] ce0ad40b75bd (ran: ok)
+  file-identify (Rust): P
+  identify (Python): P
+  mvdan.cc/sh fileutil (Go): N
+  shebang-command (npm): W
+
+fzinfz/scripts:haos/get_configs_automation.py [] 291f24201818 (ran: ok)
+  shebang-command (npm): W
+
+mxcl/xxx:runnables/xc.sh [] d87e7727e23a (ran: ok)
+  shebang-command (npm): W
+
+pavelkrotkov/uni-public:scripts/load_nsf_awards.py [] 3ac6c09de054 (ran: ok)
+  shebang-command (npm): W
+
+Eaiger-Ent/ee-standard:plugins/lint-md/skills/lint-md/scripts/validate-config.py [] fa7b6a1828c9 (ran: ok)
+  shebang-command (npm): W
+
+medvednikov/v2:cmd/tools/git_pre_commit_hook.vsh [] bc6d8b71856d (ran: ok)
+  shebang-command (npm): W
+
+jackzhaojin/ai-builder-kit:docs/skills/_template/render.py [] fe0480ca34f1 (ran: ok)
+  shebang-command (npm): W
+
+sanand0/research:singapore-train-timings/scripts/download_data.py [] 17e8fdef1de3 (ran: ok)
+  shebang-command (npm): W
+
+EGAdams/planner:.claude/hooks/send_event.py [] 149fe5dbba73 (ran: ok)
+  shebang-command (npm): W
+
+CHUNGJINWOO/Capstone1_limo:experiments/limo_integrated_auto_mapping_20261108/scripts/test_stage6_safety_gate.py [] 00da01079594 (ran: ok)
+  shebang-command (npm): W
+
+lucasew/nixcfg:bin/ai/face_detection [] e5d7bb84a9d8 (ran: ok)
+  shebang-command (npm): W
+
+matthiask/dotfiles:bin/albumart.py [] 6a5724403365 (ran: ok)
+  shebang-command (npm): W
+
+rebpoli/Thin_consolidation:ARCHIVE/01-LIN_ELASTICITY/run_cyl.py [] f4815b41e6c1 (ran: ok)
+  shebang-command (npm): W
+
+natzarich/serenity:Ports/glib/package.sh [] 8ba0ab5224db (ran: ok)
+  shebang-command (npm): W
+
+electric-otter/canaOS:Ports/bc/package.sh [] 3c00e31fa962 (ran: ok)
+  shebang-command (npm): W
+
+pckerneis/Bidule-01:compiler/cli.js [] a256280beb70 (ran: ok)
+  shebang-command (npm): W
+
+Nexusoft/LX-OS:kernel/configs/ARM_HYP_verified.cmake [] 7b0ad5afb339 (ran: ok)
+  shebang-command (npm): W
+
+amd/skills:.github/scripts/test_federate_skills.py [] 4a2db88c434c (ran: ok)
+  shebang-command (npm): W
+
+tracel-ai/burn-onnx:crates/onnx-ir/tests/scripts/generate_deep_chain.py [] 5277a1212887 (ran: ok)
+  shebang-command (npm): W
+
+synapseradio/.claude:scripts/agent-configs/own-opencode-key.py [] 9a4e08b4f560 (ran: ok)
+  shebang-command (npm): W
+
+LMODroid-Devices/device_xiaomi_earth:extract-files.py [] 1cab2a76e095 (ran: ok)
+  file-identify (Rust): W
+  identify (Python): W
+  shebang-command (npm): W
+
+singiamtel/scripts:JWT_read [] fd3ac2be7205 (ran: ok)
+  shebang-command (npm): W
+
+kaar/advent-of-code-2024:aoc/1.py [] 9d9ea25c37da (ran: ok)
+  shebang-command (npm): W
+
+rf24kja/RADZONE:tests/test_xp_progression.gd [] a67524dffbee (ran: ok)
+  shebang-command (npm): W
+
+saurabhkumar9901/MausNest:OpenMausBot/scripts/bench-desktop.ts [] 9137aee96ad5 (ran: ok)
+  shebang-command (npm): W
+
+ndukve/TAK:scripts/delete_user.sh [] 8751cbd723be (ran: ok)
+  mvdan.cc/sh fileutil (Go): N
+  shebang-command (npm): W
+
+coroutine-cfop/cfop:vulnerable-serenityos/Ports/potrace/package.sh [] 0824d70d5204 (ran: ok)
+  shebang-command (npm): W
+
+z3z1ma/lookerctl:src/lookerctl/format_sql.py [] d39626fb058f (ran: ok)
+  shebang-command (npm): W
+
+cva/wget-lua:tests/Test-ftp-iri-disabled.px [] 3f97585fc9a7 (ran: ok)
+  shebang-command (npm): W
+
+simonwjackson/caliper:scripts/verify-scenarios.mjs [] 99ddf87b9458 (ran: ok)
+  shebang-command (npm): W
+
+giodamelio/giopkgs:scripts/update-package.nu [] de33e8c78f35 (ran: ok)
+  shebang-command (npm): W
+
+prisma/orm:packages/3-targets/sqlite/1-target/migrations/20261201T1200_create_prisma_tables/migration.ts [] be03840e4fb1 (ran: ok)
+  shebang-command (npm): W
+
+clasp-developers/clasp:koga [] 6d5d70947b0d (ran: ok)
+  shebang-command (npm): W
+
+Orange23334/sys_for_Multi_lora:Run_code/MiroThinker/apps/miroflow-agent/scripts/local/backups/sglang_20260314_010322/run_Browsecomp_parallel.py [] 56aff2f0a5aa (ran: ok)
+  shebang-command (npm): W
+
+wowlocal/ntsd-2.4:tools/verify_initial_interface_surface.py [] d7330e96add8 (ran: ok)
+  shebang-command (npm): W
+
+incubaid/herolib:examples/alpine_example.vsh [] 6741eac5fc26 (ran: ok)
+  shebang-command (npm): W
+
+es-ude/OnDeviceTraining:tools/bfp-census/census.py [] 41b6f665a040 (ran: ok)
+  shebang-command (npm): W
+
+am-will/limux:scripts/benchmark-terminal-command.py [] 83b97b7b6497 (ran: ok)
+  shebang-command (npm): W
+
+GustavoGomez092/claude-code-usage-x-bar:claude-token-helper.ts [] 2ccbfd95a222 (ran: env-error)
+  file-identify (Rust): L
+  go-enry (Go): L
+  identify (Python): L
+  shebang-command (npm): L
+
+crdroidandroid/android_device_motorola_rtwo:extract-files.py [] b513bbeb5bd6 (ran: ok)
+  file-identify (Rust): W
+  identify (Python): W
+  shebang-command (npm): W
+
+artulab/guile-orca:examples/rpc-apply-bcast-sum.scm [] d193afdd1139 (ran: ok)
+  shebang-command (npm): W
+
+thanhph111/dotfiles:home/dot_local/bin/executable_dot-spotifyd [] 36b05f42b0d7 (ran: ok)
+  shebang-command (npm): W
+
+sportradar/mts-client-integration-mcp:scripts/check_mutation_score.py [] 48e1fec049f4 (ran: ok)
+  shebang-command (npm): W
+
+EmminiX/EchoContext-Factory:hooks/utils/llm/oai.py [] abd83b75331c (ran: ok)
+  shebang-command (npm): W
+
+quantumsnowball/workspace:sunshine/calc_timing.py [] 8903b8fef266 (ran: ok)
+  shebang-command (npm): W
+
+e3-solutions/sherlock:scripts/reduce-activity.ts [] 547db0eac6e0 (ran: ok)
+  shebang-command (npm): W
+
+poprako-dev/poprako-server:linters-extra/orchestra-proxy-ban/check.py [] 93d7b013af6b (ran: ok)
+  shebang-command (npm): W
+
+elguarir/Tweetzio:venv/bin/tqdm [] 76d840ad57e3 (ran: env-error)
+  file-identify (Rust): L
+  go-enry (Go): L
+  identify (Python): L
+  shebang-command (npm): L
+
+e2b-dev/E2B:packages/cli/src/index.ts [] 67221bb43a8e (ran: ok)
+  shebang-command (npm): W
+
+nilltadios/stockroom:verification/check-popular-remotes.py [] 5705296b64ff (ran: ok)
+  shebang-command (npm): W
+
+thefrontside/graphgen:fix-static-css.ts [] ed49a457c646 (ran: ok)
+  shebang-command (npm): W
+
+Hasib105/tomeshift:tomeshift.py [] 3ead4a13781c (ran: ok)
+  shebang-command (npm): W
+
+TheLilyPadLaunchPad/thelilypad-27459898:scripts/check-no-legacy.ts [] 2e9ab84677c6 (ran: ok)
+  shebang-command (npm): W
+
+slegga-archive/rss-reader:bin/mp3-tags [] 99dfc51d3f82 (ran: ok)
+  shebang-command (npm): W
+
+lookatitude/guild:src/runtime/cli/team-decide.ts [] 5eab965f071f (ran: ok)
+  shebang-command (npm): W
+
+PeerPiper/peerpiper:crates/contact-book/justfile [] a07bfa1fd428 (ran: ok)
+  shebang-command (npm): W
+
+hackerpug-ai/LaneShadow-RN:scripts/design-review/visual-eval.ts [] f745adfdc002 (ran: ok)
+  shebang-command (npm): W
+
+twardoch/playwrightauthor:scripts/verify_optional_engines.py [] 8275ff97d01d (ran: ok)
+  shebang-command (npm): W
+
+CICE-Consortium/CICE:configuration/scripts/tests/report_results.csh [] 35dcd8e80e7d (ran: ok)
+  shebang-command (npm): W
+
+kyusque/abmp_log_dump2pieda:test-main.cwl [] 36d894eed604 (ran: ok)
+  shebang-command (npm): W
+
+erdragone430/polibot:.agents/skills/liteparse/scripts/search.py [] 64bb531e0f8b (ran: ok)
+  shebang-command (npm): W
+
+frontierJS/frontierjs:packages/junction/tools/cli.ts [] 9f29048771e2 (ran: ok)
+  shebang-command (npm): W
+
+OfirGavish/NinjaClaw-Open:scripts/openclaw-npm-postpublish-verify.ts [] 287847e6eda4 (ran: ok)
+  shebang-command (npm): W
+
+HAMEEMM/serenity_operating_systems:Ports/bc/package.sh [] 4d8f419ac0b8 (ran: ok)
+  shebang-command (npm): W
+
+lsck0/arch-dotfiles:scripts/lib/ledger.test.nu [] d89a22eec199 (ran: ok)
+  shebang-command (npm): W
+
+dbiersach/scicomp101:Session 05 - Cartesian Graphs and Conic Sections/instructor/numpy_arrays_instructor.py [] 346b4d69039c (ran: ok)
+  shebang-command (npm): W
+
+dandavison/tools:python/git-submodule-inline-destructively [] 816c0d5c99ef (ran: ok)
+  shebang-command (npm): W
+
+asmap/kartograf:run [] cf1635a0fa40 (ran: ok)
+  shebang-command (npm): W
+
+sm8150-playground/device_xiaomi_vayu:extract-files.py [] 4495ce84d173 (ran: ok)
+  file-identify (Rust): W
+  identify (Python): W
+  shebang-command (npm): W
+
+NCCA/SEForMedia:Lecture2/Lecture2Marimo.py [] 669851330cbb (ran: ok)
+  shebang-command (npm): W
+
+lufox-digital/retro-skill:skills/retro/scripts/collect-review-findings.py [] fe32c45fc791 (ran: ok)
+  shebang-command (npm): W
+
+Verified-zkEVM/ArkLib:scripts/test-source-trust-audit.py [] deda46959a26 (ran: ok)
+  shebang-command (npm): W
+
+namuan/activity-beacon:llm-summary.py [] b5b6eceff5d1 (ran: ok)
+  shebang-command (npm): W
+
+Prorise-cool/Claude-Code-Multi-Agent:.claude/hooks/stop.py [] 0dc13057c17f (ran: ok)
+  shebang-command (npm): W
+
+sco3/pb-java:src/main/python/sco3/TestFb.py [] 96e67c1205cf (ran: env-error)
+  file-identify (Rust): L
+  identify (Python): L
+  shebang-command (npm): L
+
+superfield-ai/monorepo:blueprint/generate_graph.ts [] 05a89c768165 (ran: ok)
+  shebang-command (npm): W
+
+ChipFlow/vajax:scripts/profile_gpu_cloudrun.py [] 2dfc4072cc8a (ran: ok)
+  shebang-command (npm): W
+
+jeff-hykin/denix:tests/translation/eval_tasks_complex/module_system/0001_checkConfigOutput_config-result-shorthand-meta-nix.js [] d0c2de875d86 (ran: ok)
+  shebang-command (npm): W
+
+seed-lab4x/seed-homelab-workspace:windows/scoop/config/ansible-playbook.set.yml [] 01c22568f15a (ran: ok)
+  file-identify (Rust): P
+  identify (Python): P
+  shebang-command (npm): W
+
+HighwayofLife/agent-kaizen:scripts/host-fix [] fbd0420c53d3 (ran: ok)
+  shebang-command (npm): W
+
+gachon-star-want/pleumcode:crates/pleum-sdk/examples/uniffi/provider.py [] 9033d2b0e50a (ran: ok)
+  shebang-command (npm): W
+
+jeroenjanssens/python-cli-tutorial:greet-typer.py [] fca9800b69d5 (ran: ok)
+  shebang-command (npm): W
+
+reproducible-reporting/stepup-core:tests/examples/glob_dir_parent_of_static/main.sh [] 2c95088f8e1b (ran: ok)
+  shebang-command (npm): W
+
+oakoss/agent-skills:skills/meta-skill-creator/scripts/validate-skill.py [] 85e3a3919d9e (ran: ok)
+  shebang-command (npm): W
+
+Chr1sC0de/energy-market-delta-lake:backend-services/dagster-user/aemo-etl/scripts/localstack-files/common [] 334d6ff88ce8 (ran: ok)
+  shebang-command (npm): W
+
+psd401/psd-claude-plugins:plugins/psd-productivity/skills/board-policy-formatter/scripts/batch_format.py [] 9d867d8a5164 (ran: ok)
+  shebang-command (npm): W
+
+TonyHuangtohu/connected_home_v211:scripts/build/build_darwin_framework.py [] 18e0186a67a2 (ran: ok)
+  shebang-command (npm): W
+
+ramonfabrega/attrition:tools/emu/sweep_unit_data_get_packer_stance.py [] be231c36e424 (ran: ok)
+  shebang-command (npm): W
+
+PatrickFanella/patstack:archive/removed-skills-2026-11-27/pdf-files/scripts/pdf-generator/analyze-template.ts [] bcd65cb626aa (ran: ok)
+  shebang-command (npm): W
+
+netspective-labs/sql-aide:examples/pg_openai/sqla_openai_general_prediction.ts [] 25b05e417730 (ran: ok)
+  shebang-command (npm): W
+
+hthuwal/scripts:python-scripts/play-random-video.py [] fa3cf44fe7cf (ran: ok)
+  shebang-command (npm): W
+
+GeorgePearse/vistrack:demos/yolov7/run_gpu.sh [] 5a47e1337063 (ran: ok)
+  shebang-command (npm): W
+
+twardoch/twat-cache:tests/test_twat_cache.py [] 0f967e58fc6a (ran: ok)
+  shebang-command (npm): W
+
+Goldenmule-Media/hotseat:mastra-hotseat/scripts/verify-worker-projection-equivalence.ts [] 07b04e4ff0c8 (ran: ok)
+  shebang-command (npm): W
+
+lkuffo/reproducibility-superemeans:scripts/summarize.py [] 394a37bcb8ea (ran: ok)
+  shebang-command (npm): W
+
+travism26/claude-code-adw:adws/pipelines/router.py [] b2e37ed6be82 (ran: ok)
+  shebang-command (npm): W
+
+bascodes/devcontainer-features:precompile/features/cf-warp-cli/install.testscript.sh [] 70281e95362a (ran: ok)
+  shebang-command (npm): W

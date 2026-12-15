@@ -1,0 +1,593 @@
+{
+"B01": {
+"args": [],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"B02": {
+"args": [],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"B03": {
+"args": [
+"-e"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"B04": {
+"args": [],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"B05": {
+"args": [],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"B06": {
+"args": [
+"-e"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"B07": {
+"args": [
+"-e -x"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"B08": {
+"args": [
+"-w -T"
+],
+"exe": "/usr/bin/perl",
+"program": "perl",
+"rc": 0,
+"status": "ok"
+},
+"B09": {
+"args": [
+"-e"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"B10": {
+"args": [
+"-e"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"B11": {
+"args": [
+"-f"
+],
+"exe": "/usr/bin/awk",
+"program": "awk",
+"rc": 0,
+"status": "ok"
+},
+"B12": {
+"args": [],
+"exe": "/usr/bin/python3.12",
+"program": "python3.12",
+"rc": 0,
+"status": "ok"
+},
+"B13": {
+"args": [
+"--norc"
+],
+"exe": "/usr/bin/bash",
+"program": "bash",
+"rc": 0,
+"status": "ok"
+},
+"B14": {
+"args": [],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"B15": {
+"args": [
+"-e"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"B16": {
+"args": [
+"-f"
+],
+"exe": "/usr/bin/make",
+"program": "make",
+"rc": 0,
+"status": "ok"
+},
+"B17": {
+"args": [
+"-Wignore=x"
+],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"B18": {
+"args": [],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"B19": {
+"args": [],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"E01": {
+"args": [],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E02": {
+"message": "env: 'python3 -u': No such file or directory",
+"rc": 127,
+"status": "env-error"
+},
+"E03": {
+"args": [
+"-u"
+],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E04": {
+"args": [
+"-u",
+"-W",
+"ignore"
+],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E05": {
+"args": [],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E06": {
+"args": [],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E07": {
+"args": [],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E08": {
+"message": "env: invalid option -- ' '",
+"rc": 125,
+"status": "env-error"
+},
+"E09": {
+"status": "no exit in 10 s"
+},
+"E10": {
+"args": [],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E11": {
+"args": [
+"-c",
+"print(1)"
+],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E12": {
+"args": [
+"-u"
+],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E13": {
+"args": [
+"-u"
+],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E14": {
+"status": "no exit in 10 s"
+},
+"E15": {
+"status": "no exit in 10 s"
+},
+"E16": {
+"message": "/usr/bin/env: unrecognized option '-- python3'",
+"rc": 125,
+"status": "env-error"
+},
+"E17": {
+"args": [
+"-u"
+],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E18": {
+"args": [],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E19": {
+"args": [],
+"exe": "/usr/bin/node",
+"program": "node",
+"rc": 0,
+"status": "ok"
+},
+"E20": {
+"message": "env: 'python3\\r': No such file or directory",
+"rc": 127,
+"status": "env-error"
+},
+"E21": {
+"args": [],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E22": {
+"args": [
+"-u",
+"-O"
+],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E23": {
+"message": "env: 'python3 # comment': No such file or directory",
+"rc": 127,
+"status": "env-error"
+},
+"E24": {
+"args": [],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E25": {
+"args": [],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E26": {
+"args": [
+"-u"
+],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E27": {
+"args": [],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"E28": {
+"args": [
+"-u"
+],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"L01": {
+"args": [
+"-e"
+],
+"exe": "/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"program": "iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"rc": 0,
+"status": "ok"
+},
+"L02": {
+"args": [
+"-a"
+],
+"exe": "/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"program": "iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"rc": 0,
+"status": "ok"
+},
+"L03": {
+"message": "execve: ENOEXEC",
+"rc": 126,
+"status": "ENOEXEC"
+},
+"L04": {
+"args": [],
+"exe": "/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"program": "iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"rc": 0,
+"status": "ok"
+},
+"L05": {
+"args": [
+"-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"L06": {
+"message": "execve: ENOEXEC",
+"rc": 126,
+"status": "ENOEXEC"
+},
+"L07": {
+"message": "execve: ENOEXEC",
+"rc": 126,
+"status": "ENOEXEC"
+},
+"L08": {
+"message": "execve: ENOEXEC",
+"rc": 126,
+"status": "ENOEXEC"
+},
+"N01": {
+"args": [
+"-x",
+"/usr/local/bin/wrap"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"N02": {
+"args": [
+"/usr/local/bin/wrap",
+"-q"
+],
+"exe": "/usr/bin/python3",
+"program": "python3",
+"rc": 0,
+"status": "ok"
+},
+"N03": {
+"message": "execve: ELOOP",
+"rc": 126,
+"status": "ELOOP"
+},
+"N04": {
+"args": [
+"-x",
+"/usr/bin/wrap"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"Q01": {
+"args": [
+"# comment"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"Q02": {
+"args": [
+"\"a b\""
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"Q03": {
+"args": [
+"'a b'"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"Q04": {
+"args": [
+"a\\ b"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"Q05": {
+"args": [
+"\"a"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"Q06": {
+"args": [
+"''"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"X01": {
+"message": "execve: ENOEXEC",
+"rc": 126,
+"status": "ENOEXEC"
+},
+"X02": {
+"message": "execve: ENOEXEC",
+"rc": 126,
+"status": "ENOEXEC"
+},
+"X03": {
+"message": "execve: ENOENT",
+"rc": 126,
+"status": "ENOENT"
+},
+"X04": {
+"args": [
+"-e\r"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"X05": {
+"message": "execve: ENOEXEC",
+"rc": 126,
+"status": "ENOEXEC"
+},
+"X06": {
+"message": "execve: ENOEXEC",
+"rc": 126,
+"status": "ENOEXEC"
+},
+"X07": {
+"message": "execve: ENOEXEC",
+"rc": 126,
+"status": "ENOEXEC"
+},
+"X08": {
+"message": "execve: ENOENT",
+"rc": 126,
+"status": "ENOENT"
+},
+"X09": {
+"message": "execve: ENOENT",
+"rc": 126,
+"status": "ENOENT"
+},
+"X10": {
+"args": [],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"X11": {
+"message": "execve: ENOENT",
+"rc": 126,
+"status": "ENOENT"
+},
+"X12": {
+"args": [],
+"exe": "/usr/bin/pythön3",
+"program": "pythön3",
+"rc": 0,
+"status": "ok"
+},
+"X13": {
+"message": "execve: ENOENT",
+"rc": 126,
+"status": "ENOENT"
+},
+"X14": {
+"message": "execve: ENOENT",
+"rc": 126,
+"status": "ENOENT"
+},
+"X15": {
+"message": "execve: ENOENT",
+"rc": 126,
+"status": "ENOENT"
+},
+"X16": {
+"args": [
+"-�"
+],
+"exe": "/usr/bin/sh",
+"program": "sh",
+"rc": 0,
+"status": "ok"
+},
+"X17": {
+"message": "execve: EACCES",
+"rc": 126,
+"status": "EACCES"
+}
+}

@@ -1,0 +1,291 @@
+cases 82; reference outcomes: EACCES 1, ELOOP 1, ENOENT 7, ENOEXEC 9, env-error 5, no exit in 10 s 3, ok 56; cases where at least one library deviates: 56
+
+library                      agree   A   P   W   N   L   B   R
+file-identify (Rust)            38  31  12  10   3  19   7   0
+go-enry (Go)                    64  46   0   0   6  12  18   0
+identify (Python)               38  31  12  10   3  19   7   0
+mvdan.cc/sh fileutil (Go)       75  20   0   0   4   3  55   0
+shebang-command (npm)           34  26  10  18   2  18   8   0
+
+per group (agree / cases):
+  B (19): file-identify (Rust)=17, go-enry (Go)=19, identify (Python)=17, mvdan.cc/sh fileutil (Go)=18, shebang-command (npm)=14
+  Q ( 6): file-identify (Rust)=1, go-enry (Go)=6, identify (Python)=1, mvdan.cc/sh fileutil (Go)=6, shebang-command (npm)=2
+  X (17): file-identify (Rust)=5, go-enry (Go)=11, identify (Python)=5, mvdan.cc/sh fileutil (Go)=14, shebang-command (npm)=8
+  L ( 8): file-identify (Rust)=2, go-enry (Go)=7, identify (Python)=2, mvdan.cc/sh fileutil (Go)=7, shebang-command (npm)=3
+  N ( 4): file-identify (Rust)=0, go-enry (Go)=1, identify (Python)=0, mvdan.cc/sh fileutil (Go)=2, shebang-command (npm)=0
+  E (28): file-identify (Rust)=13, go-enry (Go)=20, identify (Python)=13, mvdan.cc/sh fileutil (Go)=28, shebang-command (npm)=7
+
+deviations:
+
+B06 [B] extra spaces around and after the argument (ran: ok {"program": "sh", "args": ["-e"]})
+  shebang-command (npm): N got=[]
+
+B07 [B] two arguments (ran: ok {"program": "sh", "args": ["-e -x"]})
+  file-identify (Rust): P got=["/bin/sh", "-e", "-x"]
+  identify (Python): P got=["/bin/sh", "-e", "-x"]
+  shebang-command (npm): P got=["sh", "-e"]
+
+B08 [B] perl with two switches (ran: ok {"program": "perl", "args": ["-w -T"]})
+  file-identify (Rust): P got=["/usr/bin/perl", "-w", "-T"]
+  identify (Python): P got=["/usr/bin/perl", "-w", "-T"]
+  shebang-command (npm): P got=["perl", "-w"]
+
+B09 [B] tab between interpreter and argument (ran: ok {"program": "sh", "args": ["-e"]})
+  shebang-command (npm): W got=["sh\t-e"]
+
+B10 [B] trailing tab after argument (ran: ok {"program": "sh", "args": ["-e"]})
+  shebang-command (npm): P got=["sh", "-e\t"]
+
+B19 [B] double slash in path (ran: ok {"program": "sh", "args": []})
+  mvdan.cc/sh fileutil (Go): N got=[] canon=["sh"]
+
+Q01 [Q] comment after interpreter (ran: ok {"program": "sh", "args": ["# comment"]})
+  file-identify (Rust): P got=["/bin/sh", "#", "comment"]
+  identify (Python): P got=["/bin/sh", "#", "comment"]
+  shebang-command (npm): P got=["sh", "#"]
+
+Q02 [Q] double-quoted argument (ran: ok {"program": "sh", "args": ["\"a b\""]})
+  file-identify (Rust): P got=["/bin/sh", "a b"]
+  identify (Python): P got=["/bin/sh", "a b"]
+  shebang-command (npm): P got=["sh", "\"a"]
+
+Q03 [Q] single-quoted argument (ran: ok {"program": "sh", "args": ["'a b'"]})
+  file-identify (Rust): P got=["/bin/sh", "a b"]
+  identify (Python): P got=["/bin/sh", "a b"]
+  shebang-command (npm): P got=["sh", "'a"]
+
+Q04 [Q] backslash-escaped space (ran: ok {"program": "sh", "args": ["a\\ b"]})
+  file-identify (Rust): P got=["/bin/sh", "a b"]
+  identify (Python): P got=["/bin/sh", "a b"]
+  shebang-command (npm): P got=["sh", "a\\"]
+
+Q06 [Q] empty quoted argument (ran: ok {"program": "sh", "args": ["''"]})
+  file-identify (Rust): P got=["/bin/sh", ""]
+  identify (Python): P got=["/bin/sh", ""]
+
+X03 [X] CRLF line end (ran: ENOENT "execve: ENOENT")
+  file-identify (Rust): L got=["/bin/sh"]
+  go-enry (Go): L got=["Shell"] canon=[]
+  identify (Python): L got=["/bin/sh"]
+  mvdan.cc/sh fileutil (Go): L got=["sh"] canon=[]
+  shebang-command (npm): L got=["sh"]
+
+X04 [X] CRLF after argument (ran: ok {"program": "sh", "args": ["-e\r"]})
+  file-identify (Rust): P got=["/bin/sh", "-e"]
+  identify (Python): P got=["/bin/sh", "-e"]
+  shebang-command (npm): P got=["sh", "-e"]
+
+X08 [X] relative interpreter (ran: ENOENT "execve: ENOENT")
+  file-identify (Rust): L got=["sh"]
+  go-enry (Go): L got=["Shell"] canon=[]
+  identify (Python): L got=["sh"]
+  shebang-command (npm): L got=["sh"]
+
+X09 [X] dot-relative interpreter (ran: ENOENT "execve: ENOENT")
+  file-identify (Rust): L got=["./sh"]
+  go-enry (Go): L got=["Shell"] canon=[]
+  identify (Python): L got=["./sh"]
+  shebang-command (npm): L got=["sh"]
+
+X10 [X] NUL inside the line (ran: ok {"program": "sh", "args": []})
+  file-identify (Rust): N got=[]
+  go-enry (Go): N got=[] canon=["Shell"]
+  identify (Python): N got=[]
+  mvdan.cc/sh fileutil (Go): N got=[] canon=["sh"]
+  shebang-command (npm): W got=["sh\u0000-e"]
+
+X11 [X] quoted interpreter path (ran: ENOENT "execve: ENOENT")
+  file-identify (Rust): L got=["/bin/sh"]
+  identify (Python): L got=["/bin/sh"]
+  shebang-command (npm): L got=["sh\""]
+
+X12 [X] non-ASCII interpreter name (ran: ok {"program": "pythön3", "args": []})
+  file-identify (Rust): N got=[]
+  identify (Python): N got=[]
+
+X13 [X] vertical tab as separator (ran: ENOENT "execve: ENOENT")
+  file-identify (Rust): L got=["/bin/sh\u000b-e"]
+  go-enry (Go): L got=["Shell"] canon=[]
+  identify (Python): L got=["/bin/sh\u000b-e"]
+  shebang-command (npm): L got=["sh\u000b-e"]
+
+X14 [X] interpreter does not exist (ran: ENOENT "execve: ENOENT")
+  file-identify (Rust): L got=["/opt/none/interp"]
+  identify (Python): L got=["/opt/none/interp"]
+  shebang-command (npm): L got=["interp"]
+
+X15 [X] form feed as separator (ran: ENOENT "execve: ENOENT")
+  file-identify (Rust): L got=["/bin/sh\f-e"]
+  go-enry (Go): L got=["Shell"] canon=[]
+  identify (Python): L got=["/bin/sh\f-e"]
+  mvdan.cc/sh fileutil (Go): L got=["sh"] canon=[]
+  shebang-command (npm): L got=["sh\f-e"]
+
+X16 [X] Latin-1 byte in argument (ran: ok {"program": "sh", "args": ["-�"]})
+  file-identify (Rust): N got=[]
+  identify (Python): N got=[]
+
+X17 [X] #!/ only (ran: EACCES "execve: EACCES")
+  file-identify (Rust): L got=["/"]
+  identify (Python): L got=["/"]
+
+L02 [L] interpreter 250 bytes, argument crosses byte 256 (ran: ok {"program": "iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii", "args": ["-a"]})
+  file-identify (Rust): P got=["/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii", "-abcdefghij"]
+  identify (Python): P got=["/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii", "-abcdefghij"]
+  shebang-command (npm): P got=["iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii", "-abcdefghij"]
+
+L03 [L] interpreter crosses byte 256 (ran: ENOEXEC "execve: ENOEXEC")
+  file-identify (Rust): L got=["/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"]
+  identify (Python): L got=["/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"]
+  shebang-command (npm): L got=["iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"]
+
+L05 [L] short interpreter, 300-byte argument (ran: ok {"program": "sh", "args": ["-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]})
+  file-identify (Rust): P got=["/bin/sh", "-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]
+  identify (Python): P got=["/bin/sh", "-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]
+  shebang-command (npm): P got=["sh", "-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]
+
+L06 [L] interpreter ends exactly at byte 256, space after (ran: ENOEXEC "execve: ENOEXEC")
+  file-identify (Rust): L got=["/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii", "-e"]
+  identify (Python): L got=["/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii", "-e"]
+  shebang-command (npm): L got=["iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii", "-e"]
+
+L07 [L] interpreter ends at byte 256, newline after (ran: ENOEXEC "execve: ENOEXEC")
+  file-identify (Rust): L got=["/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"]
+  identify (Python): L got=["/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"]
+  shebang-command (npm): L got=["iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"]
+
+L08 [L] spaces fill the buffer before the interpreter (ran: ENOEXEC "execve: ENOEXEC")
+  file-identify (Rust): L got=["/bin/sh"]
+  go-enry (Go): L got=["Shell"] canon=[]
+  identify (Python): L got=["/bin/sh"]
+  mvdan.cc/sh fileutil (Go): L got=["sh"] canon=[]
+
+N01 [N] interpreter is itself a script (ran: ok {"program": "sh", "args": ["-x", "/usr/local/bin/wrap"]})
+  file-identify (Rust): W got=["/usr/local/bin/wrap"]
+  go-enry (Go): N got=[] canon=["Shell"]
+  identify (Python): W got=["/usr/local/bin/wrap"]
+  mvdan.cc/sh fileutil (Go): N got=[] canon=["sh"]
+  shebang-command (npm): W got=["wrap"]
+
+N02 [N] interpreter script with argument (ran: ok {"program": "python3", "args": ["/usr/local/bin/wrap", "-q"]})
+  file-identify (Rust): W got=["/usr/local/bin/wrap", "-q"]
+  go-enry (Go): N got=[] canon=["Python"]
+  identify (Python): W got=["/usr/local/bin/wrap", "-q"]
+  shebang-command (npm): W got=["wrap", "-q"]
+
+N03 [N] five nested interpreter scripts (ran: ELOOP "execve: ELOOP")
+  file-identify (Rust): L got=["/usr/local/bin/w1"]
+  identify (Python): L got=["/usr/local/bin/w1"]
+  shebang-command (npm): L got=["w1"]
+
+N04 [N] nested script through env (ran: ok {"program": "sh", "args": ["-x", "/usr/bin/wrap"]})
+  file-identify (Rust): W got=["wrap"]
+  go-enry (Go): N got=[] canon=["Shell"]
+  identify (Python): W got=["wrap"]
+  mvdan.cc/sh fileutil (Go): N got=[] canon=["sh"]
+  shebang-command (npm): W got=["wrap"]
+
+E02 [E] env python3 -u (ran: env-error "env: 'python3 -u': No such file or directory")
+  file-identify (Rust): L got=["python3", "-u"]
+  go-enry (Go): L got=["Python"] canon=[]
+  identify (Python): L got=["python3", "-u"]
+  shebang-command (npm): L got=["python3"]
+
+E03 [E] env -S python3 -u (ran: ok {"program": "python3", "args": ["-u"]})
+  shebang-command (npm): W got=["-S"]
+
+E04 [E] env -S with four words (ran: ok {"program": "python3", "args": ["-u", "-W", "ignore"]})
+  shebang-command (npm): W got=["-S"]
+
+E05 [E] /bin/env (ran: ok {"program": "python3", "args": []})
+  file-identify (Rust): W got=["/bin/env", "python3"]
+  identify (Python): W got=["/bin/env", "python3"]
+
+E06 [E] two spaces after env (ran: ok {"program": "python3", "args": []})
+  shebang-command (npm): N got=[]
+
+E07 [E] tab after env (ran: ok {"program": "python3", "args": []})
+  shebang-command (npm): W got=["env\tpython3"]
+
+E08 [E] env -i python3 (ran: env-error "env: invalid option -- ' '")
+  file-identify (Rust): L got=["-i", "python3"]
+  go-enry (Go): L got=["Python"] canon=[]
+  identify (Python): L got=["-i", "python3"]
+  shebang-command (npm): L got=["-i"]
+
+E09 [E] env VAR=1 python3 (ran: no exit in 10 s "")
+  file-identify (Rust): L got=["VAR=1", "python3"]
+  go-enry (Go): L got=["Python"] canon=[]
+  identify (Python): L got=["VAR=1", "python3"]
+  shebang-command (npm): L got=["VAR=1"]
+
+E10 [E] env -S VAR=1 python3 (ran: ok {"program": "python3", "args": []})
+  file-identify (Rust): W got=["VAR=1", "python3"]
+  identify (Python): W got=["VAR=1", "python3"]
+  shebang-command (npm): W got=["-S"]
+
+E11 [E] env -S with quotes (ran: ok {"program": "python3", "args": ["-c", "print(1)"]})
+  shebang-command (npm): W got=["-S"]
+
+E12 [E] env -S with # comment (ran: ok {"program": "python3", "args": ["-u"]})
+  file-identify (Rust): P got=["python3", "-u", "#", "comment"]
+  identify (Python): P got=["python3", "-u", "#", "comment"]
+  shebang-command (npm): W got=["-S"]
+
+E13 [E] env -S with \_ escape (ran: ok {"program": "python3", "args": ["-u"]})
+  file-identify (Rust): W got=["python3_-u"]
+  go-enry (Go): N got=[] canon=["Python"]
+  identify (Python): W got=["python3_-u"]
+  shebang-command (npm): W got=["-S"]
+
+E15 [E] env -S alone (ran: no exit in 10 s "")
+  shebang-command (npm): L got=["-S"]
+
+E16 [E] env -- python3 (ran: env-error "/usr/bin/env: unrecognized option '-- python3'")
+  file-identify (Rust): L got=["--", "python3"]
+  go-enry (Go): L got=["Python"] canon=[]
+  identify (Python): L got=["--", "python3"]
+  shebang-command (npm): L got=["--"]
+
+E17 [E] env -Spython3 (no space) (ran: ok {"program": "python3", "args": ["-u"]})
+  file-identify (Rust): W got=["-Spython3", "-u"]
+  go-enry (Go): N got=[] canon=["Python"]
+  identify (Python): W got=["-Spython3", "-u"]
+  shebang-command (npm): W got=["-Spython3"]
+
+E18 [E] env -vS python3 (ran: ok {"program": "python3", "args": []})
+  file-identify (Rust): W got=["-vS", "python3"]
+  identify (Python): W got=["-vS", "python3"]
+  shebang-command (npm): W got=["-vS"]
+
+E20 [E] env python3 with CRLF (ran: env-error "env: 'python3\\r': No such file or directory")
+  file-identify (Rust): L got=["python3"]
+  go-enry (Go): L got=["Python"] canon=[]
+  identify (Python): L got=["python3"]
+  shebang-command (npm): L got=["python3"]
+
+E21 [E] env in /usr/local/bin (ran: ok {"program": "python3", "args": []})
+  file-identify (Rust): W got=["/usr/local/bin/env", "python3"]
+  identify (Python): W got=["/usr/local/bin/env", "python3"]
+
+E22 [E] env -S with tab (ran: ok {"program": "python3", "args": ["-u", "-O"]})
+  shebang-command (npm): W got=["-S"]
+
+E23 [E] env python3 # comment (ran: env-error "env: 'python3 # comment': No such file or directory")
+  file-identify (Rust): L got=["python3", "#", "comment"]
+  go-enry (Go): L got=["Python"] canon=[]
+  identify (Python): L got=["python3", "#", "comment"]
+  shebang-command (npm): L got=["python3"]
+
+E24 [E] env -S -i python3 (ran: ok {"program": "python3", "args": []})
+  file-identify (Rust): W got=["-i", "python3"]
+  identify (Python): W got=["-i", "python3"]
+  shebang-command (npm): W got=["-S"]
+
+E26 [E] env -S with ${VAR} (ran: ok {"program": "python3", "args": ["-u"]})
+  file-identify (Rust): P got=["python3", "${UNSET}-u"]
+  identify (Python): P got=["python3", "${UNSET}-u"]
+  shebang-command (npm): W got=["-S"]
+
+E28 [E] env -S, extra spaces (ran: ok {"program": "python3", "args": ["-u"]})
+  shebang-command (npm): W got=["-S"]

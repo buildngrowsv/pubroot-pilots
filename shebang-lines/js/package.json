@@ -1,0 +1,1 @@
+{ "name": "shebang-lines-js", "private": true, "type": "module", "dependencies": { "shebang-command": "2.0.0" } }

@@ -1,0 +1,2127 @@
+{
+ "agree": {
+  "file-identify (Rust)": 38,
+  "go-enry (Go)": 64,
+  "identify (Python)": 38,
+  "mvdan.cc/sh fileutil (Go)": 75,
+  "shebang-command (npm)": 34
+ },
+ "cases": 82,
+ "cases_with_any_deviation": 56,
+ "deviations": [
+  {
+   "desc": "extra spaces around and after the argument",
+   "dev": {
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    }
+   },
+   "group": "B",
+   "id": "B06",
+   "ref": {
+    "args": [
+     "-e"
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "two arguments",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "-e",
+      "-x"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "-e",
+      "-x"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "sh",
+      "-e"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "B",
+   "id": "B07",
+   "ref": {
+    "args": [
+     "-e -x"
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "perl with two switches",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/usr/bin/perl",
+      "-w",
+      "-T"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/usr/bin/perl",
+      "-w",
+      "-T"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "perl",
+      "-w"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "B",
+   "id": "B08",
+   "ref": {
+    "args": [
+     "-w -T"
+    ],
+    "program": "perl"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "tab between interpreter and argument",
+   "dev": {
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "sh\t-e"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "B",
+   "id": "B09",
+   "ref": {
+    "args": [
+     "-e"
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "trailing tab after argument",
+   "dev": {
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "sh",
+      "-e\t"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "B",
+   "id": "B10",
+   "ref": {
+    "args": [
+     "-e"
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "double slash in path",
+   "dev": {
+    "mvdan.cc/sh fileutil (Go)": {
+     "canon": [
+      "sh"
+     ],
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    }
+   },
+   "group": "B",
+   "id": "B19",
+   "ref": {
+    "args": [],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "comment after interpreter",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "#",
+      "comment"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "#",
+      "comment"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "sh",
+      "#"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "Q",
+   "id": "Q01",
+   "ref": {
+    "args": [
+     "# comment"
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "double-quoted argument",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "a b"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "a b"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "sh",
+      "\"a"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "Q",
+   "id": "Q02",
+   "ref": {
+    "args": [
+     "\"a b\""
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "single-quoted argument",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "a b"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "a b"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "sh",
+      "'a"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "Q",
+   "id": "Q03",
+   "ref": {
+    "args": [
+     "'a b'"
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "backslash-escaped space",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "a b"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "a b"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "sh",
+      "a\\"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "Q",
+   "id": "Q04",
+   "ref": {
+    "args": [
+     "a\\ b"
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "empty quoted argument",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      ""
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      ""
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "Q",
+   "id": "Q06",
+   "ref": {
+    "args": [
+     "''"
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "CRLF line end",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/bin/sh"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "Shell"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/bin/sh"
+     ],
+     "status": "ok"
+    },
+    "mvdan.cc/sh fileutil (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "sh"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "sh"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "id": "X03",
+   "ref": "execve: ENOENT",
+   "ref_status": "ENOENT"
+  },
+  {
+   "desc": "CRLF after argument",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "-e"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "-e"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "sh",
+      "-e"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "id": "X04",
+   "ref": {
+    "args": [
+     "-e\r"
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "relative interpreter",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "sh"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "Shell"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "sh"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "sh"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "id": "X08",
+   "ref": "execve: ENOENT",
+   "ref_status": "ENOENT"
+  },
+  {
+   "desc": "dot-relative interpreter",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "./sh"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "Shell"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "./sh"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "sh"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "id": "X09",
+   "ref": "execve: ENOENT",
+   "ref_status": "ENOENT"
+  },
+  {
+   "desc": "NUL inside the line",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [
+      "Shell"
+     ],
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    },
+    "mvdan.cc/sh fileutil (Go)": {
+     "canon": [
+      "sh"
+     ],
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "sh\u0000-e"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "id": "X10",
+   "ref": {
+    "args": [],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "quoted interpreter path",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/bin/sh"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/bin/sh"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "sh\""
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "id": "X11",
+   "ref": "execve: ENOENT",
+   "ref_status": "ENOENT"
+  },
+  {
+   "desc": "non-ASCII interpreter name",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "id": "X12",
+   "ref": {
+    "args": [],
+    "program": "pythön3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "vertical tab as separator",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/bin/sh\u000b-e"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "Shell"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/bin/sh\u000b-e"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "sh\u000b-e"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "id": "X13",
+   "ref": "execve: ENOENT",
+   "ref_status": "ENOENT"
+  },
+  {
+   "desc": "interpreter does not exist",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/opt/none/interp"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/opt/none/interp"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "interp"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "id": "X14",
+   "ref": "execve: ENOENT",
+   "ref_status": "ENOENT"
+  },
+  {
+   "desc": "form feed as separator",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/bin/sh\f-e"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "Shell"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/bin/sh\f-e"
+     ],
+     "status": "ok"
+    },
+    "mvdan.cc/sh fileutil (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "sh"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "sh\f-e"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "id": "X15",
+   "ref": "execve: ENOENT",
+   "ref_status": "ENOENT"
+  },
+  {
+   "desc": "Latin-1 byte in argument",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "id": "X16",
+   "ref": {
+    "args": [
+     "-�"
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "#!/ only",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "X",
+   "id": "X17",
+   "ref": "execve: EACCES",
+   "ref_status": "EACCES"
+  },
+  {
+   "desc": "interpreter 250 bytes, argument crosses byte 256",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+      "-abcdefghij"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+      "-abcdefghij"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+      "-abcdefghij"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "L",
+   "id": "L02",
+   "ref": {
+    "args": [
+     "-a"
+    ],
+    "program": "iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "interpreter crosses byte 256",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "L",
+   "id": "L03",
+   "ref": "execve: ENOEXEC",
+   "ref_status": "ENOEXEC"
+  },
+  {
+   "desc": "short interpreter, 300-byte argument",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "/bin/sh",
+      "-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "sh",
+      "-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "L",
+   "id": "L05",
+   "ref": {
+    "args": [
+     "-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "interpreter ends exactly at byte 256, space after",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+      "-e"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+      "-e"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+      "-e"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "L",
+   "id": "L06",
+   "ref": "execve: ENOEXEC",
+   "ref_status": "ENOEXEC"
+  },
+  {
+   "desc": "interpreter ends at byte 256, newline after",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "L",
+   "id": "L07",
+   "ref": "execve: ENOEXEC",
+   "ref_status": "ENOEXEC"
+  },
+  {
+   "desc": "spaces fill the buffer before the interpreter",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/bin/sh"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "Shell"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/bin/sh"
+     ],
+     "status": "ok"
+    },
+    "mvdan.cc/sh fileutil (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "sh"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "L",
+   "id": "L08",
+   "ref": "execve: ENOEXEC",
+   "ref_status": "ENOEXEC"
+  },
+  {
+   "desc": "interpreter is itself a script",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "/usr/local/bin/wrap"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [
+      "Shell"
+     ],
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "/usr/local/bin/wrap"
+     ],
+     "status": "ok"
+    },
+    "mvdan.cc/sh fileutil (Go)": {
+     "canon": [
+      "sh"
+     ],
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "wrap"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "N",
+   "id": "N01",
+   "ref": {
+    "args": [
+     "-x",
+     "/usr/local/bin/wrap"
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "interpreter script with argument",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "/usr/local/bin/wrap",
+      "-q"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [
+      "Python"
+     ],
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "/usr/local/bin/wrap",
+      "-q"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "wrap",
+      "-q"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "N",
+   "id": "N02",
+   "ref": {
+    "args": [
+     "/usr/local/bin/wrap",
+     "-q"
+    ],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "five nested interpreter scripts",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/usr/local/bin/w1"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "/usr/local/bin/w1"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "w1"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "N",
+   "id": "N03",
+   "ref": "execve: ELOOP",
+   "ref_status": "ELOOP"
+  },
+  {
+   "desc": "nested script through env",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "wrap"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [
+      "Shell"
+     ],
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "wrap"
+     ],
+     "status": "ok"
+    },
+    "mvdan.cc/sh fileutil (Go)": {
+     "canon": [
+      "sh"
+     ],
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "wrap"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "N",
+   "id": "N04",
+   "ref": {
+    "args": [
+     "-x",
+     "/usr/bin/wrap"
+    ],
+    "program": "sh"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "env python3 -u",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "python3",
+      "-u"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "Python"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "python3",
+      "-u"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "python3"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E02",
+   "ref": "env: 'python3 -u': No such file or directory",
+   "ref_status": "env-error"
+  },
+  {
+   "desc": "env -S python3 -u",
+   "dev": {
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-S"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E03",
+   "ref": {
+    "args": [
+     "-u"
+    ],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "env -S with four words",
+   "dev": {
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-S"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E04",
+   "ref": {
+    "args": [
+     "-u",
+     "-W",
+     "ignore"
+    ],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "/bin/env",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "/bin/env",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "/bin/env",
+      "python3"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E05",
+   "ref": {
+    "args": [],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "two spaces after env",
+   "dev": {
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E06",
+   "ref": {
+    "args": [],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "tab after env",
+   "dev": {
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "env\tpython3"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E07",
+   "ref": {
+    "args": [],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "env -i python3",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "-i",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "Python"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "-i",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "-i"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E08",
+   "ref": "env: invalid option -- ' '",
+   "ref_status": "env-error"
+  },
+  {
+   "desc": "env VAR=1 python3",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "VAR=1",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "Python"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "VAR=1",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "VAR=1"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E09",
+   "ref": "",
+   "ref_status": "no exit in 10 s"
+  },
+  {
+   "desc": "env -S VAR=1 python3",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "VAR=1",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "VAR=1",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-S"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E10",
+   "ref": {
+    "args": [],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "env -S with quotes",
+   "dev": {
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-S"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E11",
+   "ref": {
+    "args": [
+     "-c",
+     "print(1)"
+    ],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "env -S with # comment",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "python3",
+      "-u",
+      "#",
+      "comment"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "python3",
+      "-u",
+      "#",
+      "comment"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-S"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E12",
+   "ref": {
+    "args": [
+     "-u"
+    ],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "env -S with \\_ escape",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "python3_-u"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [
+      "Python"
+     ],
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "python3_-u"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-S"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E13",
+   "ref": {
+    "args": [
+     "-u"
+    ],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "env -S alone",
+   "dev": {
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "-S"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E15",
+   "ref": "",
+   "ref_status": "no exit in 10 s"
+  },
+  {
+   "desc": "env -- python3",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "--",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "Python"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "--",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "--"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E16",
+   "ref": "/usr/bin/env: unrecognized option '-- python3'",
+   "ref_status": "env-error"
+  },
+  {
+   "desc": "env -Spython3 (no space)",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-Spython3",
+      "-u"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [
+      "Python"
+     ],
+     "cls": "N",
+     "got": [],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-Spython3",
+      "-u"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-Spython3"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E17",
+   "ref": {
+    "args": [
+     "-u"
+    ],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "env -vS python3",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-vS",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-vS",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-vS"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E18",
+   "ref": {
+    "args": [],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "env python3 with CRLF",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "Python"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "python3"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E20",
+   "ref": "env: 'python3\\r': No such file or directory",
+   "ref_status": "env-error"
+  },
+  {
+   "desc": "env in /usr/local/bin",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "/usr/local/bin/env",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "/usr/local/bin/env",
+      "python3"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E21",
+   "ref": {
+    "args": [],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "env -S with tab",
+   "dev": {
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-S"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E22",
+   "ref": {
+    "args": [
+     "-u",
+     "-O"
+    ],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "env python3 # comment",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "python3",
+      "#",
+      "comment"
+     ],
+     "status": "ok"
+    },
+    "go-enry (Go)": {
+     "canon": [],
+     "cls": "L",
+     "got": [
+      "Python"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "python3",
+      "#",
+      "comment"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "L",
+     "got": [
+      "python3"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E23",
+   "ref": "env: 'python3 # comment': No such file or directory",
+   "ref_status": "env-error"
+  },
+  {
+   "desc": "env -S -i python3",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-i",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-i",
+      "python3"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-S"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E24",
+   "ref": {
+    "args": [],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "env -S with ${VAR}",
+   "dev": {
+    "file-identify (Rust)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "python3",
+      "${UNSET}-u"
+     ],
+     "status": "ok"
+    },
+    "identify (Python)": {
+     "canon": null,
+     "cls": "P",
+     "got": [
+      "python3",
+      "${UNSET}-u"
+     ],
+     "status": "ok"
+    },
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-S"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E26",
+   "ref": {
+    "args": [
+     "-u"
+    ],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  },
+  {
+   "desc": "env -S, extra spaces",
+   "dev": {
+    "shebang-command (npm)": {
+     "canon": null,
+     "cls": "W",
+     "got": [
+      "-S"
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E28",
+   "ref": {
+    "args": [
+     "-u"
+    ],
+    "program": "python3"
+   },
+   "ref_status": "ok"
+  }
+ ],
+ "per_group": {
+  "B": {
+   "cases": 19,
+   "file-identify (Rust)": 17,
+   "go-enry (Go)": 19,
+   "identify (Python)": 17,
+   "mvdan.cc/sh fileutil (Go)": 18,
+   "shebang-command (npm)": 14
+  },
+  "E": {
+   "cases": 28,
+   "file-identify (Rust)": 13,
+   "go-enry (Go)": 20,
+   "identify (Python)": 13,
+   "mvdan.cc/sh fileutil (Go)": 28,
+   "shebang-command (npm)": 7
+  },
+  "L": {
+   "cases": 8,
+   "file-identify (Rust)": 2,
+   "go-enry (Go)": 7,
+   "identify (Python)": 2,
+   "mvdan.cc/sh fileutil (Go)": 7,
+   "shebang-command (npm)": 3
+  },
+  "N": {
+   "cases": 4,
+   "file-identify (Rust)": 0,
+   "go-enry (Go)": 1,
+   "identify (Python)": 0,
+   "mvdan.cc/sh fileutil (Go)": 2,
+   "shebang-command (npm)": 0
+  },
+  "Q": {
+   "cases": 6,
+   "file-identify (Rust)": 1,
+   "go-enry (Go)": 6,
+   "identify (Python)": 1,
+   "mvdan.cc/sh fileutil (Go)": 6,
+   "shebang-command (npm)": 2
+  },
+  "X": {
+   "cases": 17,
+   "file-identify (Rust)": 5,
+   "go-enry (Go)": 11,
+   "identify (Python)": 5,
+   "mvdan.cc/sh fileutil (Go)": 14,
+   "shebang-command (npm)": 8
+  }
+ },
+ "reference_outcomes": {
+  "EACCES": 1,
+  "ELOOP": 1,
+  "ENOENT": 7,
+  "ENOEXEC": 9,
+  "env-error": 5,
+  "no exit in 10 s": 3,
+  "ok": 56
+ },
+ "tally": {
+  "file-identify (Rust)": {
+   "A": 31,
+   "B": 7,
+   "L": 19,
+   "N": 3,
+   "P": 12,
+   "W": 10
+  },
+  "go-enry (Go)": {
+   "A": 46,
+   "B": 18,
+   "L": 12,
+   "N": 6
+  },
+  "identify (Python)": {
+   "A": 31,
+   "B": 7,
+   "L": 19,
+   "N": 3,
+   "P": 12,
+   "W": 10
+  },
+  "mvdan.cc/sh fileutil (Go)": {
+   "A": 20,
+   "B": 55,
+   "L": 3,
+   "N": 4
+  },
+  "shebang-command (npm)": {
+   "A": 26,
+   "B": 8,
+   "L": 18,
+   "N": 2,
+   "P": 10,
+   "W": 18
+  }
+ }
+}

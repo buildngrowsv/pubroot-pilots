@@ -1,0 +1,2842 @@
+{
+"B01": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh"
+],
+"status": "ok"
+}
+},
+"B02": {
+"file-identify (Rust)": {
+"cmd": [
+"/usr/bin/python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/usr/bin/python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+}
+},
+"B03": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+"-e"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+"-e"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh",
+"-e"
+],
+"status": "ok"
+}
+},
+"B04": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh"
+],
+"status": "ok"
+}
+},
+"B05": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh"
+],
+"status": "ok"
+}
+},
+"B06": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+"-e"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+"-e"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [],
+"status": "ok"
+}
+},
+"B07": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+"-e",
+"-x"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+"-e",
+"-x"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh",
+"-e"
+],
+"status": "ok"
+}
+},
+"B08": {
+"file-identify (Rust)": {
+"cmd": [
+"/usr/bin/perl",
+"-w",
+"-T"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Perl",
+"Pod"
+],
+"cmd": [
+"Perl",
+"Pod"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/usr/bin/perl",
+"-w",
+"-T"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"perl",
+"-w"
+],
+"status": "ok"
+}
+},
+"B09": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+"-e"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+"-e"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh\t-e"
+],
+"status": "ok"
+}
+},
+"B10": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+"-e"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+"-e"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh",
+"-e\t"
+],
+"status": "ok"
+}
+},
+"B11": {
+"file-identify (Rust)": {
+"cmd": [
+"/usr/bin/awk",
+"-f"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Awk"
+],
+"cmd": [
+"Awk"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/usr/bin/awk",
+"-f"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"awk",
+"-f"
+],
+"status": "ok"
+}
+},
+"B12": {
+"file-identify (Rust)": {
+"cmd": [
+"/usr/bin/python3.12"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/usr/bin/python3.12"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"python3.12"
+],
+"status": "ok"
+}
+},
+"B13": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/bash",
+"--norc"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/bash",
+"--norc"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"bash"
+],
+"cmd": [
+"bash"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"bash",
+"--norc"
+],
+"status": "ok"
+}
+},
+"B14": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh"
+],
+"status": "ok"
+}
+},
+"B15": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+"-e"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+"-e"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh",
+"-e"
+],
+"status": "ok"
+}
+},
+"B16": {
+"file-identify (Rust)": {
+"cmd": [
+"/usr/bin/make",
+"-f"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Makefile"
+],
+"cmd": [
+"Makefile"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/usr/bin/make",
+"-f"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"make",
+"-f"
+],
+"status": "ok"
+}
+},
+"B17": {
+"file-identify (Rust)": {
+"cmd": [
+"/usr/bin/python3",
+"-Wignore=x"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/usr/bin/python3",
+"-Wignore=x"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"python3",
+"-Wignore=x"
+],
+"status": "ok"
+}
+},
+"B18": {
+"file-identify (Rust)": {
+"cmd": [
+"/usr/lib/../bin/python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/usr/lib/../bin/python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+}
+},
+"B19": {
+"file-identify (Rust)": {
+"cmd": [
+"//bin//sh"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"//bin//sh"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh"
+],
+"status": "ok"
+}
+},
+"E01": {
+"file-identify (Rust)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+}
+},
+"E02": {
+"file-identify (Rust)": {
+"cmd": [
+"python3",
+"-u"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3",
+"-u"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+}
+},
+"E03": {
+"file-identify (Rust)": {
+"cmd": [
+"python3",
+"-u"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3",
+"-u"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-S"
+],
+"status": "ok"
+}
+},
+"E04": {
+"file-identify (Rust)": {
+"cmd": [
+"python3",
+"-u",
+"-W",
+"ignore"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3",
+"-u",
+"-W",
+"ignore"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-S"
+],
+"status": "ok"
+}
+},
+"E05": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/env",
+"python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/env",
+"python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+}
+},
+"E06": {
+"file-identify (Rust)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [],
+"status": "ok"
+}
+},
+"E07": {
+"file-identify (Rust)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"env\tpython3"
+],
+"status": "ok"
+}
+},
+"E08": {
+"file-identify (Rust)": {
+"cmd": [
+"-i",
+"python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"-i",
+"python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-i"
+],
+"status": "ok"
+}
+},
+"E09": {
+"file-identify (Rust)": {
+"cmd": [
+"VAR=1",
+"python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"VAR=1",
+"python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"VAR=1"
+],
+"status": "ok"
+}
+},
+"E10": {
+"file-identify (Rust)": {
+"cmd": [
+"VAR=1",
+"python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"VAR=1",
+"python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-S"
+],
+"status": "ok"
+}
+},
+"E11": {
+"file-identify (Rust)": {
+"cmd": [
+"python3",
+"-c",
+"print(1)"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3",
+"-c",
+"print(1)"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-S"
+],
+"status": "ok"
+}
+},
+"E12": {
+"file-identify (Rust)": {
+"cmd": [
+"python3",
+"-u",
+"#",
+"comment"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3",
+"-u",
+"#",
+"comment"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-S"
+],
+"status": "ok"
+}
+},
+"E13": {
+"file-identify (Rust)": {
+"cmd": [
+"python3_-u"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3_-u"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-S"
+],
+"status": "ok"
+}
+},
+"E14": {
+"file-identify (Rust)": {
+"cmd": [],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [],
+"status": "ok"
+}
+},
+"E15": {
+"file-identify (Rust)": {
+"cmd": [],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-S"
+],
+"status": "ok"
+}
+},
+"E16": {
+"file-identify (Rust)": {
+"cmd": [
+"--",
+"python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"--",
+"python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"--"
+],
+"status": "ok"
+}
+},
+"E17": {
+"file-identify (Rust)": {
+"cmd": [
+"-Spython3",
+"-u"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"-Spython3",
+"-u"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-Spython3"
+],
+"status": "ok"
+}
+},
+"E18": {
+"file-identify (Rust)": {
+"cmd": [
+"-vS",
+"python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"-vS",
+"python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-vS"
+],
+"status": "ok"
+}
+},
+"E19": {
+"file-identify (Rust)": {
+"cmd": [
+"node"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"JavaScript"
+],
+"cmd": [
+"JavaScript"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"node"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"node"
+],
+"status": "ok"
+}
+},
+"E20": {
+"file-identify (Rust)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+}
+},
+"E21": {
+"file-identify (Rust)": {
+"cmd": [
+"/usr/local/bin/env",
+"python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/usr/local/bin/env",
+"python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+}
+},
+"E22": {
+"file-identify (Rust)": {
+"cmd": [
+"python3",
+"-u",
+"-O"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3",
+"-u",
+"-O"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-S"
+],
+"status": "ok"
+}
+},
+"E23": {
+"file-identify (Rust)": {
+"cmd": [
+"python3",
+"#",
+"comment"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3",
+"#",
+"comment"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+}
+},
+"E24": {
+"file-identify (Rust)": {
+"cmd": [
+"-i",
+"python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"-i",
+"python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-S"
+],
+"status": "ok"
+}
+},
+"E25": {
+"file-identify (Rust)": {
+"cmd": [
+"/usr/bin/python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/usr/bin/python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"/usr/bin/python3"
+],
+"status": "ok"
+}
+},
+"E26": {
+"file-identify (Rust)": {
+"cmd": [
+"python3",
+"${UNSET}-u"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3",
+"${UNSET}-u"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-S"
+],
+"status": "ok"
+}
+},
+"E27": {
+"file-identify (Rust)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"python3"
+],
+"status": "ok"
+}
+},
+"E28": {
+"file-identify (Rust)": {
+"cmd": [
+"python3",
+"-u"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [
+"Python"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"python3",
+"-u"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"-S"
+],
+"status": "ok"
+}
+},
+"L01": {
+"file-identify (Rust)": {
+"cmd": [
+"/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"-e"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"-e"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"-e"
+],
+"status": "ok"
+}
+},
+"L02": {
+"file-identify (Rust)": {
+"cmd": [
+"/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"-abcdefghij"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"-abcdefghij"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"-abcdefghij"
+],
+"status": "ok"
+}
+},
+"L03": {
+"file-identify (Rust)": {
+"cmd": [
+"/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+],
+"status": "ok"
+}
+},
+"L04": {
+"file-identify (Rust)": {
+"cmd": [
+"/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+],
+"status": "ok"
+}
+},
+"L05": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+"-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+"-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh",
+"-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+],
+"status": "ok"
+}
+},
+"L06": {
+"file-identify (Rust)": {
+"cmd": [
+"/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"-e"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"-e"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+"-e"
+],
+"status": "ok"
+}
+},
+"L07": {
+"file-identify (Rust)": {
+"cmd": [
+"/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+],
+"status": "ok"
+}
+},
+"L08": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [],
+"status": "ok"
+}
+},
+"N01": {
+"file-identify (Rust)": {
+"cmd": [
+"/usr/local/bin/wrap"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/usr/local/bin/wrap"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"wrap"
+],
+"status": "ok"
+}
+},
+"N02": {
+"file-identify (Rust)": {
+"cmd": [
+"/usr/local/bin/wrap",
+"-q"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Python"
+],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/usr/local/bin/wrap",
+"-q"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"wrap",
+"-q"
+],
+"status": "ok"
+}
+},
+"N03": {
+"file-identify (Rust)": {
+"cmd": [
+"/usr/local/bin/w1"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/usr/local/bin/w1"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"w1"
+],
+"status": "ok"
+}
+},
+"N04": {
+"file-identify (Rust)": {
+"cmd": [
+"wrap"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"wrap"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"wrap"
+],
+"status": "ok"
+}
+},
+"Q01": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+"#",
+"comment"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+"#",
+"comment"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh",
+"#"
+],
+"status": "ok"
+}
+},
+"Q02": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+"a b"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+"a b"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh",
+"\"a"
+],
+"status": "ok"
+}
+},
+"Q03": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+"a b"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+"a b"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh",
+"'a"
+],
+"status": "ok"
+}
+},
+"Q04": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+"a b"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+"a b"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh",
+"a\\"
+],
+"status": "ok"
+}
+},
+"Q05": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+"\"a"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+"\"a"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh",
+"\"a"
+],
+"status": "ok"
+}
+},
+"Q06": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+""
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+""
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh",
+"''"
+],
+"status": "ok"
+}
+},
+"X01": {
+"file-identify (Rust)": {
+"cmd": [],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [],
+"status": "ok"
+}
+},
+"X02": {
+"file-identify (Rust)": {
+"cmd": [],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [],
+"status": "ok"
+}
+},
+"X03": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh"
+],
+"status": "ok"
+}
+},
+"X04": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh",
+"-e"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh",
+"-e"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh",
+"-e"
+],
+"status": "ok"
+}
+},
+"X05": {
+"file-identify (Rust)": {
+"cmd": [],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [],
+"status": "ok"
+}
+},
+"X06": {
+"file-identify (Rust)": {
+"cmd": [],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [],
+"status": "ok"
+}
+},
+"X07": {
+"file-identify (Rust)": {
+"cmd": [],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [],
+"status": "ok"
+}
+},
+"X08": {
+"file-identify (Rust)": {
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh"
+],
+"status": "ok"
+}
+},
+"X09": {
+"file-identify (Rust)": {
+"cmd": [
+"./sh"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"./sh"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh"
+],
+"status": "ok"
+}
+},
+"X10": {
+"file-identify (Rust)": {
+"cmd": [],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh\u0000-e"
+],
+"status": "ok"
+}
+},
+"X11": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh\""
+],
+"status": "ok"
+}
+},
+"X12": {
+"file-identify (Rust)": {
+"cmd": [],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"pythön3"
+],
+"status": "ok"
+}
+},
+"X13": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh\u000b-e"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh\u000b-e"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh\u000b-e"
+],
+"status": "ok"
+}
+},
+"X14": {
+"file-identify (Rust)": {
+"cmd": [
+"/opt/none/interp"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/opt/none/interp"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"interp"
+],
+"status": "ok"
+}
+},
+"X15": {
+"file-identify (Rust)": {
+"cmd": [
+"/bin/sh\f-e"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/bin/sh\f-e"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh\f-e"
+],
+"status": "ok"
+}
+},
+"X16": {
+"file-identify (Rust)": {
+"cmd": [],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [
+"Shell"
+],
+"cmd": [
+"Shell"
+],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [
+"sh"
+],
+"cmd": [
+"sh"
+],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [
+"sh",
+"-�"
+],
+"status": "ok"
+}
+},
+"X17": {
+"file-identify (Rust)": {
+"cmd": [
+"/"
+],
+"status": "ok"
+},
+"go-enry (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"identify (Python)": {
+"cmd": [
+"/"
+],
+"status": "ok"
+},
+"mvdan.cc/sh fileutil (Go)": {
+"canon": [],
+"cmd": [],
+"status": "ok"
+},
+"shebang-command (npm)": {
+"cmd": [],
+"status": "ok"
+}
+}
+}

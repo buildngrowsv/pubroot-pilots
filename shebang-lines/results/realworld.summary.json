@@ -1,0 +1,76 @@
+{
+ "agree": {
+  "file-identify (Rust)": 400,
+  "go-enry (Go)": 398,
+  "identify (Python)": 400,
+  "mvdan.cc/sh fileutil (Go)": 400,
+  "shebang-command (npm)": 400
+ },
+ "cases": 400,
+ "cases_with_any_deviation": 2,
+ "deviations": [
+  {
+   "desc": "12.7.5-2 usr/bin/isag",
+   "dev": {
+    "go-enry (Go)": {
+     "canon": null,
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "isag",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.2.0-10 usr/bin/ewipe",
+   "dev": {
+    "go-enry (Go)": {
+     "canon": null,
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "ewipe",
+   "ref": null,
+   "ref_status": "ok"
+  }
+ ],
+ "per_group": {
+  "": {
+   "cases": 400,
+   "file-identify (Rust)": 400,
+   "go-enry (Go)": 398,
+   "identify (Python)": 400,
+   "mvdan.cc/sh fileutil (Go)": 400,
+   "shebang-command (npm)": 400
+  }
+ },
+ "reference_outcomes": {
+  "ok": 400
+ },
+ "tally": {
+  "file-identify (Rust)": {
+   "A": 400
+  },
+  "go-enry (Go)": {
+   "A": 397,
+   "B": 1,
+   "W": 2
+  },
+  "identify (Python)": {
+   "A": 400
+  },
+  "mvdan.cc/sh fileutil (Go)": {
+   "A": 74,
+   "B": 326
+  },
+  "shebang-command (npm)": {
+   "A": 400
+  }
+ }
+}

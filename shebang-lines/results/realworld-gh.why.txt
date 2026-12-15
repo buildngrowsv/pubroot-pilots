@@ -1,0 +1,23 @@
+200 files. What ran: uv 83, bash 20, deno 17, python3 15, node 10, bun 7, npx 5, env-error 5, just 3, nix 2, v 2, nu 2, docker 1, dotnet 1, davinci 1, ulam 1, retext 1, gjs 1, gop 1, bashy 1, wayrun 1, pwsh 1, gawk 1, cargo 1, ruby 1, julia 1, rdmd 1, sh 1, brewx 1, sd 1, python 1, cmake 1, godot 1, perl 1, sbcl 1, guile 1, usage 1, pnpm 1, csh 1, cwltool 1, ansible-playbook 1
+outcomes: ok 195, env-error 5
+shapes: CR at end of line 1; env -S 195; env -S with VAR=value 7; env -S with quotes 1; env -S with two or more words after the program 181; env form 200; env with more than one word (no -S) 1; trailing whitespace 1
+
+file-identify (Rust): deviates on 15 files (L 5, P 2, W 8)
+  what ran in them: python3 6, env-error 5, bash 2, sh 1, ansible-playbook 1
+  shapes in them: env -S 14/195; env -S with VAR=value 7/7; env -S with quotes 1/1; env -S with two or more words after the program 12/181; env form 15/200; env with more than one word (no -S) 1/1
+
+go-enry (Go): deviates on 3 files (L 3)
+  what ran in them: env-error 3
+  shapes in them: env -S 3/195; env -S with two or more words after the program 1/181; env form 3/200
+
+identify (Python): deviates on 15 files (L 5, P 2, W 8)
+  what ran in them: python3 6, env-error 5, bash 2, sh 1, ansible-playbook 1
+  shapes in them: env -S 14/195; env -S with VAR=value 7/7; env -S with quotes 1/1; env -S with two or more words after the program 12/181; env form 15/200; env with more than one word (no -S) 1/1
+
+mvdan.cc/sh fileutil (Go): deviates on 3 files (N 3)
+  what ran in them: bash 2, sh 1
+  shapes in them: env -S 3/195; env -S with quotes 1/1; env -S with two or more words after the program 2/181; env form 3/200
+
+shebang-command (npm): deviates on 196 files (L 5, W 191)
+  what ran in them: uv 83, bash 18, deno 17, python3 13, node 10, bun 7, npx 5, env-error 5, just 3, nix 2, v 2, nu 2, docker 1, dotnet 1, davinci 1, ulam 1, retext 1, gjs 1, gop 1, bashy 1, wayrun 1, pwsh 1, gawk 1, cargo 1, ruby 1, julia 1, rdmd 1, sh 1, brewx 1, sd 1, python 1, cmake 1, godot 1, perl 1, sbcl 1, guile 1, usage 1, pnpm 1, csh 1, cwltool 1, ansible-playbook 1
+  shapes in them: CR at end of line 1/1; env -S 195/195; env -S with VAR=value 7/7; env -S with quotes 1/1; env -S with two or more words after the program 181/181; env form 196/200; env with more than one word (no -S) 1/1; trailing whitespace 1/1
