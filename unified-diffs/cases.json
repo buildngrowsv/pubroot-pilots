@@ -1,0 +1,554 @@
+[
+{
+"id": "S01",
+"group": "S",
+"desc": "one git file, one hunk",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "S02",
+"group": "S",
+"desc": "two hunks",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCkBAIC0xMCwzICsxMCw0IEBACiBqCiBrCitrMgogbAo="
+},
+{
+"id": "S03",
+"group": "S",
+"desc": "two files",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCmRpZmYgLS1naXQgYS95LnR4dCBiL3kudHh0CmluZGV4IDgzZGI0OGYuLmJmMjY5ZjQgMTAwNjQ0Ci0tLSBhL3kudHh0CisrKyBiL3kudHh0CkBAIC0xLDIgKzEsMSBAQAogYQotYgo="
+},
+{
+"id": "S04",
+"group": "S",
+"desc": "plain diff -u, no diff --git line",
+"b64": "LS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "S05",
+"group": "S",
+"desc": "plain diff -u with timestamps",
+"b64": "LS0tIGEveC50eHQJMjAyNi0wMS0wMSAxMDowMDowMC4wMDAwMDAwMDAgKzAxMDAKKysrIGIveC50eHQJMjAyNi0wMS0wMiAxMDowMDowMC4wMDAwMDAwMDAgKzAxMDAKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "S06",
+"group": "S",
+"desc": "diff -Naur line before headers",
+"b64": "ZGlmZiAtTmF1ciBhL3gudHh0IGIveC50eHQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "S07",
+"group": "S",
+"desc": "Index: line (svn style)",
+"b64": "SW5kZXg6IHgudHh0Cj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KLS0tIHgudHh0CShyZXZpc2lvbiAxKQorKysgeC50eHQJKHdvcmtpbmcgY29weSkKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "S08",
+"group": "S",
+"desc": "only additions",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMiArMSw0IEBACiBhCitiCitjCiBkCg=="
+},
+{
+"id": "S09",
+"group": "S",
+"desc": "only deletions",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsNCArMSwyIEBACiBhCi1iCi1jCiBkCg=="
+},
+{
+"id": "S10",
+"group": "S",
+"desc": "hunk without context",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTIgKzIgQEAKLWIKK2MK"
+},
+{
+"id": "S11",
+"group": "S",
+"desc": "three files, middle one plain",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCi0tLSBhL3kudHh0CisrKyBiL3kudHh0CkBAIC0xLDMgKzEsMyBAQAogYQotYgorYwogZApkaWZmIC0tZ2l0IGEvei50eHQgYi96LnR4dAppbmRleCA4M2RiNDhmLi5iZjI2OWY0IDEwMDY0NAotLS0gYS96LnR4dAorKysgYi96LnR4dApAQCAtMSwzICsxLDMgQEAKIGEKLWIKK2MKIGQK"
+},
+{
+"id": "S12",
+"group": "S",
+"desc": "empty input",
+"b64": ""
+},
+{
+"id": "S13",
+"group": "S",
+"desc": "headers without hunks",
+"b64": "LS0tIGEveC50eHQKKysrIGIveC50eHQK"
+},
+{
+"id": "S14",
+"group": "S",
+"desc": "function context after @@",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBAIGludCBtYWluKHZvaWQpCiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "S15",
+"group": "S",
+"desc": "two plain files, no line between them",
+"b64": "LS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCi0tLSBhL3kudHh0CisrKyBiL3kudHh0CkBAIC0xLDMgKzEsMyBAQAogYQotYgorYwogZAo="
+},
+{
+"id": "S16",
+"group": "S",
+"desc": "two files with Index: lines (quilt refresh style)",
+"b64": "SW5kZXg6IHBrZy94LnR4dAo9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09Ci0tLSBwa2cub3JpZy94LnR4dAorKysgcGtnL3gudHh0CkBAIC0xLDMgKzEsMyBAQAogYQotYgorYwogZApJbmRleDogcGtnL3kudHh0Cj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KLS0tIHBrZy5vcmlnL3kudHh0CisrKyBwa2cveS50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "H01",
+"group": "H",
+"desc": "omitted counts (one line each)",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEgKzEgQEAKLWIKK2MK"
+},
+{
+"id": "H02",
+"group": "H",
+"desc": "count zero on the old side",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTAsMCArMSwyIEBACithCitiCg=="
+},
+{
+"id": "H03",
+"group": "H",
+"desc": "hunk has more lines than its header",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMiArMSwyIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "H04",
+"group": "H",
+"desc": "hunk has fewer lines than its header",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsNCArMSw0IEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "H05",
+"group": "H",
+"desc": "fewer lines, then the next file",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsNCArMSw0IEBACiBhCi1iCitjCiBkCmRpZmYgLS1naXQgYS95LnR4dCBiL3kudHh0CmluZGV4IDgzZGI0OGYuLmJmMjY5ZjQgMTAwNjQ0Ci0tLSBhL3kudHh0CisrKyBiL3kudHh0CkBAIC0xLDMgKzEsMyBAQAogYQotYgorYwogZAo="
+},
+{
+"id": "H06",
+"group": "H",
+"desc": "malformed hunk header",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzCiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "H07",
+"group": "H",
+"desc": "hunk header without spaces",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAtMSwzICsxLDNAQAogYQotYgorYwogZAo="
+},
+{
+"id": "H08",
+"group": "H",
+"desc": "empty context line written as empty line",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCgo="
+},
+{
+"id": "H09",
+"group": "H",
+"desc": "deleted line starting with --",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwyIEBACiBhCi0tLSBiCiBkCg=="
+},
+{
+"id": "H10",
+"group": "H",
+"desc": "added line starting with ++",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMiArMSwzIEBACiBhCisrKyBiCiBkCg=="
+},
+{
+"id": "H11",
+"group": "H",
+"desc": "deleted '-- ' line as last line of the hunk",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMiArMSwxIEBACiBhCi0tLSAK"
+},
+{
+"id": "H12",
+"group": "H",
+"desc": "line with unknown prefix inside a hunk",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCipkCg=="
+},
+{
+"id": "H13",
+"group": "H",
+"desc": "hunks out of order",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEwLDMgKzEwLDMgQEAKIGoKLWsKK0sKIGwKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "H14",
+"group": "H",
+"desc": "overlapping hunks",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCkBAIC0yLDMgKzIsMyBAQAogYwotZAorZQogZgo="
+},
+{
+"id": "H15",
+"group": "H",
+"desc": "large line numbers",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTQyOTQ5NjcyOTUsMyArNDI5NDk2NzI5NSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "H16",
+"group": "H",
+"desc": "negative-looking count",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsLTEgKzEsMSBAQAorYwo="
+},
+{
+"id": "H17",
+"group": "H",
+"desc": "@@@ combined-diff hunk header",
+"b64": "ZGlmZiAtLWNjIHgudHh0CmluZGV4IDEsMi4uMwotLS0gYS94LnR4dAorKysgYi94LnR4dApAQEAgLTEsMSAtMSwxICsxLDEgQEBACi0gYQogLWIKKytjCg=="
+},
+{
+"id": "H18",
+"group": "H",
+"desc": "hunk with only context",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMiArMSwyIEBACiBhCiBiCg=="
+},
+{
+"id": "H19",
+"group": "H",
+"desc": "trailing whitespace after @@",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBAICAgCiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "H20",
+"group": "H",
+"desc": "no newline at end of file marker",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMiArMSwyIEBACiBhCi1iClwgTm8gbmV3bGluZSBhdCBlbmQgb2YgZmlsZQorYwpcIE5vIG5ld2xpbmUgYXQgZW5kIG9mIGZpbGUK"
+},
+{
+"id": "H21",
+"group": "H",
+"desc": "localized no-newline marker",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMiArMSwyIEBACiBhCi1iClwgS2VpbiBaZWlsZW51bWJydWNoIGFtIERhdGVpZW5kZS4KK2MK"
+},
+{
+"id": "N01",
+"group": "N",
+"desc": "path with a space",
+"b64": "ZGlmZiAtLWdpdCBhL215IGZpbGUudHh0IGIvbXkgZmlsZS50eHQKLS0tIGEvbXkgZmlsZS50eHQKKysrIGIvbXkgZmlsZS50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "N02",
+"group": "N",
+"desc": "quoted path with octal UTF-8",
+"b64": "ZGlmZiAtLWdpdCAiYS90XDMwM1wyNTFzdC50eHQiICJiL3RcMzAzXDI1MXN0LnR4dCIKLS0tICJhL3RcMzAzXDI1MXN0LnR4dCIKKysrICJiL3RcMzAzXDI1MXN0LnR4dCIKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "N03",
+"group": "N",
+"desc": "quoted path with tab escape",
+"b64": "ZGlmZiAtLWdpdCAiYS94XHR5IiAiYi94XHR5IgotLS0gImEveFx0eSIKKysrICJiL3hcdHkiCkBAIC0xLDMgKzEsMyBAQAogYQotYgorYwogZAo="
+},
+{
+"id": "N04",
+"group": "N",
+"desc": "quoted path with escaped quote",
+"b64": "ZGlmZiAtLWdpdCAiYS9zYXkgXCJoaVwiIiAiYi9zYXkgXCJoaVwiIgotLS0gImEvc2F5IFwiaGlcIiIKKysrICJiL3NheSBcImhpXCIiCkBAIC0xLDMgKzEsMyBAQAogYQotYgorYwogZAo="
+},
+{
+"id": "N05",
+"group": "N",
+"desc": "raw UTF-8 path",
+"b64": "ZGlmZiAtLWdpdCBhL3TDqS50eHQgYi90w6kudHh0Ci0tLSBhL3TDqS50eHQKKysrIGIvdMOpLnR4dApAQCAtMSwzICsxLDMgQEAKIGEKLWIKK2MKIGQK"
+},
+{
+"id": "N06",
+"group": "N",
+"desc": "different names, plain diff (orig backup)",
+"b64": "LS0tIHgudHh0Lm9yaWcKKysrIHgudHh0CkBAIC0xLDMgKzEsMyBAQAogYQotYgorYwogZAo="
+},
+{
+"id": "N07",
+"group": "N",
+"desc": "plain diff without a/ b/ prefixes",
+"b64": "LS0tIHgudHh0CisrKyB4LnR4dApAQCAtMSwzICsxLDMgQEAKIGEKLWIKK2MKIGQK"
+},
+{
+"id": "N08",
+"group": "N",
+"desc": "deeper paths",
+"b64": "LS0tIGEvc3JjL2xpYi94LmMKKysrIGIvc3JjL2xpYi94LmMKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "N09",
+"group": "N",
+"desc": "plain new file from /dev/null",
+"b64": "LS0tIC9kZXYvbnVsbAorKysgYi9uLnR4dApAQCAtMCwwICsxLDIgQEAKK2EKK2IK"
+},
+{
+"id": "N10",
+"group": "N",
+"desc": "plain deleted file to /dev/null",
+"b64": "LS0tIGEveC50eHQKKysrIC9kZXYvbnVsbApAQCAtMSwyICswLDAgQEAKLWEKLWIK"
+},
+{
+"id": "N11",
+"group": "N",
+"desc": "path ending in space before tab timestamp",
+"b64": "LS0tIGEveC50eHQgCTIwMjYtMDEtMDEKKysrIGIveC50eHQgCTIwMjYtMDEtMDEKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "N12",
+"group": "N",
+"desc": "path with trailing spaces, no timestamp",
+"b64": "LS0tIGEveC50eHQgIAorKysgYi94LnR4dCAgCkBAIC0xLDMgKzEsMyBAQAogYQotYgorYwogZAo="
+},
+{
+"id": "N13",
+"group": "N",
+"desc": "mnemonic prefixes c/ w/",
+"b64": "ZGlmZiAtLWdpdCBjL3gudHh0IHcveC50eHQKLS0tIGMveC50eHQKKysrIHcveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "N14",
+"group": "N",
+"desc": "--no-prefix git diff",
+"b64": "ZGlmZiAtLWdpdCB4LnR4dCB4LnR4dAotLS0geC50eHQKKysrIHgudHh0CkBAIC0xLDMgKzEsMyBAQAogYQotYgorYwogZAo="
+},
+{
+"id": "N15",
+"group": "N",
+"desc": "--- line without +++",
+"b64": "LS0tIGEveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "N16",
+"group": "N",
+"desc": "headers in reverse order",
+"b64": "KysrIGIveC50eHQKLS0tIGEveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "N17",
+"group": "N",
+"desc": "diff --git name differs from ---/+++",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKLS0tIGEvb3RoZXIudHh0CisrKyBiL290aGVyLnR4dApAQCAtMSwzICsxLDMgQEAKIGEKLWIKK2MKIGQK"
+},
+{
+"id": "N18",
+"group": "N",
+"desc": "Windows path separators",
+"b64": "LS0tIGFceC50eHQKKysrIGJceC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "G01",
+"group": "G",
+"desc": "new file mode",
+"b64": "ZGlmZiAtLWdpdCBhL24udHh0IGIvbi50eHQKbmV3IGZpbGUgbW9kZSAxMDA2NDQKaW5kZXggMDAwMDAwMC4uNzg5ODE5MjIKLS0tIC9kZXYvbnVsbAorKysgYi9uLnR4dApAQCAtMCwwICsxLDIgQEAKK2EKK2IK"
+},
+{
+"id": "G02",
+"group": "G",
+"desc": "deleted file mode",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKZGVsZXRlZCBmaWxlIG1vZGUgMTAwNjQ0CmluZGV4IDc4OTgxOTIyLi4wMDAwMDAwCi0tLSBhL3gudHh0CisrKyAvZGV2L251bGwKQEAgLTEsMiArMCwwIEBACi1hCi1iCg=="
+},
+{
+"id": "G03",
+"group": "G",
+"desc": "pure rename",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveS50eHQKc2ltaWxhcml0eSBpbmRleCAxMDAlCnJlbmFtZSBmcm9tIHgudHh0CnJlbmFtZSB0byB5LnR4dAo="
+},
+{
+"id": "G04",
+"group": "G",
+"desc": "rename with changes",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveS50eHQKc2ltaWxhcml0eSBpbmRleCA4MCUKcmVuYW1lIGZyb20geC50eHQKcmVuYW1lIHRvIHkudHh0CmluZGV4IDgzZGI0OGYuLmJmMjY5ZjQgMTAwNjQ0Ci0tLSBhL3gudHh0CisrKyBiL3kudHh0CkBAIC0xLDMgKzEsMyBAQAogYQotYgorYwogZAo="
+},
+{
+"id": "G05",
+"group": "G",
+"desc": "copy",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveS50eHQKc2ltaWxhcml0eSBpbmRleCAxMDAlCmNvcHkgZnJvbSB4LnR4dApjb3B5IHRvIHkudHh0Cg=="
+},
+{
+"id": "G06",
+"group": "G",
+"desc": "mode change only",
+"b64": "ZGlmZiAtLWdpdCBhL3guc2ggYi94LnNoCm9sZCBtb2RlIDEwMDY0NApuZXcgbW9kZSAxMDA3NTUK"
+},
+{
+"id": "G07",
+"group": "G",
+"desc": "mode change with content",
+"b64": "ZGlmZiAtLWdpdCBhL3guc2ggYi94LnNoCm9sZCBtb2RlIDEwMDY0NApuZXcgbW9kZSAxMDA3NTUKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNAotLS0gYS94LnNoCisrKyBiL3guc2gKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "G08",
+"group": "G",
+"desc": "empty new file",
+"b64": "ZGlmZiAtLWdpdCBhL2UudHh0IGIvZS50eHQKbmV3IGZpbGUgbW9kZSAxMDA2NDQKaW5kZXggMDAwMDAwMC4uZTY5ZGUyOQo="
+},
+{
+"id": "G09",
+"group": "G",
+"desc": "empty file deleted",
+"b64": "ZGlmZiAtLWdpdCBhL2UudHh0IGIvZS50eHQKZGVsZXRlZCBmaWxlIG1vZGUgMTAwNjQ0CmluZGV4IGU2OWRlMjkuLjAwMDAwMDAK"
+},
+{
+"id": "G10",
+"group": "G",
+"desc": "rename with spaces in names",
+"b64": "ZGlmZiAtLWdpdCBhL29sZCBuYW1lLnR4dCBiL25ldyBuYW1lLnR4dApzaW1pbGFyaXR5IGluZGV4IDEwMCUKcmVuYW1lIGZyb20gb2xkIG5hbWUudHh0CnJlbmFtZSB0byBuZXcgbmFtZS50eHQK"
+},
+{
+"id": "G11",
+"group": "G",
+"desc": "symlink created",
+"b64": "ZGlmZiAtLWdpdCBhL2wgYi9sCm5ldyBmaWxlIG1vZGUgMTIwMDAwCmluZGV4IDAwMDAwMDAuLjFkZTU2NTkKLS0tIC9kZXYvbnVsbAorKysgYi9sCkBAIC0wLDAgKzEgQEAKK3RhcmdldApcIE5vIG5ld2xpbmUgYXQgZW5kIG9mIGZpbGUK"
+},
+{
+"id": "G12",
+"group": "G",
+"desc": "submodule commit change",
+"b64": "ZGlmZiAtLWdpdCBhL3N1YiBiL3N1YgppbmRleCAxMTExMTExLi4yMjIyMjIyIDE2MDAwMAotLS0gYS9zdWIKKysrIGIvc3ViCkBAIC0xICsxIEBACi1TdWJwcm9qZWN0IGNvbW1pdCAxMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExMTExCitTdWJwcm9qZWN0IGNvbW1pdCAyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyCg=="
+},
+{
+"id": "G13",
+"group": "G",
+"desc": "dissimilarity index (rewrite)",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKZGlzc2ltaWxhcml0eSBpbmRleCAxMDAlCmluZGV4IDgzZGI0OGYuLmJmMjY5ZjQgMTAwNjQ0Ci0tLSBhL3gudHh0CisrKyBiL3gudHh0CkBAIC0xLDIgKzEsMiBAQAotYQotYgorYworZAo="
+},
+{
+"id": "G14",
+"group": "G",
+"desc": "new file without ---/+++ but with hunk",
+"b64": "ZGlmZiAtLWdpdCBhL24udHh0IGIvbi50eHQKbmV3IGZpbGUgbW9kZSAxMDA2NDQKQEAgLTAsMCArMSBAQAorYQo="
+},
+{
+"id": "B01",
+"group": "B",
+"desc": "Binary files differ line",
+"b64": "ZGlmZiAtLWdpdCBhL2kucG5nIGIvaS5wbmcKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKQmluYXJ5IGZpbGVzIGEvaS5wbmcgYW5kIGIvaS5wbmcgZGlmZmVyCg=="
+},
+{
+"id": "B02",
+"group": "B",
+"desc": "GIT binary patch literal",
+"b64": "ZGlmZiAtLWdpdCBhL2kuYmluIGIvaS5iaW4KaW5kZXggYjQzNzYxYjI3ZGYwMmEwYzZjMzA1MTIwZDM3NDQ1MzY4ZDFhYzVlMS4uZjJkZWZiODMzNDM0OTc0ZTgwYTY1MGMxN2UzOWE4MjA0NjkxYzQ0ZCAxMDA2NDQKR0lUIGJpbmFyeSBwYXRjaApsaXRlcmFsIDExClNjbVpReldLUFA9T0R3QVZDamJCcyo4YFhVCgpsaXRlcmFsIDEwClJjbVpReldKPTErT0R3QVY0KigxfTFCZF9zCgo="
+},
+{
+"id": "B03",
+"group": "B",
+"desc": "binary then text file",
+"b64": "ZGlmZiAtLWdpdCBhL2kucG5nIGIvaS5wbmcKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKQmluYXJ5IGZpbGVzIGEvaS5wbmcgYW5kIGIvaS5wbmcgZGlmZmVyCmRpZmYgLS1naXQgYS94LnR4dCBiL3gudHh0CmluZGV4IDgzZGI0OGYuLmJmMjY5ZjQgMTAwNjQ0Ci0tLSBhL3gudHh0CisrKyBiL3gudHh0CkBAIC0xLDMgKzEsMyBAQAogYQotYgorYwogZAo="
+},
+{
+"id": "B04",
+"group": "B",
+"desc": "plain Binary files line",
+"b64": "QmluYXJ5IGZpbGVzIGEvaS5wbmcgYW5kIGIvaS5wbmcgZGlmZmVyCg=="
+},
+{
+"id": "E01",
+"group": "E",
+"desc": "CRLF line ends throughout",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQNCmluZGV4IDgzZGI0OGYuLmJmMjY5ZjQgMTAwNjQ0DQotLS0gYS94LnR4dA0KKysrIGIveC50eHQNCkBAIC0xLDMgKzEsMyBAQA0KIGENCi1iDQorYw0KIGQNCg=="
+},
+{
+"id": "E02",
+"group": "E",
+"desc": "CRLF only inside hunk content",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhDQotYg0KK2MNCiBkDQo="
+},
+{
+"id": "E03",
+"group": "E",
+"desc": "Latin-1 bytes in content",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMSArMSwxIEBACi1jYWbpCitjYWZlCg=="
+},
+{
+"id": "E04",
+"group": "E",
+"desc": "no newline at end of input",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBk"
+},
+{
+"id": "E05",
+"group": "E",
+"desc": "NUL byte in content",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMSArMSwxIEBACi1hAGIKK2FiCg=="
+},
+{
+"id": "E06",
+"group": "E",
+"desc": "CR alone inside a line",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMSArMSwxIEBACi1hDWIKK2FiCg=="
+},
+{
+"id": "E07",
+"group": "E",
+"desc": "form feed line",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMiArMSwyIEBACiAMCi1iCitjCg=="
+},
+{
+"id": "E08",
+"group": "E",
+"desc": "UTF-8 byte order mark at start",
+"b64": "77u/ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "E09",
+"group": "E",
+"desc": "Latin-1 byte in path",
+"b64": "LS0tIGEvY2Fm6S50eHQKKysrIGIvY2Fm6S50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "T01",
+"group": "T",
+"desc": "git format-patch e-mail",
+"b64": "RnJvbSAxMjM0NTY3ODkwYWJjZGVmMTIzNDU2Nzg5MGFiY2RlZjEyMzQ1Njc4IE1vbiBTZXAgMTcgMDA6MDA6MDAgMjAwMQpGcm9tOiBBIFUgVGhvciA8YXV0aG9yQGV4YW1wbGUuY29tPgpEYXRlOiBNb24sIDEgSmFuIDIwMjYgMDA6MDA6MDAgKzAwMDAKU3ViamVjdDogW1BBVENIXSBjaGFuZ2UgeAoKQm9keSB0ZXh0LgotLS0KIHgudHh0IHwgMiArLQogMSBmaWxlIGNoYW5nZWQsIDEgaW5zZXJ0aW9uKCspLCAxIGRlbGV0aW9uKC0pCgpkaWZmIC0tZ2l0IGEveC50eHQgYi94LnR4dAppbmRleCA4M2RiNDhmLi5iZjI2OWY0IDEwMDY0NAotLS0gYS94LnR4dAorKysgYi94LnR4dApAQCAtMSwzICsxLDMgQEAKIGEKLWIKK2MKIGQKLS0gCjIuNDcuMwoK"
+},
+{
+"id": "T02",
+"group": "T",
+"desc": "commit message containing a diff-like line",
+"b64": "U3ViamVjdDogZml4CgotLS0gdGhpcyBpcyBwcm9zZQorKysgc28gaXMgdGhpcwoKZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "T03",
+"group": "T",
+"desc": "trailing garbage after the last hunk",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCnNvbWUgdHJhaWxpbmcgdGV4dAo="
+},
+{
+"id": "T04",
+"group": "T",
+"desc": "garbage between two files",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCm5vdGU6IG5leHQgZmlsZQpkaWZmIC0tZ2l0IGEveS50eHQgYi95LnR4dAppbmRleCA4M2RiNDhmLi5iZjI2OWY0IDEwMDY0NAotLS0gYS95LnR4dAorKysgYi95LnR4dApAQCAtMSwzICsxLDMgQEAKIGEKLWIKK2MKIGQK"
+},
+{
+"id": "T05",
+"group": "T",
+"desc": "quilt patch header (DEP-3)",
+"b64": "RGVzY3JpcHRpb246IGZpeCB4CkF1dGhvcjogQSBVIFRob3IgPGF1dGhvckBleGFtcGxlLmNvbT4KRm9yd2FyZGVkOiBubwoKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCg=="
+},
+{
+"id": "T06",
+"group": "T",
+"desc": "email signature directly after hunk",
+"b64": "ZGlmZiAtLWdpdCBhL3gudHh0IGIveC50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveC50eHQKKysrIGIveC50eHQKQEAgLTEsMiArMSwxIEBACiBhCi1iCi0tIAoyLjQ3LjMK"
+},
+{
+"id": "T07",
+"group": "T",
+"desc": "context diff format",
+"b64": "KioqIGEveC50eHQKLS0tIGIveC50eHQKKioqKioqKioqKioqKioqCioqKiAxLDMgKioqKgogIGEKISBiCiAgZAotLS0gMSwzIC0tLS0KICBhCiEgYwogIGQK"
+},
+{
+"id": "T08",
+"group": "T",
+"desc": "ed-style diff",
+"b64": "MmMyCjwgYgotLS0KPiBjCg=="
+},
+{
+"id": "T09",
+"group": "T",
+"desc": "only prose",
+"b64": "VGhpcyBpcyBub3QgYSBwYXRjaC4K"
+},
+{
+"id": "T10",
+"group": "T",
+"desc": "two git patches concatenated with mbox separator",
+"b64": "RnJvbSBhYmMgTW9uIFNlcCAxNyAwMDowMDowMCAyMDAxClN1YmplY3Q6IG9uZQoKLS0tCmRpZmYgLS1naXQgYS94LnR4dCBiL3gudHh0CmluZGV4IDgzZGI0OGYuLmJmMjY5ZjQgMTAwNjQ0Ci0tLSBhL3gudHh0CisrKyBiL3gudHh0CkBAIC0xLDMgKzEsMyBAQAogYQotYgorYwogZAotLSAKMi40Ny4zCgpGcm9tIGRlZiBNb24gU2VwIDE3IDAwOjAwOjAwIDIwMDEKU3ViamVjdDogdHdvCgotLS0KZGlmZiAtLWdpdCBhL3kudHh0IGIveS50eHQKaW5kZXggODNkYjQ4Zi4uYmYyNjlmNCAxMDA2NDQKLS0tIGEveS50eHQKKysrIGIveS50eHQKQEAgLTEsMyArMSwzIEBACiBhCi1iCitjCiBkCi0tIAoyLjQ3LjMK"
+}
+]

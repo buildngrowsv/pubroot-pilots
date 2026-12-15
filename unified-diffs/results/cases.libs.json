@@ -1,0 +1,8723 @@
+{
+"B01": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"i.png",
+"i.png",
+0,
+0,
+true
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/i.png",
+"b/i.png",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"i.png",
+"i.png",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 1: Error while parsing: diff --git a/i.png b/i.png\nindex 83db48f..bf269f4 100644\nBinary files a/i.png and b/i.png differ\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/i.png",
+"b/i.png",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/i.png",
+"b/i.png",
+0,
+0,
+true
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"i.png",
+"i.png",
+0,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"B02": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"i.bin",
+"i.bin",
+0,
+0,
+true
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/i.bin",
+"b/i.bin",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"i.bin",
+"i.bin",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 1: Error while parsing: diff --git a/i.bin b/i.bin\nindex b43761b27df02a0c6c305120d37445368d1ac5e1..f2defb833434974e80a650c17e39a8204691c44d 100644\nGIT binary patch\nliteral 11\nScmZQzWKPP=ODwAVCjbB",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/i.bin",
+"b/i.bin",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/i.bin",
+"b/i.bin",
+0,
+0,
+true
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"i.bin",
+"i.bin",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"B03": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"i.png",
+"i.png",
+0,
+0,
+true
+],
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/i.png",
+"b/i.png",
+0,
+0,
+false
+],
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"i.png",
+"i.png",
+0,
+0,
+false
+],
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/i.png",
+"b/i.png",
+0,
+0,
+false
+],
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/i.png",
+"b/i.png",
+0,
+0,
+true
+],
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"i.png",
+"i.png",
+0,
+0,
+false
+],
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"B04": {
+"go-gitdiff (Go)": {
+"files": [],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+null,
+null,
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 1: Error while parsing: Binary files a/i.png and b/i.png differ\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/i.png",
+"b/i.png",
+0,
+0,
+true
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [],
+"status": "ok"
+}
+},
+"E01": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt\r",
+"x.txt\r",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt\r",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"E02": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"E03": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"E04": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "panic",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"E05": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"E06": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 6: Error while parsing: -a\rb\n+ab\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"E07": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"E08": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"b/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"E09": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"b/caf\\xe9.txt",
+"b/caf\\xe9.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/caf�.txt",
+"b/caf�.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"caf�.txt",
+"caf�.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/caf�.txt",
+"b/caf�.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/caf\\xe9.txt",
+"b/caf\\xe9.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/caf\\xe9.txt",
+"b/caf\\xe9.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/caf�.txt",
+"b/caf�.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"caf\\xe9.txt",
+"caf\\xe9.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"G01": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"",
+"n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"/dev/null",
+"b/n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"/dev/null",
+"n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"/dev/null",
+"b/n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"/dev/null",
+"b/n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"/dev/null",
+"b/n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"/dev/null",
+"b/n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"/dev/null",
+"n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"G02": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+}
+},
+"G03": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"y.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/y.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"y.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 1: Error while parsing: diff --git a/x.txt b/y.txt\nsimilarity index 100%\nrename from x.txt\nrename to y.txt\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/y.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/y.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/y.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"G04": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"G05": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"y.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/y.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"y.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 1: Error while parsing: diff --git a/x.txt b/y.txt\nsimilarity index 100%\ncopy from x.txt\ncopy to y.txt\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/y.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/y.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/y.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"G06": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.sh",
+"x.sh",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.sh",
+"b/x.sh",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.sh",
+"x.sh",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 1: Error while parsing: diff --git a/x.sh b/x.sh\nold mode 100644\nnew mode 100755\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.sh",
+"b/x.sh",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.sh",
+"b/x.sh",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"a/x.sh",
+"b/x.sh",
+0,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"G07": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.sh",
+"x.sh",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.sh",
+"b/x.sh",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.sh",
+"x.sh",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.sh",
+"b/x.sh",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.sh",
+"b/x.sh",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.sh",
+"b/x.sh",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.sh",
+"b/x.sh",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.sh",
+"x.sh",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"G08": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"",
+"e.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/e.txt",
+"b/e.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"/dev/null",
+"e.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 1: Error while parsing: diff --git a/e.txt b/e.txt\nnew file mode 100644\nindex 0000000..e69de29\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"/dev/null",
+"b/e.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"/dev/null",
+"b/e.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"/dev/null",
+"e.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"G09": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"e.txt",
+"",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/e.txt",
+"b/e.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"e.txt",
+"/dev/null",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 1: Error while parsing: diff --git a/e.txt b/e.txt\ndeleted file mode 100644\nindex e69de29..0000000\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/e.txt",
+"/dev/null",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/e.txt",
+"/dev/null",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"e.txt",
+"/dev/null",
+0,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"G10": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"old name.txt",
+"new name.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/old name.txt",
+"b/new name.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"old name.txt",
+"new name.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 1: Error while parsing: diff --git a/old name.txt b/new name.txt\nsimilarity index 100%\nrename from old name.txt\nrename to new name.txt\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/old name.txt",
+"b/new name.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/old name.txt",
+"b/new name.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"b/new",
+"name.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"G11": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"",
+"l",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"/dev/null",
+"b/l",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"/dev/null",
+"l",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"/dev/null",
+"b/l",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"/dev/null",
+"b/l",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"/dev/null",
+"b/l",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"/dev/null",
+"b/l",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"/dev/null",
+"l",
+1,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"G12": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"sub",
+"sub",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/sub",
+"b/sub",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"sub",
+"sub",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/sub",
+"b/sub",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/sub",
+"b/sub",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/sub",
+"b/sub",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/sub",
+"b/sub",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"sub",
+"sub",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"G13": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+}
+},
+"G14": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"",
+"n.txt",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/n.txt",
+"b/n.txt",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"/dev/null",
+"n.txt",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 1: Error while parsing: diff --git a/n.txt b/n.txt\nnew file mode 100644\n@@ -0,0 +1 @@\n+a\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"/dev/null",
+"b/n.txt",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"message": "Unexpected hunk found: @@ -0,0 +1 @@",
+"status": "error"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"a/n.txt",
+"b/n.txt",
+1,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"H01": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"H02": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"H03": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [],
+"message": "Hunk at line 5 has more lines than expected (expected 2 old lines and 2 new lines)",
+"status": "error"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"H04": {
+"go-gitdiff (Go)": {
+"files": [],
+"message": "gitdiff: line 6: fragment header miscounts lines: -1 old, -1 new",
+"status": "error"
+},
+"jsdiff (npm diff)": {
+"files": [],
+"message": "Hunk at line 5 contained invalid line ",
+"status": "error"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [],
+"message": "UnidiffParseError: Hunk is shorter than expected",
+"status": "error"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"H05": {
+"go-gitdiff (Go)": {
+"files": [],
+"message": "gitdiff: line 10: invalid line operation: 'd'",
+"status": "error"
+},
+"jsdiff (npm diff)": {
+"files": [],
+"message": "Hunk at line 5 contained invalid line diff --git a/y.txt b/y.txt",
+"status": "error"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"y.txt",
+"y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [],
+"message": "UnidiffParseError: Hunk diff line expected: diff --git a/y.txt b/y.txt\n",
+"status": "error"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"y.txt",
+"y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"H06": {
+"go-gitdiff (Go)": {
+"files": [],
+"message": "gitdiff: line 5: invalid fragment header",
+"status": "error"
+},
+"jsdiff (npm diff)": {
+"files": [],
+"message": "Hunk at line 5 has more lines than expected (expected 1 old lines and 1 new lines)",
+"status": "error"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 5: Error while parsing: \n a\n-b\n+c\n d\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [],
+"message": "line 5, char 89: bad hunk header: @@ -1,3 +1,3",
+"status": "error"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"H07": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 5: Error while parsing: @@-1,3 +1,3@@\n a\n-b\n+c\n d\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"H08": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"H09": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "panic",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"H10": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "panic",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"H11": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "panic",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"H12": {
+"go-gitdiff (Go)": {
+"files": [],
+"message": "gitdiff: line 9: invalid line operation: '*'",
+"status": "error"
+},
+"jsdiff (npm diff)": {
+"files": [],
+"message": "Hunk at line 5 contained invalid line *d",
+"status": "error"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "panic",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [],
+"message": "UnidiffParseError: Hunk diff line expected: *d\n",
+"status": "error"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"H13": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+}
+},
+"H14": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+}
+},
+"H15": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [],
+"message": "integer overflow on token 4294967295",
+"status": "error"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"H16": {
+"go-gitdiff (Go)": {
+"files": [],
+"message": "gitdiff: line 5: fragment header miscounts lines: +1 old, +0 new",
+"status": "error"
+},
+"jsdiff (npm diff)": {
+"files": [],
+"message": "Hunk at line 5 contained invalid line ",
+"status": "error"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 5: Error while parsing: ,-1 +1,1 @@\n+c\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"H17": {
+"go-gitdiff (Go)": {
+"files": [],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 5: Error while parsing: @@@ -1,1 -1,1 +1,1 @@@\n- a\n -b\n++c\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"--cc",
+"x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"H18": {
+"go-gitdiff (Go)": {
+"files": [],
+"message": "gitdiff: line 8: fragment contains no changes",
+"status": "error"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"H19": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"H20": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "panic",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"H21": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "panic",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N01": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"my file.txt",
+"my file.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/my file.txt",
+"b/my file.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"my file.txt",
+"my file.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/my file.txt",
+"b/my file.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/my file.txt",
+"b/my file.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/my file.txt",
+"b/my file.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/my file.txt",
+"b/my file.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"b/my",
+"file.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N02": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"tést.txt",
+"tést.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/tést.txt",
+"b/tést.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"t\\303\\251st.txt",
+"t\\303\\251st.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"\"a/t\\303\\251st.txt\"",
+"\"b/t\\303\\251st.txt\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/tést.txt",
+"b/tést.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"\"a/t\\303\\251st.txt\"",
+"\"b/t\\303\\251st.txt\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"\"a/t\\303\\251st.txt\"",
+"\"b/t\\303\\251st.txt\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"\"a/t\\303\\251st.txt\"",
+"\"b/t\\303\\251st.txt\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N03": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x\ty",
+"x\ty",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x\ty",
+"b/x\ty",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x\\ty",
+"x\\ty",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x\ty",
+"b/x\ty",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x\ty",
+"b/x\ty",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"\"a/x\\ty\"",
+"\"b/x\\ty\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"\"a/x\\ty\"",
+"\"b/x\\ty\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"\"a/x\\ty\"",
+"\"b/x\\ty\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N04": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"say \"hi\"",
+"say \"hi\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/say \"hi\"",
+"b/say \"hi\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"say \\\"hi\\\"",
+"say \\\"hi\\\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/say \"hi\"",
+"b/say \"hi\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/say \"hi\"",
+"b/say \"hi\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"\"a/say \\\"hi\\\"\"",
+"\"b/say \\\"hi\\\"\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"\"a/say \\\"hi\\\"\"",
+"\"b/say \\\"hi\\\"\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"\"b/say",
+"\\\"hi\\\"\"",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N05": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"té.txt",
+"té.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/té.txt",
+"b/té.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"té.txt",
+"té.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/té.txt",
+"b/té.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/té.txt",
+"b/té.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/té.txt",
+"b/té.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/té.txt",
+"b/té.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"a/té.txt",
+"b/té.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N06": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"x.txt.orig",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt.orig",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"x.txt.orig",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"x.txt.orig",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"x.txt.orig",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"x.txt.orig",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt.orig",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N07": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N08": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"b/src/lib/x.c",
+"b/src/lib/x.c",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/src/lib/x.c",
+"b/src/lib/x.c",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"src/lib/x.c",
+"src/lib/x.c",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/src/lib/x.c",
+"b/src/lib/x.c",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/src/lib/x.c",
+"b/src/lib/x.c",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/src/lib/x.c",
+"b/src/lib/x.c",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/src/lib/x.c",
+"b/src/lib/x.c",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"src/lib/x.c",
+"src/lib/x.c",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N09": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"",
+"b/n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"/dev/null",
+"b/n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"/dev/null",
+"n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"/dev/null",
+"b/n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"/dev/null",
+"b/n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"/dev/null",
+"b/n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"/dev/null",
+"b/n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"/dev/null",
+"n.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"N10": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"a/x.txt",
+"",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"/dev/null",
+0,
+2,
+false
+]
+],
+"status": "ok"
+}
+},
+"N11": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"b/x.txt ",
+"b/x.txt ",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt ",
+"b/x.txt ",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt ",
+"b/x.txt ",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [],
+"message": "parsing time \"2026-01-01\" as \"2006-01-02 15:04:05 -0700\": cannot parse \"\" as \"15\"",
+"status": "error"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt ",
+"b/x.txt ",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt ",
+"b/x.txt ",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"a/x.txt ",
+"b/x.txt ",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N12": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"b/x.txt  ",
+"b/x.txt  ",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt  ",
+"b/x.txt  ",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt  ",
+"b/x.txt  ",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt  ",
+"b/x.txt  ",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N13": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"c/x.txt",
+"w/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"c/x.txt",
+"w/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"c/x.txt",
+"w/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"c/x.txt",
+"w/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"c/x.txt",
+"w/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"c/x.txt",
+"w/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N14": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N15": {
+"go-gitdiff (Go)": {
+"files": [],
+"message": "gitdiff: line 2: patch fragment without file header: @@ -1,3 +1,3 @@",
+"status": "error"
+},
+"jsdiff (npm diff)": {
+"files": [],
+"message": "Missing \"+++ ...\" file header for a/x.txt",
+"status": "error"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+null,
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 2: Error while parsing: @@ -1,3 +1,3 @@\n a\n-b\n+c\n d\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [],
+"message": "line 1, char 11: bad file header",
+"status": "error"
+},
+"unidiff (Python)": {
+"files": [],
+"message": "UnidiffParseError: Unexpected hunk found: @@ -1,3 +1,3 @@\n",
+"status": "error"
+},
+"unidiff (Rust)": {
+"files": [],
+"message": "Unexpected hunk found: @@ -1,3 +1,3 @@",
+"status": "error"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+null,
+null,
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N16": {
+"go-gitdiff (Go)": {
+"files": [],
+"message": "gitdiff: line 3: patch fragment without file header: @@ -1,3 +1,3 @@",
+"status": "error"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 3: Error while parsing: @@ -1,3 +1,3 @@\n a\n-b\n+c\n d\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [],
+"message": "line 2, char 22: bad file header",
+"status": "error"
+},
+"unidiff (Python)": {
+"files": [],
+"message": "UnidiffParseError: Target without source: +++ b/x.txt\n",
+"status": "error"
+},
+"unidiff (Rust)": {
+"files": [],
+"message": "panic",
+"status": "error"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N17": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"other.txt",
+"other.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/other.txt",
+"b/other.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"other.txt",
+"other.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/other.txt",
+"b/other.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/other.txt",
+"b/other.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [],
+"message": "UnidiffParseError: Target without source: +++ b/other.txt\n",
+"status": "error"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/other.txt",
+"b/other.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"N18": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"b\\x.txt",
+"b\\x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a\\x.txt",
+"b\\x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"a\\x.txt",
+"b\\x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a\\x.txt",
+"b\\x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a\\x.txt",
+"b\\x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a\\x.txt",
+"b\\x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a\\x.txt",
+"b\\x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"a\\x.txt",
+"b\\x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"S01": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"S02": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"S03": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"y.txt",
+"y.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"y.txt",
+"y.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"y.txt",
+"y.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"S04": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"b/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"S05": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"b/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"S06": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"b/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"S07": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [],
+"message": "parsing time \"(revision 1)\" as \"2006-01-02 15:04:05 -0700\": cannot parse \"(revision 1)\" as \"2006\"",
+"status": "error"
+},
+"unidiff (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"S08": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"S09": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+2,
+false
+]
+],
+"status": "ok"
+}
+},
+"S10": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"S11": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"b/y.txt",
+"b/y.txt",
+1,
+1,
+false
+],
+[
+"z.txt",
+"z.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+],
+[
+"a/z.txt",
+"b/z.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"y.txt",
+"y.txt",
+1,
+1,
+false
+],
+[
+"z.txt",
+"z.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+],
+[
+"a/z.txt",
+"b/z.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+],
+[
+"a/z.txt",
+"b/z.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+],
+[
+"a/z.txt",
+"b/z.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+],
+[
+"a/z.txt",
+"b/z.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+2,
+false
+],
+[
+"z.txt",
+"z.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"S12": {
+"go-gitdiff (Go)": {
+"files": [],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+null,
+null,
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 1: Error while parsing: ",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [],
+"status": "ok"
+}
+},
+"S13": {
+"go-gitdiff (Go)": {
+"files": [],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 3: Error while parsing: ",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+0,
+false
+]
+],
+"status": "ok"
+}
+},
+"S14": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"S15": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"b/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"b/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"y.txt",
+"y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+2,
+2,
+false
+]
+],
+"status": "ok"
+}
+},
+"S16": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"pkg/x.txt",
+"pkg/x.txt",
+1,
+1,
+false
+],
+[
+"pkg/y.txt",
+"pkg/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"pkg.orig/x.txt",
+"pkg/x.txt",
+1,
+1,
+false
+],
+[
+"pkg.orig/y.txt",
+"pkg/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"pkg.orig/x.txt",
+"pkg/x.txt",
+1,
+1,
+false
+],
+[
+"pkg.orig/y.txt",
+"pkg/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"pkg.orig/x.txt",
+"pkg/x.txt",
+1,
+1,
+false
+],
+[
+"pkg.orig/y.txt",
+"pkg/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"pkg.orig/x.txt",
+"pkg/x.txt",
+1,
+1,
+false
+],
+[
+"pkg.orig/y.txt",
+"pkg/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"pkg.orig/x.txt",
+"pkg/x.txt",
+1,
+1,
+false
+],
+[
+"pkg.orig/y.txt",
+"pkg/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"pkg.orig/x.txt",
+"pkg/x.txt",
+1,
+1,
+false
+],
+[
+"pkg.orig/y.txt",
+"pkg/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"pkg.orig/x.txt",
+"pkg/x.txt",
+1,
+1,
+false
+],
+[
+"pkg.orig/y.txt",
+"pkg/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"T01": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [],
+"message": "Hunk at line 15 has more lines than expected (expected 3 old lines and 3 new lines)",
+"status": "error"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 7: Error while parsing: ---\n x.txt | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)\n\ndiff --git a/x.txt b/x.txt\nindex 83db48f..bf269f4 100644\n--- a/x.txt\n+++ b/x.txt\n@@ -1,3 +1,3 @@\n a\n-b\n+c",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"T02": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"this is prose",
+"so is this",
+0,
+0,
+false
+],
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"this is prose",
+"so is this",
+0,
+0,
+false
+],
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 5: Error while parsing: \ndiff --git a/x.txt b/x.txt\nindex 83db48f..bf269f4 100644\n--- a/x.txt\n+++ b/x.txt\n@@ -1,3 +1,3 @@\n a\n-b\n+c\n d\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"this is prose",
+"so is this",
+0,
+0,
+false
+],
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"this is prose",
+"so is this",
+0,
+0,
+false
+],
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"this is prose",
+"so is this",
+0,
+0,
+false
+],
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"this is prose",
+"so is this",
+0,
+0,
+false
+],
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"T03": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "panic",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"T04": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"y.txt",
+"y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"y.txt",
+"y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"y.txt",
+"y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"T05": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"b/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"T06": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [],
+"message": "Hunk at line 5 has more lines than expected (expected 2 old lines and 1 new lines)",
+"status": "error"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "panic",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+0,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"T07": {
+"go-gitdiff (Go)": {
+"files": [],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [],
+"message": "Missing \"+++ ...\" file header for b/x.txt",
+"status": "error"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"1,3 ----",
+null,
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 3: Error while parsing: ***************\n*** 1,3 ****\n  a\n! b\n  d\n--- 1,3 ----\n  a\n! c\n  d\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [],
+"message": "line 2, char 22: bad file header",
+"status": "error"
+},
+"unidiff (Python)": {
+"files": [],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [],
+"message": "ParseException: Context diff invalid, in hunk #0",
+"status": "error"
+}
+},
+"T08": {
+"go-gitdiff (Go)": {
+"files": [],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+null,
+null,
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 3: Error while parsing: ---\n> c\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+null,
+null,
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+},
+"T09": {
+"go-gitdiff (Go)": {
+"files": [],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [
+[
+null,
+null,
+0,
+0,
+false
+]
+],
+"status": "ok"
+},
+"parse-diff (npm)": {
+"files": [],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 1: Error while parsing: This is not a patch.\n",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [],
+"status": "ok"
+}
+},
+"T10": {
+"go-gitdiff (Go)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"y.txt",
+"y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"jsdiff (npm diff)": {
+"files": [],
+"message": "Hunk at line 9 has more lines than expected (expected 3 old lines and 3 new lines)",
+"status": "error"
+},
+"parse-diff (npm)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"y.txt",
+"y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"patch (Rust)": {
+"files": [],
+"message": "Line 4: Error while parsing: ---\ndiff --git a/x.txt b/x.txt\nindex 83db48f..bf269f4 100644\n--- a/x.txt\n+++ b/x.txt\n@@ -1,3 +1,3 @@\n a\n-b\n+c\n d\n-- \n2.47.3\n\nFrom def Mon Sep 17 00:00:00 2001\nSubject: two",
+"status": "error"
+},
+"sourcegraph go-diff (Go)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+2,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+2,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Python)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"unidiff (Rust)": {
+"files": [
+[
+"a/x.txt",
+"b/x.txt",
+1,
+1,
+false
+],
+[
+"a/y.txt",
+"b/y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+},
+"whatthepatch (Python)": {
+"files": [
+[
+"x.txt",
+"x.txt",
+1,
+1,
+false
+],
+[
+"y.txt",
+"y.txt",
+1,
+1,
+false
+]
+],
+"status": "ok"
+}
+}
+}

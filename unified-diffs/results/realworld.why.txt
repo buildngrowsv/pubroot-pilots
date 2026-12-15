@@ -1,0 +1,31 @@
+400 patches. git apply: ok 399, reject: error: corrupt patch 1
+files per patch (5 = 5 or more): 0: 1, 1: 282, 2: 63, 3: 16, 4: 14, 5: 24
+features: CRLF 9; Index: lines 55; diffstat 128; e-mail signature 13; extended git headers 12; git headers 129; no hunk header 1; no-newline marker 12; not UTF-8 2; plain headers 271; several files 117; text before the first header 337; timestamps or tab in ---/+++ line 17
+
+jsdiff (npm diff): deviates on 13 patches (R 13)
+  error kinds: Hunk at line N has more lines than expected (expected N old lines and N new line (13)
+  features in them: diffstat 12/128; e-mail signature 13/13; git headers 12/129; plain headers 1/271; several files 1/117; text before the first header 13/337
+
+parse-diff (npm): deviates on 1 patches (L 1)
+  features in them: plain headers 1/271; several files 1/117; text before the first header 1/337
+
+patch (Rust): deviates on 182 patches (L 1, R 179, W 2)
+  difference kinds: counts 2
+  error kinds: Line N: Error while parsing (168); panic (11)
+  features in them: CRLF 3/9; Index: lines 11/55; diffstat 128/128; e-mail signature 13/13; extended git headers 11/12; git headers 116/129; no hunk header 1/1; no-newline marker 10/12; not UTF-8 2/2; plain headers 66/271; several files 49/117; text before the first header 181/337; timestamps or tab in ---/+++ line 8/17
+
+sourcegraph go-diff (Go): deviates on 15 patches (L 1, W 14)
+  difference kinds: counts 13, path 1
+  features in them: diffstat 12/128; e-mail signature 13/13; extended git headers 1/12; git headers 13/129; no hunk header 1/1; plain headers 2/271; several files 2/117; text before the first header 15/337
+
+unidiff (Python): deviates on 1 patches (R 1)
+  error kinds: UnidiffParseError: Target without source (1)
+  features in them: git headers 1/129; text before the first header 1/337
+
+unidiff (Rust): deviates on 2 patches (L 1, W 1)
+  difference kinds: missing file 1
+  features in them: extended git headers 1/12; git headers 1/129; no hunk header 1/1; plain headers 1/271; several files 1/117; text before the first header 2/337
+
+whatthepatch (Python): deviates on 70 patches (L 1, W 69)
+  difference kinds: counts 69, missing file 69
+  features in them: CRLF 5/9; Index: lines 1/55; diffstat 3/128; git headers 1/129; no-newline marker 5/12; plain headers 69/271; several files 70/117; text before the first header 61/337

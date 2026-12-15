@@ -1,0 +1,1 @@
+{ "name": "unified-diffs-js", "private": true, "type": "module", "dependencies": { "parse-diff": "0.14.0", "diff": "9.0.0" } }

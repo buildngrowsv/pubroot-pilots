@@ -1,0 +1,9 @@
+[package]
+name = "ud_rs"
+version = "0.1.0"
+edition = "2021"
+publish = false
+[dependencies]
+patch = "=0.7.0"
+unidiff = "=0.4.1"
+serde_json = "1"

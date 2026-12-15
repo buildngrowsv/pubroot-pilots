@@ -1,0 +1,10 @@
+git 2.47.3 (git apply --numstat -z, --summary)
+unidiff 1.0.1
+whatthepatch 1.0.7
+parse-diff (npm) 0.14.0
+diff (npm, jsdiff) 9.0.0
+github.com/bluekeyes/go-gitdiff v0.9.0
+github.com/sourcegraph/go-diff v0.11.0
+patch (Rust) 0.7.0
+unidiff (Rust) 0.4.1
+go1.27.3, node v24.22.3, toolchain 1.88.0, python 3.13.5

@@ -1,0 +1,3256 @@
+{
+ "agree": {
+  "go-gitdiff (Go)": 89,
+  "jsdiff (npm diff)": 74,
+  "parse-diff (npm)": 72,
+  "patch (Rust)": 57,
+  "sourcegraph go-diff (Go)": 73,
+  "unidiff (Python)": 78,
+  "unidiff (Rust)": 67,
+  "whatthepatch (Python)": 67
+ },
+ "cases": 92,
+ "cases_with_any_deviation": 53,
+ "deviations": [
+  {
+   "desc": "Index: line (svn style)",
+   "dev": {
+    "sourcegraph go-diff (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "parsing time … as …: cannot parse … as …",
+     "message": "parsing time \"(revision 1)\" as \"2006-01-02 15:04:05 -0700\": cannot parse \"(revision 1)\" as \"2006\"",
+     "status": "error"
+    }
+   },
+   "group": "S",
+   "id": "S07",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "three files, middle one plain",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       2,
+       2,
+       false
+      ],
+      [
+       "z.txt",
+       "z.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S11",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     1
+    ],
+    [
+     "y.txt",
+     1,
+     1
+    ],
+    [
+     "z.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "empty input",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       null,
+       null,
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 1: Error while parsing: ",
+     "status": "error"
+    }
+   },
+   "group": "S",
+   "id": "S12",
+   "ref": "error: No valid patches in input (allow with \"--allow-empty\")",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "headers without hunks",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "parse-diff (npm)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 3: Error while parsing: ",
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Python)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S13",
+   "ref": "error: No valid patches in input (allow with \"--allow-empty\")",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "two plain files, no line between them",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       2,
+       2,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S15",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     1
+    ],
+    [
+     "y.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "hunk has more lines than its header",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": "Hunk at line 5 has more lines than expected (expected 2 old lines and 2 new lines)",
+     "status": "error"
+    }
+   },
+   "group": "H",
+   "id": "H03",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "hunk has fewer lines than its header",
+   "dev": {
+    "parse-diff (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H04",
+   "ref": "error: corrupt patch at line 10",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "fewer lines, then the next file",
+   "dev": {
+    "parse-diff (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ],
+      [
+       "y.txt",
+       "y.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ],
+      [
+       "a/y.txt",
+       "b/y.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ],
+      [
+       "a/y.txt",
+       "b/y.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ],
+      [
+       "a/y.txt",
+       "b/y.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ],
+      [
+       "y.txt",
+       "y.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H05",
+   "ref": "error: corrupt patch at line 10",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "malformed hunk header",
+   "dev": {
+    "parse-diff (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H06",
+   "ref": "error: corrupt patch at line 5",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "hunk header without spaces",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 5: Error while parsing: @@-1,3 +1,3@@\n a\n-b\n+c\n d\n",
+     "status": "error"
+    }
+   },
+   "group": "H",
+   "id": "H07",
+   "ref": [
+    [
+     "x.txt",
+     0,
+     0
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "deleted line starting with --",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "panic",
+     "message": "panic",
+     "status": "error"
+    }
+   },
+   "group": "H",
+   "id": "H09",
+   "ref": [
+    [
+     "x.txt",
+     0,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "added line starting with ++",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "panic",
+     "message": "panic",
+     "status": "error"
+    }
+   },
+   "group": "H",
+   "id": "H10",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     0
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "deleted '-- ' line as last line of the hunk",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "panic",
+     "message": "panic",
+     "status": "error"
+    }
+   },
+   "group": "H",
+   "id": "H11",
+   "ref": [
+    [
+     "x.txt",
+     0,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "line with unknown prefix inside a hunk",
+   "dev": {
+    "parse-diff (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H12",
+   "ref": "error: corrupt patch at line 9",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "large line numbers",
+   "dev": {
+    "sourcegraph go-diff (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "integer overflow on token N",
+     "message": "integer overflow on token 4294967295",
+     "status": "error"
+    }
+   },
+   "group": "H",
+   "id": "H15",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "negative-looking count",
+   "dev": {
+    "parse-diff (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H16",
+   "ref": "error: corrupt patch at line 5",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "@@@ combined-diff hunk header",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "parse-diff (npm)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 5: Error while parsing: @@@ -1,1 -1,1 +1,1 @@@\n- a\n -b\n++c\n",
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Python)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "--cc",
+       "x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H17",
+   "ref": "error: No valid patches in input (allow with \"--allow-empty\")",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "hunk with only context",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "parse-diff (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H18",
+   "ref": "error: corrupt patch at line 8",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "no newline at end of file marker",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "panic",
+     "message": "panic",
+     "status": "error"
+    }
+   },
+   "group": "H",
+   "id": "H20",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "localized no-newline marker",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "panic",
+     "message": "panic",
+     "status": "error"
+    }
+   },
+   "group": "H",
+   "id": "H21",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "path with a space",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "b/my",
+       "file.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "N",
+   "id": "N01",
+   "ref": [
+    [
+     "my file.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "quoted path with octal UTF-8",
+   "dev": {
+    "parse-diff (npm)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "t\\303\\251st.txt",
+       "t\\303\\251st.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "\"a/t\\303\\251st.txt\"",
+       "\"b/t\\303\\251st.txt\"",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Python)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "\"a/t\\303\\251st.txt\"",
+       "\"b/t\\303\\251st.txt\"",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "\"a/t\\303\\251st.txt\"",
+       "\"b/t\\303\\251st.txt\"",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "\"a/t\\303\\251st.txt\"",
+       "\"b/t\\303\\251st.txt\"",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "N",
+   "id": "N02",
+   "ref": [
+    [
+     "tést.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "quoted path with tab escape",
+   "dev": {
+    "parse-diff (npm)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "x\\ty",
+       "x\\ty",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Python)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "\"a/x\\ty\"",
+       "\"b/x\\ty\"",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "\"a/x\\ty\"",
+       "\"b/x\\ty\"",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "\"a/x\\ty\"",
+       "\"b/x\\ty\"",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "N",
+   "id": "N03",
+   "ref": [
+    [
+     "x\ty",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "quoted path with escaped quote",
+   "dev": {
+    "parse-diff (npm)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "say \\\"hi\\\"",
+       "say \\\"hi\\\"",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Python)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "\"a/say \\\"hi\\\"\"",
+       "\"b/say \\\"hi\\\"\"",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "\"a/say \\\"hi\\\"\"",
+       "\"b/say \\\"hi\\\"\"",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "\"b/say",
+       "\\\"hi\\\"\"",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "N",
+   "id": "N04",
+   "ref": [
+    [
+     "say \"hi\"",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "path ending in space before tab timestamp",
+   "dev": {
+    "parse-diff (npm)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "parsing time … as …: cannot parse … as …",
+     "message": "parsing time \"2026-01-01\" as \"2006-01-02 15:04:05 -0700\": cannot parse \"\" as \"15\"",
+     "status": "error"
+    }
+   },
+   "group": "N",
+   "id": "N11",
+   "ref": [
+    [
+     "x.txt ",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "path with trailing spaces, no timestamp",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "parse-diff (npm)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "N",
+   "id": "N12",
+   "ref": [
+    [
+     "x.txt  ",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "--no-prefix git diff",
+   "dev": {
+    "go-gitdiff (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "parse-diff (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "N",
+   "id": "N14",
+   "ref": "error: git diff header lacks filename information when removing 1 leading pathname component (line 4)",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "--- line without +++",
+   "dev": {
+    "parse-diff (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       null,
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       null,
+       null,
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "N",
+   "id": "N15",
+   "ref": "error: patch fragment without header at line 2: @@ -1,3 +1,3 @@",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "headers in reverse order",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "parse-diff (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "N",
+   "id": "N16",
+   "ref": "error: patch fragment without header at line 3: @@ -1,3 +1,3 @@",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "diff --git name differs from ---/+++",
+   "dev": {
+    "unidiff (Python)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "UnidiffParseError: Target without source",
+     "message": "UnidiffParseError: Target without source: +++ b/other.txt\n",
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "N",
+   "id": "N17",
+   "ref": [
+    [
+     "other.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "pure rename",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 1: Error while parsing: diff --git a/x.txt b/y.txt\nsimilarity index 100%\nrename from x.txt\nrename to y.txt\n",
+     "status": "error"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "missing file"
+     ],
+     "cls": "W",
+     "got": [],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "G",
+   "id": "G03",
+   "ref": [
+    [
+     "y.txt",
+     0,
+     0
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "copy",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 1: Error while parsing: diff --git a/x.txt b/y.txt\nsimilarity index 100%\ncopy from x.txt\ncopy to y.txt\n",
+     "status": "error"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "missing file"
+     ],
+     "cls": "W",
+     "got": [],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "G",
+   "id": "G05",
+   "ref": [
+    [
+     "y.txt",
+     0,
+     0
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "mode change only",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 1: Error while parsing: diff --git a/x.sh b/x.sh\nold mode 100644\nnew mode 100755\n",
+     "status": "error"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "missing file"
+     ],
+     "cls": "W",
+     "got": [],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "G",
+   "id": "G06",
+   "ref": [
+    [
+     "x.sh",
+     0,
+     0
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "empty new file",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 1: Error while parsing: diff --git a/e.txt b/e.txt\nnew file mode 100644\nindex 0000000..e69de29\n",
+     "status": "error"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "missing file"
+     ],
+     "cls": "W",
+     "got": [],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "G",
+   "id": "G08",
+   "ref": [
+    [
+     "e.txt",
+     0,
+     0
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "empty file deleted",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 1: Error while parsing: diff --git a/e.txt b/e.txt\ndeleted file mode 100644\nindex e69de29..0000000\n",
+     "status": "error"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "missing file"
+     ],
+     "cls": "W",
+     "got": [],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "G",
+   "id": "G09",
+   "ref": [
+    [
+     "e.txt",
+     0,
+     0
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "rename with spaces in names",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 1: Error while parsing: diff --git a/old name.txt b/new name.txt\nsimilarity index 100%\nrename from old name.txt\nrename to new name.txt\n",
+     "status": "error"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "missing file"
+     ],
+     "cls": "W",
+     "got": [],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "b/new",
+       "name.txt",
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "G",
+   "id": "G10",
+   "ref": [
+    [
+     "new name.txt",
+     0,
+     0
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "new file without ---/+++ but with hunk",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 1: Error while parsing: diff --git a/n.txt b/n.txt\nnew file mode 100644\n@@ -0,0 +1 @@\n+a\n",
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "missing file"
+     ],
+     "cls": "W",
+     "got": [],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Unexpected hunk found: @@ -N,N +N @@",
+     "message": "Unexpected hunk found: @@ -0,0 +1 @@",
+     "status": "error"
+    }
+   },
+   "group": "G",
+   "id": "G14",
+   "ref": [
+    [
+     "n.txt",
+     1,
+     0
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "Binary files differ line",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 1: Error while parsing: diff --git a/i.png b/i.png\nindex 83db48f..bf269f4 100644\nBinary files a/i.png and b/i.png differ\n",
+     "status": "error"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "missing file"
+     ],
+     "cls": "W",
+     "got": [],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "B",
+   "id": "B01",
+   "ref": [
+    [
+     "i.png",
+     "-",
+     "-"
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "GIT binary patch literal",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 1: Error while parsing: diff --git a/i.bin b/i.bin\nindex b43761b27df02a0c6c305120d37445368d1ac5e1..f2defb833434974e80a650c17e39a8204691c44d 100644\nGIT binary patch\nliteral 11\nScmZQzWKPP=ODwAVCjbB",
+     "status": "error"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "missing file"
+     ],
+     "cls": "W",
+     "got": [],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "i.bin",
+       "i.bin",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "B",
+   "id": "B02",
+   "ref": [
+    [
+     "i.bin",
+     "-",
+     "-"
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "binary then text file",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [
+      "missing file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "missing file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "B",
+   "id": "B03",
+   "ref": [
+    [
+     "i.png",
+     "-",
+     "-"
+    ],
+    [
+     "x.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "plain Binary files line",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       null,
+       null,
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 1: Error while parsing: Binary files a/i.png and b/i.png differ\n",
+     "status": "error"
+    },
+    "unidiff (Python)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/i.png",
+       "b/i.png",
+       0,
+       0,
+       true
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "B",
+   "id": "B04",
+   "ref": "error: No valid patches in input (allow with \"--allow-empty\")",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "CRLF line ends throughout",
+   "dev": {
+    "go-gitdiff (Go)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "x.txt\r",
+       "x.txt\r",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Python)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt\r",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E01",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "no newline at end of input",
+   "dev": {
+    "go-gitdiff (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "parse-diff (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E04",
+   "ref": "error: corrupt patch at line 9",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "CR alone inside a line",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 6: Error while parsing: -a\rb\n+ab\n",
+     "status": "error"
+    }
+   },
+   "group": "E",
+   "id": "E06",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "Latin-1 byte in path",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/caf�.txt",
+       "b/caf�.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "parse-diff (npm)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "caf�.txt",
+       "caf�.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/caf�.txt",
+       "b/caf�.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/caf�.txt",
+       "b/caf�.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E09",
+   "ref": [
+    [
+     "caf\\xe9.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "git format-patch e-mail",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": "Hunk at line 15 has more lines than expected (expected 3 old lines and 3 new lines)",
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 7: Error while parsing: ---\n x.txt | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)\n\ndiff --git a/x.txt b/x.txt\nindex 83db48f..bf269f4 100644\n--- a/x.txt\n+++ b/x.txt\n@@ -1,3 +1,3 @@\n a\n-b\n+c",
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       2,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "T",
+   "id": "T01",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "commit message containing a diff-like line",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "this is prose",
+       "so is this",
+       0,
+       0,
+       false
+      ],
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "parse-diff (npm)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "this is prose",
+       "so is this",
+       0,
+       0,
+       false
+      ],
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 5: Error while parsing: \ndiff --git a/x.txt b/x.txt\nindex 83db48f..bf269f4 100644\n--- a/x.txt\n+++ b/x.txt\n@@ -1,3 +1,3 @@\n a\n-b\n+c\n d\n",
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "this is prose",
+       "so is this",
+       0,
+       0,
+       false
+      ],
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Python)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "this is prose",
+       "so is this",
+       0,
+       0,
+       false
+      ],
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "this is prose",
+       "so is this",
+       0,
+       0,
+       false
+      ],
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "this is prose",
+       "so is this",
+       0,
+       0,
+       false
+      ],
+      [
+       "x.txt",
+       "x.txt",
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "T",
+   "id": "T02",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "trailing garbage after the last hunk",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "panic",
+     "message": "panic",
+     "status": "error"
+    }
+   },
+   "group": "T",
+   "id": "T03",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "email signature directly after hunk",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": "Hunk at line 5 has more lines than expected (expected 2 old lines and 1 new lines)",
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "panic",
+     "message": "panic",
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       0,
+       2,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "T",
+   "id": "T06",
+   "ref": [
+    [
+     "x.txt",
+     0,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  },
+  {
+   "desc": "context diff format",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Missing … file header for b/x.txt",
+     "message": "Missing \"+++ ...\" file header for b/x.txt",
+     "status": "error"
+    },
+    "parse-diff (npm)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "1,3 ----",
+       null,
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 3: Error while parsing: ***************\n*** 1,3 ****\n  a\n! b\n  d\n--- 1,3 ----\n  a\n! c\n  d\n",
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "line N, char N: bad file header",
+     "message": "line 2, char 22: bad file header",
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "ParseException: Context diff invalid, in hunk #N",
+     "message": "ParseException: Context diff invalid, in hunk #0",
+     "status": "error"
+    }
+   },
+   "group": "T",
+   "id": "T07",
+   "ref": "error: No valid patches in input (allow with \"--allow-empty\")",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "ed-style diff",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       null,
+       null,
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 3: Error while parsing: ---\n> c\n",
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       null,
+       null,
+       1,
+       1,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "T",
+   "id": "T08",
+   "ref": "error: No valid patches in input (allow with \"--allow-empty\")",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "only prose",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [
+      "extra file"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       null,
+       null,
+       0,
+       0,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 1: Error while parsing: This is not a patch.\n",
+     "status": "error"
+    }
+   },
+   "group": "T",
+   "id": "T09",
+   "ref": "error: No valid patches in input (allow with \"--allow-empty\")",
+   "ref_status": "reject"
+  },
+  {
+   "desc": "two git patches concatenated with mbox separator",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": "Hunk at line 9 has more lines than expected (expected 3 old lines and 3 new lines)",
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "kind": "Line N: Error while parsing",
+     "message": "Line 4: Error while parsing: ---\ndiff --git a/x.txt b/x.txt\nindex 83db48f..bf269f4 100644\n--- a/x.txt\n+++ b/x.txt\n@@ -1,3 +1,3 @@\n a\n-b\n+c\n d\n-- \n2.47.3\n\nFrom def Mon Sep 17 00:00:00 2001\nSubject: two",
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": [
+      [
+       "a/x.txt",
+       "b/x.txt",
+       1,
+       2,
+       false
+      ],
+      [
+       "a/y.txt",
+       "b/y.txt",
+       1,
+       2,
+       false
+      ]
+     ],
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "T",
+   "id": "T10",
+   "ref": [
+    [
+     "x.txt",
+     1,
+     1
+    ],
+    [
+     "y.txt",
+     1,
+     1
+    ]
+   ],
+   "ref_status": "ok"
+  }
+ ],
+ "per_group": {
+  "B": {
+   "cases": 4,
+   "go-gitdiff (Go)": 4,
+   "jsdiff (npm diff)": 3,
+   "parse-diff (npm)": 4,
+   "sourcegraph go-diff (Go)": 4,
+   "unidiff (Python)": 3,
+   "unidiff (Rust)": 1,
+   "whatthepatch (Python)": 3
+  },
+  "E": {
+   "cases": 9,
+   "go-gitdiff (Go)": 7,
+   "jsdiff (npm diff)": 7,
+   "parse-diff (npm)": 7,
+   "patch (Rust)": 7,
+   "sourcegraph go-diff (Go)": 8,
+   "unidiff (Python)": 7,
+   "unidiff (Rust)": 7,
+   "whatthepatch (Python)": 8
+  },
+  "G": {
+   "cases": 14,
+   "go-gitdiff (Go)": 14,
+   "jsdiff (npm diff)": 14,
+   "parse-diff (npm)": 14,
+   "patch (Rust)": 7,
+   "sourcegraph go-diff (Go)": 13,
+   "unidiff (Python)": 14,
+   "unidiff (Rust)": 7,
+   "whatthepatch (Python)": 13
+  },
+  "H": {
+   "cases": 21,
+   "go-gitdiff (Go)": 21,
+   "jsdiff (npm diff)": 18,
+   "parse-diff (npm)": 14,
+   "patch (Rust)": 11,
+   "sourcegraph go-diff (Go)": 14,
+   "unidiff (Python)": 17,
+   "unidiff (Rust)": 14,
+   "whatthepatch (Python)": 14
+  },
+  "N": {
+   "cases": 18,
+   "go-gitdiff (Go)": 17,
+   "jsdiff (npm diff)": 15,
+   "parse-diff (npm)": 10,
+   "patch (Rust)": 16,
+   "sourcegraph go-diff (Go)": 15,
+   "unidiff (Python)": 13,
+   "unidiff (Rust)": 14,
+   "whatthepatch (Python)": 9
+  },
+  "S": {
+   "cases": 16,
+   "go-gitdiff (Go)": 16,
+   "jsdiff (npm diff)": 14,
+   "parse-diff (npm)": 15,
+   "patch (Rust)": 14,
+   "sourcegraph go-diff (Go)": 14,
+   "unidiff (Python)": 15,
+   "unidiff (Rust)": 15,
+   "whatthepatch (Python)": 13
+  },
+  "T": {
+   "cases": 10,
+   "go-gitdiff (Go)": 10,
+   "jsdiff (npm diff)": 3,
+   "parse-diff (npm)": 8,
+   "patch (Rust)": 2,
+   "sourcegraph go-diff (Go)": 5,
+   "unidiff (Python)": 9,
+   "unidiff (Rust)": 9,
+   "whatthepatch (Python)": 7
+  }
+ },
+ "reference_outcomes": {
+  "ok": 75,
+  "reject: error: No valid patches in input": 7,
+  "reject: error: corrupt patch": 7,
+  "reject: error: git diff header lacks filename information when removing 1 leading pathname component": 1,
+  "reject: error: patch fragment without header": 2
+ },
+ "tally": {
+  "go-gitdiff (Go)": {
+   "A": 81,
+   "B": 8,
+   "L": 2,
+   "W": 1
+  },
+  "jsdiff (npm diff)": {
+   "A": 68,
+   "B": 6,
+   "L": 4,
+   "R": 5,
+   "W": 9
+  },
+  "parse-diff (npm)": {
+   "A": 72,
+   "L": 10,
+   "W": 10
+  },
+  "patch (Rust)": {
+   "A": 51,
+   "B": 6,
+   "L": 4,
+   "R": 28,
+   "W": 3
+  },
+  "sourcegraph go-diff (Go)": {
+   "A": 70,
+   "B": 3,
+   "L": 7,
+   "R": 4,
+   "W": 8
+  },
+  "unidiff (Python)": {
+   "A": 73,
+   "B": 5,
+   "L": 5,
+   "R": 1,
+   "W": 8
+  },
+  "unidiff (Rust)": {
+   "A": 65,
+   "B": 2,
+   "L": 8,
+   "R": 1,
+   "W": 16
+  },
+  "whatthepatch (Python)": {
+   "A": 67,
+   "L": 10,
+   "R": 1,
+   "W": 14
+  }
+ }
+}

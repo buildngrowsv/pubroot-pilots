@@ -1,0 +1,4711 @@
+{
+ "agree": {
+  "go-gitdiff (Go)": 400,
+  "jsdiff (npm diff)": 387,
+  "parse-diff (npm)": 399,
+  "patch (Rust)": 218,
+  "sourcegraph go-diff (Go)": 385,
+  "unidiff (Python)": 399,
+  "unidiff (Rust)": 398,
+  "whatthepatch (Python)": 330
+ },
+ "cases": 400,
+ "cases_with_any_deviation": 236,
+ "deviations": [
+  {
+   "desc": "0.6.0-1 debian/patches/0001-default-editor.diff",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "hut",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.58.0a-6 debian/patches/0003-Export-jsoncpp-link.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "cppdap",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.2.7.3-1 debian/patches/02_implicit_declaration.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ruby-rdiscount",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0+ds1-4 debian/patches/generate_1.5_code",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "librelaxng-datatype-java",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.7.7-3.1 debian/patches/force-perl-directories.diff",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "taktuk",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "208-1 debian/patches/1001_un-embed_gsettings_schema.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "sugar-browse-activity",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.63-2 debian/patches/autopkgtests.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "libapache-asp-perl",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4.5.1-2 debian/patches/debian-changes",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "debmake",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.3.0-2 debian/patches/0002-testing-of-ira_equinox.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "supernovas",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.8-6 debian/patches/ftbfs-armhf.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "chess.app",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.2.3-7 debian/patches/spelling.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "r-cran-diagnosismed",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.33-4 debian/patches/fix-perl-deprecation.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ceni",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.5-1 debian/patches/makefile_add_flags.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "letterize",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.1-5 debian/patches/disable_hdfs_provider.diff",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "commons-vfs",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.99-9 debian/patches/0006-Bring-back-libbarcode.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "barcode",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0.23-4 debian/patches/Makefile.diff",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "panic",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "erlang-p1-eimp",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "5.3.28+dfsg2-9 debian/patches/014-implicit-int.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "db5.3",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4:5.0.1-3 debian/patches/upstream_Fix-formatTime-in-non-decimal-mode-on-32bit-archs.patch",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": null,
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "ktimetracker",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2025.1-3 debian/patches/Update-to-ashpd-0.11.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "amberol",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "6.0.3-1 debian/patches/0001-Call-Dynlink.allow_unsafe_modules-true-in-ppx_derivi.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ppx-deriving",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.0.9-11 debian/patches/0003-Fix-hyphen-as-minus-bugs-in-the-min12xxw-manpage.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "min12xxw",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.5.4-2 debian/patches/fix-appstream-metainfo.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "fonts-lohit-taml-classical",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.1.2+ds-1 debian/patches/default-config-fvwm3.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "fvwm3",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.4.4-4 debian/patches/925fd6659fb7448ec96585bbf448c2e970b5ff04.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "udevil",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.1.0-2 debian/patches/Prevent-Unsupported-machine-type-on-release-archs.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "pmbootstrap",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.05-2 debian/patches/03-fix-gcc13-warnings.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "welcome2l",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.0.6-13 debian/patches/0004-fix-uninitialised-variable-in-RISCiX-partition-reade.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "acorn-fdisk",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.0~git20170512.60b6156-1 debian/patches/0001-blake2b-reference",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "golang-github-nebulouslabs-fastrand",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.3.0+~1.2.11-2 debian/patches/use-system-libs.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "panic",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "node-component-emitter",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4.3.5-1+deb13u3 debian/patches/CVE-2026-10650.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libwebsockets",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "6.0.1-2 debian/patches/0005-Suppress-failures-on-sphinx-warnings.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "sasview",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.6.20-1.3 debian/patches/90_gtkmeter_truncated_pointer.diff",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "kluppe",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.3.0-5 debian/patches/debian-changes-0.2.0-1.1",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "td2planet",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.12.0-3 debian/patches/0002-Increase-test-timeout.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "python-lsp-server",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.0~20240729.0-4 debian/patches/0001-fake-coverage-pkg.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "golang-gvisor-gvisor",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.91.2-2 debian/patches/fix-appstream-metadata.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "fonts-lohit-orya",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.6-10 debian/patches/e1fc6f2965b871877bdfeb6e0f31575a1053c49d.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "mdp",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "5.116.0-1 debian/patches/cross.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "sonnet",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4.0.4-1 debian/patches/0003-Temporary-disable-test-which-depend-on-gecode.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ruby-solve",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.4.1-1 debian/patches/01_drop-include-sysctl.h.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "xfce4-netload-plugin",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.5.0+dfsg-3.1 debian/patches/spelling.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "libjogl2-java",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.4.0-1 debian/patches/0001-Remove-src-build-artifacts-from-nsfConfig.sh.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "nsf",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "6.3.5-1 debian/patches/Fix-spelling-error-in-hcxpsktool.c.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "hcxtools",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.8.1-1 debian/patches/disable_some_tests.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ruby-enumerize",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0.1-3 debian/patches/0001-Fix-timestamp-usage-with-new-Linux-struct-input_even.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "python-uinput",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "20190227.1-2 debian/patches/fix_url_to_icao_stations.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "metar",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.1.0-4 debian/patches/0001-fix_ppc_build.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "golang-github-pkg-term",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.9.1+dfsg-1 debian/patches/updatecheck.diff",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "jamulus",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.6.9-11 debian/patches/debian-changes",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "fwanalog",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2:1.2.1-3 debian/patches/system-fonts.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "widelands",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.8.0-1 debian/patches/0001-Install-the-zsh-completion-into-usr-share-zsh-vendor.patch",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": null,
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "swayidle",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.5.0-1 debian/patches/Add-yaml-resource-files-to-package.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "asdf-transform-schemas",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.9.17-1 debian/patches/0002-fix-typos.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "x11vnc",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1:6-14 debian/patches/0011-nostrip.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "9base",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.011-1 debian/patches/01_access_check_use_filetest_access.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "libmail-box-perl",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.6.0-3 debian/patches/0001-Activate-NO_DEFAULT_PATH-in-find_file-again.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ros-genmsg",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.37-1 debian/patches/32-bit-strlen-warning.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libxs-parse-sublike-perl",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.0~git20230121.c1716e8-2 debian/patches/auto-gitignore",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "golang-github-containers-libtrust",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "7.0+dfsg-1 debian/patches/0003-Use-file-operation-used-on-x86-for-ARCH_UNKNOWN.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "skiboot",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.7.0-7 debian/patches/rcgen-0.13.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "rust-parsec-tool",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4.0-1 debian/patches/no-env-perl",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "pgcluu",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.37.1.1-1 debian/patches/fix-shell-in-fakeroot",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "fakeroot",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.2.1+ds-2 debian/patches/relax-jpeg-xl.diff",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "glycin",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.2.2-6 debian/patches/cmake_libzip_zipconf_path.diff",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "ebook-tools",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.8.1-1 debian/patches/0002-gemspec-correct-load-info-in-autopkgtest-environment.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "racc",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.3.2+git20170905.1.4441ae5-7 debian/patches/fix_ftbfs_ppc64le.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "pd-xsample",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.3-11 debian/patches/10_avoid_direct_changes.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "hashalot",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.12.6-1 debian/patches/0002-drop-spec-constraint-on-ffi.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ruby-train",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.11.9+dfsg-4 debian/patches/generate_1_6_classes.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "libreflectasm-java",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.4.2-1 debian/patches/0007-added-simple_demo-uses-JUST-the-core-apriltag-functi.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "apriltag",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.2.4-2 debian/patches/0001-remove-README-badges.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "tilt-ble",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0.2-1 debian/patches/0003-Add-support-to-Minitest-5.22.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ruby-model-tokenizer",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.91-2 debian/patches/cty-dat-size.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "xdx",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.8~git20211027.5741b8f-9+deb13u1 debian/patches/1001_php8.2-deprecations.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "gosa-plugins-systems",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "202210.2.13.466+dfsg-8.2 debian/patches/0011-module_loader.cpp-Change-modules-path-to-multiarch.patch",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": null,
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "xrt",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.3.1-1 debian/patches/Fix-failing-test-150_tag_config_invalid_tags-on-big-.patch",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": null,
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "boxes",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.7.3-1 debian/patches/skip_test.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "junos-eznc",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.9.2-3.2 debian/patches/CVE-2025-49133.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libtpms",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.50.2+dfsg-1 debian/patches/hdf5-1.14.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "r-bioc-rhdf5",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.12.3-3 debian/patches/ignore-warning-raised-when-importing-setutools-command-develop.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "jupyter-packaging",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.4-4 debian/patches/01-fix-incompatible-pointer-type-errors.patch",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": null,
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "panic",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "wmtime",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.16-5 debian/patches/1003_mbim-fetch-MBIM-version-on-init.patch",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": null,
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "ofono",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.15.0+dfsg-2 debian/patches/0003-Use-newly-build-libs-when-testing.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "pcl",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.2.0-1 debian/patches/0003-Use-tempfile-module-to-create-output-file-in-tests.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "python-crontab",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.2.2-1.2 debian/patches/fix-readme-dir.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ufo2otf",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.4.0-2 debian/patches/01-manpage_fix.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "qmidiroute",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2:1.2.4-16 debian/patches/spelling.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libquicktime",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.9.2-2.2 debian/patches/taglib-2.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ncmpcpp",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.4.0-2 debian/patches/Add-libportal-gtk3-dependency.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "gcolor3",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.1.0-1 debian/patches/0001-Clear-executable-bit-on-data-fonts-pf.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "path"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "ruby-prawn-icon",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.20.1+ds1-2 debian/patches/0002-hardcode-versions.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "pdm",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.0~git20190317.9f44e2d+dfsg1-4.1 debian/patches/0002-golang-github-jacobsa-crypto-add-loong64-support.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "golang-github-jacobsa-crypto",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.2.0.20210109+dfsg1-3 debian/patches/no-gplv2-v3-mix.diff",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "polyphone",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1:3.1.2+dfsg-5 debian/patches/13_fix_segfault.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "splint",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1:2.2+10~g7ed88a0-6.1 debian/patches/0006-Refer-to-manpages-and-locations-provided-by-Debian.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "nullmailer",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.47-1 debian/patches/autopkgtest.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "libparse-pmfile-perl",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4.1.0-2 debian/patches/Remove-dependency-on-sphinx-asdf.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "python-asdf",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.0~git20240428.effa1dc-2 debian/patches/pass-build-flags.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "drat-trim",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.12.2-1 debian/patches/disable-scripteval-test.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "python-bitcoinlib",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "5.17.6+dfsg-2 debian/patches/enable-activemq-jdbc-store-module.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "activemq",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.0~git20220105194034.62f5a78-4.1 debian/patches/0002-Define-a-soname.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "gvars3",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.4-1 debian/patches/libtool-verbose.diff",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "icecc",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.8-11 debian/patches/no-translations.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "dbus-java",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0+dfsg-3.1 debian/patches/storymaps_1.0+dfsg-2.dsc",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "panic",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "storymaps",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.19.9+dfsg1-1 debian/patches/omit-wordfile-ita-wiki.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "panic",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "xkcdpass",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.04-5 debian/patches/spelling.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libtitanium-perl",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.1.2-1 debian/patches/b90b433-backport.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "rust-iovec",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.2.1-3 debian/patches/0001-Disable-fulltoc-sphinx-extension.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "python-i3ipc",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.11.1-6 debian/patches/1000-appstream-metainfo.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "pidgin-blinklight",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.2.5-2 debian/patches/fix-uninitialized-cell.patch",
+   "dev": {
+    "unidiff (Python)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "UnidiffParseError: Target without source",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "rust-static-alloc",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.0.20190101-1 debian/patches/add_testsuite_data",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libunicode-linebreak-perl",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.7.0-4 debian/patches/use-webpack5.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "node-stats-webpack-plugin",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.1.4-8 debian/patches/python3.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "dehydrated-hook-ddns-tsig",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.3.5-4 debian/patches/0001-Fix-Buffer.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "node-md5.js",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.50-1 debian/patches/ivy-configuration.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "lombok-patcher",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "8.17.2-2 debian/patches/001_disable_intersphinx",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "panic",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "python-elasticsearch",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.1.4-9 debian/patches/symbol.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "pd-motex",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.15.0-2 debian/patches/0001-Drop-rpgp-backward-compat-test.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "rust-pgp",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.7.17-4 debian/patches/0003-Fix-suc-c-essful-typo-in-debug-message.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "epson-inkjet-printer-escpr",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.6.0-2.1 debian/patches/link_atomic.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "google-glog",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.6-4 debian/patches/0001-Make-sure-that-the-library-is-linked-with-C-symbols.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "liblzf",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.3.1-1 debian/patches/disable-timing-tests.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ruby-hitimes",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.3.3-5 debian/patches/fix-deps.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "rust-aom-sys",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.3.10-1 debian/patches/0002-umtprd-ffs.sh-fix-incorrect-shebang.patch",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": null,
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "umtp-responder",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.29-12 debian/patches/07-update-manpage-adjtimex.8.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "adjtimex",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.2b-18 debian/patches/meschach_1.2b-13.configure.diff",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "meschach",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0.3+svn13-7 debian/patches/1001-fix_envy24control_poll.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "mudita24",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "6.8.2-4 debian/patches/CVE-2025-5683.diff",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "qt6-imageformats",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.32-1 debian/patches/sensible.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "libclipboard-perl",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.7.0-1 debian/patches/0001-test_x509-add-tzinfo-to-not_before-and-not_after-dat.patch",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": null,
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "python-pkcs11",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.13-2 debian/patches/fix-pod.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libmath-matrixreal-perl",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.23.2-4 debian/patches/update-ratatui.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "rust-tui-react",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.0.16-6 debian/patches/Fix-Github-issue-70-A-Integer-Underflow-in-raptor_ur.patch",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": null,
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "raptor2",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.3.0+dfsg-2 debian/patches/system-readerwriterqueue.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "bespokesynth",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.7.6+dfsg-2 debian/patches/java9-add-exports.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libjide-oss-java",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4.2.2-1 debian/patches/drop-rmd160-support.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "panic",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "node-browserify-sign",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.13+dfsg-1 debian/patches/only_default_js.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "libtap-formatter-html-perl",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.0.3+20150331~dfsg-3 debian/patches/2001-frameworks-below-usr-share.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "compass-blend-modes-plugin",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.0pl1-197 debian/patches/fixes/Ensure-stdin-is-open.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "cron",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4.0.0-1 debian/patches/update-test.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "node-load-grunt-tasks",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2024.10+ds-5 debian/patches/0012-Skip-rpath-for-python-lib.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "opm-common",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1:1.8.0-5.2 debian/patches/0003-add-logstats-manpage.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "sqlgrey",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0.0-12 debian/patches/verbose.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "ipsvd",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.5+dfsg-5 debian/patches/Added-Cities.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "miscfiles",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.9.0-1 debian/patches/0002-Revert-alecthomas-kingpin-import-path.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "prometheus-node-exporter",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.3.1+dfsg2-11 debian/patches/adding_dependencies.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "libgoby-java",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.05-4 debian/patches/auto-gitignore",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libmarc-file-marcmaker-perl",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.9.1.ds1-3 debian/patches/001_fixes",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "lphdisk",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.40.0-2 debian/patches/0001-unittests-compare-bpaggregate-and-aggregate-on-the-i.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "r-bioc-biocparallel",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.0.7+dfsg-3 debian/patches/remove-git-usage-in-gemspec.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ruby-enumerable-statistics",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.4.8+dfsg1-1 debian/patches/0001-skip-removed-testdata-gracefully.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "golang-github-gabriel-vasile-mimetype",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0o-2 debian/patches/11-sparc_v8.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "brutefir",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.7.3+dfsg-5 debian/patches/0001-Remove-not-need-grunt-depends.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "node-html5shiv",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.2.3-7 debian/patches/Makefile-fix",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "gpsmanshp",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.0~git20151204.0.475977e-7 debian/patches/influxdb_to_influxdata.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "golang-github-influxdb-usage-client",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4.1.1+ds-5 debian/patches/libm.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "ogdi-dfsg",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.7-4 debian/patches/10-change-paths-names.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "ferret",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "6.9.1+dfsg-1 debian/patches/0001-Update-the-composer-example-to-use-the-Debian-includ.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "tcpdf",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4.11.5+dfsg+~cs4.10.9-2 debian/patches/tsc-workaround.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "node-ytdl-core",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.11.92+git20230129.d59dc92f-2 debian/patches/meson_use_dependency_for_gpme.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "seahorse-nautilus",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.3.0-1 debian/patches/0002-disable-building-tx-binary.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "cffsubr",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.56-1 debian/patches/0006-Fix-build-on-GNU-Hurd-define-_GNU_SOURCE-so-unistd.h.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "openrc",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.3+dfsg-2 debian/patches/privacy_breach_logo.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "panic",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "vsmartcard",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0.9.1-1 debian/patches/0001-Fix-Local-File-Inclusion-Vulnerability-in-contrib-sc.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "geshi",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.5.0-5 debian/patches/01_cmake.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "panic",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "tetgen",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "11.1+repack-2 debian/patches/use-system-snappy",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "apitrace",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.9.0-1 debian/patches/pyproject.toml-Adjust-version-number.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "sphinx-prompt",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "6.0+dfsg-2 debian/patches/fix-override.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "jumbo",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.2.1-4 debian/patches/debian-changes",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "vobcopy",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0.3-2 debian/patches/000_data_path.diff",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "spacearyarya",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.2.0-1.1 debian/patches/fix_paths.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "ruby-prawn-manual-builder",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.1.0-14 debian/patches/avoid_incompatible-java-bytecode-format_with_openjdk8.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "yydebug",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.4.06-1 debian/patches/0024-Check-tempdir-creation.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ispell",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.3.2+dfsg1-2.1 debian/patches/0002-Include-SOVERSION-in-VERSION.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libopenshot-audio",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.1.6-4 debian/patches/0001-Disable-b-hotkey.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "tikzit",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "25.1.4-1 debian/patches/0001-RT-Common-Upstream-new-BMG-DIDs.patch",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": null,
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "onevpl-intel-gpu",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.7.3-1 debian/patches/fix_strip.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "avldrums.lv2",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.5.0-1 debian/patches/0001-Make-spell-checking-test-optional.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ros2-colcon-zsh",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "6.0.1-6+deb13u7 debian/patches/0019-openssl-Fix-memory-leaks-after-enumerating-certifica.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "strongswan",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "6.1.2-2 debian/patches/cmakefile-fixes.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "rocminfo",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.2.18-1 debian/patches/ignore-tests-needing-latest-erased-serde.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "rust-typetag",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.1.2-1 debian/patches/0001-Increase-tolerance-in-flaky-test.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "astropy-healpix",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.6-9 debian/patches/fix_bug_380210_fix_export_and_export_utils_detection.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "easychem",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4.5.1-1 debian/patches/0003-Fix-perl-demo-shebang.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ruby-rouge",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.1.10-3 debian/patches/remove-windows-sys.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "rust-fs-at",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0.15-1+deb13u2 debian/patches/recycle_sps_if_possible.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libde265",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.4.2-2 debian/patches/0001-drop-unnecessary-dependency-and-git-usage.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ruby-protocol-hpack",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.10.4-8+deb13u1 debian/patches/0004-Skip-flaky-tests-in-test_stat.vim.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "neovim",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.0.3-4 debian/patches/1001_gloo-timers.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "rust-futures-timer",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.9.4~ds-1 debian/patches/2001_rename_basedir.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "sass-stylesheets-bulma",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.08-2 debian/patches/debianize_readme.diff",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "rt-extension-jsgantt",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.1+ds-3 debian/patches/pngnq.1.patch",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": null,
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "pngnq",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.19-6 debian/patches/typo.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "libtest-valgrind-perl",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "111-8 debian/patches/fix-type.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ecryptfs-utils",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.11.0-1 debian/patches/0001-Drop-spec-hpack_test_spec.rb-since-there-is-no-raw-d.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ruby-http-2",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.6.1.5-2 debian/patches/10_disable-Werror.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ocaml-libvirt",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "257.4-1 debian/patches/meson-add-install-tags-for-udev-and-hwdb.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "systemd-udeb",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0-10.2 debian/patches/debian-with-kohm.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "dvidvi",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.4-2 debian/patches/0001-http-h1_stream-handle-EOF-when-body_read_type-length.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "lua-http",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.40.0-1 debian/patches/fix-client-send_file-test.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "python-telethon",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.1.2-2 debian/patches/0001-Local-Lein.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "tigris",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.10.3+git20180306-1.2 debian/patches/0002-Fix-compile-error-on-some-platforms.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "stringencoders",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.3.13+ds-1 debian/patches/disable-warnings-as-errors-for-jni.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "jffi",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.24-4 debian/patches/build_with_scala2_11.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "pilon",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.3.2-2.1 debian/patches/skip-no-thorfiles-test.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ruby-thor",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "005-3 debian/patches/auto-gitignore",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "mutt-vc-query",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4.2.6-9 debian/patches/2to3.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "autodocksuite",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.7.3-2 debian/patches/CVE-2020-27511.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "prototypejs",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4-8 debian/patches/0001-fix-typos-in-manpage.patch",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": null,
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "blktool",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0.1-2 debian/patches/fix-test-for-node-12.diff",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "panic",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "node-uniq",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2:0.1.12-35 debian/patches/00_packed.diff",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libusb",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.2-6 debian/patches/build.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "panic",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "jardiff",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.6.4-1 debian/patches/config-tools-arch-indep.diff",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ossp-uuid",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.2.0-5 debian/patches/tox-4-pr-204.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "git-imerge",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.1.0-2 debian/patches/add-dummy-types-to-shims.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "strophejs",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.3.0-6 debian/patches/fix-test.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "node-string-decoder",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.8.0-1 debian/patches/0001-Skip-version-test.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "golang-mvdan-sh",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.2.1-2 debian/patches/01-ams_launch_script.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ams",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.0.5-4 debian/patches/0001-Compatibility-with-recent-PHPUnit-12.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "php-composer-xdebug-handler",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.4.2-2 debian/patches/01-debian-changes.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "intlfonts",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "3.19.4-2 debian/patches/0004-Remove-html_spec.rb.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ruby-html-proofer",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.0.0-3 debian/patches/0002-Backport-7fbc645d-from-upstream.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libheinz",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.6.2-3 debian/patches/pr415.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "python-dataset",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.2.1-13 debian/patches/0002-Fix-compilation-with-OCaml-5.2.0.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "cryptgps",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "2.1.1-5 debian/patches/libexec-maven-plugin-java_version.diff",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "freehep-export",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "4.1.9-3 debian/patches/image-0.25.diff",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "rust-qrcode-generator",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.3+dfsg-12 debian/patches/fgets.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "a56",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0.18-1+deb13u1 debian/patches/CVE-2025-69277.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "libsodium",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.24.0-1 debian/patches/relax-deps.diff",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "rust-rebuilderd",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.04-7 debian/patches/use-Digest-SHA.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "libcrypt-mysql-perl",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.21-5 debian/patches/0003-emacs-30-compatibility.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "helpful-el",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.3.11-3.1 debian/patches/build-without-gconf.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "gmtp",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.6-19.1 debian/patches/10-fuzz.1-manpage-fixes=11-newlines.patch",
+   "dev": {
+    "jsdiff (npm diff)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Hunk at line N has more lines than expected (expected N old lines and N new line",
+     "message": null,
+     "status": "error"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [
+      "counts"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "fuzz",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "1.0.0-3 debian/patches/03-java21-this-escape.patch",
+   "dev": {
+    "parse-diff (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "sourcegraph go-diff (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "unidiff (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    },
+    "whatthepatch (Python)": {
+     "bad": [],
+     "cls": "L",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "libminidns-java",
+   "ref": null,
+   "ref_status": "reject"
+  },
+  {
+   "desc": "4.1.0-1 debian/patches/0001-gemspec-remove-version-cap-on-net-ssh.patch",
+   "dev": {
+    "patch (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "kind": "Line N: Error while parsing",
+     "message": null,
+     "status": "error"
+    }
+   },
+   "group": "",
+   "id": "ruby-net-scp",
+   "ref": null,
+   "ref_status": "ok"
+  },
+  {
+   "desc": "0.5.4-6 debian/patches/dot-in-inc.patch",
+   "dev": {
+    "whatthepatch (Python)": {
+     "bad": [
+      "counts",
+      "missing file"
+     ],
+     "cls": "W",
+     "got": null,
+     "kind": null,
+     "message": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "grinder",
+   "ref": null,
+   "ref_status": "ok"
+  }
+ ],
+ "per_group": {
+  "": {
+   "cases": 400,
+   "go-gitdiff (Go)": 400,
+   "jsdiff (npm diff)": 387,
+   "parse-diff (npm)": 399,
+   "patch (Rust)": 218,
+   "sourcegraph go-diff (Go)": 385,
+   "unidiff (Python)": 399,
+   "unidiff (Rust)": 398,
+   "whatthepatch (Python)": 330
+  }
+ },
+ "reference_outcomes": {
+  "ok": 399,
+  "reject: error: corrupt patch": 1
+ },
+ "tally": {
+  "go-gitdiff (Go)": {
+   "A": 399,
+   "B": 1
+  },
+  "jsdiff (npm diff)": {
+   "A": 386,
+   "B": 1,
+   "R": 13
+  },
+  "parse-diff (npm)": {
+   "A": 399,
+   "L": 1
+  },
+  "patch (Rust)": {
+   "A": 218,
+   "L": 1,
+   "R": 179,
+   "W": 2
+  },
+  "sourcegraph go-diff (Go)": {
+   "A": 385,
+   "L": 1,
+   "W": 14
+  },
+  "unidiff (Python)": {
+   "A": 398,
+   "B": 1,
+   "R": 1
+  },
+  "unidiff (Rust)": {
+   "A": 398,
+   "L": 1,
+   "W": 1
+  },
+  "whatthepatch (Python)": {
+   "A": 330,
+   "L": 1,
+   "W": 69
+  }
+ }
+}

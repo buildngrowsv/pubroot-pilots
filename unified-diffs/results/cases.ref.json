@@ -1,0 +1,965 @@
+{
+"B01": {
+"files": [
+[
+"i.png",
+"-",
+"-"
+]
+],
+"status": "ok",
+"summary": []
+},
+"B02": {
+"files": [
+[
+"i.bin",
+"-",
+"-"
+]
+],
+"status": "ok",
+"summary": []
+},
+"B03": {
+"files": [
+[
+"i.png",
+"-",
+"-"
+],
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"B04": {
+"message": "error: No valid patches in input (allow with \"--allow-empty\")",
+"status": "reject"
+},
+"E01": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"E02": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"E03": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"E04": {
+"message": "error: corrupt patch at line 9",
+"status": "reject"
+},
+"E05": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"E06": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"E07": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"E08": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"E09": {
+"files": [
+[
+"caf\\xe9.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"G01": {
+"files": [
+[
+"n.txt",
+2,
+0
+]
+],
+"status": "ok",
+"summary": [
+"create mode 100644 n.txt"
+]
+},
+"G02": {
+"files": [
+[
+"x.txt",
+0,
+2
+]
+],
+"status": "ok",
+"summary": [
+"delete mode 100644 x.txt"
+]
+},
+"G03": {
+"files": [
+[
+"y.txt",
+0,
+0
+]
+],
+"status": "ok",
+"summary": [
+"rename x.txt => y.txt (100%)"
+]
+},
+"G04": {
+"files": [
+[
+"y.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": [
+"rename x.txt => y.txt (80%)"
+]
+},
+"G05": {
+"files": [
+[
+"y.txt",
+0,
+0
+]
+],
+"status": "ok",
+"summary": [
+"copy x.txt => y.txt (100%)"
+]
+},
+"G06": {
+"files": [
+[
+"x.sh",
+0,
+0
+]
+],
+"status": "ok",
+"summary": [
+"mode change 100644 => 100755 x.sh"
+]
+},
+"G07": {
+"files": [
+[
+"x.sh",
+1,
+1
+]
+],
+"status": "ok",
+"summary": [
+"mode change 100644 => 100755 x.sh"
+]
+},
+"G08": {
+"files": [
+[
+"e.txt",
+0,
+0
+]
+],
+"status": "ok",
+"summary": [
+"create mode 100644 e.txt"
+]
+},
+"G09": {
+"files": [
+[
+"e.txt",
+0,
+0
+]
+],
+"status": "ok",
+"summary": [
+"delete mode 100644 e.txt"
+]
+},
+"G10": {
+"files": [
+[
+"new name.txt",
+0,
+0
+]
+],
+"status": "ok",
+"summary": [
+"rename old name.txt => new name.txt (100%)"
+]
+},
+"G11": {
+"files": [
+[
+"l",
+1,
+0
+]
+],
+"status": "ok",
+"summary": [
+"create mode 120000 l"
+]
+},
+"G12": {
+"files": [
+[
+"sub",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"G13": {
+"files": [
+[
+"x.txt",
+2,
+2
+]
+],
+"status": "ok",
+"summary": [
+"rewrite x.txt (100%)"
+]
+},
+"G14": {
+"files": [
+[
+"n.txt",
+1,
+0
+]
+],
+"status": "ok",
+"summary": [
+"create mode 100644 n.txt"
+]
+},
+"H01": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"H02": {
+"files": [
+[
+"x.txt",
+2,
+0
+]
+],
+"status": "ok",
+"summary": []
+},
+"H03": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"H04": {
+"message": "error: corrupt patch at line 10",
+"status": "reject"
+},
+"H05": {
+"message": "error: corrupt patch at line 10",
+"status": "reject"
+},
+"H06": {
+"message": "error: corrupt patch at line 5",
+"status": "reject"
+},
+"H07": {
+"files": [
+[
+"x.txt",
+0,
+0
+]
+],
+"status": "ok",
+"summary": []
+},
+"H08": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"H09": {
+"files": [
+[
+"x.txt",
+0,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"H10": {
+"files": [
+[
+"x.txt",
+1,
+0
+]
+],
+"status": "ok",
+"summary": []
+},
+"H11": {
+"files": [
+[
+"x.txt",
+0,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"H12": {
+"message": "error: corrupt patch at line 9",
+"status": "reject"
+},
+"H13": {
+"files": [
+[
+"x.txt",
+2,
+2
+]
+],
+"status": "ok",
+"summary": []
+},
+"H14": {
+"files": [
+[
+"x.txt",
+2,
+2
+]
+],
+"status": "ok",
+"summary": []
+},
+"H15": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"H16": {
+"message": "error: corrupt patch at line 5",
+"status": "reject"
+},
+"H17": {
+"message": "error: No valid patches in input (allow with \"--allow-empty\")",
+"status": "reject"
+},
+"H18": {
+"message": "error: corrupt patch at line 8",
+"status": "reject"
+},
+"H19": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"H20": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"H21": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"N01": {
+"files": [
+[
+"my file.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"N02": {
+"files": [
+[
+"tést.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"N03": {
+"files": [
+[
+"x\ty",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"N04": {
+"files": [
+[
+"say \"hi\"",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"N05": {
+"files": [
+[
+"té.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"N06": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"N07": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"N08": {
+"files": [
+[
+"src/lib/x.c",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"N09": {
+"files": [
+[
+"n.txt",
+2,
+0
+]
+],
+"status": "ok",
+"summary": [
+"create n.txt"
+]
+},
+"N10": {
+"files": [
+[
+"x.txt",
+0,
+2
+]
+],
+"status": "ok",
+"summary": [
+"delete x.txt"
+]
+},
+"N11": {
+"files": [
+[
+"x.txt ",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"N12": {
+"files": [
+[
+"x.txt  ",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"N13": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"N14": {
+"message": "error: git diff header lacks filename information when removing 1 leading pathname component (line 4)",
+"status": "reject"
+},
+"N15": {
+"message": "error: patch fragment without header at line 2: @@ -1,3 +1,3 @@",
+"status": "reject"
+},
+"N16": {
+"message": "error: patch fragment without header at line 3: @@ -1,3 +1,3 @@",
+"status": "reject"
+},
+"N17": {
+"files": [
+[
+"other.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"N18": {
+"files": [
+[
+"b\\x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"S01": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"S02": {
+"files": [
+[
+"x.txt",
+2,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"S03": {
+"files": [
+[
+"x.txt",
+1,
+1
+],
+[
+"y.txt",
+0,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"S04": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"S05": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"S06": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"S07": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"S08": {
+"files": [
+[
+"x.txt",
+2,
+0
+]
+],
+"status": "ok",
+"summary": []
+},
+"S09": {
+"files": [
+[
+"x.txt",
+0,
+2
+]
+],
+"status": "ok",
+"summary": []
+},
+"S10": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"S11": {
+"files": [
+[
+"x.txt",
+1,
+1
+],
+[
+"y.txt",
+1,
+1
+],
+[
+"z.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"S12": {
+"message": "error: No valid patches in input (allow with \"--allow-empty\")",
+"status": "reject"
+},
+"S13": {
+"message": "error: No valid patches in input (allow with \"--allow-empty\")",
+"status": "reject"
+},
+"S14": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"S15": {
+"files": [
+[
+"x.txt",
+1,
+1
+],
+[
+"y.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"S16": {
+"files": [
+[
+"x.txt",
+1,
+1
+],
+[
+"y.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"T01": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"T02": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"T03": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"T04": {
+"files": [
+[
+"x.txt",
+1,
+1
+],
+[
+"y.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"T05": {
+"files": [
+[
+"x.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"T06": {
+"files": [
+[
+"x.txt",
+0,
+1
+]
+],
+"status": "ok",
+"summary": []
+},
+"T07": {
+"message": "error: No valid patches in input (allow with \"--allow-empty\")",
+"status": "reject"
+},
+"T08": {
+"message": "error: No valid patches in input (allow with \"--allow-empty\")",
+"status": "reject"
+},
+"T09": {
+"message": "error: No valid patches in input (allow with \"--allow-empty\")",
+"status": "reject"
+},
+"T10": {
+"files": [
+[
+"x.txt",
+1,
+1
+],
+[
+"y.txt",
+1,
+1
+]
+],
+"status": "ok",
+"summary": []
+}
+}

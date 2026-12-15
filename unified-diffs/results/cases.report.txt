@@ -1,0 +1,278 @@
+cases 92; git apply: ok 75, reject: error: No valid patches in input 7, reject: error: corrupt patch 7, reject: error: git diff header lacks filename information when removing 1 leading pathname component 1, reject: error: patch fragment without header 2; cases where at least one library deviates: 53
+
+library                      agree   A   W   R   L   B
+go-gitdiff (Go)                 89  81   1   0   2   8
+jsdiff (npm diff)               74  68   9   5   4   6
+parse-diff (npm)                72  72  10   0  10   0
+patch (Rust)                    57  51   3  28   4   6
+sourcegraph go-diff (Go)        73  70   8   4   7   3
+unidiff (Python)                78  73   8   1   5   5
+unidiff (Rust)                  67  65  16   1   8   2
+whatthepatch (Python)           67  67  14   1  10   0
+
+deviations:
+
+S07 [S] Index: line (svn style) (git: ok [["x.txt", 1, 1]])
+  sourcegraph go-diff (Go): R error msg='parsing time "(revision 1)" as "2006-01-02 15:04:05 -0700": cannot parse "(revision 1)" as "2006"'
+
+S11 [S] three files, middle one plain (git: ok [["x.txt", 1, 1], ["y.txt", 1, 1], ["z.txt", 1, 1]])
+  whatthepatch (Python): W (counts, missing file) got=[["x.txt", "x.txt", 2, 2, false], ["z.txt", "z.txt", 1, 1, false]]
+
+S12 [S] empty input (git: reject "error: No valid patches in input (allow with \"--allow-empty\")")
+  jsdiff (npm diff): W (extra file) got=[[null, null, 0, 0, false]]
+  patch (Rust): R error msg='Line 1: Error while parsing: '
+
+S13 [S] headers without hunks (git: reject "error: No valid patches in input (allow with \"--allow-empty\")")
+  jsdiff (npm diff): W (extra file) got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  parse-diff (npm): W (extra file) got=[["x.txt", "x.txt", 0, 0, false]]
+  patch (Rust): R error msg='Line 3: Error while parsing: '
+  sourcegraph go-diff (Go): W (extra file) got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  unidiff (Python): W (extra file) got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  unidiff (Rust): W (extra file) got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  whatthepatch (Python): W (extra file) got=[["x.txt", "x.txt", 0, 0, false]]
+
+S15 [S] two plain files, no line between them (git: ok [["x.txt", 1, 1], ["y.txt", 1, 1]])
+  whatthepatch (Python): W (counts, missing file) got=[["x.txt", "x.txt", 2, 2, false]]
+
+H03 [H] hunk has more lines than its header (git: ok [["x.txt", 1, 1]])
+  jsdiff (npm diff): R error msg='Hunk at line 5 has more lines than expected (expected 2 old lines and 2 new lines)'
+
+H04 [H] hunk has fewer lines than its header (git: reject "error: corrupt patch at line 10")
+  parse-diff (npm): L got=[["x.txt", "x.txt", 1, 1, false]]
+  patch (Rust): L got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+  sourcegraph go-diff (Go): L got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+  unidiff (Rust): L got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+  whatthepatch (Python): L got=[["x.txt", "x.txt", 1, 1, false]]
+
+H05 [H] fewer lines, then the next file (git: reject "error: corrupt patch at line 10")
+  parse-diff (npm): L got=[["x.txt", "x.txt", 1, 1, false], ["y.txt", "y.txt", 1, 1, false]]
+  patch (Rust): L got=[["a/x.txt", "b/x.txt", 1, 1, false], ["a/y.txt", "b/y.txt", 1, 1, false]]
+  sourcegraph go-diff (Go): L got=[["a/x.txt", "b/x.txt", 1, 1, false], ["a/y.txt", "b/y.txt", 1, 1, false]]
+  unidiff (Rust): L got=[["a/x.txt", "b/x.txt", 1, 1, false], ["a/y.txt", "b/y.txt", 1, 1, false]]
+  whatthepatch (Python): L got=[["x.txt", "x.txt", 1, 1, false], ["y.txt", "y.txt", 1, 1, false]]
+
+H06 [H] malformed hunk header (git: reject "error: corrupt patch at line 5")
+  parse-diff (npm): L got=[["x.txt", "x.txt", 0, 0, false]]
+  unidiff (Python): L got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  unidiff (Rust): L got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  whatthepatch (Python): L got=[["x.txt", "x.txt", 0, 0, false]]
+
+H07 [H] hunk header without spaces (git: ok [["x.txt", 0, 0]])
+  patch (Rust): R error msg='Line 5: Error while parsing: @@-1,3 +1,3@@\n a\n-b\n+c\n d\n'
+
+H09 [H] deleted line starting with -- (git: ok [["x.txt", 0, 1]])
+  patch (Rust): R error msg='panic'
+
+H10 [H] added line starting with ++ (git: ok [["x.txt", 1, 0]])
+  patch (Rust): R error msg='panic'
+
+H11 [H] deleted '-- ' line as last line of the hunk (git: ok [["x.txt", 0, 1]])
+  patch (Rust): R error msg='panic'
+
+H12 [H] line with unknown prefix inside a hunk (git: reject "error: corrupt patch at line 9")
+  parse-diff (npm): L got=[["x.txt", "x.txt", 1, 1, false]]
+  sourcegraph go-diff (Go): L got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+  unidiff (Rust): L got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+  whatthepatch (Python): L got=[["x.txt", "x.txt", 1, 1, false]]
+
+H15 [H] large line numbers (git: ok [["x.txt", 1, 1]])
+  sourcegraph go-diff (Go): R error msg='integer overflow on token 4294967295'
+
+H16 [H] negative-looking count (git: reject "error: corrupt patch at line 5")
+  parse-diff (npm): L got=[["x.txt", "x.txt", 0, 0, false]]
+  sourcegraph go-diff (Go): L got=[["a/x.txt", "b/x.txt", 1, 0, false]]
+  unidiff (Python): L got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  unidiff (Rust): L got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  whatthepatch (Python): L got=[["x.txt", "x.txt", 0, 0, false]]
+
+H17 [H] @@@ combined-diff hunk header (git: reject "error: No valid patches in input (allow with \"--allow-empty\")")
+  jsdiff (npm diff): W (extra file) got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  parse-diff (npm): W (extra file) got=[["x.txt", "x.txt", 0, 0, false]]
+  patch (Rust): R error msg='Line 5: Error while parsing: @@@ -1,1 -1,1 +1,1 @@@\n- a\n -b\n++c\n'
+  sourcegraph go-diff (Go): W (extra file) got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  unidiff (Python): W (extra file) got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  unidiff (Rust): W (extra file) got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  whatthepatch (Python): W (extra file) got=[["--cc", "x.txt", 0, 0, false]]
+
+H18 [H] hunk with only context (git: reject "error: corrupt patch at line 8")
+  jsdiff (npm diff): L got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  parse-diff (npm): L got=[["x.txt", "x.txt", 0, 0, false]]
+  patch (Rust): L got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  sourcegraph go-diff (Go): L got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  unidiff (Python): L got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  unidiff (Rust): L got=[["a/x.txt", "b/x.txt", 0, 0, false]]
+  whatthepatch (Python): L got=[["x.txt", "x.txt", 0, 0, false]]
+
+H20 [H] no newline at end of file marker (git: ok [["x.txt", 1, 1]])
+  patch (Rust): R error msg='panic'
+
+H21 [H] localized no-newline marker (git: ok [["x.txt", 1, 1]])
+  patch (Rust): R error msg='panic'
+
+N01 [N] path with a space (git: ok [["my file.txt", 1, 1]])
+  whatthepatch (Python): W (path) got=[["b/my", "file.txt", 1, 1, false]]
+
+N02 [N] quoted path with octal UTF-8 (git: ok [["tést.txt", 1, 1]])
+  parse-diff (npm): W (path) got=[["t\\303\\251st.txt", "t\\303\\251st.txt", 1, 1, false]]
+  patch (Rust): W (path) got=[["\"a/t\\303\\251st.txt\"", "\"b/t\\303\\251st.txt\"", 1, 1, false]]
+  unidiff (Python): W (path) got=[["\"a/t\\303\\251st.txt\"", "\"b/t\\303\\251st.txt\"", 1, 1, false]]
+  unidiff (Rust): W (path) got=[["\"a/t\\303\\251st.txt\"", "\"b/t\\303\\251st.txt\"", 1, 1, false]]
+  whatthepatch (Python): W (path) got=[["\"a/t\\303\\251st.txt\"", "\"b/t\\303\\251st.txt\"", 1, 1, false]]
+
+N03 [N] quoted path with tab escape (git: ok [["x\ty", 1, 1]])
+  parse-diff (npm): W (path) got=[["x\\ty", "x\\ty", 1, 1, false]]
+  unidiff (Python): W (path) got=[["\"a/x\\ty\"", "\"b/x\\ty\"", 1, 1, false]]
+  unidiff (Rust): W (path) got=[["\"a/x\\ty\"", "\"b/x\\ty\"", 1, 1, false]]
+  whatthepatch (Python): W (path) got=[["\"a/x\\ty\"", "\"b/x\\ty\"", 1, 1, false]]
+
+N04 [N] quoted path with escaped quote (git: ok [["say \"hi\"", 1, 1]])
+  parse-diff (npm): W (path) got=[["say \\\"hi\\\"", "say \\\"hi\\\"", 1, 1, false]]
+  unidiff (Python): W (path) got=[["\"a/say \\\"hi\\\"\"", "\"b/say \\\"hi\\\"\"", 1, 1, false]]
+  unidiff (Rust): W (path) got=[["\"a/say \\\"hi\\\"\"", "\"b/say \\\"hi\\\"\"", 1, 1, false]]
+  whatthepatch (Python): W (path) got=[["\"b/say", "\\\"hi\\\"\"", 1, 1, false]]
+
+N11 [N] path ending in space before tab timestamp (git: ok [["x.txt ", 1, 1]])
+  parse-diff (npm): W (path) got=[["x.txt", "x.txt", 1, 1, false]]
+  sourcegraph go-diff (Go): R error msg='parsing time "2026-01-01" as "2006-01-02 15:04:05 -0700": cannot parse "" as "15"'
+
+N12 [N] path with trailing spaces, no timestamp (git: ok [["x.txt  ", 1, 1]])
+  jsdiff (npm diff): W (path) got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+  parse-diff (npm): W (path) got=[["x.txt", "x.txt", 1, 1, false]]
+  sourcegraph go-diff (Go): W (path) got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+  whatthepatch (Python): W (path) got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+
+N14 [N] --no-prefix git diff (git: reject "error: git diff header lacks filename information when removing 1 leading pathname component (line 4)")
+  go-gitdiff (Go): L got=[["x.txt", "x.txt", 1, 1, false]]
+  jsdiff (npm diff): L got=[["x.txt", "x.txt", 1, 1, false]]
+  parse-diff (npm): L got=[["x.txt", "x.txt", 1, 1, false]]
+  patch (Rust): L got=[["x.txt", "x.txt", 1, 1, false]]
+  sourcegraph go-diff (Go): L got=[["x.txt", "x.txt", 1, 1, false]]
+  unidiff (Python): L got=[["x.txt", "x.txt", 1, 1, false]]
+  unidiff (Rust): L got=[["x.txt", "x.txt", 1, 1, false]]
+  whatthepatch (Python): L got=[["x.txt", "x.txt", 1, 1, false]]
+
+N15 [N] --- line without +++ (git: reject "error: patch fragment without header at line 2: @@ -1,3 +1,3 @@")
+  parse-diff (npm): L got=[["x.txt", null, 1, 1, false]]
+  whatthepatch (Python): L got=[[null, null, 1, 1, false]]
+
+N16 [N] headers in reverse order (git: reject "error: patch fragment without header at line 3: @@ -1,3 +1,3 @@")
+  jsdiff (npm diff): L got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+  parse-diff (npm): L got=[["x.txt", "x.txt", 1, 1, false]]
+  whatthepatch (Python): L got=[["x.txt", "x.txt", 1, 1, false]]
+
+N17 [N] diff --git name differs from ---/+++ (git: ok [["other.txt", 1, 1]])
+  unidiff (Python): R error msg='UnidiffParseError: Target without source: +++ b/other.txt\n'
+  whatthepatch (Python): W (path) got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+
+G03 [G] pure rename (git: ok [["y.txt", 0, 0]])
+  patch (Rust): R error msg='Line 1: Error while parsing: diff --git a/x.txt b/y.txt\nsimilarity index 100%\nrename from x.txt\nrename to y.txt\n'
+  unidiff (Rust): W (missing file)
+
+G05 [G] copy (git: ok [["y.txt", 0, 0]])
+  patch (Rust): R error msg='Line 1: Error while parsing: diff --git a/x.txt b/y.txt\nsimilarity index 100%\ncopy from x.txt\ncopy to y.txt\n'
+  unidiff (Rust): W (missing file)
+
+G06 [G] mode change only (git: ok [["x.sh", 0, 0]])
+  patch (Rust): R error msg='Line 1: Error while parsing: diff --git a/x.sh b/x.sh\nold mode 100644\nnew mode 100755\n'
+  unidiff (Rust): W (missing file)
+
+G08 [G] empty new file (git: ok [["e.txt", 0, 0]])
+  patch (Rust): R error msg='Line 1: Error while parsing: diff --git a/e.txt b/e.txt\nnew file mode 100644\nindex 0000000..e69de29\n'
+  unidiff (Rust): W (missing file)
+
+G09 [G] empty file deleted (git: ok [["e.txt", 0, 0]])
+  patch (Rust): R error msg='Line 1: Error while parsing: diff --git a/e.txt b/e.txt\ndeleted file mode 100644\nindex e69de29..0000000\n'
+  unidiff (Rust): W (missing file)
+
+G10 [G] rename with spaces in names (git: ok [["new name.txt", 0, 0]])
+  patch (Rust): R error msg='Line 1: Error while parsing: diff --git a/old name.txt b/new name.txt\nsimilarity index 100%\nrename from old name.txt\nren'
+  unidiff (Rust): W (missing file)
+  whatthepatch (Python): W (path) got=[["b/new", "name.txt", 0, 0, false]]
+
+G14 [G] new file without ---/+++ but with hunk (git: ok [["n.txt", 1, 0]])
+  patch (Rust): R error msg='Line 1: Error while parsing: diff --git a/n.txt b/n.txt\nnew file mode 100644\n@@ -0,0 +1 @@\n+a\n'
+  sourcegraph go-diff (Go): W (missing file)
+  unidiff (Rust): R error msg='Unexpected hunk found: @@ -0,0 +1 @@'
+
+B01 [B] Binary files differ line (git: ok [["i.png", "-", "-"]])
+  patch (Rust): R error msg='Line 1: Error while parsing: diff --git a/i.png b/i.png\nindex 83db48f..bf269f4 100644\nBinary files a/i.png and b/i.png d'
+  unidiff (Rust): W (missing file)
+
+B02 [B] GIT binary patch literal (git: ok [["i.bin", "-", "-"]])
+  patch (Rust): R error msg='Line 1: Error while parsing: diff --git a/i.bin b/i.bin\nindex b43761b27df02a0c6c305120d37445368d1ac5e1..f2defb833434974e'
+  unidiff (Rust): W (missing file)
+  whatthepatch (Python): W (counts) got=[["i.bin", "i.bin", 1, 1, false]]
+
+B03 [B] binary then text file (git: ok [["i.png", "-", "-"], ["x.txt", 1, 1]])
+  patch (Rust): W (missing file) got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+  unidiff (Rust): W (missing file) got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+
+B04 [B] plain Binary files line (git: reject "error: No valid patches in input (allow with \"--allow-empty\")")
+  jsdiff (npm diff): W (extra file) got=[[null, null, 0, 0, false]]
+  patch (Rust): R error msg='Line 1: Error while parsing: Binary files a/i.png and b/i.png differ\n'
+  unidiff (Python): W (extra file) got=[["a/i.png", "b/i.png", 0, 0, true]]
+
+E01 [E] CRLF line ends throughout (git: ok [["x.txt", 1, 1]])
+  go-gitdiff (Go): W (path) got=[["x.txt\r", "x.txt\r", 1, 1, false]]
+  unidiff (Python): W (path) got=[["a/x.txt", "b/x.txt\r", 1, 1, false]]
+
+E04 [E] no newline at end of input (git: reject "error: corrupt patch at line 9")
+  go-gitdiff (Go): L got=[["x.txt", "x.txt", 1, 1, false]]
+  jsdiff (npm diff): L got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+  parse-diff (npm): L got=[["x.txt", "x.txt", 1, 1, false]]
+  sourcegraph go-diff (Go): L got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+  unidiff (Python): L got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+  unidiff (Rust): L got=[["a/x.txt", "b/x.txt", 1, 1, false]]
+  whatthepatch (Python): L got=[["x.txt", "x.txt", 1, 1, false]]
+
+E06 [E] CR alone inside a line (git: ok [["x.txt", 1, 1]])
+  patch (Rust): R error msg='Line 6: Error while parsing: -a\rb\n+ab\n'
+
+E09 [E] Latin-1 byte in path (git: ok [["caf\\xe9.txt", 1, 1]])
+  jsdiff (npm diff): W (path) got=[["a/caf�.txt", "b/caf�.txt", 1, 1, false]]
+  parse-diff (npm): W (path) got=[["caf�.txt", "caf�.txt", 1, 1, false]]
+  patch (Rust): W (path) got=[["a/caf�.txt", "b/caf�.txt", 1, 1, false]]
+  unidiff (Rust): W (path) got=[["a/caf�.txt", "b/caf�.txt", 1, 1, false]]
+
+T01 [T] git format-patch e-mail (git: ok [["x.txt", 1, 1]])
+  jsdiff (npm diff): R error msg='Hunk at line 15 has more lines than expected (expected 3 old lines and 3 new lines)'
+  patch (Rust): R error msg='Line 7: Error while parsing: ---\n x.txt | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)\n\ndiff --git a/x.txt b/x.tx'
+  sourcegraph go-diff (Go): W (counts) got=[["a/x.txt", "b/x.txt", 1, 2, false]]
+
+T02 [T] commit message containing a diff-like line (git: ok [["x.txt", 1, 1]])
+  jsdiff (npm diff): W (extra file) got=[["this is prose", "so is this", 0, 0, false], ["a/x.txt", "b/x.txt", 1, 1, false]]
+  parse-diff (npm): W (extra file) got=[["this is prose", "so is this", 0, 0, false], ["x.txt", "x.txt", 1, 1, false]]
+  patch (Rust): R error msg='Line 5: Error while parsing: \ndiff --git a/x.txt b/x.txt\nindex 83db48f..bf269f4 100644\n--- a/x.txt\n+++ b/x.txt\n@@ -1,3 +'
+  sourcegraph go-diff (Go): W (extra file) got=[["this is prose", "so is this", 0, 0, false], ["a/x.txt", "b/x.txt", 1, 1, false]]
+  unidiff (Python): W (extra file) got=[["this is prose", "so is this", 0, 0, false], ["a/x.txt", "b/x.txt", 1, 1, false]]
+  unidiff (Rust): W (extra file) got=[["this is prose", "so is this", 0, 0, false], ["a/x.txt", "b/x.txt", 1, 1, false]]
+  whatthepatch (Python): W (extra file) got=[["this is prose", "so is this", 0, 0, false], ["x.txt", "x.txt", 1, 1, false]]
+
+T03 [T] trailing garbage after the last hunk (git: ok [["x.txt", 1, 1]])
+  patch (Rust): R error msg='panic'
+
+T06 [T] email signature directly after hunk (git: ok [["x.txt", 0, 1]])
+  jsdiff (npm diff): R error msg='Hunk at line 5 has more lines than expected (expected 2 old lines and 1 new lines)'
+  patch (Rust): R error msg='panic'
+  sourcegraph go-diff (Go): W (counts) got=[["a/x.txt", "b/x.txt", 0, 2, false]]
+
+T07 [T] context diff format (git: reject "error: No valid patches in input (allow with \"--allow-empty\")")
+  jsdiff (npm diff): R error msg='Missing "+++ ..." file header for b/x.txt'
+  parse-diff (npm): W (extra file) got=[["1,3 ----", null, 0, 0, false]]
+  patch (Rust): R error msg='Line 3: Error while parsing: ***************\n*** 1,3 ****\n  a\n! b\n  d\n--- 1,3 ----\n  a\n! c\n  d\n'
+  sourcegraph go-diff (Go): R error msg='line 2, char 22: bad file header'
+  whatthepatch (Python): R error msg='ParseException: Context diff invalid, in hunk #0'
+
+T08 [T] ed-style diff (git: reject "error: No valid patches in input (allow with \"--allow-empty\")")
+  jsdiff (npm diff): W (extra file) got=[[null, null, 0, 0, false]]
+  patch (Rust): R error msg='Line 3: Error while parsing: ---\n> c\n'
+  whatthepatch (Python): W (extra file) got=[[null, null, 1, 1, false]]
+
+T09 [T] only prose (git: reject "error: No valid patches in input (allow with \"--allow-empty\")")
+  jsdiff (npm diff): W (extra file) got=[[null, null, 0, 0, false]]
+  patch (Rust): R error msg='Line 1: Error while parsing: This is not a patch.\n'
+
+T10 [T] two git patches concatenated with mbox separator (git: ok [["x.txt", 1, 1], ["y.txt", 1, 1]])
+  jsdiff (npm diff): R error msg='Hunk at line 9 has more lines than expected (expected 3 old lines and 3 new lines)'
+  patch (Rust): R error msg='Line 4: Error while parsing: ---\ndiff --git a/x.txt b/x.txt\nindex 83db48f..bf269f4 100644\n--- a/x.txt\n+++ b/x.txt\n@@ -1,'
+  sourcegraph go-diff (Go): W (counts) got=[["a/x.txt", "b/x.txt", 1, 2, false], ["a/y.txt", "b/y.txt", 1, 2, false]]

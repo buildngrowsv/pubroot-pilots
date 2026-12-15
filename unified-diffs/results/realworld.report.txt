@@ -1,0 +1,769 @@
+cases 400; git apply: ok 399, reject: error: corrupt patch 1; cases where at least one library deviates: 236
+
+library                      agree   A   W   R   L   B
+go-gitdiff (Go)                400 399   0   0   0   1
+jsdiff (npm diff)              387 386   0  13   0   1
+parse-diff (npm)               399 399   0   0   1   0
+patch (Rust)                   218 218   2 179   1   0
+sourcegraph go-diff (Go)       385 385  14   0   1   0
+unidiff (Python)               399 398   0   1   0   1
+unidiff (Rust)                 398 398   1   0   1   0
+whatthepatch (Python)          330 330  69   0   1   0
+
+deviations:
+
+hut [] 0.6.0-1 debian/patches/0001-default-editor.diff (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+cppdap [] 1.58.0a-6 debian/patches/0003-Export-jsoncpp-link.patch (git: ok)
+  patch (Rust): R error
+
+ruby-rdiscount [] 2.2.7.3-1 debian/patches/02_implicit_declaration.patch (git: ok)
+  patch (Rust): R error
+
+librelaxng-datatype-java [] 1.0+ds1-4 debian/patches/generate_1.5_code (git: ok)
+  patch (Rust): R error
+
+taktuk [] 3.7.7-3.1 debian/patches/force-perl-directories.diff (git: ok)
+  patch (Rust): R error
+
+sugar-browse-activity [] 208-1 debian/patches/1001_un-embed_gsettings_schema.patch (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+libapache-asp-perl [] 2.63-2 debian/patches/autopkgtests.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+debmake [] 4.5.1-2 debian/patches/debian-changes (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+supernovas [] 1.3.0-2 debian/patches/0002-testing-of-ira_equinox.patch (git: ok)
+  patch (Rust): R error
+
+chess.app [] 2.8-6 debian/patches/ftbfs-armhf.patch (git: ok)
+  patch (Rust): R error
+
+r-cran-diagnosismed [] 0.2.3-7 debian/patches/spelling.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+ceni [] 2.33-4 debian/patches/fix-perl-deprecation.patch (git: ok)
+  patch (Rust): R error
+
+letterize [] 1.5-1 debian/patches/makefile_add_flags.patch (git: ok)
+  patch (Rust): R error
+
+commons-vfs [] 2.1-5 debian/patches/disable_hdfs_provider.diff (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+barcode [] 0.99-9 debian/patches/0006-Bring-back-libbarcode.patch (git: ok)
+  patch (Rust): R error
+
+erlang-p1-eimp [] 1.0.23-4 debian/patches/Makefile.diff (git: ok)
+  patch (Rust): R error
+
+db5.3 [] 5.3.28+dfsg2-9 debian/patches/014-implicit-int.patch (git: ok)
+  patch (Rust): R error
+
+ktimetracker [] 4:5.0.1-3 debian/patches/upstream_Fix-formatTime-in-non-decimal-mode-on-32bit-archs.patch (git: ok)
+  jsdiff (npm diff): R error
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (counts)
+
+amberol [] 2025.1-3 debian/patches/Update-to-ashpd-0.11.patch (git: ok)
+  patch (Rust): R error
+
+ppx-deriving [] 6.0.3-1 debian/patches/0001-Call-Dynlink.allow_unsafe_modules-true-in-ppx_derivi.patch (git: ok)
+  patch (Rust): R error
+
+min12xxw [] 0.0.9-11 debian/patches/0003-Fix-hyphen-as-minus-bugs-in-the-min12xxw-manpage.patch (git: ok)
+  patch (Rust): R error
+
+fonts-lohit-taml-classical [] 2.5.4-2 debian/patches/fix-appstream-metainfo.patch (git: ok)
+  patch (Rust): R error
+
+fvwm3 [] 1.1.2+ds-1 debian/patches/default-config-fvwm3.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+udevil [] 0.4.4-4 debian/patches/925fd6659fb7448ec96585bbf448c2e970b5ff04.patch (git: ok)
+  patch (Rust): R error
+
+pmbootstrap [] 3.1.0-2 debian/patches/Prevent-Unsupported-machine-type-on-release-archs.patch (git: ok)
+  patch (Rust): R error
+
+welcome2l [] 3.05-2 debian/patches/03-fix-gcc13-warnings.patch (git: ok)
+  patch (Rust): R error
+
+acorn-fdisk [] 3.0.6-13 debian/patches/0004-fix-uninitialised-variable-in-RISCiX-partition-reade.patch (git: ok)
+  patch (Rust): R error
+
+golang-github-nebulouslabs-fastrand [] 0.0~git20170512.60b6156-1 debian/patches/0001-blake2b-reference (git: ok)
+  patch (Rust): R error
+
+node-component-emitter [] 1.3.0+~1.2.11-2 debian/patches/use-system-libs.patch (git: ok)
+  patch (Rust): R error
+
+libwebsockets [] 4.3.5-1+deb13u3 debian/patches/CVE-2026-10650.patch (git: ok)
+  patch (Rust): R error
+
+sasview [] 6.0.1-2 debian/patches/0005-Suppress-failures-on-sphinx-warnings.patch (git: ok)
+  patch (Rust): R error
+
+kluppe [] 0.6.20-1.3 debian/patches/90_gtkmeter_truncated_pointer.diff (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+td2planet [] 0.3.0-5 debian/patches/debian-changes-0.2.0-1.1 (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+python-lsp-server [] 1.12.0-3 debian/patches/0002-Increase-test-timeout.patch (git: ok)
+  patch (Rust): R error
+
+golang-gvisor-gvisor [] 0.0~20240729.0-4 debian/patches/0001-fake-coverage-pkg.patch (git: ok)
+  patch (Rust): R error
+
+fonts-lohit-orya [] 2.91.2-2 debian/patches/fix-appstream-metadata.patch (git: ok)
+  patch (Rust): R error
+
+mdp [] 3.6-10 debian/patches/e1fc6f2965b871877bdfeb6e0f31575a1053c49d.patch (git: ok)
+  patch (Rust): R error
+
+sonnet [] 5.116.0-1 debian/patches/cross.patch (git: ok)
+  patch (Rust): W (counts)
+  whatthepatch (Python): W (counts, missing file)
+
+ruby-solve [] 4.0.4-1 debian/patches/0003-Temporary-disable-test-which-depend-on-gecode.patch (git: ok)
+  patch (Rust): R error
+
+xfce4-netload-plugin [] 1.4.1-1 debian/patches/01_drop-include-sysctl.h.patch (git: ok)
+  patch (Rust): R error
+
+libjogl2-java [] 2.5.0+dfsg-3.1 debian/patches/spelling.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+nsf [] 2.4.0-1 debian/patches/0001-Remove-src-build-artifacts-from-nsfConfig.sh.patch (git: ok)
+  patch (Rust): R error
+
+hcxtools [] 6.3.5-1 debian/patches/Fix-spelling-error-in-hcxpsktool.c.patch (git: ok)
+  patch (Rust): R error
+
+ruby-enumerize [] 2.8.1-1 debian/patches/disable_some_tests.patch (git: ok)
+  patch (Rust): R error
+
+python-uinput [] 1.0.1-3 debian/patches/0001-Fix-timestamp-usage-with-new-Linux-struct-input_even.patch (git: ok)
+  patch (Rust): R error
+
+metar [] 20190227.1-2 debian/patches/fix_url_to_icao_stations.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+golang-github-pkg-term [] 1.1.0-4 debian/patches/0001-fix_ppc_build.patch (git: ok)
+  patch (Rust): R error
+
+jamulus [] 3.9.1+dfsg-1 debian/patches/updatecheck.diff (git: ok)
+  patch (Rust): R error
+
+fwanalog [] 0.6.9-11 debian/patches/debian-changes (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+widelands [] 2:1.2.1-3 debian/patches/system-fonts.patch (git: ok)
+  patch (Rust): R error
+
+swayidle [] 1.8.0-1 debian/patches/0001-Install-the-zsh-completion-into-usr-share-zsh-vendor.patch (git: ok)
+  jsdiff (npm diff): R error
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (counts)
+
+asdf-transform-schemas [] 0.5.0-1 debian/patches/Add-yaml-resource-files-to-package.patch (git: ok)
+  patch (Rust): R error
+
+x11vnc [] 0.9.17-1 debian/patches/0002-fix-typos.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+9base [] 1:6-14 debian/patches/0011-nostrip.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+libmail-box-perl [] 3.011-1 debian/patches/01_access_check_use_filetest_access.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+ros-genmsg [] 0.6.0-3 debian/patches/0001-Activate-NO_DEFAULT_PATH-in-find_file-again.patch (git: ok)
+  patch (Rust): R error
+
+libxs-parse-sublike-perl [] 0.37-1 debian/patches/32-bit-strlen-warning.patch (git: ok)
+  patch (Rust): R error
+
+golang-github-containers-libtrust [] 0.0~git20230121.c1716e8-2 debian/patches/auto-gitignore (git: ok)
+  patch (Rust): R error
+
+skiboot [] 7.0+dfsg-1 debian/patches/0003-Use-file-operation-used-on-x86-for-ARCH_UNKNOWN.patch (git: ok)
+  patch (Rust): R error
+
+rust-parsec-tool [] 0.7.0-7 debian/patches/rcgen-0.13.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+pgcluu [] 4.0-1 debian/patches/no-env-perl (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+fakeroot [] 1.37.1.1-1 debian/patches/fix-shell-in-fakeroot (git: ok)
+  patch (Rust): R error
+
+glycin [] 1.2.1+ds-2 debian/patches/relax-jpeg-xl.diff (git: ok)
+  patch (Rust): R error
+
+ebook-tools [] 0.2.2-6 debian/patches/cmake_libzip_zipconf_path.diff (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+racc [] 1.8.1-1 debian/patches/0002-gemspec-correct-load-info-in-autopkgtest-environment.patch (git: ok)
+  patch (Rust): R error
+
+pd-xsample [] 0.3.2+git20170905.1.4441ae5-7 debian/patches/fix_ftbfs_ppc64le.patch (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+hashalot [] 0.3-11 debian/patches/10_avoid_direct_changes.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+ruby-train [] 3.12.6-1 debian/patches/0002-drop-spec-constraint-on-ffi.patch (git: ok)
+  patch (Rust): R error
+
+libreflectasm-java [] 1.11.9+dfsg-4 debian/patches/generate_1_6_classes.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+apriltag [] 3.4.2-1 debian/patches/0007-added-simple_demo-uses-JUST-the-core-apriltag-functi.patch (git: ok)
+  patch (Rust): R error
+
+tilt-ble [] 0.2.4-2 debian/patches/0001-remove-README-badges.patch (git: ok)
+  patch (Rust): R error
+
+ruby-model-tokenizer [] 1.0.2-1 debian/patches/0003-Add-support-to-Minitest-5.22.patch (git: ok)
+  patch (Rust): R error
+
+xdx [] 2.91-2 debian/patches/cty-dat-size.patch (git: ok)
+  patch (Rust): R error
+
+gosa-plugins-systems [] 2.8~git20211027.5741b8f-9+deb13u1 debian/patches/1001_php8.2-deprecations.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+xrt [] 202210.2.13.466+dfsg-8.2 debian/patches/0011-module_loader.cpp-Change-modules-path-to-multiarch.patch (git: ok)
+  jsdiff (npm diff): R error
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (counts)
+
+boxes [] 2.3.1-1 debian/patches/Fix-failing-test-150_tag_config_invalid_tags-on-big-.patch (git: ok)
+  jsdiff (npm diff): R error
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (counts)
+
+junos-eznc [] 2.7.3-1 debian/patches/skip_test.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+libtpms [] 0.9.2-3.2 debian/patches/CVE-2025-49133.patch (git: ok)
+  patch (Rust): R error
+
+r-bioc-rhdf5 [] 2.50.2+dfsg-1 debian/patches/hdf5-1.14.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+jupyter-packaging [] 0.12.3-3 debian/patches/ignore-warning-raised-when-importing-setutools-command-develop.patch (git: ok)
+  patch (Rust): R error
+
+wmtime [] 1.4-4 debian/patches/01-fix-incompatible-pointer-type-errors.patch (git: ok)
+  jsdiff (npm diff): R error
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (counts)
+
+ofono [] 2.16-5 debian/patches/1003_mbim-fetch-MBIM-version-on-init.patch (git: ok)
+  jsdiff (npm diff): R error
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (counts)
+
+pcl [] 1.15.0+dfsg-2 debian/patches/0003-Use-newly-build-libs-when-testing.patch (git: ok)
+  patch (Rust): R error
+
+python-crontab [] 3.2.0-1 debian/patches/0003-Use-tempfile-module-to-create-output-file-in-tests.patch (git: ok)
+  patch (Rust): R error
+
+ufo2otf [] 0.2.2-1.2 debian/patches/fix-readme-dir.patch (git: ok)
+  patch (Rust): R error
+
+qmidiroute [] 0.4.0-2 debian/patches/01-manpage_fix.patch (git: ok)
+  patch (Rust): R error
+
+libquicktime [] 2:1.2.4-16 debian/patches/spelling.patch (git: ok)
+  patch (Rust): R error
+
+ncmpcpp [] 0.9.2-2.2 debian/patches/taglib-2.patch (git: ok)
+  patch (Rust): R error
+
+gcolor3 [] 2.4.0-2 debian/patches/Add-libportal-gtk3-dependency.patch (git: ok)
+  patch (Rust): R error
+
+ruby-prawn-icon [] 3.1.0-1 debian/patches/0001-Clear-executable-bit-on-data-fonts-pf.patch (git: ok)
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (path)
+  unidiff (Rust): W (missing file)
+
+pdm [] 2.20.1+ds1-2 debian/patches/0002-hardcode-versions.patch (git: ok)
+  patch (Rust): R error
+
+golang-github-jacobsa-crypto [] 0.0~git20190317.9f44e2d+dfsg1-4.1 debian/patches/0002-golang-github-jacobsa-crypto-add-loong64-support.patch (git: ok)
+  patch (Rust): R error
+
+polyphone [] 2.2.0.20210109+dfsg1-3 debian/patches/no-gplv2-v3-mix.diff (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+splint [] 1:3.1.2+dfsg-5 debian/patches/13_fix_segfault.patch (git: ok)
+  patch (Rust): R error
+
+nullmailer [] 1:2.2+10~g7ed88a0-6.1 debian/patches/0006-Refer-to-manpages-and-locations-provided-by-Debian.patch (git: ok)
+  patch (Rust): R error
+
+libparse-pmfile-perl [] 0.47-1 debian/patches/autopkgtest.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+python-asdf [] 4.1.0-2 debian/patches/Remove-dependency-on-sphinx-asdf.patch (git: ok)
+  patch (Rust): R error
+
+drat-trim [] 0.0~git20240428.effa1dc-2 debian/patches/pass-build-flags.patch (git: ok)
+  patch (Rust): R error
+
+python-bitcoinlib [] 0.12.2-1 debian/patches/disable-scripteval-test.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+activemq [] 5.17.6+dfsg-2 debian/patches/enable-activemq-jdbc-store-module.patch (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+gvars3 [] 0.0~git20220105194034.62f5a78-4.1 debian/patches/0002-Define-a-soname.patch (git: ok)
+  patch (Rust): R error
+
+icecc [] 1.4-1 debian/patches/libtool-verbose.diff (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+dbus-java [] 2.8-11 debian/patches/no-translations.patch (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+storymaps [] 1.0+dfsg-3.1 debian/patches/storymaps_1.0+dfsg-2.dsc (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+xkcdpass [] 1.19.9+dfsg1-1 debian/patches/omit-wordfile-ita-wiki.patch (git: ok)
+  patch (Rust): R error
+
+libtitanium-perl [] 1.04-5 debian/patches/spelling.patch (git: ok)
+  patch (Rust): R error
+
+rust-iovec [] 0.1.2-1 debian/patches/b90b433-backport.patch (git: ok)
+  patch (Rust): R error
+
+python-i3ipc [] 2.2.1-3 debian/patches/0001-Disable-fulltoc-sphinx-extension.patch (git: ok)
+  patch (Rust): R error
+
+pidgin-blinklight [] 0.11.1-6 debian/patches/1000-appstream-metainfo.patch (git: ok)
+  patch (Rust): R error
+
+rust-static-alloc [] 0.2.5-2 debian/patches/fix-uninitialized-cell.patch (git: ok)
+  unidiff (Python): R error
+
+libunicode-linebreak-perl [] 0.0.20190101-1 debian/patches/add_testsuite_data (git: ok)
+  patch (Rust): R error
+
+node-stats-webpack-plugin [] 0.7.0-4 debian/patches/use-webpack5.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+dehydrated-hook-ddns-tsig [] 0.1.4-8 debian/patches/python3.patch (git: ok)
+  patch (Rust): R error
+
+node-md5.js [] 1.3.5-4 debian/patches/0001-Fix-Buffer.patch (git: ok)
+  patch (Rust): R error
+
+lombok-patcher [] 0.50-1 debian/patches/ivy-configuration.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+python-elasticsearch [] 8.17.2-2 debian/patches/001_disable_intersphinx (git: ok)
+  patch (Rust): R error
+
+pd-motex [] 1.1.4-9 debian/patches/symbol.patch (git: ok)
+  patch (Rust): R error
+
+rust-pgp [] 0.15.0-2 debian/patches/0001-Drop-rpgp-backward-compat-test.patch (git: ok)
+  patch (Rust): R error
+
+epson-inkjet-printer-escpr [] 1.7.17-4 debian/patches/0003-Fix-suc-c-essful-typo-in-debug-message.patch (git: ok)
+  patch (Rust): R error
+
+google-glog [] 0.6.0-2.1 debian/patches/link_atomic.patch (git: ok)
+  patch (Rust): R error
+
+liblzf [] 3.6-4 debian/patches/0001-Make-sure-that-the-library-is-linked-with-C-symbols.patch (git: ok)
+  patch (Rust): R error
+
+ruby-hitimes [] 1.3.1-1 debian/patches/disable-timing-tests.patch (git: ok)
+  patch (Rust): R error
+
+rust-aom-sys [] 0.3.3-5 debian/patches/fix-deps.patch (git: ok)
+  patch (Rust): R error
+
+umtp-responder [] 1.3.10-1 debian/patches/0002-umtprd-ffs.sh-fix-incorrect-shebang.patch (git: ok)
+  jsdiff (npm diff): R error
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (counts)
+
+adjtimex [] 1.29-12 debian/patches/07-update-manpage-adjtimex.8.patch (git: ok)
+  patch (Rust): R error
+
+meschach [] 1.2b-18 debian/patches/meschach_1.2b-13.configure.diff (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+mudita24 [] 1.0.3+svn13-7 debian/patches/1001-fix_envy24control_poll.patch (git: ok)
+  patch (Rust): R error
+
+qt6-imageformats [] 6.8.2-4 debian/patches/CVE-2025-5683.diff (git: ok)
+  patch (Rust): R error
+
+libclipboard-perl [] 0.32-1 debian/patches/sensible.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+python-pkcs11 [] 0.7.0-1 debian/patches/0001-test_x509-add-tzinfo-to-not_before-and-not_after-dat.patch (git: ok)
+  jsdiff (npm diff): R error
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (counts)
+
+libmath-matrixreal-perl [] 2.13-2 debian/patches/fix-pod.patch (git: ok)
+  patch (Rust): R error
+
+rust-tui-react [] 0.23.2-4 debian/patches/update-ratatui.patch (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+raptor2 [] 2.0.16-6 debian/patches/Fix-Github-issue-70-A-Integer-Underflow-in-raptor_ur.patch (git: ok)
+  jsdiff (npm diff): R error
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (counts)
+
+bespokesynth [] 1.3.0+dfsg-2 debian/patches/system-readerwriterqueue.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+libjide-oss-java [] 3.7.6+dfsg-2 debian/patches/java9-add-exports.patch (git: ok)
+  patch (Rust): R error
+
+node-browserify-sign [] 4.2.2-1 debian/patches/drop-rmd160-support.patch (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+libtap-formatter-html-perl [] 0.13+dfsg-1 debian/patches/only_default_js.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+compass-blend-modes-plugin [] 0.0.3+20150331~dfsg-3 debian/patches/2001-frameworks-below-usr-share.patch (git: ok)
+  patch (Rust): W (counts)
+  whatthepatch (Python): W (counts, missing file)
+
+cron [] 3.0pl1-197 debian/patches/fixes/Ensure-stdin-is-open.patch (git: ok)
+  patch (Rust): R error
+
+node-load-grunt-tasks [] 4.0.0-1 debian/patches/update-test.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+opm-common [] 2024.10+ds-5 debian/patches/0012-Skip-rpath-for-python-lib.patch (git: ok)
+  patch (Rust): R error
+
+sqlgrey [] 1:1.8.0-5.2 debian/patches/0003-add-logstats-manpage.patch (git: ok)
+  patch (Rust): R error
+
+ipsvd [] 1.0.0-12 debian/patches/verbose.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+miscfiles [] 1.5+dfsg-5 debian/patches/Added-Cities.patch (git: ok)
+  patch (Rust): R error
+
+prometheus-node-exporter [] 1.9.0-1 debian/patches/0002-Revert-alecthomas-kingpin-import-path.patch (git: ok)
+  patch (Rust): R error
+
+libgoby-java [] 3.3.1+dfsg2-11 debian/patches/adding_dependencies.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+libmarc-file-marcmaker-perl [] 0.05-4 debian/patches/auto-gitignore (git: ok)
+  patch (Rust): R error
+
+lphdisk [] 0.9.1.ds1-3 debian/patches/001_fixes (git: ok)
+  patch (Rust): R error
+
+r-bioc-biocparallel [] 1.40.0-2 debian/patches/0001-unittests-compare-bpaggregate-and-aggregate-on-the-i.patch (git: ok)
+  patch (Rust): R error
+
+ruby-enumerable-statistics [] 2.0.7+dfsg-3 debian/patches/remove-git-usage-in-gemspec.patch (git: ok)
+  patch (Rust): R error
+
+golang-github-gabriel-vasile-mimetype [] 1.4.8+dfsg1-1 debian/patches/0001-skip-removed-testdata-gracefully.patch (git: ok)
+  patch (Rust): R error
+
+brutefir [] 1.0o-2 debian/patches/11-sparc_v8.patch (git: ok)
+  patch (Rust): R error
+
+node-html5shiv [] 3.7.3+dfsg-5 debian/patches/0001-Remove-not-need-grunt-depends.patch (git: ok)
+  patch (Rust): R error
+
+gpsmanshp [] 1.2.3-7 debian/patches/Makefile-fix (git: ok)
+  patch (Rust): R error
+
+golang-github-influxdb-usage-client [] 0.0~git20151204.0.475977e-7 debian/patches/influxdb_to_influxdata.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+ogdi-dfsg [] 4.1.1+ds-5 debian/patches/libm.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+ferret [] 0.7-4 debian/patches/10-change-paths-names.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+tcpdf [] 6.9.1+dfsg-1 debian/patches/0001-Update-the-composer-example-to-use-the-Debian-includ.patch (git: ok)
+  patch (Rust): R error
+
+node-ytdl-core [] 4.11.5+dfsg+~cs4.10.9-2 debian/patches/tsc-workaround.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+seahorse-nautilus [] 3.11.92+git20230129.d59dc92f-2 debian/patches/meson_use_dependency_for_gpme.patch (git: ok)
+  patch (Rust): R error
+
+cffsubr [] 0.3.0-1 debian/patches/0002-disable-building-tx-binary.patch (git: ok)
+  patch (Rust): R error
+
+openrc [] 0.56-1 debian/patches/0006-Fix-build-on-GNU-Hurd-define-_GNU_SOURCE-so-unistd.h.patch (git: ok)
+  patch (Rust): R error
+
+vsmartcard [] 3.3+dfsg-2 debian/patches/privacy_breach_logo.patch (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+geshi [] 1.0.9.1-1 debian/patches/0001-Fix-Local-File-Inclusion-Vulnerability-in-contrib-sc.patch (git: ok)
+  patch (Rust): R error
+
+tetgen [] 1.5.0-5 debian/patches/01_cmake.patch (git: ok)
+  patch (Rust): R error
+
+apitrace [] 11.1+repack-2 debian/patches/use-system-snappy (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+sphinx-prompt [] 1.9.0-1 debian/patches/pyproject.toml-Adjust-version-number.patch (git: ok)
+  patch (Rust): R error
+
+jumbo [] 6.0+dfsg-2 debian/patches/fix-override.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+vobcopy [] 1.2.1-4 debian/patches/debian-changes (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+spacearyarya [] 1.0.3-2 debian/patches/000_data_path.diff (git: ok)
+  patch (Rust): R error
+
+ruby-prawn-manual-builder [] 0.2.0-1.1 debian/patches/fix_paths.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+yydebug [] 1.1.0-14 debian/patches/avoid_incompatible-java-bytecode-format_with_openjdk8.patch (git: ok)
+  patch (Rust): R error
+
+ispell [] 3.4.06-1 debian/patches/0024-Check-tempdir-creation.patch (git: ok)
+  patch (Rust): R error
+
+libopenshot-audio [] 0.3.2+dfsg1-2.1 debian/patches/0002-Include-SOVERSION-in-VERSION.patch (git: ok)
+  patch (Rust): R error
+
+tikzit [] 2.1.6-4 debian/patches/0001-Disable-b-hotkey.patch (git: ok)
+  patch (Rust): R error
+
+onevpl-intel-gpu [] 25.1.4-1 debian/patches/0001-RT-Common-Upstream-new-BMG-DIDs.patch (git: ok)
+  jsdiff (npm diff): R error
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (counts)
+
+avldrums.lv2 [] 0.7.3-1 debian/patches/fix_strip.patch (git: ok)
+  patch (Rust): R error
+
+ros2-colcon-zsh [] 0.5.0-1 debian/patches/0001-Make-spell-checking-test-optional.patch (git: ok)
+  patch (Rust): R error
+
+strongswan [] 6.0.1-6+deb13u7 debian/patches/0019-openssl-Fix-memory-leaks-after-enumerating-certifica.patch (git: ok)
+  patch (Rust): R error
+
+rocminfo [] 6.1.2-2 debian/patches/cmakefile-fixes.patch (git: ok)
+  patch (Rust): R error
+
+rust-typetag [] 0.2.18-1 debian/patches/ignore-tests-needing-latest-erased-serde.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+astropy-healpix [] 1.1.2-1 debian/patches/0001-Increase-tolerance-in-flaky-test.patch (git: ok)
+  patch (Rust): R error
+
+easychem [] 0.6-9 debian/patches/fix_bug_380210_fix_export_and_export_utils_detection.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+ruby-rouge [] 4.5.1-1 debian/patches/0003-Fix-perl-demo-shebang.patch (git: ok)
+  patch (Rust): R error
+
+rust-fs-at [] 0.1.10-3 debian/patches/remove-windows-sys.patch (git: ok)
+  patch (Rust): R error
+
+libde265 [] 1.0.15-1+deb13u2 debian/patches/recycle_sps_if_possible.patch (git: ok)
+  patch (Rust): R error
+
+ruby-protocol-hpack [] 1.4.2-2 debian/patches/0001-drop-unnecessary-dependency-and-git-usage.patch (git: ok)
+  patch (Rust): R error
+
+neovim [] 0.10.4-8+deb13u1 debian/patches/0004-Skip-flaky-tests-in-test_stat.vim.patch (git: ok)
+  patch (Rust): R error
+
+rust-futures-timer [] 3.0.3-4 debian/patches/1001_gloo-timers.patch (git: ok)
+  patch (Rust): R error
+
+sass-stylesheets-bulma [] 0.9.4~ds-1 debian/patches/2001_rename_basedir.patch (git: ok)
+  patch (Rust): R error
+
+rt-extension-jsgantt [] 1.08-2 debian/patches/debianize_readme.diff (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+pngnq [] 1.1+ds-3 debian/patches/pngnq.1.patch (git: ok)
+  jsdiff (npm diff): R error
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (counts)
+
+libtest-valgrind-perl [] 1.19-6 debian/patches/typo.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+ecryptfs-utils [] 111-8 debian/patches/fix-type.patch (git: ok)
+  patch (Rust): R error
+
+ruby-http-2 [] 0.11.0-1 debian/patches/0001-Drop-spec-hpack_test_spec.rb-since-there-is-no-raw-d.patch (git: ok)
+  patch (Rust): R error
+
+ocaml-libvirt [] 0.6.1.5-2 debian/patches/10_disable-Werror.patch (git: ok)
+  patch (Rust): R error
+
+systemd-udeb [] 257.4-1 debian/patches/meson-add-install-tags-for-udev-and-hwdb.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+dvidvi [] 1.0-10.2 debian/patches/debian-with-kohm.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+lua-http [] 0.4-2 debian/patches/0001-http-h1_stream-handle-EOF-when-body_read_type-length.patch (git: ok)
+  patch (Rust): R error
+
+python-telethon [] 1.40.0-1 debian/patches/fix-client-send_file-test.patch (git: ok)
+  patch (Rust): R error
+
+tigris [] 0.1.2-2 debian/patches/0001-Local-Lein.patch (git: ok)
+  patch (Rust): R error
+
+stringencoders [] 3.10.3+git20180306-1.2 debian/patches/0002-Fix-compile-error-on-some-platforms.patch (git: ok)
+  patch (Rust): R error
+
+jffi [] 1.3.13+ds-1 debian/patches/disable-warnings-as-errors-for-jni.patch (git: ok)
+  patch (Rust): R error
+
+pilon [] 1.24-4 debian/patches/build_with_scala2_11.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+ruby-thor [] 1.3.2-2.1 debian/patches/skip-no-thorfiles-test.patch (git: ok)
+  patch (Rust): R error
+
+mutt-vc-query [] 005-3 debian/patches/auto-gitignore (git: ok)
+  patch (Rust): R error
+
+autodocksuite [] 4.2.6-9 debian/patches/2to3.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+prototypejs [] 1.7.3-2 debian/patches/CVE-2020-27511.patch (git: ok)
+  patch (Rust): R error
+
+blktool [] 4-8 debian/patches/0001-fix-typos-in-manpage.patch (git: ok)
+  jsdiff (npm diff): R error
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (counts)
+
+node-uniq [] 1.0.1-2 debian/patches/fix-test-for-node-12.diff (git: ok)
+  patch (Rust): R error
+
+libusb [] 2:0.1.12-35 debian/patches/00_packed.diff (git: ok)
+  patch (Rust): R error
+
+jardiff [] 0.2-6 debian/patches/build.patch (git: ok)
+  patch (Rust): R error
+
+ossp-uuid [] 1.6.4-1 debian/patches/config-tools-arch-indep.diff (git: ok)
+  patch (Rust): R error
+
+git-imerge [] 1.2.0-5 debian/patches/tox-4-pr-204.patch (git: ok)
+  patch (Rust): R error
+
+strophejs [] 3.1.0-2 debian/patches/add-dummy-types-to-shims.patch (git: ok)
+  patch (Rust): R error
+
+node-string-decoder [] 1.3.0-6 debian/patches/fix-test.patch (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+golang-mvdan-sh [] 3.8.0-1 debian/patches/0001-Skip-version-test.patch (git: ok)
+  patch (Rust): R error
+
+ams [] 2.2.1-2 debian/patches/01-ams_launch_script.patch (git: ok)
+  patch (Rust): R error
+
+php-composer-xdebug-handler [] 3.0.5-4 debian/patches/0001-Compatibility-with-recent-PHPUnit-12.patch (git: ok)
+  patch (Rust): R error
+
+intlfonts [] 1.4.2-2 debian/patches/01-debian-changes.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+ruby-html-proofer [] 3.19.4-2 debian/patches/0004-Remove-html_spec.rb.patch (git: ok)
+  patch (Rust): R error
+
+libheinz [] 2.0.0-3 debian/patches/0002-Backport-7fbc645d-from-upstream.patch (git: ok)
+  patch (Rust): R error
+
+python-dataset [] 1.6.2-3 debian/patches/pr415.patch (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+cryptgps [] 0.2.1-13 debian/patches/0002-Fix-compilation-with-OCaml-5.2.0.patch (git: ok)
+  patch (Rust): R error
+
+freehep-export [] 2.1.1-5 debian/patches/libexec-maven-plugin-java_version.diff (git: ok)
+  patch (Rust): R error
+
+rust-qrcode-generator [] 4.1.9-3 debian/patches/image-0.25.diff (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+a56 [] 1.3+dfsg-12 debian/patches/fgets.patch (git: ok)
+  patch (Rust): R error
+
+libsodium [] 1.0.18-1+deb13u1 debian/patches/CVE-2025-69277.patch (git: ok)
+  patch (Rust): R error
+
+rust-rebuilderd [] 0.24.0-1 debian/patches/relax-deps.diff (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+libcrypt-mysql-perl [] 0.04-7 debian/patches/use-Digest-SHA.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
+
+helpful-el [] 0.21-5 debian/patches/0003-emacs-30-compatibility.patch (git: ok)
+  patch (Rust): R error
+  whatthepatch (Python): W (counts, missing file)
+
+gmtp [] 1.3.11-3.1 debian/patches/build-without-gconf.patch (git: ok)
+  patch (Rust): R error
+
+fuzz [] 0.6-19.1 debian/patches/10-fuzz.1-manpage-fixes=11-newlines.patch (git: ok)
+  jsdiff (npm diff): R error
+  patch (Rust): R error
+  sourcegraph go-diff (Go): W (counts)
+
+libminidns-java [] 1.0.0-3 debian/patches/03-java21-this-escape.patch (git: reject)
+  parse-diff (npm): L
+  patch (Rust): L
+  sourcegraph go-diff (Go): L
+  unidiff (Rust): L
+  whatthepatch (Python): L
+
+ruby-net-scp [] 4.1.0-1 debian/patches/0001-gemspec-remove-version-cap-on-net-ssh.patch (git: ok)
+  patch (Rust): R error
+
+grinder [] 0.5.4-6 debian/patches/dot-in-inc.patch (git: ok)
+  whatthepatch (Python): W (counts, missing file)
