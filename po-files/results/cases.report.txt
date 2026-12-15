@@ -1,0 +1,400 @@
+cases 94 (libgettextpo reports an error in 24; msgfmt also fails on 4 more); cases where at least one library deviates: 52
+
+library                  agree   A   W   R   L   B | kinds of entry difference (cases)
+Babel                       62  61   8   1  23   1 | extra 1, missing 3, msgstr 5
+gettext-go (Go)             62  57   8   5  19   5 | missing 1, msgstr 7
+gettext-parser (npm)        63  59   9   2  20   4 | extra 1, missing 1, msgstr 8
+gotext (Go)                 65  65   5   0  24   0 | missing 1, msgstr 4
+pofile (npm)                65  65   5   0  24   0 | fuzzy 1, msgstr 4
+polib                       67  61   4   5  18   6 | msgstr 4
+polib (Rust)                55  51  11   8  20   4 | extra 2, fuzzy 2, missing 5, msgstr 4
+
+files libgettextpo reads but msgfmt rejects, loaded by: Babel=4, gettext-go (Go)=4, gettext-parser (npm)=4, gotext (Go)=4, pofile (npm)=4, polib=4, polib (Rust)=3
+
+per group (agree / cases):
+  C ( 8): Babel=6, gettext-go (Go)=6, gettext-parser (npm)=5, gotext (Go)=6, pofile (npm)=6, polib=7, polib (Rust)=7
+  D ( 4): Babel=0, gettext-go (Go)=0, gettext-parser (npm)=0, gotext (Go)=0, pofile (npm)=0, polib=0, polib (Rust)=0
+  E (10): Babel=4, gettext-go (Go)=3, gettext-parser (npm)=3, gotext (Go)=7, pofile (npm)=7, polib=3, polib (Rust)=5
+  F ( 8): Babel=8, gettext-go (Go)=8, gettext-parser (npm)=8, gotext (Go)=8, pofile (npm)=7, polib=8, polib (Rust)=7
+  H (10): Babel=10, gettext-go (Go)=6, gettext-parser (npm)=6, gotext (Go)=6, pofile (npm)=6, polib=10, polib (Rust)=6
+  M ( 6): Babel=6, gettext-go (Go)=5, gettext-parser (npm)=6, gotext (Go)=6, pofile (npm)=6, polib=6, polib (Rust)=4
+  O (10): Babel=8, gettext-go (Go)=9, gettext-parser (npm)=9, gotext (Go)=9, pofile (npm)=8, polib=8, polib (Rust)=9
+  P (13): Babel=5, gettext-go (Go)=7, gettext-parser (npm)=7, gotext (Go)=7, pofile (npm)=8, polib=7, polib (Rust)=7
+  S (25): Babel=15, gettext-go (Go)=18, gettext-parser (npm)=19, gotext (Go)=16, pofile (npm)=17, polib=18, polib (Rust)=10
+
+deviations:
+
+C048 [C] empty context (libgettextpo: ok)
+  ref: [{"ctx": "", "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-parser (npm): W  extra,missing got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+C053 [C] context after msgid (libgettextpo: reject; missing 'msgstr' section; syntax error)
+  ref: []
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": [""]}]
+  gettext-go (Go): L   got=[{"ctx": "menu", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": []}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": []}]
+  polib (Rust): L   got=[{"ctx": "menu", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+C054 [C] context with EOT character (libgettextpo: reject; context separator <EOT> within string)
+  ref: [{"ctx": "a\u0004b", "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  Babel: L   got=[{"ctx": "a\\004b", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-go (Go): L   got=[{"ctx": "a004b", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-parser (npm): L   got=[{"ctx": "a004b", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gotext (Go): L   got=[{"ctx": "a\u0004b", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  pofile (npm): L   got=[{"ctx": "a\u0004b", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib: L   got=[{"ctx": "a\\004b", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+D086 [D] duplicate msgid (libgettextpo: reject; duplicate message definition / this is the location of the first definition)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Auf"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Auf"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Auf"]}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Auf"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Auf"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Auf"]}]
+
+D087 [D] duplicate msgid and context (libgettextpo: reject; duplicate message definition / this is the location of the first definition)
+  ref: [{"ctx": "m", "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  Babel: L   got=[{"ctx": "m", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-go (Go): L   got=[{"ctx": "m", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Auf"]}, {"ctx": "m", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-parser (npm): L   got=[{"ctx": "m", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Auf"]}]
+  gotext (Go): L   got=[{"ctx": "m", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Auf"]}]
+  pofile (npm): L   got=[{"ctx": "m", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Auf"]}, {"ctx": "m", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib: L   got=[{"ctx": "m", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Auf"]}, {"ctx": "m", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib (Rust): L   got=[{"ctx": "m", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Auf"]}]
+
+D088 [D] same msgid, singular and plural (libgettextpo: reject; duplicate message definition / this is the location of the first definition)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "file", "obsolete": false, "plural": null, "str": ["Datei"]}]
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}, {"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": null, "str": ["Datei"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}, {"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": null, "str": ["Datei"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}, {"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": null, "str": ["Datei"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}, {"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": null, "str": ["Datei"]}]
+
+D089 [D] second header entry (libgettextpo: reject; duplicate message definition / this is the location of the first definition)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+E033 [E] bell backspace formfeed vtab cr (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Key3", "obsolete": false, "plural": null, "str": ["\u0007\b\f\u000b\r"]}]
+  gettext-go (Go): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key3", "obsolete": false, "plural": null, "str": ["abfv\r"]}]
+  gettext-parser (npm): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key3", "obsolete": false, "plural": null, "str": ["abfv\r"]}]
+  polib: W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key3", "obsolete": false, "plural": null, "str": ["\\a\b\f\u000b\r"]}]
+  polib (Rust): R ERR: PO parse error: invalid unescape sequence a 
+
+E034 [E] octal escape (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Key4", "obsolete": false, "plural": null, "str": ["AB"]}]
+  Babel: W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key4", "obsolete": false, "plural": null, "str": ["\\101\\102"]}]
+  gettext-go (Go): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key4", "obsolete": false, "plural": null, "str": ["101102"]}]
+  gettext-parser (npm): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key4", "obsolete": false, "plural": null, "str": ["101102"]}]
+  polib: W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key4", "obsolete": false, "plural": null, "str": ["\\101\\102"]}]
+  polib (Rust): R ERR: PO parse error: invalid unescape sequence 1 
+
+E035 [E] hex escape (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Key5", "obsolete": false, "plural": null, "str": ["AB"]}]
+  Babel: W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key5", "obsolete": false, "plural": null, "str": ["\\x41\\x42"]}]
+  gettext-go (Go): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key5", "obsolete": false, "plural": null, "str": ["x41x42"]}]
+  gettext-parser (npm): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key5", "obsolete": false, "plural": null, "str": ["x41x42"]}]
+  polib: W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key5", "obsolete": false, "plural": null, "str": ["\\x41\\x42"]}]
+  polib (Rust): R ERR: PO parse error: invalid unescape sequence x 
+
+E036 [E] invalid escape \q (libgettextpo: reject; invalid control sequence)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Key6", "obsolete": false, "plural": null, "str": ["a qb"]}]
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "Key6", "obsolete": false, "plural": null, "str": ["a\\qb"]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Key6", "obsolete": false, "plural": null, "str": ["aqb"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Key6", "obsolete": false, "plural": null, "str": ["aqb"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Key6", "obsolete": false, "plural": null, "str": []}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Key6", "obsolete": false, "plural": null, "str": ["a\\qb"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "Key6", "obsolete": false, "plural": null, "str": ["a\\qb"]}]
+
+E037 [E] escaped apostrophe (libgettextpo: reject; invalid control sequence)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Key7", "obsolete": false, "plural": null, "str": ["a 'b"]}]
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "Key7", "obsolete": false, "plural": null, "str": ["a\\'b"]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Key7", "obsolete": false, "plural": null, "str": ["a'b"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Key7", "obsolete": false, "plural": null, "str": ["a'b"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Key7", "obsolete": false, "plural": null, "str": []}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Key7", "obsolete": false, "plural": null, "str": ["a'b"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "Key7", "obsolete": false, "plural": null, "str": ["a\\'b"]}]
+
+E038 [E] three-digit octal then digit (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Key8", "obsolete": false, "plural": null, "str": ["A1"]}]
+  Babel: W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key8", "obsolete": false, "plural": null, "str": ["\\1011"]}]
+  gettext-go (Go): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key8", "obsolete": false, "plural": null, "str": ["1011"]}]
+  gettext-parser (npm): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key8", "obsolete": false, "plural": null, "str": ["1011"]}]
+  polib: W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Key8", "obsolete": false, "plural": null, "str": ["\\1011"]}]
+  polib (Rust): R ERR: PO parse error: invalid unescape sequence 1 
+
+E039 [E] single trailing backslash (libgettextpo: reject; end-of-line within string)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Key9", "obsolete": false, "plural": null, "str": ["ab\""]}]
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "Key9", "obsolete": false, "plural": null, "str": ["ab\\"]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Key9", "obsolete": false, "plural": null, "str": ["ab"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Key9", "obsolete": false, "plural": null, "str": ["ab\"\n"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Key9", "obsolete": false, "plural": null, "str": []}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Key9", "obsolete": false, "plural": null, "str": ["ab\\"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "Key9", "obsolete": false, "plural": null, "str": ["ab\\"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "Key9", "obsolete": false, "plural": null, "str": ["ab\\"]}]
+
+F070 [F] c-format then fuzzy (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": true, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  pofile (npm): W  fuzzy got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+F071 [F] two flag lines (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": true, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib (Rust): W  fuzzy got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+H090 [H] ISO-8859-1 charset (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-go (Go): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["�ffnen"]}]
+  gotext (Go): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["�ffnen"]}]
+  pofile (npm): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["�ffnen"]}]
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 8 
+
+H092 [H] charset placeholder CHARSET with non-ASCII (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-parser (npm): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Ãffnen"]}]
+
+H093 [H] no Content-Type, non-ASCII (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-parser (npm): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Ãffnen"]}]
+
+H094 [H] UTF-8 bytes declared ISO-8859-1 (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Ãffnen"]}]
+  gettext-go (Go): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gotext (Go): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  pofile (npm): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib (Rust): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+H095 [H] Latin-1 bytes declared UTF-8 (libgettextpo: reject; invalid multibyte sequence)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["�ffnen"]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["�ffnen"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["�ffnen"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["�ffnen"]}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["�ffnen"]}]
+
+H097 [H] KOI8-R charset (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Открыть"]}]
+  gettext-go (Go): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["�������"]}]
+  gotext (Go): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["�������"]}]
+  pofile (npm): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["�������"]}]
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 8 
+
+H098 [H] header not first (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-parser (npm): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Ãffnen"]}]
+  polib (Rust): R ERR: PO parse error: Metadata does not exist or is ill-formed 
+
+M043 [M] continuation with leading spaces (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Long", "obsolete": false, "plural": null, "str": ["ab"]}]
+  polib (Rust): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Long", "obsolete": false, "plural": null, "str": ["a"]}]
+
+M045 [M] continuation after blank line (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Long", "obsolete": false, "plural": null, "str": ["ab"]}]
+  gettext-go (Go): R HANG (killed after 20 s) 
+  polib (Rust): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Long", "obsolete": false, "plural": null, "str": ["a"]}]
+
+O083 [O] obsolete with previous msgid (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}, {"ctx": null, "domain": "messages", "fuzzy": false, "id": "Old", "obsolete": true, "plural": null, "str": ["Alt"]}]
+  Babel: W  extra,missing got=[{"ctx": null, "fuzzy": false, "id": "Old", "obsolete": true, "plural": null, "str": ["Alt"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": true, "plural": null, "str": ["Öffnen"]}]
+  pofile (npm): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Old", "obsolete": true, "plural": null, "str": ["Alt"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["ÖffnenOl"]}]
+
+O084 [O] obsolete same msgid as active (libgettextpo: reject; duplicate message definition / this is the location of the first definition)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": true, "plural": null, "str": ["Alt"]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": true, "plural": null, "str": ["Alt"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": true, "plural": null, "str": ["Alt"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": true, "plural": null, "str": ["Alt"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+O085 [O] obsolete without space after ~ (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}, {"ctx": null, "domain": "messages", "fuzzy": false, "id": "Old", "obsolete": true, "plural": null, "str": ["Alt"]}]
+  polib: R ERR: OSError: Syntax error in po file <file> (line 9) 
+
+P056 [P] plural, three forms (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["a", "b", "c"]}]
+  Babel: W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["a", "b"]}]
+
+P057 [P] plural, one form only (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei"]}]
+  Babel: W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", ""]}]
+
+P058 [P] plural, indexes out of order (libgettextpo: reject; first plural form has nonzero index; plural form has wrong index)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Dateien", "Datei"]}]
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Dateien", "Datei"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+
+P059 [P] plural, index gap (libgettextpo: reject; plural form has wrong index)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", ""]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "", "Dateien"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", null, "Dateien"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "", "Dateien"]}]
+
+P060 [P] plural with plain msgstr (libgettextpo: reject; syntax error)
+  ref: []
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", ""]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": []}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei"]}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": []}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": []}]
+
+P061 [P] singular with msgstr[0] (libgettextpo: reject; plural form has wrong index; missing 'msgid_plural' section)
+  ref: []
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": null, "str": ["Datei"]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": null, "str": [""]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": null, "str": ["Datei"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": null, "str": ["Datei"]}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": null, "str": ["Datei"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": null, "str": [""]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": null, "str": [""]}]
+
+P065 [P] space inside index (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["Datei", "Dateien"]}]
+  Babel: R ERR: ValueError: invalid literal for int() with base 10: '' 
+  gettext-go (Go): R ERR: gettext: line 7, invalid line 
+  gettext-parser (npm): R ERR: Error parsing PO data: Invalid key name "msgstr[" at line 8. This can be caused by an unescaped quote character in a msgid or msgstr value. 
+  gotext (Go): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": []}]
+  polib: R ERR: OSError: Syntax error in po file <file> (line 8) 
+  polib (Rust): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["", "Dateien"]}]
+
+P066 [P] duplicate index (libgettextpo: reject; plural form has wrong index)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["a", "b"]}]
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["b", ""]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["b"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["a", "b"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["b"]}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["b"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["b"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "file", "obsolete": false, "plural": "files", "str": ["ab"]}]
+
+S003 [S] no header (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-parser (npm): W  msgstr got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Ãffnen"]}]
+  polib (Rust): R ERR: PO parse error: Metadata does not exist or is ill-formed 
+
+S007 [S] UTF-8 byte order mark (libgettextpo: reject; syntax error)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Content-Type: text/plain; charset=UTF-8\nPlural-Forms: nplurals=2; plural=(n != 1);\n"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+S009 [S] no blank line between entries (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}, {"ctx": null, "domain": "messages", "fuzzy": false, "id": "Close", "obsolete": false, "plural": null, "str": ["Schließen"]}]
+  gettext-go (Go): W  missing got=[{"ctx": null, "fuzzy": false, "id": "Close", "obsolete": false, "plural": null, "str": ["Schließen"]}]
+  polib (Rust): W  extra,missing got=[{"ctx": null, "fuzzy": false, "id": "OpenClose", "obsolete": false, "plural": null, "str": ["ÖffnenSchließen"]}]
+
+S011 [S] tab between keyword and string (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  Babel: W  missing got=[]
+  polib (Rust): W  missing got=[]
+
+S012 [S] no space between keyword and string (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  Babel: W  missing got=[]
+  gettext-go (Go): R ERR: gettext: line 5, invalid line 
+  gotext (Go): W  missing got=[]
+  polib: R ERR: OSError: Syntax error in po file <file> (line 6) 
+  polib (Rust): W  missing got=[]
+
+S013 [S] leading spaces before keywords (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-go (Go): R ERR: gettext: line 5, invalid line 
+  polib (Rust): W  missing got=[]
+
+S014 [S] upper-case keyword (libgettextpo: reject; keyword "MSGID" unknown; syntax error)
+  ref: []
+  Babel: L   got=[]
+  gotext (Go): L   got=[]
+  pofile (npm): L   got=[]
+  polib (Rust): L   got=[]
+
+S015 [S] missing msgstr (libgettextpo: reject; missing 'msgstr' section)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Close", "obsolete": false, "plural": null, "str": ["Schließen"]}]
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "Close", "obsolete": false, "plural": null, "str": ["Schließen"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": [""]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Close", "obsolete": false, "plural": null, "str": ["Schließen"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": [""]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Close", "obsolete": false, "plural": null, "str": ["Schließen"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": []}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Close", "obsolete": false, "plural": null, "str": ["Schließen"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": []}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Close", "obsolete": false, "plural": null, "str": ["Schließen"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": []}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "Close", "obsolete": false, "plural": null, "str": ["Schließen"]}, {"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": [""]}]
+
+S016 [S] msgstr before msgid (libgettextpo: reject; syntax error; missing 'msgstr' section)
+  ref: []
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": [""]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": []}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": []}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+S017 [S] unquoted string (libgettextpo: reject; keyword "Open" unknown; syntax error)
+  ref: []
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "pe", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gotext (Go): L   got=[]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "msgid Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "pe", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "pe", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+S018 [S] unterminated string (libgettextpo: reject; end-of-line within string)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "Ope", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gotext (Go): L   got=[]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "Ope", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "Ope", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+S019 [S] trailing text after string (libgettextpo: reject; keyword "x" unknown; missing 'msgstr' section; syntax error)
+  ref: []
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "Open\" ", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gotext (Go): L   got=[]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open\" x", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "Open\" ", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+S020 [S] comment without space after # (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": true, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib: R ERR: OSError: Syntax error in po file <file> (line 6) 
+  polib (Rust): W  fuzzy got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+
+S023 [S] domain directive (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "other", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gettext-go (Go): R ERR: gettext: line 5, invalid line 
+  gettext-parser (npm): R ERR: Error parsing PO data: Invalid key name "domain" at line 6. This can be caused by an unescaped quote character in a msgid or msgstr value. 
+  polib: R ERR: OSError: Syntax error in po file <file> (line 6) 
+
+S024 [S] trailing spaces after string (libgettextpo: ok)
+  ref: [{"ctx": null, "domain": "messages", "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib (Rust): W  extra,missing got=[{"ctx": null, "fuzzy": false, "id": "Open\" ", "obsolete": false, "plural": null, "str": ["Öffnen\""]}]
+
+S025 [S] comment line inside an entry (libgettextpo: reject; missing 'msgstr' section; syntax error)
+  ref: []
+  Babel: L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": [""]}]
+  gettext-go (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": [""]}]
+  gettext-parser (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  gotext (Go): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  pofile (npm): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": []}]
+  polib: L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]
+  polib (Rust): L   got=[{"ctx": null, "fuzzy": false, "id": "Open", "obsolete": false, "plural": null, "str": ["Öffnen"]}]

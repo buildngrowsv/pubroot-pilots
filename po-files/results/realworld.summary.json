@@ -1,0 +1,1650 @@
+{
+ "agree": {
+  "Babel": 378,
+  "gettext-go (Go)": 375,
+  "gettext-parser (npm)": 397,
+  "gotext (Go)": 379,
+  "pofile (npm)": 375,
+  "polib": 395,
+  "polib (Rust)": 364
+ },
+ "cases": 400,
+ "cases_with_any_deviation": 54,
+ "deviations": [
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: panic"
+    }
+   },
+   "group": "",
+   "id": "fwanalog",
+   "note": "0.6.9-11 debian/po/it.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: panic"
+    }
+   },
+   "group": "",
+   "id": "nn",
+   "note": "6.7.3-16 debian/po/de.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: ValueError: invalid literal for int() with base 10: \"…\""
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid catalog metadata: invalid plural rules: cannot parse nplurals: invalid digit found in string"
+    }
+   },
+   "group": "",
+   "id": "ayatana-indicator-notifications",
+   "note": "23.10.1-1 po/crh.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "calamaris",
+   "note": "2.99.4.8-1 debian/po/de.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 18"
+    }
+   },
+   "group": "",
+   "id": "tre",
+   "note": "0.9.0-1 po/fi.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 22"
+    }
+   },
+   "group": "",
+   "id": "vdr-plugin-fritzbox",
+   "note": "1.5.4-3 po/de_DE.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 41"
+    }
+   },
+   "group": "",
+   "id": "ddtc",
+   "note": "0.17.5 po/fr.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "dpkg",
+   "note": "1.22.22 po/fr.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: UnicodeDecodeError: \"…\" codec can't decode byte 0xf6 in position 10: invalid start byte"
+    },
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 10"
+    }
+   },
+   "group": "",
+   "id": "lsmbox",
+   "note": "2.1.3-1.1 po/sv.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: panic"
+    }
+   },
+   "group": "",
+   "id": "gnome-video-trimmer",
+   "note": "25.03-3 po/ru.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "missing"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [
+      "missing"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "extra",
+      "missing"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "gramps",
+   "note": "6.0.1+dfsg-1 po/cs.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "extra",
+      "missing",
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [
+      "extra",
+      "missing"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [
+      "extra",
+      "missing"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 20"
+    }
+   },
+   "group": "",
+   "id": "debfoster",
+   "note": "2.8-1 po/nl.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: UnicodeDecodeError: \"…\" codec can't decode byte 0xfc in position 25: invalid start byte"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: UnicodeDecodeError: \"…\" codec can't decode byte 0xfc in position 410: invalid start byte"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 25"
+    }
+   },
+   "group": "",
+   "id": "xdg-desktop-portal-phosh",
+   "note": "0.46.0-2 po/de.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 15"
+    }
+   },
+   "group": "",
+   "id": "menu",
+   "note": "2.1.51 po/pl.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: panic"
+    }
+   },
+   "group": "",
+   "id": "tasksel",
+   "note": "3.81 po/hr.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: ValueError: unconverted data remains: +01:00"
+    }
+   },
+   "group": "",
+   "id": "libwiki-toolkit-perl",
+   "note": "0.86-1 debian/po/da.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid catalog metadata: invalid plural rules: unrecognized entry Plural-Forms: nplurals"
+    }
+   },
+   "group": "",
+   "id": "network-manager-ssh",
+   "note": "1.2.11-1.1 po/ar.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "grisbi",
+   "note": "3.0.4-1 po/lv.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "polib (Rust)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "cryptsetup-nuke-password",
+   "note": "8 debian/po/sv.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: UnicodeDecodeError: \"…\" codec can't decode byte 0xe4 in position 13: invalid continuation byte"
+    },
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 13"
+    }
+   },
+   "group": "",
+   "id": "vdr-plugin-mp3",
+   "note": "0.10.5-1 po/fi_FI.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: panic"
+    }
+   },
+   "group": "",
+   "id": "ifd-gempc",
+   "note": "1.0.8-9 debian/po/cs.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: ValueError: unconverted data remains: +01:00"
+    }
+   },
+   "group": "",
+   "id": "perlindex",
+   "note": "1.606-6 debian/po/da.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 9"
+    }
+   },
+   "group": "",
+   "id": "partimage",
+   "note": "0.6.9-11 po/sk.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 38"
+    }
+   },
+   "group": "",
+   "id": "hearse",
+   "note": "1.5+debian1-2 debian/po/de.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "polib (Rust)": {
+     "bad": [
+      "extra",
+      "missing"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "denemo",
+   "note": "2.6.39-0.3 po/es.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "elinks",
+   "note": "0.18.0-1 po/sk.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: ValueError: unconverted data remains: +01:00"
+    }
+   },
+   "group": "",
+   "id": "tigervnc",
+   "note": "1.15.0+dfsg-2.1~deb13u1 po/cs.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 8"
+    }
+   },
+   "group": "",
+   "id": "weex",
+   "note": "2.8.4.4 po/ja.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "lomiri-teleports-app",
+   "note": "1.20-5 po/sc.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "viking",
+   "note": "1.10-4 po/cs.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "aptitude",
+   "note": "0.8.13-7 po/pl.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: panic"
+    }
+   },
+   "group": "",
+   "id": "ssl-cert",
+   "note": "1.1.3 debian/po/cs.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: panic"
+    }
+   },
+   "group": "",
+   "id": "up-imapproxy",
+   "note": "1.2.8~svn20171105-2 debian/po/cs.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: UnicodeDecodeError: \"…\" codec can't decode byte 0xb3 in position 18: invalid start byte"
+    },
+    "gettext-parser (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: UnicodeDecodeError: \"…\" codec can't decode byte 0xb3 in position 786: invalid start byte"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 18"
+    }
+   },
+   "group": "",
+   "id": "lpe",
+   "note": "1.2.8-2.1 po/pl.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: ValueError: unconverted data remains:  "
+    }
+   },
+   "group": "",
+   "id": "pluma-plugins",
+   "note": "1.27.0-3 po/en@shaw.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "brasero",
+   "note": "3.12.3-4 po/pa.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: ValueError: expected only letters, got \"…\""
+    }
+   },
+   "group": "",
+   "id": "yggdrasil",
+   "note": "0.5.12-2 debian/po/sv.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: UnicodeDecodeError: \"…\" codec can't decode byte 0xe7 in position 20: invalid continuation byte"
+    },
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 20"
+    }
+   },
+   "group": "",
+   "id": "skinedit",
+   "note": "1.28~git20220826.cda2db4-1 po/fr.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: ValueError: unconverted data remains: +01:00"
+    }
+   },
+   "group": "",
+   "id": "ocfs2-tools",
+   "note": "1.8.8-3 debian/po/da.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 19"
+    }
+   },
+   "group": "",
+   "id": "apticron",
+   "note": "1.2.10 debian/po/fr.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: ValueError: expected only letters, got \"…\""
+    }
+   },
+   "group": "",
+   "id": "buildbot",
+   "note": "4.2.1-1 debian/po/de.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 8"
+    }
+   },
+   "group": "",
+   "id": "gworldclock",
+   "note": "1.4.4-12 po/ja.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: panic"
+    }
+   },
+   "group": "",
+   "id": "cvsd",
+   "note": "1.0.25 debian/po/cs.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid catalog metadata: invalid plural rules: unrecognized entry 10<"
+    }
+   },
+   "group": "",
+   "id": "guitarix",
+   "note": "0.46.0+dfsg-1 po/ru.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: UnicodeDecodeError: \"…\" codec can't decode byte 0xe6 in position 13: invalid continuation byte"
+    },
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 13"
+    }
+   },
+   "group": "",
+   "id": "spellutils",
+   "note": "0.7+debian-1 po/da.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "gmpc",
+   "note": "11.8.16-22 po/ja.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: ValueError: unconverted data remains: :21"
+    }
+   },
+   "group": "",
+   "id": "mailman3",
+   "note": "3.3.10-2 debian/po/de.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: panic"
+    }
+   },
+   "group": "",
+   "id": "posh",
+   "note": "0.14.1 debian/po/pt_BR.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 33"
+    }
+   },
+   "group": "",
+   "id": "pslib",
+   "note": "0.4.8-1 po/de.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: panic"
+    }
+   },
+   "group": "",
+   "id": "arno-iptables-firewall",
+   "note": "2.1.2a-3 debian/po/it.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: ValueError: unconverted data remains: +01:00"
+    },
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 49"
+    }
+   },
+   "group": "",
+   "id": "heroes",
+   "note": "0.21-20 po/nl.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "meld",
+   "note": "3.22.3-1 po/es.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "extra",
+      "missing"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [
+      "extra",
+      "missing"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [
+      "extra",
+      "missing"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": null,
+     "status": "ERR: PO parse error: invalid unescape sequence a"
+    }
+   },
+   "group": "",
+   "id": "naev",
+   "note": "0.8.2-1 po/de.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": null,
+     "status": "ok"
+    }
+   },
+   "group": "",
+   "id": "libdnf",
+   "note": "0.74.0-1 po/ta.po",
+   "ref": null,
+   "ref_errors": [],
+   "ref_status": "ok"
+  }
+ ],
+ "difference_kinds": {
+  "Babel": {
+   "missing": 1,
+   "msgstr": 5
+  },
+  "gettext-go (Go)": {
+   "extra": 2,
+   "missing": 3,
+   "msgstr": 23
+  },
+  "gettext-parser (npm)": {
+   "extra": 2,
+   "missing": 2,
+   "msgstr": 1
+  },
+  "gotext (Go)": {
+   "msgstr": 21
+  },
+  "pofile (npm)": {
+   "extra": 1,
+   "missing": 1,
+   "msgstr": 24
+  },
+  "polib": {
+   "extra": 2,
+   "missing": 2,
+   "msgstr": 1
+  },
+  "polib (Rust)": {
+   "extra": 1,
+   "missing": 1,
+   "msgstr": 3
+  }
+ },
+ "loads_where_only_msgfmt_rejects": {
+  "Babel": 1,
+  "gettext-go (Go)": 2,
+  "gettext-parser (npm)": 2,
+  "gotext (Go)": 2,
+  "pofile (npm)": 2,
+  "polib": 1,
+  "polib (Rust)": 1
+ },
+ "msgfmt_only_rejects": 2,
+ "per_group": {
+  "": {
+   "Babel": 378,
+   "cases": 400,
+   "gettext-go (Go)": 375,
+   "gettext-parser (npm)": 397,
+   "gotext (Go)": 379,
+   "pofile (npm)": 375,
+   "polib": 395,
+   "polib (Rust)": 364
+  }
+ },
+ "ref_rejects": 0,
+ "tally": {
+  "Babel": {
+   "A": 378,
+   "R": 16,
+   "W": 6
+  },
+  "gettext-go (Go)": {
+   "A": 375,
+   "W": 25
+  },
+  "gettext-parser (npm)": {
+   "A": 397,
+   "W": 3
+  },
+  "gotext (Go)": {
+   "A": 379,
+   "W": 21
+  },
+  "pofile (npm)": {
+   "A": 375,
+   "W": 25
+  },
+  "polib": {
+   "A": 395,
+   "R": 2,
+   "W": 3
+  },
+  "polib (Rust)": {
+   "A": 364,
+   "R": 32,
+   "W": 4
+  }
+ }
+}

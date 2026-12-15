@@ -1,0 +1,32 @@
+400 files; libgettextpo reports an error in 0
+files using each feature: CRLF line ends 8; charset other than UTF-8 25; escapes beyond \n \t \r \\ \" 16; fuzzy entries 108; msgctxt 44; obsolete entries (#~) 138; plural entries 85; previous msgid on an obsolete entry (#~|) 16
+
+Babel reads differently 6 readable files (differences: missing 1, msgstr 5)
+  features in them: escapes beyond \n \t \r \\ \" 1/16; fuzzy entries 3/108; msgctxt 2/44; obsolete entries (#~) 3/138; plural entries 6/85; previous msgid on an obsolete entry (#~|) 1/16
+
+Babel fails on 16 readable files
+  features in them: CRLF line ends 1/8; charset other than UTF-8 5/25; escapes beyond \n \t \r \\ \" 1/16; fuzzy entries 3/108; msgctxt 1/44; obsolete entries (#~) 2/138; plural entries 1/85
+
+gettext-go (Go) reads differently 25 readable files (differences: extra 2, missing 3, msgstr 23)
+  features in them: CRLF line ends 2/8; charset other than UTF-8 21/25; escapes beyond \n \t \r \\ \" 2/16; fuzzy entries 9/108; msgctxt 2/44; obsolete entries (#~) 12/138; plural entries 5/85; previous msgid on an obsolete entry (#~|) 3/16
+
+gettext-parser (npm) reads differently 3 readable files (differences: extra 2, missing 2, msgstr 1)
+  features in them: charset other than UTF-8 1/25; escapes beyond \n \t \r \\ \" 2/16; fuzzy entries 2/108; msgctxt 1/44; obsolete entries (#~) 2/138; plural entries 1/85
+
+gotext (Go) reads differently 21 readable files (differences: msgstr 21)
+  features in them: CRLF line ends 2/8; charset other than UTF-8 21/25; escapes beyond \n \t \r \\ \" 1/16; fuzzy entries 5/108; obsolete entries (#~) 8/138; plural entries 1/85
+
+pofile (npm) reads differently 25 readable files (differences: extra 1, missing 1, msgstr 24)
+  features in them: CRLF line ends 2/8; charset other than UTF-8 21/25; escapes beyond \n \t \r \\ \" 2/16; fuzzy entries 8/108; msgctxt 4/44; obsolete entries (#~) 12/138; plural entries 5/85; previous msgid on an obsolete entry (#~|) 4/16
+
+polib reads differently 3 readable files (differences: extra 2, missing 2, msgstr 1)
+  features in them: charset other than UTF-8 1/25; escapes beyond \n \t \r \\ \" 2/16; fuzzy entries 3/108; msgctxt 1/44; obsolete entries (#~) 3/138; plural entries 2/85; previous msgid on an obsolete entry (#~|) 1/16
+
+polib fails on 2 readable files
+  features in them: 
+
+polib (Rust) reads differently 4 readable files (differences: extra 1, missing 1, msgstr 3)
+  features in them: charset other than UTF-8 1/25; escapes beyond \n \t \r \\ \" 1/16; fuzzy entries 1/108; obsolete entries (#~) 2/138; plural entries 1/85; previous msgid on an obsolete entry (#~|) 1/16
+
+polib (Rust) fails on 32 readable files
+  features in them: CRLF line ends 2/8; charset other than UTF-8 20/25; escapes beyond \n \t \r \\ \" 2/16; fuzzy entries 7/108; msgctxt 3/44; obsolete entries (#~) 12/138; plural entries 2/85

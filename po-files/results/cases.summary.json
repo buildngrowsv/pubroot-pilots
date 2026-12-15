@@ -1,0 +1,5015 @@
+{
+ "agree": {
+  "Babel": 62,
+  "gettext-go (Go)": 62,
+  "gettext-parser (npm)": 63,
+  "gotext (Go)": 65,
+  "pofile (npm)": 65,
+  "polib": 67,
+  "polib (Rust)": 55
+ },
+ "cases": 94,
+ "cases_with_any_deviation": 52,
+ "deviations": [
+  {
+   "dev": {
+    "gettext-parser (npm)": {
+     "bad": [
+      "extra",
+      "missing"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "C",
+   "id": "C048",
+   "note": "empty context",
+   "ref": [
+    {
+     "ctx": "",
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "menu",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "menu",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "C",
+   "id": "C053",
+   "note": "context after msgid",
+   "ref": [],
+   "ref_errors": [
+    "missing 'msgstr' section",
+    "syntax error"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "a\\004b",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "a004b",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "a004b",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "a\u0004b",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "a\u0004b",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "a\\004b",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "C",
+   "id": "C054",
+   "note": "context with EOT character",
+   "ref": [
+    {
+     "ctx": "a\u0004b",
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "context separator <EOT> within string"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Auf"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Auf"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Auf"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Auf"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Auf"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Auf"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "D",
+   "id": "D086",
+   "note": "duplicate msgid",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "duplicate message definition / this is the location of the first definition"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "m",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "m",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Auf"
+       ]
+      },
+      {
+       "ctx": "m",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "m",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Auf"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "m",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Auf"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "m",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Auf"
+       ]
+      },
+      {
+       "ctx": "m",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "m",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Auf"
+       ]
+      },
+      {
+       "ctx": "m",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": "m",
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Auf"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "D",
+   "id": "D087",
+   "note": "duplicate msgid and context",
+   "ref": [
+    {
+     "ctx": "m",
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "duplicate message definition / this is the location of the first definition"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Datei"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Datei"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Datei"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Datei"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "D",
+   "id": "D088",
+   "note": "same msgid, singular and plural",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "file",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Datei"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "duplicate message definition / this is the location of the first definition"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "D",
+   "id": "D089",
+   "note": "second header entry",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "duplicate message definition / this is the location of the first definition"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key3",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "abfv\r"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key3",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "abfv\r"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key3",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "\\a\b\f\u000b\r"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: PO parse error: invalid unescape sequence a"
+    }
+   },
+   "group": "E",
+   "id": "E033",
+   "note": "bell backspace formfeed vtab cr",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Key3",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "\u0007\b\f\u000b\r"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key4",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "\\101\\102"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key4",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "101102"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key4",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "101102"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key4",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "\\101\\102"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: PO parse error: invalid unescape sequence 1"
+    }
+   },
+   "group": "E",
+   "id": "E034",
+   "note": "octal escape",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Key4",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "AB"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key5",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "\\x41\\x42"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key5",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "x41x42"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key5",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "x41x42"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key5",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "\\x41\\x42"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: PO parse error: invalid unescape sequence x"
+    }
+   },
+   "group": "E",
+   "id": "E035",
+   "note": "hex escape",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Key5",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "AB"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key6",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "a\\qb"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key6",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "aqb"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key6",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "aqb"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key6",
+       "obsolete": false,
+       "plural": null,
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key6",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "a\\qb"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key6",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "a\\qb"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E036",
+   "note": "invalid escape \\q",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Key6",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "a qb"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "invalid control sequence"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key7",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "a\\'b"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key7",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "a'b"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key7",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "a'b"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key7",
+       "obsolete": false,
+       "plural": null,
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key7",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "a'b"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key7",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "a\\'b"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E037",
+   "note": "escaped apostrophe",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Key7",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "a 'b"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "invalid control sequence"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key8",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "\\1011"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key8",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "1011"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key8",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "1011"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key8",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "\\1011"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: PO parse error: invalid unescape sequence 1"
+    }
+   },
+   "group": "E",
+   "id": "E038",
+   "note": "three-digit octal then digit",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Key8",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "A1"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key9",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "ab\\"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key9",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "ab"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key9",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "ab\"\n"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key9",
+       "obsolete": false,
+       "plural": null,
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key9",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "ab\\"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key9",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "ab\\"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Key9",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "ab\\"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "E",
+   "id": "E039",
+   "note": "single trailing backslash",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Key9",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "ab\""
+     ]
+    }
+   ],
+   "ref_errors": [
+    "end-of-line within string"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "pofile (npm)": {
+     "bad": [
+      "fuzzy"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "F",
+   "id": "F070",
+   "note": "c-format then fuzzy",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": true,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "polib (Rust)": {
+     "bad": [
+      "fuzzy"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "F",
+   "id": "F071",
+   "note": "two flag lines",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": true,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "�ffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "�ffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "�ffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 8"
+    }
+   },
+   "group": "H",
+   "id": "H090",
+   "note": "ISO-8859-1 charset",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-parser (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Ãffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H092",
+   "note": "charset placeholder CHARSET with non-ASCII",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-parser (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Ãffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H093",
+   "note": "no Content-Type, non-ASCII",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H094",
+   "note": "UTF-8 bytes declared ISO-8859-1",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Ãffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "�ffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "�ffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "�ffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "�ffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "H",
+   "id": "H095",
+   "note": "Latin-1 bytes declared UTF-8",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "�ffnen"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "invalid multibyte sequence"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "�������"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "�������"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "�������"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 8"
+    }
+   },
+   "group": "H",
+   "id": "H097",
+   "note": "KOI8-R charset",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Открыть"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-parser (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Ãffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: PO parse error: Metadata does not exist or is ill-formed"
+    }
+   },
+   "group": "H",
+   "id": "H098",
+   "note": "header not first",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "polib (Rust)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Long",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "a"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "M",
+   "id": "M043",
+   "note": "continuation with leading spaces",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Long",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "ab"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "HANG (killed after 20 s)"
+    },
+    "polib (Rust)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Long",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "a"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "M",
+   "id": "M045",
+   "note": "continuation after blank line",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Long",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "ab"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "extra",
+      "missing"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Old",
+       "obsolete": true,
+       "plural": null,
+       "str": [
+        "Alt"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": true,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Old",
+       "obsolete": true,
+       "plural": null,
+       "str": [
+        "Alt"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "ÖffnenOl"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "O",
+   "id": "O083",
+   "note": "obsolete with previous msgid",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    },
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Old",
+     "obsolete": true,
+     "plural": null,
+     "str": [
+      "Alt"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": true,
+       "plural": null,
+       "str": [
+        "Alt"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": true,
+       "plural": null,
+       "str": [
+        "Alt"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": true,
+       "plural": null,
+       "str": [
+        "Alt"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": true,
+       "plural": null,
+       "str": [
+        "Alt"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "O",
+   "id": "O084",
+   "note": "obsolete same msgid as active",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "duplicate message definition / this is the location of the first definition"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "polib": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: OSError: Syntax error in po file <file> (line 9)"
+    }
+   },
+   "group": "O",
+   "id": "O085",
+   "note": "obsolete without space after ~",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    },
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Old",
+     "obsolete": true,
+     "plural": null,
+     "str": [
+      "Alt"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "a",
+        "b"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "P",
+   "id": "P056",
+   "note": "plural, three forms",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "file",
+     "obsolete": false,
+     "plural": "files",
+     "str": [
+      "a",
+      "b",
+      "c"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "P",
+   "id": "P057",
+   "note": "plural, one form only",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "file",
+     "obsolete": false,
+     "plural": "files",
+     "str": [
+      "Datei"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Dateien",
+        "Datei"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "P",
+   "id": "P058",
+   "note": "plural, indexes out of order",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "file",
+     "obsolete": false,
+     "plural": "files",
+     "str": [
+      "Dateien",
+      "Datei"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "first plural form has nonzero index",
+    "plural form has wrong index"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        null,
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        "",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "P",
+   "id": "P059",
+   "note": "plural, index gap",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "file",
+     "obsolete": false,
+     "plural": "files",
+     "str": [
+      "Datei",
+      "Dateien"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "plural form has wrong index"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei",
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "Datei"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": []
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "P",
+   "id": "P060",
+   "note": "plural with plain msgstr",
+   "ref": [],
+   "ref_errors": [
+    "syntax error"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Datei"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Datei"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Datei"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Datei"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "P",
+   "id": "P061",
+   "note": "singular with msgstr[0]",
+   "ref": [],
+   "ref_errors": [
+    "plural form has wrong index",
+    "missing 'msgid_plural' section"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: ValueError: invalid literal for int() with base 10: ''"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: gettext: line 7, invalid line"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Error parsing PO data: Invalid key name \"msgstr[\" at line 8. This can be caused by an unescaped quote character in a msgid or msgstr value."
+    },
+    "gotext (Go)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: OSError: Syntax error in po file <file> (line 8)"
+    },
+    "polib (Rust)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "",
+        "Dateien"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "P",
+   "id": "P065",
+   "note": "space inside index",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "file",
+     "obsolete": false,
+     "plural": "files",
+     "str": [
+      "Datei",
+      "Dateien"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "b",
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "b"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "a",
+        "b"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "b"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "b"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "b"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "file",
+       "obsolete": false,
+       "plural": "files",
+       "str": [
+        "ab"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "P",
+   "id": "P066",
+   "note": "duplicate index",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "file",
+     "obsolete": false,
+     "plural": "files",
+     "str": [
+      "a",
+      "b"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "plural form has wrong index"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "gettext-parser (npm)": {
+     "bad": [
+      "msgstr"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Ãffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: PO parse error: Metadata does not exist or is ill-formed"
+    }
+   },
+   "group": "S",
+   "id": "S003",
+   "note": "no header",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Content-Type: text/plain; charset=UTF-8\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S007",
+   "note": "UTF-8 byte order mark",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "syntax error"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [
+      "missing"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Close",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Schließen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [
+      "extra",
+      "missing"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "OpenClose",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "ÖffnenSchließen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S009",
+   "note": "no blank line between entries",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    },
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Close",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Schließen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "missing"
+     ],
+     "cls": "W",
+     "got": [],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [
+      "missing"
+     ],
+     "cls": "W",
+     "got": [],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S011",
+   "note": "tab between keyword and string",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [
+      "missing"
+     ],
+     "cls": "W",
+     "got": [],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: gettext: line 5, invalid line"
+    },
+    "gotext (Go)": {
+     "bad": [
+      "missing"
+     ],
+     "cls": "W",
+     "got": [],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: OSError: Syntax error in po file <file> (line 6)"
+    },
+    "polib (Rust)": {
+     "bad": [
+      "missing"
+     ],
+     "cls": "W",
+     "got": [],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S012",
+   "note": "no space between keyword and string",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: gettext: line 5, invalid line"
+    },
+    "polib (Rust)": {
+     "bad": [
+      "missing"
+     ],
+     "cls": "W",
+     "got": [],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S013",
+   "note": "leading spaces before keywords",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S014",
+   "note": "upper-case keyword",
+   "ref": [],
+   "ref_errors": [
+    "keyword \"MSGID\" unknown",
+    "syntax error"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Close",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Schließen"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Close",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Schließen"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Close",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Schließen"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Close",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Schließen"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Close",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Schließen"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Close",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Schließen"
+       ]
+      },
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S015",
+   "note": "missing msgstr",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Close",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Schließen"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "missing 'msgstr' section"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S016",
+   "note": "msgstr before msgid",
+   "ref": [],
+   "ref_errors": [
+    "syntax error",
+    "missing 'msgstr' section"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "pe",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "msgid Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "pe",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "pe",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S017",
+   "note": "unquoted string",
+   "ref": [],
+   "ref_errors": [
+    "keyword \"Open\" unknown",
+    "syntax error"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Ope",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Ope",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Ope",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S018",
+   "note": "unterminated string",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [
+    "end-of-line within string"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open\" ",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open\" x",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open\" ",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S019",
+   "note": "trailing text after string",
+   "ref": [],
+   "ref_errors": [
+    "keyword \"x\" unknown",
+    "missing 'msgstr' section",
+    "syntax error"
+   ],
+   "ref_status": "reject"
+  },
+  {
+   "dev": {
+    "polib": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: OSError: Syntax error in po file <file> (line 6)"
+    },
+    "polib (Rust)": {
+     "bad": [
+      "fuzzy"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S020",
+   "note": "comment without space after #",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": true,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: gettext: line 5, invalid line"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: Error parsing PO data: Invalid key name \"domain\" at line 6. This can be caused by an unescaped quote character in a msgid or msgstr value."
+    },
+    "polib": {
+     "bad": [],
+     "cls": "R",
+     "got": [],
+     "status": "ERR: OSError: Syntax error in po file <file> (line 6)"
+    }
+   },
+   "group": "S",
+   "id": "S023",
+   "note": "domain directive",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "other",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "polib (Rust)": {
+     "bad": [
+      "extra",
+      "missing"
+     ],
+     "cls": "W",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open\" ",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen\""
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S024",
+   "note": "trailing spaces after string",
+   "ref": [
+    {
+     "ctx": null,
+     "domain": "messages",
+     "fuzzy": false,
+     "id": "Open",
+     "obsolete": false,
+     "plural": null,
+     "str": [
+      "Öffnen"
+     ]
+    }
+   ],
+   "ref_errors": [],
+   "ref_status": "ok"
+  },
+  {
+   "dev": {
+    "Babel": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-go (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        ""
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gettext-parser (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "gotext (Go)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "pofile (npm)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": []
+      }
+     ],
+     "status": "ok"
+    },
+    "polib": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    },
+    "polib (Rust)": {
+     "bad": [],
+     "cls": "L",
+     "got": [
+      {
+       "ctx": null,
+       "fuzzy": false,
+       "id": "Open",
+       "obsolete": false,
+       "plural": null,
+       "str": [
+        "Öffnen"
+       ]
+      }
+     ],
+     "status": "ok"
+    }
+   },
+   "group": "S",
+   "id": "S025",
+   "note": "comment line inside an entry",
+   "ref": [],
+   "ref_errors": [
+    "missing 'msgstr' section",
+    "syntax error"
+   ],
+   "ref_status": "reject"
+  }
+ ],
+ "difference_kinds": {
+  "Babel": {
+   "extra": 1,
+   "missing": 3,
+   "msgstr": 5
+  },
+  "gettext-go (Go)": {
+   "missing": 1,
+   "msgstr": 7
+  },
+  "gettext-parser (npm)": {
+   "extra": 1,
+   "missing": 1,
+   "msgstr": 8
+  },
+  "gotext (Go)": {
+   "missing": 1,
+   "msgstr": 4
+  },
+  "pofile (npm)": {
+   "fuzzy": 1,
+   "msgstr": 4
+  },
+  "polib": {
+   "msgstr": 4
+  },
+  "polib (Rust)": {
+   "extra": 2,
+   "fuzzy": 2,
+   "missing": 5,
+   "msgstr": 4
+  }
+ },
+ "loads_where_only_msgfmt_rejects": {
+  "Babel": 4,
+  "gettext-go (Go)": 4,
+  "gettext-parser (npm)": 4,
+  "gotext (Go)": 4,
+  "pofile (npm)": 4,
+  "polib": 4,
+  "polib (Rust)": 3
+ },
+ "msgfmt_only_rejects": 4,
+ "per_group": {
+  "C": {
+   "Babel": 6,
+   "cases": 8,
+   "gettext-go (Go)": 6,
+   "gettext-parser (npm)": 5,
+   "gotext (Go)": 6,
+   "pofile (npm)": 6,
+   "polib": 7,
+   "polib (Rust)": 7
+  },
+  "D": {
+   "Babel": 0,
+   "cases": 4,
+   "gettext-go (Go)": 0,
+   "gettext-parser (npm)": 0,
+   "gotext (Go)": 0,
+   "pofile (npm)": 0,
+   "polib": 0,
+   "polib (Rust)": 0
+  },
+  "E": {
+   "Babel": 4,
+   "cases": 10,
+   "gettext-go (Go)": 3,
+   "gettext-parser (npm)": 3,
+   "gotext (Go)": 7,
+   "pofile (npm)": 7,
+   "polib": 3,
+   "polib (Rust)": 5
+  },
+  "F": {
+   "Babel": 8,
+   "cases": 8,
+   "gettext-go (Go)": 8,
+   "gettext-parser (npm)": 8,
+   "gotext (Go)": 8,
+   "pofile (npm)": 7,
+   "polib": 8,
+   "polib (Rust)": 7
+  },
+  "H": {
+   "Babel": 10,
+   "cases": 10,
+   "gettext-go (Go)": 6,
+   "gettext-parser (npm)": 6,
+   "gotext (Go)": 6,
+   "pofile (npm)": 6,
+   "polib": 10,
+   "polib (Rust)": 6
+  },
+  "M": {
+   "Babel": 6,
+   "cases": 6,
+   "gettext-go (Go)": 5,
+   "gettext-parser (npm)": 6,
+   "gotext (Go)": 6,
+   "pofile (npm)": 6,
+   "polib": 6,
+   "polib (Rust)": 4
+  },
+  "O": {
+   "Babel": 8,
+   "cases": 10,
+   "gettext-go (Go)": 9,
+   "gettext-parser (npm)": 9,
+   "gotext (Go)": 9,
+   "pofile (npm)": 8,
+   "polib": 8,
+   "polib (Rust)": 9
+  },
+  "P": {
+   "Babel": 5,
+   "cases": 13,
+   "gettext-go (Go)": 7,
+   "gettext-parser (npm)": 7,
+   "gotext (Go)": 7,
+   "pofile (npm)": 8,
+   "polib": 7,
+   "polib (Rust)": 7
+  },
+  "S": {
+   "Babel": 15,
+   "cases": 25,
+   "gettext-go (Go)": 18,
+   "gettext-parser (npm)": 19,
+   "gotext (Go)": 16,
+   "pofile (npm)": 17,
+   "polib": 18,
+   "polib (Rust)": 10
+  }
+ },
+ "ref_rejects": 24,
+ "tally": {
+  "Babel": {
+   "A": 61,
+   "B": 1,
+   "L": 23,
+   "R": 1,
+   "W": 8
+  },
+  "gettext-go (Go)": {
+   "A": 57,
+   "B": 5,
+   "L": 19,
+   "R": 5,
+   "W": 8
+  },
+  "gettext-parser (npm)": {
+   "A": 59,
+   "B": 4,
+   "L": 20,
+   "R": 2,
+   "W": 9
+  },
+  "gotext (Go)": {
+   "A": 65,
+   "L": 24,
+   "W": 5
+  },
+  "pofile (npm)": {
+   "A": 65,
+   "L": 24,
+   "W": 5
+  },
+  "polib": {
+   "A": 61,
+   "B": 6,
+   "L": 18,
+   "R": 5,
+   "W": 4
+  },
+  "polib (Rust)": {
+   "A": 51,
+   "B": 4,
+   "L": 20,
+   "R": 8,
+   "W": 11
+  }
+ }
+}

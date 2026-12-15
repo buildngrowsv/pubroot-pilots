@@ -1,0 +1,11382 @@
+{
+"C047": {
+"Babel": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"C048": {
+"Babel": {
+"entries": [
+{
+"ctx": "",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": "",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": "",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"C049": {
+"Babel": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"C050": {
+"Babel": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": "door",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"C051": {
+"Babel": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"C052": {
+"Babel": {
+"entries": [
+{
+"ctx": "a\tb",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": "a\tb",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": "a\tb",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": "a\tb",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": "a\tb",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": "a\tb",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": "a\tb",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"C053": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": []
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": []
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [],
+"status": "ERR: OSError: Syntax error in po file <file> (line 7)"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": "menu",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"C054": {
+"Babel": {
+"entries": [
+{
+"ctx": "a\\004b",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": "a004b",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": "a004b",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": "a\u0004b",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": "a\u0004b",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": "a\\004b",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ERR: PO parse error: invalid unescape sequence 0",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"D086": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"D087": {
+"Babel": {
+"entries": [
+{
+"ctx": "m",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": "m",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+},
+{
+"ctx": "m",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": "m",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": "m",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": "m",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+},
+{
+"ctx": "m",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": "m",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+},
+{
+"ctx": "m",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": "m",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"D088": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": null,
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": null,
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": null,
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": null,
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"D089": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"E031": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key1",
+"obsolete": false,
+"plural": null,
+"str": [
+"a\nb\tc"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key1",
+"obsolete": false,
+"plural": null,
+"str": [
+"a\nb\tc"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key1",
+"obsolete": false,
+"plural": null,
+"str": [
+"a\nb\tc"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key1",
+"obsolete": false,
+"plural": null,
+"str": [
+"a\nb\tc"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key1",
+"obsolete": false,
+"plural": null,
+"str": [
+"a\nb\tc"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key1",
+"obsolete": false,
+"plural": null,
+"str": [
+"a\nb\tc"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key1",
+"obsolete": false,
+"plural": null,
+"str": [
+"a\nb\tc"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"E032": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key2",
+"obsolete": false,
+"plural": null,
+"str": [
+"say \"hi\" \\ back"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key2",
+"obsolete": false,
+"plural": null,
+"str": [
+"say \"hi\" \\ back"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key2",
+"obsolete": false,
+"plural": null,
+"str": [
+"say \"hi\" \\ back"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key2",
+"obsolete": false,
+"plural": null,
+"str": [
+"say \"hi\" \\ back"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key2",
+"obsolete": false,
+"plural": null,
+"str": [
+"say \"hi\" \\ back"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key2",
+"obsolete": false,
+"plural": null,
+"str": [
+"say \"hi\" \\ back"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key2",
+"obsolete": false,
+"plural": null,
+"str": [
+"say \"hi\" \\ back"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"E033": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key3",
+"obsolete": false,
+"plural": null,
+"str": [
+"\u0007\b\f\u000b\r"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key3",
+"obsolete": false,
+"plural": null,
+"str": [
+"abfv\r"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key3",
+"obsolete": false,
+"plural": null,
+"str": [
+"abfv\r"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key3",
+"obsolete": false,
+"plural": null,
+"str": [
+"\u0007\b\f\u000b\r"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key3",
+"obsolete": false,
+"plural": null,
+"str": [
+"\u0007\b\f\u000b\r"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key3",
+"obsolete": false,
+"plural": null,
+"str": [
+"\\a\b\f\u000b\r"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ERR: PO parse error: invalid unescape sequence a",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"E034": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key4",
+"obsolete": false,
+"plural": null,
+"str": [
+"\\101\\102"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key4",
+"obsolete": false,
+"plural": null,
+"str": [
+"101102"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key4",
+"obsolete": false,
+"plural": null,
+"str": [
+"101102"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key4",
+"obsolete": false,
+"plural": null,
+"str": [
+"AB"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key4",
+"obsolete": false,
+"plural": null,
+"str": [
+"AB"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key4",
+"obsolete": false,
+"plural": null,
+"str": [
+"\\101\\102"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ERR: PO parse error: invalid unescape sequence 1",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"E035": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key5",
+"obsolete": false,
+"plural": null,
+"str": [
+"\\x41\\x42"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key5",
+"obsolete": false,
+"plural": null,
+"str": [
+"x41x42"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key5",
+"obsolete": false,
+"plural": null,
+"str": [
+"x41x42"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key5",
+"obsolete": false,
+"plural": null,
+"str": [
+"AB"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key5",
+"obsolete": false,
+"plural": null,
+"str": [
+"AB"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key5",
+"obsolete": false,
+"plural": null,
+"str": [
+"\\x41\\x42"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ERR: PO parse error: invalid unescape sequence x",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"E036": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key6",
+"obsolete": false,
+"plural": null,
+"str": [
+"a\\qb"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key6",
+"obsolete": false,
+"plural": null,
+"str": [
+"aqb"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key6",
+"obsolete": false,
+"plural": null,
+"str": [
+"aqb"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key6",
+"obsolete": false,
+"plural": null,
+"str": []
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key6",
+"obsolete": false,
+"plural": null,
+"str": [
+"a\\qb"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key6",
+"obsolete": false,
+"plural": null,
+"str": [
+"a\\qb"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ERR: PO parse error: invalid unescape sequence q",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"E037": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key7",
+"obsolete": false,
+"plural": null,
+"str": [
+"a\\'b"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key7",
+"obsolete": false,
+"plural": null,
+"str": [
+"a'b"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key7",
+"obsolete": false,
+"plural": null,
+"str": [
+"a'b"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key7",
+"obsolete": false,
+"plural": null,
+"str": []
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key7",
+"obsolete": false,
+"plural": null,
+"str": [
+"a'b"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key7",
+"obsolete": false,
+"plural": null,
+"str": [
+"a\\'b"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ERR: PO parse error: invalid unescape sequence '",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"E038": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key8",
+"obsolete": false,
+"plural": null,
+"str": [
+"\\1011"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key8",
+"obsolete": false,
+"plural": null,
+"str": [
+"1011"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key8",
+"obsolete": false,
+"plural": null,
+"str": [
+"1011"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key8",
+"obsolete": false,
+"plural": null,
+"str": [
+"A1"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key8",
+"obsolete": false,
+"plural": null,
+"str": [
+"A1"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key8",
+"obsolete": false,
+"plural": null,
+"str": [
+"\\1011"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ERR: PO parse error: invalid unescape sequence 1",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"E039": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key9",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab\\"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key9",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key9",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab\"\n"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key9",
+"obsolete": false,
+"plural": null,
+"str": []
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key9",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab\\"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key9",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab\\"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Key9",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab\\"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"E040": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "a\tb",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "a\tb",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "a\tb",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "a\tb",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "a\tb",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "a\tb",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "a\tb",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"F068": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"F069": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"F070": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"F071": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"F072": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"F073": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"F074": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"F075": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"H090": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"�ffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"�ffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"�ffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 8",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"H091": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"H092": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Ãffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"H093": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Ãffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"H094": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Ãffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Ãffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Ãffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"H095": {
+"Babel": {
+"entries": [],
+"status": "ERR: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xd6 in position 8: invalid continuation byte"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"�ffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"�ffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"�ffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"�ffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [],
+"status": "ERR: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xd6 in position 85: invalid continuation byte"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 8",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"H096": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"H097": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Открыть"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"�������"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Открыть"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"�������"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"�������"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Открыть"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 8",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"H098": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Ãffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ERR: PO parse error: Metadata does not exist or is ill-formed",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"H099": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"M041": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"first second"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"first second"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"first second"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"first second"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"first second"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"first second"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"first second"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"M042": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long key",
+"obsolete": false,
+"plural": null,
+"str": [
+"Lang"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long key",
+"obsolete": false,
+"plural": null,
+"str": [
+"Lang"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long key",
+"obsolete": false,
+"plural": null,
+"str": [
+"Lang"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long key",
+"obsolete": false,
+"plural": null,
+"str": [
+"Lang"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long key",
+"obsolete": false,
+"plural": null,
+"str": [
+"Lang"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long key",
+"obsolete": false,
+"plural": null,
+"str": [
+"Lang"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long key",
+"obsolete": false,
+"plural": null,
+"str": [
+"Lang"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"M043": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"a"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"M044": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"M045": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [],
+"status": "HANG (killed after 20 s)"
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"a"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"M046": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"O076": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"O077": {
+"Babel": {
+"entries": [
+{
+"ctx": "x",
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": "x",
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": "x",
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": "x",
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"O078": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"O079": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"O080": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": true,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": true,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": true,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": true,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"O081": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"O082": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"O083": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": true,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"ÖffnenOl"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"O084": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"O085": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [],
+"status": "ERR: OSError: Syntax error in po file <file> (line 9)"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"P055": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"P056": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"a",
+"b"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"a",
+"b",
+"c"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"a",
+"b",
+"c"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"a",
+"b",
+"c"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"a",
+"b",
+"c"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"a",
+"b",
+"c"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"a",
+"b",
+"c"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"P057": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+""
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"P058": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Dateien",
+"Datei"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"P059": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+""
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+null,
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"P060": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+""
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": []
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": []
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": []
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"P061": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": null,
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": null,
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": null,
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": null,
+"str": [
+"Datei"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"P062": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+""
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+""
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+""
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+""
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+""
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+""
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+""
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"P063": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"P064": {
+"Babel": {
+"entries": [
+{
+"ctx": "x",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": "x",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": "x",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": "x",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": "x",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": "x",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": "x",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"P065": {
+"Babel": {
+"entries": [],
+"status": "ERR: ValueError: invalid literal for int() with base 10: ''"
+},
+"gettext-go (Go)": {
+"entries": [],
+"status": "ERR: gettext: line 7, invalid line",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [],
+"status": "ERR: Error parsing PO data: Invalid key name \"msgstr[\" at line 8. This can be caused by an unescaped quote character in a msgid or msgstr value."
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": []
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [],
+"status": "ERR: OSError: Syntax error in po file <file> (line 8)"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"P066": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"b",
+""
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"b"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"a",
+"b"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"b"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"b"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"b"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"ab"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"P067": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S001": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S002": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S003": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Ãffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ERR: PO parse error: Metadata does not exist or is ill-formed",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S004": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S005": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S006": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S007": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Content-Type: text/plain; charset=UTF-8\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [],
+"status": "ERR: gettext: line 0, invalid line",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S008": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S009": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "OpenClose",
+"obsolete": false,
+"plural": null,
+"str": [
+"ÖffnenSchließen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S010": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S011": {
+"Babel": {
+"entries": [],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S012": {
+"Babel": {
+"entries": [],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [],
+"status": "ERR: gettext: line 5, invalid line",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [],
+"status": "ERR: OSError: Syntax error in po file <file> (line 6)"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S013": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [],
+"status": "ERR: gettext: line 5, invalid line",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S014": {
+"Babel": {
+"entries": [],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [],
+"status": "ERR: gettext: line 5, invalid line",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [],
+"status": "ERR: Error parsing PO data: Invalid key name \"MSGID\" at line 6. This can be caused by an unescaped quote character in a msgid or msgstr value."
+},
+"gotext (Go)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [],
+"status": "ok"
+},
+"polib": {
+"entries": [],
+"status": "ERR: OSError: Syntax error in po file <file> (line 6)"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S015": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": []
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": []
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": []
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [],
+"status": "ERR: OSError: Syntax error in po file <file> (line 8)"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+},
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S016": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": []
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": []
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [],
+"status": "ERR: OSError: Syntax error in po file <file> (line 6)"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S017": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "pe",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [],
+"status": "ERR: gettext: line 5, invalid line",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [],
+"status": "ERR: Error parsing PO data: Invalid key name \"Open\" at line 7. This can be caused by an unescaped quote character in a msgid or msgstr value."
+},
+"gotext (Go)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "msgid Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "pe",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "pe",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S018": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Ope",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [],
+"status": "ERR: gettext: line 5, invalid line",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [],
+"status": "ERR: Error parsing PO data: Invalid key name \"Öffnen\" at line 7. This can be caused by an unescaped quote character in a msgid or msgstr value."
+},
+"gotext (Go)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Ope",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Ope",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S019": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open\" ",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [],
+"status": "ERR: gettext: line 5, invalid line",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [],
+"status": "ERR: Error parsing PO data: Invalid key name \"x\" at line 7. This can be caused by an unescaped quote character in a msgid or msgstr value."
+},
+"gotext (Go)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open\" x",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [],
+"status": "ERR: OSError: Syntax error in po file <file> (line 6): unescaped double quote found"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open\" ",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S020": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [],
+"status": "ERR: OSError: Syntax error in po file <file> (line 6)"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S021": {
+"Babel": {
+"entries": [],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [],
+"status": "ok"
+},
+"polib": {
+"entries": [],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S022": {
+"Babel": {
+"entries": [],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [],
+"status": "ok"
+},
+"polib": {
+"entries": [],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S023": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [],
+"status": "ERR: gettext: line 5, invalid line",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [],
+"status": "ERR: Error parsing PO data: Invalid key name \"domain\" at line 6. This can be caused by an unescaped quote character in a msgid or msgstr value."
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [],
+"status": "ERR: OSError: Syntax error in po file <file> (line 6)"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S024": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open\" ",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen\""
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+},
+"S025": {
+"Babel": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok"
+},
+"gettext-go (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+},
+"gettext-parser (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"gotext (Go)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"fuzzy",
+"obsolete",
+"ctx-empty"
+]
+},
+"pofile (npm)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": []
+}
+],
+"status": "ok"
+},
+"polib": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok"
+},
+"polib (Rust)": {
+"entries": [
+{
+"ctx": null,
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"status": "ok",
+"unsupported": [
+"obsolete",
+"ctx-empty"
+]
+}
+}
+}

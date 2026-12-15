@@ -1,0 +1,2030 @@
+{
+"C047": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": "menu",
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"C048": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": "",
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"C049": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": "menu",
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": "door",
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"C050": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": "door",
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Offen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"C051": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": "menu",
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"C052": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": "a\tb",
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"C053": {
+"charset": "UTF-8",
+"entries": [],
+"messages": [
+{
+"line": 6,
+"severity": "error",
+"text": "missing 'msgstr' section"
+},
+{
+"line": 8,
+"severity": "error",
+"text": "syntax error"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"C054": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": "a\u0004b",
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [
+{
+"line": 6,
+"severity": "error",
+"text": "context separator <EOT> within string"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"D086": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [
+{
+"line": 9,
+"severity": "error",
+"text": "duplicate message definition / this is the location of the first definition"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"D087": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": "m",
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [
+{
+"line": 11,
+"severity": "error",
+"text": "duplicate message definition / this is the location of the first definition"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"D088": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": null,
+"str": [
+"Datei"
+]
+}
+],
+"messages": [
+{
+"line": 9,
+"severity": "error",
+"text": "duplicate message definition / this is the location of the first definition"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"D089": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [
+{
+"line": 18446744073709551615,
+"severity": "warning",
+"text": "Charset missing in header.\nMessage conversion to user's charset will not work.\n"
+},
+{
+"line": 9,
+"severity": "error",
+"text": "duplicate message definition / this is the location of the first definition"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"E031": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Key1",
+"obsolete": false,
+"plural": null,
+"str": [
+"a\nb\tc"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"E032": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Key2",
+"obsolete": false,
+"plural": null,
+"str": [
+"say \"hi\" \\ back"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"E033": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Key3",
+"obsolete": false,
+"plural": null,
+"str": [
+"\u0007\b\f\u000b\r"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"E034": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Key4",
+"obsolete": false,
+"plural": null,
+"str": [
+"AB"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"E035": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Key5",
+"obsolete": false,
+"plural": null,
+"str": [
+"AB"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"E036": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Key6",
+"obsolete": false,
+"plural": null,
+"str": [
+"a qb"
+]
+}
+],
+"messages": [
+{
+"line": 7,
+"severity": "error",
+"text": "invalid control sequence"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"E037": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Key7",
+"obsolete": false,
+"plural": null,
+"str": [
+"a 'b"
+]
+}
+],
+"messages": [
+{
+"line": 7,
+"severity": "error",
+"text": "invalid control sequence"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"E038": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Key8",
+"obsolete": false,
+"plural": null,
+"str": [
+"A1"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"E039": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Key9",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab\""
+]
+}
+],
+"messages": [
+{
+"line": 8,
+"severity": "error",
+"text": "end-of-line within string"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"E040": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "a\tb",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"F068": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"F069": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"F070": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"F071": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"F072": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"F073": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"F074": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"F075": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"H090": {
+"charset": "ISO-8859-1",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"H091": {
+"charset": "utf-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Auf"
+]
+}
+],
+"messages": [
+{
+"line": 18446744073709551615,
+"severity": "warning",
+"text": "Charset \"CHARSET\" is not a portable encoding name.\nMessage conversion to user's charset might not work.\n"
+}
+],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"H092": {
+"charset": "utf-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [
+{
+"line": 18446744073709551615,
+"severity": "warning",
+"text": "Charset \"CHARSET\" is not a portable encoding name.\nMessage conversion to user's charset might not work.\n"
+}
+],
+"msgfmt_rc": 1,
+"status": "ok"
+},
+"H093": {
+"charset": "utf-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [
+{
+"line": 18446744073709551615,
+"severity": "warning",
+"text": "Charset missing in header.\nMessage conversion to user's charset will not work.\n"
+}
+],
+"msgfmt_rc": 1,
+"status": "ok"
+},
+"H094": {
+"charset": "ISO-8859-1",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Ãffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"H095": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"�ffnen"
+]
+}
+],
+"messages": [
+{
+"line": 6,
+"severity": "error",
+"text": "invalid multibyte sequence"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"H096": {
+"charset": "utf-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"H097": {
+"charset": "KOI8-R",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Открыть"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"H098": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"H099": {
+"charset": "utf-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [
+{
+"line": 18446744073709551615,
+"severity": "warning",
+"text": "Charset missing in header.\nMessage conversion to user's charset will not work.\n"
+}
+],
+"msgfmt_rc": 1,
+"status": "ok"
+},
+"M041": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"first second"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"M042": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Long key",
+"obsolete": false,
+"plural": null,
+"str": [
+"Lang"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"M043": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"M044": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"x"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"M045": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"ab"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"M046": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Long",
+"obsolete": false,
+"plural": null,
+"str": [
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"O076": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"O077": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": "x",
+"domain": "messages",
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"O078": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"O079": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": true,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"O080": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "file",
+"obsolete": true,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"O081": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"O082": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"O083": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"O084": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [
+{
+"line": 9,
+"severity": "error",
+"text": "duplicate message definition / this is the location of the first definition"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"O085": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Old",
+"obsolete": true,
+"plural": null,
+"str": [
+"Alt"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"P055": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"P056": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"a",
+"b",
+"c"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"P057": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"P058": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Dateien",
+"Datei"
+]
+}
+],
+"messages": [
+{
+"line": 8,
+"severity": "error",
+"text": "first plural form has nonzero index"
+},
+{
+"line": 9,
+"severity": "error",
+"text": "plural form has wrong index"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"P059": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"messages": [
+{
+"line": 9,
+"severity": "error",
+"text": "plural form has wrong index"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"P060": {
+"charset": "UTF-8",
+"entries": [],
+"messages": [
+{
+"line": 8,
+"severity": "error",
+"text": "syntax error"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"P061": {
+"charset": "UTF-8",
+"entries": [],
+"messages": [
+{
+"line": 7,
+"severity": "error",
+"text": "plural form has wrong index"
+},
+{
+"line": 6,
+"severity": "error",
+"text": "missing 'msgid_plural' section"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"P062": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+""
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"P063": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"",
+"Dateien"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"P064": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": "x",
+"domain": "messages",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"P065": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"P066": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"a",
+"b"
+]
+}
+],
+"messages": [
+{
+"line": 9,
+"severity": "error",
+"text": "plural form has wrong index"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"P067": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "file",
+"obsolete": false,
+"plural": "files",
+"str": [
+"Datei",
+"Dateien"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S001": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S002": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S003": {
+"charset": "utf-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 1,
+"status": "ok"
+},
+"S004": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+""
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S005": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S006": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S007": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [
+{
+"line": 1,
+"severity": "error",
+"text": "syntax error"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"S008": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S009": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S010": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+},
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S011": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S012": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S013": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S014": {
+"charset": "UTF-8",
+"entries": [],
+"messages": [
+{
+"line": 6,
+"severity": "error",
+"text": "keyword \"MSGID\" unknown"
+},
+{
+"line": 6,
+"severity": "error",
+"text": "syntax error"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"S015": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Close",
+"obsolete": false,
+"plural": null,
+"str": [
+"Schließen"
+]
+}
+],
+"messages": [
+{
+"line": 6,
+"severity": "error",
+"text": "missing 'msgstr' section"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"S016": {
+"charset": "UTF-8",
+"entries": [],
+"messages": [
+{
+"line": 6,
+"severity": "error",
+"text": "syntax error"
+},
+{
+"line": 7,
+"severity": "error",
+"text": "missing 'msgstr' section"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"S017": {
+"charset": "UTF-8",
+"entries": [],
+"messages": [
+{
+"line": 6,
+"severity": "error",
+"text": "keyword \"Open\" unknown"
+},
+{
+"line": 6,
+"severity": "error",
+"text": "syntax error"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"S018": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [
+{
+"line": 7,
+"severity": "error",
+"text": "end-of-line within string"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"S019": {
+"charset": "UTF-8",
+"entries": [],
+"messages": [
+{
+"line": 6,
+"severity": "error",
+"text": "keyword \"x\" unknown"
+},
+{
+"line": 6,
+"severity": "error",
+"text": "missing 'msgstr' section"
+},
+{
+"line": 6,
+"severity": "error",
+"text": "syntax error"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+},
+"S020": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": true,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S021": {
+"charset": "utf-8",
+"entries": [],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S022": {
+"charset": "UTF-8",
+"entries": [],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S023": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "other",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S024": {
+"charset": "UTF-8",
+"entries": [
+{
+"ctx": null,
+"domain": "messages",
+"fuzzy": false,
+"id": "Open",
+"obsolete": false,
+"plural": null,
+"str": [
+"Öffnen"
+]
+}
+],
+"messages": [],
+"msgfmt_rc": 0,
+"status": "ok"
+},
+"S025": {
+"charset": "UTF-8",
+"entries": [],
+"messages": [
+{
+"line": 6,
+"severity": "error",
+"text": "missing 'msgstr' section"
+},
+{
+"line": 8,
+"severity": "error",
+"text": "syntax error"
+}
+],
+"msgfmt_rc": 1,
+"status": "reject"
+}
+}

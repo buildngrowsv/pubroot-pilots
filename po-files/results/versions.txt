@@ -1,0 +1,9 @@
+GNU gettext 0.23.1 (gettext 0.23.1-2, libgettextpo0 0.23.1-2, Debian trixie)
+polib 1.2.0
+Babel 2.19.0
+gettext-parser (npm) 10.0.4
+pofile (npm) 1.1.4
+github.com/leonelquinteros/gotext v1.8.0
+github.com/chai2010/gettext-go v1.0.3
+polib (Rust) 0.3.0
+go1.27.3, node v24.22.3, toolchain 1.88.0, python 3.13.5

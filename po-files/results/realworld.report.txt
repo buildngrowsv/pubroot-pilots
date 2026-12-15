@@ -1,0 +1,259 @@
+cases 400 (libgettextpo reports an error in 0; msgfmt also fails on 2 more); cases where at least one library deviates: 54
+
+library                  agree   A   W   R   L   B | kinds of entry difference (cases)
+Babel                      378 378   6  16   0   0 | missing 1, msgstr 5
+gettext-go (Go)            375 375  25   0   0   0 | extra 2, missing 3, msgstr 23
+gettext-parser (npm)       397 397   3   0   0   0 | extra 2, missing 2, msgstr 1
+gotext (Go)                379 379  21   0   0   0 | msgstr 21
+pofile (npm)               375 375  25   0   0   0 | extra 1, missing 1, msgstr 24
+polib                      395 395   3   2   0   0 | extra 2, missing 2, msgstr 1
+polib (Rust)               364 364   4  32   0   0 | extra 1, missing 1, msgstr 3
+
+files libgettextpo reads but msgfmt rejects, loaded by: Babel=1, gettext-go (Go)=2, gettext-parser (npm)=2, gotext (Go)=2, pofile (npm)=2, polib=1, polib (Rust)=1
+
+deviations:
+
+fwanalog [] 0.6.9-11 debian/po/it.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: panic 
+
+nn [] 6.7.3-16 debian/po/de.po (libgettextpo: ok)
+  polib (Rust): R ERR: panic 
+
+ayatana-indicator-notifications [] 23.10.1-1 po/crh.po (libgettextpo: ok)
+  Babel: R ERR: ValueError: invalid literal for int() with base 10: "…" 
+  polib (Rust): R ERR: PO parse error: invalid catalog metadata: invalid plural rules: cannot parse nplurals: invalid digit found in string 
+
+calamaris [] 2.99.4.8-1 debian/po/de.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): W  msgstr
+
+tre [] 0.9.0-1 po/fi.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 18 
+
+vdr-plugin-fritzbox [] 1.5.4-3 po/de_DE.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 22 
+
+ddtc [] 0.17.5 po/fr.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 41 
+
+dpkg [] 1.22.22 po/fr.po (libgettextpo: ok)
+  pofile (npm): W  msgstr
+
+lsmbox [] 2.1.3-1.1 po/sv.po (libgettextpo: ok)
+  Babel: R ERR: UnicodeDecodeError: "…" codec can't decode byte 0xf6 in position 10: invalid start byte 
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 10 
+
+gnome-video-trimmer [] 25.03-3 po/ru.po (libgettextpo: ok)
+  polib (Rust): R ERR: panic 
+
+gramps [] 6.0.1+dfsg-1 po/cs.po (libgettextpo: ok)
+  Babel: W  missing
+  gettext-go (Go): W  missing
+  pofile (npm): W  extra,missing
+
+debfoster [] 2.8-1 po/nl.po (libgettextpo: ok)
+  gettext-go (Go): W  extra,missing,msgstr
+  gettext-parser (npm): W  extra,missing
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib: W  extra,missing
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 20 
+
+xdg-desktop-portal-phosh [] 0.46.0-2 po/de.po (libgettextpo: ok)
+  Babel: R ERR: UnicodeDecodeError: "…" codec can't decode byte 0xfc in position 25: invalid start byte 
+  polib: R ERR: UnicodeDecodeError: "…" codec can't decode byte 0xfc in position 410: invalid start byte 
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 25 
+
+menu [] 2.1.51 po/pl.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 15 
+
+tasksel [] 3.81 po/hr.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: panic 
+
+libwiki-toolkit-perl [] 0.86-1 debian/po/da.po (libgettextpo: ok)
+  Babel: R ERR: ValueError: unconverted data remains: +01:00 
+
+network-manager-ssh [] 1.2.11-1.1 po/ar.po (libgettextpo: ok)
+  polib (Rust): R ERR: PO parse error: invalid catalog metadata: invalid plural rules: unrecognized entry Plural-Forms: nplurals 
+
+grisbi [] 3.0.4-1 po/lv.po (libgettextpo: ok)
+  Babel: W  msgstr
+
+cryptsetup-nuke-password [] 8 debian/po/sv.po (libgettextpo: ok)
+  polib (Rust): W  msgstr
+
+vdr-plugin-mp3 [] 0.10.5-1 po/fi_FI.po (libgettextpo: ok)
+  Babel: R ERR: UnicodeDecodeError: "…" codec can't decode byte 0xe4 in position 13: invalid continuation byte 
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 13 
+
+ifd-gempc [] 1.0.8-9 debian/po/cs.po (libgettextpo: ok)
+  polib (Rust): R ERR: panic 
+
+perlindex [] 1.606-6 debian/po/da.po (libgettextpo: ok)
+  Babel: R ERR: ValueError: unconverted data remains: +01:00 
+
+partimage [] 0.6.9-11 po/sk.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 9 
+
+hearse [] 1.5+debian1-2 debian/po/de.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 38 
+
+denemo [] 2.6.39-0.3 po/es.po (libgettextpo: ok)
+  polib (Rust): W  extra,missing
+
+elinks [] 0.18.0-1 po/sk.po (libgettextpo: ok)
+  Babel: W  msgstr
+
+tigervnc [] 1.15.0+dfsg-2.1~deb13u1 po/cs.po (libgettextpo: ok)
+  Babel: R ERR: ValueError: unconverted data remains: +01:00 
+
+weex [] 2.8.4.4 po/ja.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 8 
+
+lomiri-teleports-app [] 1.20-5 po/sc.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  polib: W  msgstr
+  polib (Rust): W  msgstr
+
+viking [] 1.10-4 po/cs.po (libgettextpo: ok)
+  Babel: W  msgstr
+
+aptitude [] 0.8.13-7 po/pl.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+
+ssl-cert [] 1.1.3 debian/po/cs.po (libgettextpo: ok)
+  polib (Rust): R ERR: panic 
+
+up-imapproxy [] 1.2.8~svn20171105-2 debian/po/cs.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: panic 
+
+lpe [] 1.2.8-2.1 po/pl.po (libgettextpo: ok)
+  Babel: R ERR: UnicodeDecodeError: "…" codec can't decode byte 0xb3 in position 18: invalid start byte 
+  gettext-parser (npm): W  msgstr
+  polib: R ERR: UnicodeDecodeError: "…" codec can't decode byte 0xb3 in position 786: invalid start byte 
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 18 
+
+pluma-plugins [] 1.27.0-3 po/en@shaw.po (libgettextpo: ok)
+  Babel: R ERR: ValueError: unconverted data remains:   
+
+brasero [] 3.12.3-4 po/pa.po (libgettextpo: ok)
+  pofile (npm): W  msgstr
+
+yggdrasil [] 0.5.12-2 debian/po/sv.po (libgettextpo: ok)
+  Babel: R ERR: ValueError: expected only letters, got "…" 
+
+skinedit [] 1.28~git20220826.cda2db4-1 po/fr.po (libgettextpo: ok)
+  Babel: R ERR: UnicodeDecodeError: "…" codec can't decode byte 0xe7 in position 20: invalid continuation byte 
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 20 
+
+ocfs2-tools [] 1.8.8-3 debian/po/da.po (libgettextpo: ok)
+  Babel: R ERR: ValueError: unconverted data remains: +01:00 
+
+apticron [] 1.2.10 debian/po/fr.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 19 
+
+buildbot [] 4.2.1-1 debian/po/de.po (libgettextpo: ok)
+  Babel: R ERR: ValueError: expected only letters, got "…" 
+
+gworldclock [] 1.4.4-12 po/ja.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 8 
+
+cvsd [] 1.0.25 debian/po/cs.po (libgettextpo: ok)
+  polib (Rust): R ERR: panic 
+
+guitarix [] 0.46.0+dfsg-1 po/ru.po (libgettextpo: ok)
+  polib (Rust): R ERR: PO parse error: invalid catalog metadata: invalid plural rules: unrecognized entry 10< 
+
+spellutils [] 0.7+debian-1 po/da.po (libgettextpo: ok)
+  Babel: R ERR: UnicodeDecodeError: "…" codec can't decode byte 0xe6 in position 13: invalid continuation byte 
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 13 
+
+gmpc [] 11.8.16-22 po/ja.po (libgettextpo: ok)
+  Babel: W  msgstr
+
+mailman3 [] 3.3.10-2 debian/po/de.po (libgettextpo: ok)
+  Babel: R ERR: ValueError: unconverted data remains: :21 
+
+posh [] 0.14.1 debian/po/pt_BR.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: panic 
+
+pslib [] 0.4.8-1 po/de.po (libgettextpo: ok)
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 33 
+
+arno-iptables-firewall [] 2.1.2a-3 debian/po/it.po (libgettextpo: ok)
+  polib (Rust): R ERR: panic 
+
+heroes [] 0.21-20 po/nl.po (libgettextpo: ok)
+  Babel: R ERR: ValueError: unconverted data remains: +01:00 
+  gettext-go (Go): W  msgstr
+  gotext (Go): W  msgstr
+  pofile (npm): W  msgstr
+  polib (Rust): R ERR: PO parse error: invalid utf-8 sequence of 1 bytes from index 49 
+
+meld [] 3.22.3-1 po/es.po (libgettextpo: ok)
+  pofile (npm): W  msgstr
+
+naev [] 0.8.2-1 po/de.po (libgettextpo: ok)
+  gettext-go (Go): W  extra,missing
+  gettext-parser (npm): W  extra,missing
+  polib: W  extra,missing
+  polib (Rust): R ERR: PO parse error: invalid unescape sequence a 
+
+libdnf [] 0.74.0-1 po/ta.po (libgettextpo: ok)
+  Babel: W  msgstr
