@@ -1,0 +1,58 @@
+{
+ "n": 94,
+ "glibc_fallback": 0,
+ "libs": {
+  "python-dateutil tzstr": {
+   "counts": {
+    "rejects": 44,
+    "agree": 46,
+    "differ": 4
+   },
+   "dst_flag_only": 0,
+   "agree_or_both_invalid": 46
+  },
+  "zoneinfo (CPython, C)": {
+   "counts": {
+    "agree": 94
+   },
+   "dst_flag_only": 0,
+   "agree_or_both_invalid": 94
+  },
+  "zoneinfo (CPython, pure Python)": {
+   "counts": {
+    "agree": 94
+   },
+   "dst_flag_only": 0,
+   "agree_or_both_invalid": 94
+  },
+  "Go time": {
+   "counts": {
+    "agree": 94
+   },
+   "dst_flag_only": 0,
+   "agree_or_both_invalid": 94
+  },
+  "tz-rs (TZif v3)": {
+   "counts": {
+    "agree": 94
+   },
+   "dst_flag_only": 0,
+   "agree_or_both_invalid": 94
+  },
+  "tz-rs strict (from_posix_tz)": {
+   "counts": {
+    "agree": 91,
+    "rejects": 3
+   },
+   "dst_flag_only": 0,
+   "agree_or_both_invalid": 91
+  },
+  "jiff": {
+   "counts": {
+    "agree": 94
+   },
+   "dst_flag_only": 0,
+   "agree_or_both_invalid": 94
+  }
+ }
+}

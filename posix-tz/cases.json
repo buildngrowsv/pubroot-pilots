@@ -1,0 +1,566 @@
+[
+ {
+  "id": "c001",
+  "tz": "UTC0",
+  "desc": "UTC, zero offset",
+  "posix": true
+ },
+ {
+  "id": "c002",
+  "tz": "GMT0",
+  "desc": "GMT, zero offset",
+  "posix": true
+ },
+ {
+  "id": "c003",
+  "tz": "EST5",
+  "desc": "five hours west",
+  "posix": true
+ },
+ {
+  "id": "c004",
+  "tz": "JST-9",
+  "desc": "nine hours east",
+  "posix": true
+ },
+ {
+  "id": "c005",
+  "tz": "IST-5:30",
+  "desc": "half-hour offset",
+  "posix": true
+ },
+ {
+  "id": "c006",
+  "tz": "NPT-5:45",
+  "desc": "45-minute offset",
+  "posix": true
+ },
+ {
+  "id": "c007",
+  "tz": "XAA-5:30:15",
+  "desc": "offset with seconds",
+  "posix": true
+ },
+ {
+  "id": "c008",
+  "tz": "XAA+5",
+  "desc": "explicit plus sign",
+  "posix": true
+ },
+ {
+  "id": "c009",
+  "tz": "XAA05",
+  "desc": "leading zero in hours",
+  "posix": true
+ },
+ {
+  "id": "c010",
+  "tz": "XAA24",
+  "desc": "offset 24 hours (POSIX maximum)",
+  "posix": true
+ },
+ {
+  "id": "c011",
+  "tz": "XAA-24",
+  "desc": "offset -24 hours",
+  "posix": true
+ },
+ {
+  "id": "c012",
+  "tz": "XAA24:59:59",
+  "desc": "offset 24:59:59",
+  "posix": true
+ },
+ {
+  "id": "c013",
+  "tz": "XAA25",
+  "desc": "offset 25 hours (out of range)",
+  "posix": false
+ },
+ {
+  "id": "c014",
+  "tz": "XAA5:60",
+  "desc": "minutes 60 (out of range)",
+  "posix": false
+ },
+ {
+  "id": "c015",
+  "tz": "XAA5:",
+  "desc": "colon without minutes",
+  "posix": false
+ },
+ {
+  "id": "c016",
+  "tz": "XAA5:30:60",
+  "desc": "seconds 60 (out of range)",
+  "posix": false
+ },
+ {
+  "id": "c017",
+  "tz": "<+0545>-5:45",
+  "desc": "angle-bracket abbreviation with digits and sign",
+  "posix": true
+ },
+ {
+  "id": "c018",
+  "tz": "<-03>3",
+  "desc": "angle-bracket negative-looking abbreviation",
+  "posix": true
+ },
+ {
+  "id": "c019",
+  "tz": "<A>0",
+  "desc": "one-character angle-bracket abbreviation",
+  "posix": false
+ },
+ {
+  "id": "c020",
+  "tz": "<AB>0",
+  "desc": "two-character angle-bracket abbreviation",
+  "posix": false
+ },
+ {
+  "id": "c021",
+  "tz": "AB0",
+  "desc": "two-letter abbreviation",
+  "posix": false
+ },
+ {
+  "id": "c022",
+  "tz": "ABCDEFGHIJ-1",
+  "desc": "ten-letter abbreviation",
+  "posix": true
+ },
+ {
+  "id": "c023",
+  "tz": "abc5",
+  "desc": "lower-case abbreviation",
+  "posix": true
+ },
+ {
+  "id": "c024",
+  "tz": "<UTC>0",
+  "desc": "UTC in angle brackets",
+  "posix": true
+ },
+ {
+  "id": "c025",
+  "tz": "EST",
+  "desc": "abbreviation without offset",
+  "posix": false
+ },
+ {
+  "id": "c026",
+  "tz": "5",
+  "desc": "offset without abbreviation",
+  "posix": false
+ },
+ {
+  "id": "c027",
+  "tz": "EST5x",
+  "desc": "trailing garbage after offset",
+  "posix": false
+ },
+ {
+  "id": "c028",
+  "tz": ":America/New_York",
+  "desc": "colon form (implementation-defined)",
+  "posix": true
+ },
+ {
+  "id": "c029",
+  "tz": "<+05>-5<+06>",
+  "desc": "DST name without offset or rule, angle brackets",
+  "posix": true
+ },
+ {
+  "id": "c030",
+  "tz": "EST5EDT",
+  "desc": "DST without a rule (implementation-defined default)",
+  "posix": true
+ },
+ {
+  "id": "c031",
+  "tz": "EST5EDT4",
+  "desc": "explicit DST offset without a rule",
+  "posix": true
+ },
+ {
+  "id": "c032",
+  "tz": "EST5EDT,M3.2.0,M11.1.0",
+  "desc": "US rules, default 02:00 times",
+  "posix": true
+ },
+ {
+  "id": "c033",
+  "tz": "EST5EDT,M3.2.0/2:00:00,M11.1.0/2:00:00",
+  "desc": "US rules, explicit times",
+  "posix": true
+ },
+ {
+  "id": "c034",
+  "tz": "CET-1CEST,M3.5.0,M10.5.0/3",
+  "desc": "EU rules",
+  "posix": true
+ },
+ {
+  "id": "c035",
+  "tz": "AEST-10AEDT,M10.1.0,M4.1.0/3",
+  "desc": "southern hemisphere (start after end)",
+  "posix": true
+ },
+ {
+  "id": "c036",
+  "tz": "<+1030>-10:30<+11>-11,M10.1.0,M4.1.0",
+  "desc": "Lord Howe: 30-minute DST",
+  "posix": true
+ },
+ {
+  "id": "c037",
+  "tz": "XAA0YBB-2,M3.5.0,M10.5.0",
+  "desc": "two-hour DST",
+  "posix": true
+ },
+ {
+  "id": "c038",
+  "tz": "IST-1GMT0,M10.5.0,M3.5.0/1",
+  "desc": "Europe/Dublin negative DST form",
+  "posix": true
+ },
+ {
+  "id": "c039",
+  "tz": "XAA5YBB5,M3.2.0,M11.1.0",
+  "desc": "DST offset equal to standard",
+  "posix": true
+ },
+ {
+  "id": "c040",
+  "tz": "XAA5YBB6,M3.2.0,M11.1.0",
+  "desc": "DST offset west of standard",
+  "posix": true
+ },
+ {
+  "id": "c041",
+  "tz": "NST3:30NDT,M3.2.0,M11.1.0",
+  "desc": "Newfoundland half hours",
+  "posix": true
+ },
+ {
+  "id": "c042",
+  "tz": "EST5EDT,M3.2.0",
+  "desc": "only a start rule",
+  "posix": false
+ },
+ {
+  "id": "c043",
+  "tz": "EST5EDT,",
+  "desc": "comma without rules",
+  "posix": false
+ },
+ {
+  "id": "c044",
+  "tz": "EST5EDT,M3.2.0,M11.1.0x",
+  "desc": "trailing garbage after rules",
+  "posix": false
+ },
+ {
+  "id": "c045",
+  "tz": "EST5EDT,M3.2.0,M11.1.0,",
+  "desc": "trailing comma",
+  "posix": false
+ },
+ {
+  "id": "c046",
+  "tz": "XAA3YBB,M2.5.0,M10.5.0",
+  "desc": "last Sunday of February (week 5)",
+  "posix": true
+ },
+ {
+  "id": "c047",
+  "tz": "XAA3YBB,M3.5.6,M10.5.6",
+  "desc": "last Saturday (day 6)",
+  "posix": true
+ },
+ {
+  "id": "c048",
+  "tz": "XAA3YBB,M1.1.0,M12.5.6",
+  "desc": "first Sunday of January to last Saturday of December",
+  "posix": true
+ },
+ {
+  "id": "c049",
+  "tz": "XAA3YBB,M12.5.0,M1.1.0",
+  "desc": "December to January",
+  "posix": true
+ },
+ {
+  "id": "c050",
+  "tz": "XAA3YBB,M3.1.1,M3.4.1",
+  "desc": "both rules in one month",
+  "posix": true
+ },
+ {
+  "id": "c051",
+  "tz": "XAA3YBB,M3.2.0,M3.2.0",
+  "desc": "start equals end",
+  "posix": true
+ },
+ {
+  "id": "c052",
+  "tz": "XAA3YBB,M13.1.0,M11.1.0",
+  "desc": "month 13",
+  "posix": false
+ },
+ {
+  "id": "c053",
+  "tz": "XAA3YBB,M0.1.0,M11.1.0",
+  "desc": "month 0",
+  "posix": false
+ },
+ {
+  "id": "c054",
+  "tz": "XAA3YBB,M3.6.0,M11.1.0",
+  "desc": "week 6",
+  "posix": false
+ },
+ {
+  "id": "c055",
+  "tz": "XAA3YBB,M3.0.0,M11.1.0",
+  "desc": "week 0",
+  "posix": false
+ },
+ {
+  "id": "c056",
+  "tz": "XAA3YBB,M3.2.7,M11.1.0",
+  "desc": "day 7",
+  "posix": false
+ },
+ {
+  "id": "c057",
+  "tz": "XAA3YBB,M03.02.00,M11.01.00",
+  "desc": "leading zeros in M rule",
+  "posix": true
+ },
+ {
+  "id": "c058",
+  "tz": "XAA3YBB,J60,J300",
+  "desc": "Jn: day 60 never counts Feb 29",
+  "posix": true
+ },
+ {
+  "id": "c059",
+  "tz": "XAA3YBB,59,299",
+  "desc": "zero-based n: counts Feb 29",
+  "posix": true
+ },
+ {
+  "id": "c060",
+  "tz": "XAA3YBB,J1,J365",
+  "desc": "J1 to J365",
+  "posix": true
+ },
+ {
+  "id": "c061",
+  "tz": "XAA3YBB,0,365",
+  "desc": "0 to 365 (day 365 exists only in leap years)",
+  "posix": true
+ },
+ {
+  "id": "c062",
+  "tz": "XAA3YBB,J0,J365",
+  "desc": "J0 (out of range)",
+  "posix": false
+ },
+ {
+  "id": "c063",
+  "tz": "XAA3YBB,J1,J366",
+  "desc": "J366 (out of range)",
+  "posix": false
+ },
+ {
+  "id": "c064",
+  "tz": "XAA3YBB,0,366",
+  "desc": "366 (out of range)",
+  "posix": false
+ },
+ {
+  "id": "c065",
+  "tz": "XAA3YBB,J59,J61",
+  "desc": "around February 29",
+  "posix": true
+ },
+ {
+  "id": "c066",
+  "tz": "XAA3YBB,58,60",
+  "desc": "zero-based around February 29",
+  "posix": true
+ },
+ {
+  "id": "c067",
+  "tz": "XAA3YBB,M3.2.0/0,M11.1.0/0",
+  "desc": "times 0",
+  "posix": true
+ },
+ {
+  "id": "c068",
+  "tz": "XAA3YBB,M3.2.0/24,M11.1.0/24",
+  "desc": "times 24",
+  "posix": true
+ },
+ {
+  "id": "c069",
+  "tz": "XAA3YBB,M3.2.0/26,M11.1.0/25",
+  "desc": "times beyond 24 h (RFC 8536 extension)",
+  "posix": true
+ },
+ {
+  "id": "c070",
+  "tz": "XAA3YBB,M3.2.0/-1,M11.1.0/-2",
+  "desc": "negative times (RFC 8536 extension)",
+  "posix": true
+ },
+ {
+  "id": "c071",
+  "tz": "XAA3YBB,M3.2.0/167,M11.1.0/-167",
+  "desc": "times 167 and -167 (RFC 8536 limits)",
+  "posix": true
+ },
+ {
+  "id": "c072",
+  "tz": "XAA3YBB,M3.2.0/168,M11.1.0",
+  "desc": "time 168 (beyond RFC 8536)",
+  "posix": false
+ },
+ {
+  "id": "c073",
+  "tz": "XAA3YBB,M3.2.0/2:30:45,M11.1.0/1:15:30",
+  "desc": "times with seconds",
+  "posix": true
+ },
+ {
+  "id": "c074",
+  "tz": "XAA3YBB,M3.2.0/+2,M11.1.0/+1",
+  "desc": "explicit plus sign in times",
+  "posix": false
+ },
+ {
+  "id": "c075",
+  "tz": "XAA3YBB,M3.2.0/2:60,M11.1.0",
+  "desc": "time minutes 60",
+  "posix": false
+ },
+ {
+  "id": "c076",
+  "tz": "<-03>3<-02>,M3.5.0/-2,M10.5.0/-1",
+  "desc": "America/Nuuk form",
+  "posix": true
+ },
+ {
+  "id": "c077",
+  "tz": "IST-2IDT,M3.4.4/26,M10.5.0",
+  "desc": "Asia/Jerusalem form",
+  "posix": true
+ },
+ {
+  "id": "c078",
+  "tz": "<-04>4<-03>,M9.1.6/24,M4.1.6/24",
+  "desc": "America/Santiago form",
+  "posix": true
+ },
+ {
+  "id": "c079",
+  "tz": "EST5EDT,0/0,J365/25",
+  "desc": "permanent DST idiom (RFC 8536 example)",
+  "posix": true
+ },
+ {
+  "id": "c080",
+  "tz": "XAA-1YBB,0/0,J365/25",
+  "desc": "permanent DST east",
+  "posix": true
+ },
+ {
+  "id": "c081",
+  "tz": "<+00>0<+01>,0/0,J365/25",
+  "desc": "permanent DST with angle brackets",
+  "posix": true
+ },
+ {
+  "id": "c082",
+  "tz": "XAA3YBB,J1/0,J365/24",
+  "desc": "DST from Jan 1 00:00 to Dec 31 24:00",
+  "posix": true
+ },
+ {
+  "id": "c083",
+  "tz": "XAA-14",
+  "desc": "offset -14 (Line Islands)",
+  "posix": true
+ },
+ {
+  "id": "c084",
+  "tz": "XAA12",
+  "desc": "offset 12 west",
+  "posix": true
+ },
+ {
+  "id": "c085",
+  "tz": "<+1245>-12:45<+1345>,M9.5.0/2:45,M4.1.0/3:45",
+  "desc": "Chatham form",
+  "posix": true
+ },
+ {
+  "id": "c086",
+  "tz": "XAA3YBB,M3.2.0,M11.1.0/2,",
+  "desc": "trailing comma after times",
+  "posix": false
+ },
+ {
+  "id": "c087",
+  "tz": " EST5",
+  "desc": "leading space",
+  "posix": false
+ },
+ {
+  "id": "c088",
+  "tz": "EST 5",
+  "desc": "space before offset",
+  "posix": false
+ },
+ {
+  "id": "c089",
+  "tz": "<EST5",
+  "desc": "unterminated angle bracket",
+  "posix": false
+ },
+ {
+  "id": "c090",
+  "tz": "<>5",
+  "desc": "empty angle brackets",
+  "posix": false
+ },
+ {
+  "id": "c091",
+  "tz": "<EST-5>5",
+  "desc": "angle-bracket abbreviation containing '-5'",
+  "posix": true
+ },
+ {
+  "id": "c092",
+  "tz": "XAA3YBB2,M3.2.0,M11.1.0",
+  "desc": "DST offset 2 hours east of a 3-hour-west standard",
+  "posix": true
+ },
+ {
+  "id": "c093",
+  "tz": "XAA-3YBB-2:30,M3.2.0,M11.1.0",
+  "desc": "DST with minutes",
+  "posix": true
+ },
+ {
+  "id": "c094",
+  "tz": "XAA3EDT4,0/0,J365/23",
+  "desc": "all-year DST with negative DST (RFC 9636 example)",
+  "posix": true
+ }
+]

@@ -1,0 +1,7 @@
+reference: ldd (Debian GLIBC 2.41-12+deb13u6) 2.41
+python-dateutil 4.0.0
+zoneinfo: CPython 3.13.5
+Go time: go1.27.3
+tz-rs (Rust) 0.7.3
+jiff (Rust) 1.1.1
+rust 1.100.1

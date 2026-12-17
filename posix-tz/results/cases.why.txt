@@ -1,0 +1,305 @@
+c007 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c010 [python-dateutil tzstr] rejects: reject: ValueError: offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24).
+c010 [zoneinfo (CPython, C)] rejects: reject: ValueError: offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24).
+c010 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24).
+c011 [python-dateutil tzstr] rejects: reject: ValueError: offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24).
+c011 [zoneinfo (CPython, C)] rejects: reject: ValueError: offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24).
+c011 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24).
+c012 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c012 [zoneinfo (CPython, C)] rejects: reject: ValueError: offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24).
+c012 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24).
+c013 [python-dateutil tzstr] rejects: reject: ValueError: offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24).
+c013 [zoneinfo (CPython, C)] rejects: reject: ValueError: Invalid STD offset in b'XAA25'
+c013 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid STD offset in XAA25
+c013 [Go time] differ: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[-86400, 0, 'XAA'] lib=[-90000, 0, 'XAA']; t=1767247200 glibc=[-86400, 0, 'XAA'] lib=[-90000, 0, 'XAA']; t=1767268800 glibc=[-86400, 0, 'XAA'] lib=[-90000, 0, 'XAA']
+c013 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: invalid offset hour
+c013 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: invalid offset hour
+c013 [jiff] rejects: reject: failed to parse standard offset: parsed hours, but it's not in supported range of `0..=24`
+c014 [python-dateutil tzstr] differ: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[-21540, 0, 'XAA'] lib=[-21600, 0, 'XAA']; t=1767247200 glibc=[-21540, 0, 'XAA'] lib=[-21600, 0, 'XAA']; t=1767268800 glibc=[-21540, 0, 'XAA'] lib=[-21600, 0, 'XAA']
+c014 [zoneinfo (CPython, C)] differ: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[-21540, 0, 'XAA'] lib=[-21600, 0, 'XAA']; t=1767247200 glibc=[-21540, 0, 'XAA'] lib=[-21600, 0, 'XAA']; t=1767268800 glibc=[-21540, 0, 'XAA'] lib=[-21600, 0, 'XAA']
+c014 [zoneinfo (CPython, pure Python)] differ: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[-21540, 0, 'XAA'] lib=[-21600, 0, 'XAA']; t=1767247200 glibc=[-21540, 0, 'XAA'] lib=[-21600, 0, 'XAA']; t=1767268800 glibc=[-21540, 0, 'XAA'] lib=[-21600, 0, 'XAA']
+c014 [Go time] differ: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[-21540, 0, 'XAA'] lib=[0, 0, '-00']; t=1767247200 glibc=[-21540, 0, 'XAA'] lib=[0, 0, '-00']; t=1767268800 glibc=[-21540, 0, 'XAA'] lib=[0, 0, '-00']
+c014 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: invalid offset minute
+c014 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: invalid offset minute
+c014 [jiff] rejects: reject: failed to parse standard offset: parsed minutes, but it's not in supported range of `0..=59`
+c015 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c015 [zoneinfo (CPython, C)] rejects: reject: ValueError: Invalid STD offset in b'XAA5:'
+c015 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: XAA5: is not a valid TZ string
+c015 [Go time] differ: 7322/7322 instants differ in offset/abbr, 7309 in DST flag; t=1767225600 glibc=[-18000, 0, 'XAA'] lib=[0, 0, '-00']; t=1767243599 glibc=[-18000, 0, 'XAA'] lib=[0, 0, '-00']; t=1767243600 glibc=[0, 1, ''] lib=[0, 0, '-00']
+c015 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: cannot parse integer from empty string
+c015 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: cannot parse integer from empty string
+c015 [jiff] rejects: reject: failed to parse standard offset: incomplete time in POSIX time zone string (missing minutes)
+c016 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c016 [zoneinfo (CPython, C)] differ: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[-19859, 0, 'XAA'] lib=[-19860, 0, 'XAA']; t=1767247200 glibc=[-19859, 0, 'XAA'] lib=[-19860, 0, 'XAA']; t=1767268800 glibc=[-19859, 0, 'XAA'] lib=[-19860, 0, 'XAA']
+c016 [zoneinfo (CPython, pure Python)] differ: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[-19859, 0, 'XAA'] lib=[-19860, 0, 'XAA']; t=1767247200 glibc=[-19859, 0, 'XAA'] lib=[-19860, 0, 'XAA']; t=1767268800 glibc=[-19859, 0, 'XAA'] lib=[-19860, 0, 'XAA']
+c016 [Go time] differ: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[-19859, 0, 'XAA'] lib=[0, 0, '-00']; t=1767247200 glibc=[-19859, 0, 'XAA'] lib=[0, 0, '-00']; t=1767268800 glibc=[-19859, 0, 'XAA'] lib=[0, 0, '-00']
+c016 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: invalid offset second
+c016 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: invalid offset second
+c016 [jiff] rejects: reject: failed to parse standard offset: parsed seconds, but it's not in supported range of `0..=59`
+c017 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c018 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c019 [python-dateutil tzstr] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, '<A>']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, '<A>']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, '<A>']
+c019 [zoneinfo (CPython, C)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'A']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'A']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'A']
+c019 [zoneinfo (CPython, pure Python)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'A']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'A']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'A']
+c019 [Go time] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'A']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'A']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'A']
+c019 [tz-rs (TZif v3)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'A']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'A']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'A']
+c019 [tz-rs strict (from_posix_tz)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'A']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'A']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'A']
+c019 [jiff] both-invalid: reject: failed to parse standard time zone abbreviation: expected quoted time zone abbreviation to have length
+c020 [python-dateutil tzstr] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, '<AB>']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, '<AB>']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, '<AB>']
+c020 [zoneinfo (CPython, C)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'AB']
+c020 [zoneinfo (CPython, pure Python)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'AB']
+c020 [Go time] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'AB']
+c020 [tz-rs (TZif v3)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'AB']
+c020 [tz-rs strict (from_posix_tz)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'AB']
+c020 [jiff] both-invalid: reject: failed to parse standard time zone abbreviation: expected quoted time zone abbreviation to have length
+c021 [python-dateutil tzstr] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'AB']
+c021 [zoneinfo (CPython, C)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'AB']
+c021 [zoneinfo (CPython, pure Python)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'AB']
+c021 [Go time] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, '-00']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, '-00']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, '-00']
+c021 [tz-rs (TZif v3)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'AB']
+c021 [tz-rs strict (from_posix_tz)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, 'AB']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, 'AB']
+c021 [jiff] both-invalid: reject: failed to parse standard time zone abbreviation: expected unquoted time zone abbreviation to have leng
+c022 [tz-rs (TZif v3)] rejects: reject: invalid local time type: time zone designation must have between 3 and 7 characters
+c022 [tz-rs strict (from_posix_tz)] rejects: reject: invalid local time type: time zone designation must have between 3 and 7 characters
+c024 [python-dateutil tzstr] differ: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, 'UTC'] lib=[0, 0, '<UTC>']; t=1767247200 glibc=[0, 0, 'UTC'] lib=[0, 0, '<UTC>']; t=1767268800 glibc=[0, 0, 'UTC'] lib=[0, 0, '<UTC>']
+c025 [zoneinfo (CPython, C)] both-invalid: reject: ValueError: Invalid STD offset in b'EST'
+c025 [Go time] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, 'EST'] lib=[0, 0, '-00']; t=1767247200 glibc=[0, 0, 'EST'] lib=[0, 0, '-00']; t=1767268800 glibc=[0, 0, 'EST'] lib=[0, 0, '-00']
+c025 [tz-rs (TZif v3)] both-invalid: reject: invalid TZ string: cannot parse integer from empty string
+c025 [tz-rs strict (from_posix_tz)] both-invalid: reject: invalid TZ string: cannot parse integer from empty string
+c025 [jiff] both-invalid: reject: failed to parse standard offset: invalid hour digits: invalid number, no digits found
+c026 [python-dateutil tzstr] both-invalid: reject: ValueError: unknown string format
+c026 [zoneinfo (CPython, C)] both-invalid: reject: ValueError: Invalid STD format in b'5'
+c026 [zoneinfo (CPython, pure Python)] both-invalid: reject: ValueError: 5 is not a valid TZ string
+c026 [Go time] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, '-00']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, '-00']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, '-00']
+c026 [tz-rs (TZif v3)] both-invalid: reject: invalid local time type: time zone designation must have between 3 and 7 characters
+c026 [tz-rs strict (from_posix_tz)] both-invalid: reject: invalid local time type: time zone designation must have between 3 and 7 characters
+c026 [jiff] both-invalid: reject: failed to parse standard time zone abbreviation: expected unquoted time zone abbreviation to have leng
+c027 [python-dateutil tzstr] differ: 7309/7322 instants differ in offset/abbr, 3142 in DST flag; t=1767243600 glibc=[0, 1, ''] lib=[-18000, 0, 'EST']; t=1767247200 glibc=[0, 1, ''] lib=[-18000, 0, 'EST']; t=1767268800 glibc=[0, 1, ''] lib=[-18000, 0, 'EST']
+c027 [zoneinfo (CPython, C)] rejects: reject: ValueError: Invalid DST offset in b'EST5x'
+c027 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Missing transition rules: EST5x
+c027 [Go time] differ: 7322/7322 instants differ in offset/abbr, 7309 in DST flag; t=1767225600 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']; t=1767243599 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']; t=1767243600 glibc=[0, 1, ''] lib=[0, 0, '-00']
+c027 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: missing DST start and end rules
+c027 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: missing DST start and end rules
+c027 [jiff] rejects: reject: failed to parse DST time zone abbreviation: expected unquoted time zone abbreviation to have length of
+c028 [python-dateutil tzstr] both-invalid: reject: ValueError: unknown string format
+c028 [zoneinfo (CPython, C)] both-invalid: reject: ValueError: Invalid STD format in b':America/New_York'
+c028 [zoneinfo (CPython, pure Python)] both-invalid: reject: ValueError: :America/New_York is not a valid TZ string
+c028 [Go time] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, 'America'] lib=[0, 0, '-00']; t=1767247200 glibc=[0, 0, 'America'] lib=[0, 0, '-00']; t=1767268800 glibc=[0, 0, 'America'] lib=[0, 0, '-00']
+c028 [tz-rs (TZif v3)] both-invalid: reject: invalid TZ file: invalid footer
+c028 [tz-rs strict (from_posix_tz)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 4755 in DST flag; t=1767225600 glibc=[0, 0, 'America'] lib=[-18000, 0, 'EST']; t=1767247200 glibc=[0, 0, 'America'] lib=[-18000, 0, 'EST']; t=1767268800 glibc=[0, 0, 'America'] lib=[-18000, 0, 'EST']
+c028 [jiff] both-invalid: reject: failed to parse standard time zone abbreviation: expected unquoted time zone abbreviation to have leng
+c029 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c029 [zoneinfo (CPython, C)] rejects: reject: ValueError: Invalid DST offset in b'<+05>-5<+06>'
+c029 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Missing transition rules: <+05>-5<+06>
+c029 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: missing DST start and end rules
+c029 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: missing DST start and end rules
+c029 [jiff] rejects: reject: found DST abbreviation in POSIX time zone string, but no transition rule (this is technically allowed 
+c030 [python-dateutil tzstr] differ: 598/7319 instants differ in offset/abbr, 598 in DST flag; t=1772953200 glibc=[-14400, 1, 'EDT'] lib=[-18000, 0, 'EST']; t=1772971200 glibc=[-14400, 1, 'EDT'] lib=[-18000, 0, 'EST']; t=1772992800 glibc=[-14400, 1, 'EDT'] lib=[-18000, 0, 'EST']
+c030 [zoneinfo (CPython, C)] rejects: reject: ValueError: Invalid DST offset in b'EST5EDT'
+c030 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Missing transition rules: EST5EDT
+c030 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: missing DST start and end rules
+c030 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: missing DST start and end rules
+c030 [jiff] rejects: reject: found DST abbreviation in POSIX time zone string, but no transition rule (this is technically allowed 
+c031 [python-dateutil tzstr] differ: 598/7319 instants differ in offset/abbr, 598 in DST flag; t=1772953200 glibc=[-14400, 1, 'EDT'] lib=[-18000, 0, 'EST']; t=1772971200 glibc=[-14400, 1, 'EDT'] lib=[-18000, 0, 'EST']; t=1772992800 glibc=[-14400, 1, 'EDT'] lib=[-18000, 0, 'EST']
+c031 [zoneinfo (CPython, C)] rejects: reject: ValueError: Missing transition rules in TZ string: b'EST5EDT4'
+c031 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Missing transition rules: EST5EDT4
+c031 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: missing DST start and end rules
+c031 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: missing DST start and end rules
+c031 [jiff] rejects: reject: found DST abbreviation and offset in POSIX time zone string, but no transition rule (this is technical
+c036 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c038 [python-dateutil tzstr] differ: 5/7324 instants differ in offset/abbr, 5 in DST flag; t=1792890000 glibc=[0, 1, 'GMT'] lib=[3600, 0, 'IST']; t=1824944400 glibc=[0, 1, 'GMT'] lib=[3600, 0, 'IST']; t=1856394000 glibc=[0, 1, 'GMT'] lib=[3600, 0, 'IST']
+c039 [python-dateutil tzstr] agree: 0/7324 instants differ in offset/abbr, 4770 in DST flag; t=1772953200 glibc=[-18000, 1, 'YBB'] lib=[-18000, 0, 'YBB']; t=1772971200 glibc=[-18000, 1, 'YBB'] lib=[-18000, 0, 'YBB']; t=1772992800 glibc=[-18000, 1, 'YBB'] lib=[-18000, 0, 'YBB']
+c039 [zoneinfo (CPython, C)] agree: 0/7324 instants differ in offset/abbr, 4770 in DST flag; t=1772953200 glibc=[-18000, 1, 'YBB'] lib=[-18000, 0, 'YBB']; t=1772971200 glibc=[-18000, 1, 'YBB'] lib=[-18000, 0, 'YBB']; t=1772992800 glibc=[-18000, 1, 'YBB'] lib=[-18000, 0, 'YBB']
+c039 [zoneinfo (CPython, pure Python)] agree: 0/7324 instants differ in offset/abbr, 4770 in DST flag; t=1772953200 glibc=[-18000, 1, 'YBB'] lib=[-18000, 0, 'YBB']; t=1772971200 glibc=[-18000, 1, 'YBB'] lib=[-18000, 0, 'YBB']; t=1772992800 glibc=[-18000, 1, 'YBB'] lib=[-18000, 0, 'YBB']
+c040 [python-dateutil tzstr] differ: 5/7324 instants differ in offset/abbr, 5 in DST flag; t=1772953200 glibc=[-21600, 1, 'YBB'] lib=[-18000, 0, 'XAA']; t=1805007600 glibc=[-21600, 1, 'YBB'] lib=[-18000, 0, 'XAA']; t=1836457200 glibc=[-21600, 1, 'YBB'] lib=[-18000, 0, 'XAA']
+c042 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c042 [zoneinfo (CPython, C)] rejects: reject: ValueError: Missing transition rules in TZ string: b'EST5EDT,M3.2.0'
+c042 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: EST5EDT,M3.2.0
+c042 [Go time] differ: 7319/7319 instants differ in offset/abbr, 4765 in DST flag; t=1767225600 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']; t=1767247200 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']; t=1767268800 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']
+c042 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: unexpected end of data
+c042 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: unexpected end of data
+c042 [jiff] rejects: reject: expected end of DST rule after parsing the start of the DST rule
+c043 [python-dateutil tzstr] differ: 598/7319 instants differ in offset/abbr, 598 in DST flag; t=1772953200 glibc=[-14400, 1, 'EDT'] lib=[-18000, 0, 'EST']; t=1772971200 glibc=[-14400, 1, 'EDT'] lib=[-18000, 0, 'EST']; t=1772992800 glibc=[-14400, 1, 'EDT'] lib=[-18000, 0, 'EST']
+c043 [zoneinfo (CPython, C)] rejects: reject: ValueError: Malformed transition rule in TZ string: b'EST5EDT,'
+c043 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: EST5EDT,
+c043 [Go time] differ: 7319/7319 instants differ in offset/abbr, 4765 in DST flag; t=1767225600 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']; t=1767247200 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']; t=1767268800 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']
+c043 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: cannot parse integer from empty string
+c043 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: cannot parse integer from empty string
+c043 [jiff] rejects: reject: after parsing DST offset in POSIX time zone string, found end of string after a trailing `,`
+c044 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c044 [zoneinfo (CPython, C)] rejects: reject: ValueError: Extraneous characters at end of TZ string: b'EST5EDT,M3.2.0,M11.1.0x'
+c044 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: EST5EDT,M3.2.0,M11.1.0x
+c044 [Go time] differ: 7324/7324 instants differ in offset/abbr, 4765 in DST flag; t=1767225600 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']; t=1767247200 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']; t=1767268800 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']
+c044 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: remaining data after parsing TZ string
+c044 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: remaining data after parsing TZ string
+c044 [jiff] rejects: reject: expected entire POSIX TZ string to be a valid time zone transition rule, but found data after parsing 
+c045 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c045 [zoneinfo (CPython, C)] rejects: reject: ValueError: Extraneous characters at end of TZ string: b'EST5EDT,M3.2.0,M11.1.0,'
+c045 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: EST5EDT,M3.2.0,M11.1.0,
+c045 [Go time] differ: 7319/7319 instants differ in offset/abbr, 4765 in DST flag; t=1767225600 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']; t=1767247200 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']; t=1767268800 glibc=[-18000, 0, 'EST'] lib=[0, 0, '-00']
+c045 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: remaining data after parsing TZ string
+c045 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: remaining data after parsing TZ string
+c045 [jiff] rejects: reject: expected entire POSIX TZ string to be a valid time zone transition rule, but found data after parsing 
+c052 [python-dateutil tzstr] rejects: reject: IllegalMonthError: bad month number 13; must be 1-12
+c052 [zoneinfo (CPython, C)] rejects: reject: ValueError: Malformed transition rule in TZ string: b'XAA3YBB,M13.1.0,M11.1.0'
+c052 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: XAA3YBB,M13.1.0,M11.1.0
+c052 [Go time] differ: 7322/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232799 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232800 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']
+c052 [tz-rs (TZif v3)] rejects: reject: invalid transition rule: invalid rule day month
+c052 [tz-rs strict (from_posix_tz)] rejects: reject: invalid transition rule: invalid rule day month
+c052 [jiff] rejects: reject: failed to parse start of DST transition rule: parsed month, but it's not in supported range of `1..=12
+c053 [python-dateutil tzstr] differ: 2195/7324 instants differ in offset/abbr, 2195 in DST flag; t=1767225600 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1767232799 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1767506400 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c053 [zoneinfo (CPython, C)] rejects: reject: ValueError: Malformed transition rule in TZ string: b'XAA3YBB,M0.1.0,M11.1.0'
+c053 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: XAA3YBB,M0.1.0,M11.1.0
+c053 [Go time] differ: 7324/7324 instants differ in offset/abbr, 5767 in DST flag; t=1767225600 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232799 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232800 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']
+c053 [tz-rs (TZif v3)] rejects: reject: invalid transition rule: invalid rule day month
+c053 [tz-rs strict (from_posix_tz)] rejects: reject: invalid transition rule: invalid rule day month
+c053 [jiff] rejects: reject: failed to parse start of DST transition rule: parsed month, but it's not in supported range of `1..=12
+c054 [python-dateutil tzstr] differ: 1394/7324 instants differ in offset/abbr, 1394 in DST flag; t=1767225600 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1767232799 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1774753200 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']
+c054 [zoneinfo (CPython, C)] rejects: reject: ValueError: Malformed transition rule in TZ string: b'XAA3YBB,M3.6.0,M11.1.0'
+c054 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: XAA3YBB,M3.6.0,M11.1.0
+c054 [Go time] differ: 7324/7324 instants differ in offset/abbr, 5594 in DST flag; t=1767225600 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232799 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232800 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']
+c054 [tz-rs (TZif v3)] rejects: reject: invalid transition rule: invalid rule day week
+c054 [tz-rs strict (from_posix_tz)] rejects: reject: invalid transition rule: invalid rule day week
+c054 [jiff] rejects: reject: failed to parse start of DST transition rule: parsed week-of-month, but it's not in supported range of
+c055 [python-dateutil tzstr] differ: 1730/7324 instants differ in offset/abbr, 1730 in DST flag; t=1767225600 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1767232799 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1772334000 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']
+c055 [zoneinfo (CPython, C)] rejects: reject: ValueError: Malformed transition rule in TZ string: b'XAA3YBB,M3.0.0,M11.1.0'
+c055 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: XAA3YBB,M3.0.0,M11.1.0
+c055 [Go time] differ: 7324/7324 instants differ in offset/abbr, 6042 in DST flag; t=1767225600 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232799 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232800 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']
+c055 [tz-rs (TZif v3)] rejects: reject: invalid transition rule: invalid rule day week
+c055 [tz-rs strict (from_posix_tz)] rejects: reject: invalid transition rule: invalid rule day week
+c055 [jiff] rejects: reject: failed to parse start of DST transition rule: parsed week-of-month, but it's not in supported range of
+c056 [python-dateutil tzstr] differ: 1170/7324 instants differ in offset/abbr, 1170 in DST flag; t=1767225600 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1767232799 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1772949600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c056 [zoneinfo (CPython, C)] rejects: reject: ValueError: Malformed transition rule in TZ string: b'XAA3YBB,M3.2.7,M11.1.0'
+c056 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: XAA3YBB,M3.2.7,M11.1.0
+c056 [Go time] differ: 7324/7324 instants differ in offset/abbr, 5874 in DST flag; t=1767225600 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232799 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232800 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']
+c056 [tz-rs (TZif v3)] rejects: reject: invalid transition rule: invalid rule day week day
+c056 [tz-rs strict (from_posix_tz)] rejects: reject: invalid transition rule: invalid rule day week day
+c056 [jiff] rejects: reject: failed to parse start of DST transition rule: parsed weekday, but it's not in supported range of `0..=
+c057 [zoneinfo (CPython, C)] rejects: reject: ValueError: Malformed transition rule in TZ string: b'XAA3YBB,M03.02.00,M11.01.00'
+c057 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: XAA3YBB,M03.02.00,M11.01.00
+c057 [jiff] rejects: reject: failed to parse start of DST transition rule: parsed week-of-month, but it's not in supported range of
+c059 [zoneinfo (CPython, C)] differ: 50/7324 instants differ in offset/abbr, 50 in DST flag; t=1772258400 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1772280000 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1772301600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c059 [zoneinfo (CPython, pure Python)] differ: 50/7324 instants differ in offset/abbr, 50 in DST flag; t=1772258400 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1772280000 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1772301600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c061 [python-dateutil tzstr] differ: 16/7322 instants differ in offset/abbr, 16 in DST flag; t=1798696800 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1798718400 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1798740000 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']
+c061 [zoneinfo (CPython, C)] differ: 26/7322 instants differ in offset/abbr, 26 in DST flag; t=1767243599 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1798696800 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1798718400 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']
+c061 [zoneinfo (CPython, pure Python)] differ: 26/7322 instants differ in offset/abbr, 26 in DST flag; t=1767243599 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1798696800 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1798718400 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']
+c061 [Go time] differ: 1/7322 instants differ in offset/abbr, 1 in DST flag; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c061 [tz-rs (TZif v3)] differ: 7/7322 instants differ in offset/abbr, 7 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1830297600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c061 [tz-rs strict (from_posix_tz)] differ: 7/7322 instants differ in offset/abbr, 7 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1830297600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c062 [python-dateutil tzstr] differ: 7297/7322 instants differ in offset/abbr, 7297 in DST flag; t=1767225600 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1767232799 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1767247200 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c062 [zoneinfo (CPython, C)] rejects: reject: ValueError: Malformed transition rule in TZ string: b'XAA3YBB,J0,J365'
+c062 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: XAA3YBB,J0,J365
+c062 [Go time] differ: 7322/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232799 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232800 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']
+c062 [tz-rs (TZif v3)] rejects: reject: invalid transition rule: invalid rule day julian day
+c062 [tz-rs strict (from_posix_tz)] rejects: reject: invalid transition rule: invalid rule day julian day
+c062 [jiff] rejects: reject: failed to parse start of DST transition rule: parsed one-based Julian day, but it's not in supported r
+c063 [python-dateutil tzstr] differ: 20/7322 instants differ in offset/abbr, 20 in DST flag; t=1798696800 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1798718400 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1798740000 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']
+c063 [zoneinfo (CPython, C)] rejects: reject: ValueError: Malformed transition rule in TZ string: b'XAA3YBB,J1,J366'
+c063 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: XAA3YBB,J1,J366
+c063 [Go time] differ: 7322/7322 instants differ in offset/abbr, 7309 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']; t=1767243599 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']; t=1767243600 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']
+c063 [tz-rs (TZif v3)] rejects: reject: invalid transition rule: invalid rule day julian day
+c063 [tz-rs strict (from_posix_tz)] rejects: reject: invalid transition rule: invalid rule day julian day
+c063 [jiff] rejects: reject: failed to parse end of DST transition rule: parsed one-based Julian day, but it's not in supported ran
+c064 [python-dateutil tzstr] rejects: reject: ValueError: invalid year day (367)
+c064 [zoneinfo (CPython, C)] rejects: reject: ValueError: Malformed transition rule in TZ string: b'XAA3YBB,0,366'
+c064 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: XAA3YBB,0,366
+c064 [Go time] differ: 7324/7324 instants differ in offset/abbr, 7314 in DST flag; t=1767225600 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232799 glibc=[-7200, 1, 'YBB'] lib=[0, 0, '-00']; t=1767232800 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']
+c064 [tz-rs (TZif v3)] rejects: reject: invalid transition rule: invalid rule day julian day
+c064 [tz-rs strict (from_posix_tz)] rejects: reject: invalid transition rule: invalid rule day julian day
+c064 [jiff] rejects: reject: failed to parse end of DST transition rule: parsed zero-based Julian day, but it's not in supported ra
+c065 [zoneinfo (CPython, C)] differ: 5/7324 instants differ in offset/abbr, 5 in DST flag; t=1835326800 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1835330400 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1835352000 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']
+c065 [zoneinfo (CPython, pure Python)] differ: 5/7324 instants differ in offset/abbr, 5 in DST flag; t=1835326800 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1835330400 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1835352000 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']
+c066 [zoneinfo (CPython, C)] differ: 50/7324 instants differ in offset/abbr, 50 in DST flag; t=1772172000 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1772193600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1772215200 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c066 [zoneinfo (CPython, pure Python)] differ: 50/7324 instants differ in offset/abbr, 50 in DST flag; t=1772172000 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1772193600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1772215200 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c067 [python-dateutil tzstr] differ: 85/7324 instants differ in offset/abbr, 85 in DST flag; t=1793498400 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1793512800 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1793534400 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c068 [python-dateutil tzstr] differ: 45/7324 instants differ in offset/abbr, 45 in DST flag; t=1773025200 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1773036000 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1773057600 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']
+c069 [python-dateutil tzstr] differ: 90/7324 instants differ in offset/abbr, 90 in DST flag; t=1773032400 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1773036000 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']; t=1773057600 glibc=[-7200, 1, 'YBB'] lib=[-10800, 0, 'XAA']
+c069 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: invalid day time hour
+c070 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c070 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: cannot parse integer from empty string
+c071 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c071 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: invalid day time hour
+c072 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c072 [zoneinfo (CPython, C)] rejects: reject: ValueError: Malformed transition rule in TZ string: b'XAA3YBB,M3.2.0/168,M11.1.0'
+c072 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: XAA3YBB,M3.2.0/168,M11.1.0
+c072 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: invalid day time hour
+c072 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: invalid day time hour
+c072 [jiff] rejects: reject: failed to parse start of DST transition rule: parsed hours, but it's not in supported range of `-167..
+c074 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c074 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: cannot parse integer from empty string
+c075 [Go time] differ: 7319/7319 instants differ in offset/abbr, 4765 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']; t=1767247200 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']; t=1767268800 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']
+c075 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: invalid day time minute
+c075 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: invalid day time minute
+c075 [jiff] rejects: reject: failed to parse start of DST transition rule: parsed minutes, but it's not in supported range of `0..=
+c076 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c076 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: cannot parse integer from empty string
+c077 [python-dateutil tzstr] differ: 25/7319 instants differ in offset/abbr, 25 in DST flag; t=1774483200 glibc=[7200, 0, 'IST'] lib=[10800, 1, 'IDT']; t=1774504800 glibc=[7200, 0, 'IST'] lib=[10800, 1, 'IDT']; t=1774526400 glibc=[7200, 0, 'IST'] lib=[10800, 1, 'IDT']
+c077 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: invalid day time hour
+c078 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c079 [python-dateutil tzstr] differ: 13/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']; t=1767243599 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']; t=1798761600 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']
+c079 [zoneinfo (CPython, C)] differ: 13/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']; t=1767243599 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']; t=1798761600 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']
+c079 [zoneinfo (CPython, pure Python)] differ: 13/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']; t=1767243599 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']; t=1798761600 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']
+c079 [Go time] differ: 2/7322 instants differ in offset/abbr, 2 in DST flag; t=1798761600 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']; t=1798779599 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']
+c079 [tz-rs (TZif v3)] differ: 13/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']; t=1767243599 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']; t=1798761600 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']
+c079 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: invalid day time hour
+c079 [jiff] differ: 13/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']; t=1767243599 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']; t=1798761600 glibc=[-18000, 0, 'EST'] lib=[-14400, 1, 'EDT']
+c080 [python-dateutil tzstr] differ: 10/7322 instants differ in offset/abbr, 10 in DST flag; t=1798758000 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']; t=1798761599 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']; t=1830294000 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']
+c080 [zoneinfo (CPython, C)] differ: 10/7322 instants differ in offset/abbr, 10 in DST flag; t=1798758000 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']; t=1798761599 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']; t=1830294000 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']
+c080 [zoneinfo (CPython, pure Python)] differ: 10/7322 instants differ in offset/abbr, 10 in DST flag; t=1798758000 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']; t=1798761599 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']; t=1830294000 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']
+c080 [tz-rs (TZif v3)] differ: 10/7322 instants differ in offset/abbr, 10 in DST flag; t=1798758000 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']; t=1798761599 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']; t=1830294000 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']
+c080 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: invalid day time hour
+c080 [jiff] differ: 10/7322 instants differ in offset/abbr, 10 in DST flag; t=1798758000 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']; t=1798761599 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']; t=1830294000 glibc=[3600, 0, 'XAA'] lib=[7200, 1, 'YBB']
+c081 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c081 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: invalid day time hour
+c082 [python-dateutil tzstr] differ: 8/7322 instants differ in offset/abbr, 8 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1830297600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c082 [zoneinfo (CPython, C)] differ: 13/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1767236399 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c082 [zoneinfo (CPython, pure Python)] differ: 13/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1767236399 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c082 [Go time] differ: 1/7322 instants differ in offset/abbr, 1 in DST flag; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c082 [tz-rs (TZif v3)] differ: 8/7322 instants differ in offset/abbr, 8 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1830297600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c082 [tz-rs strict (from_posix_tz)] differ: 8/7322 instants differ in offset/abbr, 8 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1830297600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c082 [jiff] differ: 8/7322 instants differ in offset/abbr, 8 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']; t=1830297600 glibc=[-10800, 0, 'XAA'] lib=[-7200, 1, 'YBB']
+c085 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c086 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+c086 [zoneinfo (CPython, C)] rejects: reject: ValueError: Extraneous characters at end of TZ string: b'XAA3YBB,M3.2.0,M11.1.0/2,'
+c086 [zoneinfo (CPython, pure Python)] rejects: reject: ValueError: Invalid TZ string: XAA3YBB,M3.2.0,M11.1.0/2,
+c086 [Go time] differ: 7324/7324 instants differ in offset/abbr, 4770 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']; t=1767247200 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']; t=1767268800 glibc=[-10800, 0, 'XAA'] lib=[0, 0, '-00']
+c086 [tz-rs (TZif v3)] rejects: reject: invalid TZ string: remaining data after parsing TZ string
+c086 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: remaining data after parsing TZ string
+c086 [jiff] rejects: reject: expected entire POSIX TZ string to be a valid time zone transition rule, but found data after parsing 
+c087 [python-dateutil tzstr] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[-18000, 0, ' EST']; t=1767247200 glibc=[0, 0, ''] lib=[-18000, 0, ' EST']; t=1767268800 glibc=[0, 0, ''] lib=[-18000, 0, ' EST']
+c087 [zoneinfo (CPython, C)] both-invalid: reject: ValueError: Invalid STD format in b' EST5'
+c087 [zoneinfo (CPython, pure Python)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[-18000, 0, ' EST']; t=1767247200 glibc=[0, 0, ''] lib=[-18000, 0, ' EST']; t=1767268800 glibc=[0, 0, ''] lib=[-18000, 0, ' EST']
+c087 [Go time] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[-18000, 0, ' EST']; t=1767247200 glibc=[0, 0, ''] lib=[-18000, 0, ' EST']; t=1767268800 glibc=[0, 0, ''] lib=[-18000, 0, ' EST']
+c087 [tz-rs (TZif v3)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[-18000, 0, 'EST']; t=1767247200 glibc=[0, 0, ''] lib=[-18000, 0, 'EST']; t=1767268800 glibc=[0, 0, ''] lib=[-18000, 0, 'EST']
+c087 [tz-rs strict (from_posix_tz)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[-18000, 0, 'EST']; t=1767247200 glibc=[0, 0, ''] lib=[-18000, 0, 'EST']; t=1767268800 glibc=[0, 0, ''] lib=[-18000, 0, 'EST']
+c087 [jiff] both-invalid: reject: failed to parse standard time zone abbreviation: expected unquoted time zone abbreviation to have leng
+c088 [python-dateutil tzstr] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, 'EST'] lib=[-18000, 0, 'EST ']; t=1767247200 glibc=[0, 0, 'EST'] lib=[-18000, 0, 'EST ']; t=1767268800 glibc=[0, 0, 'EST'] lib=[-18000, 0, 'EST ']
+c088 [zoneinfo (CPython, C)] both-invalid: reject: ValueError: Invalid STD offset in b'EST 5'
+c088 [zoneinfo (CPython, pure Python)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, 'EST'] lib=[-18000, 0, 'EST ']; t=1767247200 glibc=[0, 0, 'EST'] lib=[-18000, 0, 'EST ']; t=1767268800 glibc=[0, 0, 'EST'] lib=[-18000, 0, 'EST ']
+c088 [Go time] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, 'EST'] lib=[-18000, 0, 'EST ']; t=1767247200 glibc=[0, 0, 'EST'] lib=[-18000, 0, 'EST ']; t=1767268800 glibc=[0, 0, 'EST'] lib=[-18000, 0, 'EST ']
+c088 [tz-rs (TZif v3)] both-invalid: reject: invalid TZ string: cannot parse integer from empty string
+c088 [tz-rs strict (from_posix_tz)] both-invalid: reject: invalid TZ string: cannot parse integer from empty string
+c088 [jiff] both-invalid: reject: failed to parse standard offset: invalid hour digits: invalid number, no digits found
+c089 [python-dateutil tzstr] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[-18000, 0, '<EST']; t=1767247200 glibc=[0, 0, ''] lib=[-18000, 0, '<EST']; t=1767268800 glibc=[0, 0, ''] lib=[-18000, 0, '<EST']
+c089 [zoneinfo (CPython, C)] both-invalid: reject: ValueError: Invalid STD format in b'<EST5'
+c089 [zoneinfo (CPython, pure Python)] both-invalid: reject: ValueError: <EST5 is not a valid TZ string
+c089 [Go time] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[0, 0, '-00']; t=1767247200 glibc=[0, 0, ''] lib=[0, 0, '-00']; t=1767268800 glibc=[0, 0, ''] lib=[0, 0, '-00']
+c089 [tz-rs (TZif v3)] both-invalid: reject: invalid TZ string: unexpected end of data
+c089 [tz-rs strict (from_posix_tz)] both-invalid: reject: invalid TZ string: unexpected end of data
+c089 [jiff] both-invalid: reject: failed to parse standard time zone abbreviation: found non-empty quoted time zone abbreviation, but fo
+c090 [python-dateutil tzstr] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[-18000, 0, '<>']; t=1767247200 glibc=[0, 0, ''] lib=[-18000, 0, '<>']; t=1767268800 glibc=[0, 0, ''] lib=[-18000, 0, '<>']
+c090 [zoneinfo (CPython, C)] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[-18000, 0, '']; t=1767247200 glibc=[0, 0, ''] lib=[-18000, 0, '']; t=1767268800 glibc=[0, 0, ''] lib=[-18000, 0, '']
+c090 [zoneinfo (CPython, pure Python)] both-invalid: reject: ValueError: <>5 is not a valid TZ string
+c090 [Go time] accepts-fallback: 7304/7304 instants differ in offset/abbr, 0 in DST flag; t=1767225600 glibc=[0, 0, ''] lib=[-18000, 0, '']; t=1767247200 glibc=[0, 0, ''] lib=[-18000, 0, '']; t=1767268800 glibc=[0, 0, ''] lib=[-18000, 0, '']
+c090 [tz-rs (TZif v3)] both-invalid: reject: invalid local time type: time zone designation must have between 3 and 7 characters
+c090 [tz-rs strict (from_posix_tz)] both-invalid: reject: invalid local time type: time zone designation must have between 3 and 7 characters
+c090 [jiff] both-invalid: reject: failed to parse standard time zone abbreviation: expected quoted time zone abbreviation to have length
+c091 [python-dateutil tzstr] differ: 7304/7304 instants differ in offset/abbr, 4172 in DST flag; t=1767225600 glibc=[-18000, 0, 'EST-5'] lib=[18000, 0, '<EST']; t=1767247200 glibc=[-18000, 0, 'EST-5'] lib=[18000, 0, '<EST']; t=1767268800 glibc=[-18000, 0, 'EST-5'] lib=[18000, 0, '<EST']
+c093 [python-dateutil tzstr] differ: 5/7324 instants differ in offset/abbr, 5 in DST flag; t=1772924400 glibc=[9000, 1, 'YBB'] lib=[10800, 0, 'XAA']; t=1804978800 glibc=[9000, 1, 'YBB'] lib=[10800, 0, 'XAA']; t=1836428400 glibc=[9000, 1, 'YBB'] lib=[10800, 0, 'XAA']
+c094 [python-dateutil tzstr] differ: 13/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']; t=1767236399 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']
+c094 [zoneinfo (CPython, C)] differ: 13/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']; t=1767236399 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']
+c094 [zoneinfo (CPython, pure Python)] differ: 13/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']; t=1767236399 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']
+c094 [Go time] differ: 2/7322 instants differ in offset/abbr, 2 in DST flag; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']; t=1798772399 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']
+c094 [tz-rs (TZif v3)] differ: 13/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']; t=1767236399 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']
+c094 [tz-rs strict (from_posix_tz)] differ: 13/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']; t=1767236399 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']
+c094 [jiff] differ: 13/7322 instants differ in offset/abbr, 13 in DST flag; t=1767225600 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']; t=1767236399 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']; t=1798761600 glibc=[-10800, 0, 'XAA'] lib=[-14400, 1, 'EDT']

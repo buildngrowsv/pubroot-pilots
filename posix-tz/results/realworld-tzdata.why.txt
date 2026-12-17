@@ -1,0 +1,51 @@
+t001 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t002 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t003 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t004 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t005 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t006 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t007 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t008 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t009 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t010 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t011 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t012 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t013 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t014 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t015 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t016 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t017 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t018 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t019 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t020 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t021 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t022 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t023 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t024 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t025 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t026 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t027 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t028 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t029 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t030 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t030 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: cannot parse integer from empty string
+t031 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t032 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t033 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t034 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t035 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t036 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t037 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t038 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t039 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t040 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t041 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t042 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t043 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t044 [python-dateutil tzstr] rejects: reject: ValueError: unknown string format
+t063 [python-dateutil tzstr] differ: 113/7319 instants differ in offset/abbr, 113 in DST flag; t=1774483200 glibc=[7200, 0, 'EET'] lib=[10800, 1, 'EEST']; t=1774504800 glibc=[7200, 0, 'EET'] lib=[10800, 1, 'EEST']; t=1774526400 glibc=[7200, 0, 'EET'] lib=[10800, 1, 'EEST']
+t063 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: invalid day time hour
+t064 [python-dateutil tzstr] differ: 85/7324 instants differ in offset/abbr, 85 in DST flag; t=1792875600 glibc=[7200, 0, 'EET'] lib=[10800, 1, 'EEST']; t=1792886400 glibc=[7200, 0, 'EET'] lib=[10800, 1, 'EEST']; t=1792908000 glibc=[7200, 0, 'EET'] lib=[10800, 1, 'EEST']
+t074 [python-dateutil tzstr] differ: 5/7324 instants differ in offset/abbr, 5 in DST flag; t=1792890000 glibc=[0, 1, 'GMT'] lib=[3600, 0, 'IST']; t=1824944400 glibc=[0, 1, 'GMT'] lib=[3600, 0, 'IST']; t=1856394000 glibc=[0, 1, 'GMT'] lib=[3600, 0, 'IST']
+t075 [python-dateutil tzstr] differ: 25/7319 instants differ in offset/abbr, 25 in DST flag; t=1774483200 glibc=[7200, 0, 'IST'] lib=[10800, 1, 'IDT']; t=1774504800 glibc=[7200, 0, 'IST'] lib=[10800, 1, 'IDT']; t=1774526400 glibc=[7200, 0, 'IST'] lib=[10800, 1, 'IDT']
+t075 [tz-rs strict (from_posix_tz)] rejects: reject: invalid TZ string: invalid day time hour
