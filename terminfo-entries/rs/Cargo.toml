@@ -1,0 +1,12 @@
+[package]
+name = "ti_rs"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+term = "=1.2.1"
+terminfo = "=0.9.0"
+termini = "=1.0.0"
+terminfo-lean = "=0.1.2"
+serde_json = "1"
+[profile.release]
+panic = "unwind"

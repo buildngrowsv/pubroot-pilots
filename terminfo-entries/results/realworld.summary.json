@@ -1,0 +1,137 @@
+{
+ "n": 1843,
+ "ref": {
+  "ok": 1843
+ },
+ "libs": {
+  "Gotty (Go)": {
+   "counts": {
+    "differ": 919,
+    "crash": 536,
+    "rejects-valid": 388
+   },
+   "parts": {
+    "names": 919,
+    "strs-missing-obs": 68,
+    "bools-missing-std": 355,
+    "bools-missing-obs": 365,
+    "bools-extra-std": 352,
+    "strs-missing-std": 692,
+    "strs-extra-std": 239,
+    "nums-missing-obs": 17,
+    "bools-missing-ext": 98,
+    "strs-missing-ext": 161,
+    "nums-missing-ext": 19,
+    "nums-value-std": 9,
+    "nums-missing-std": 3
+   },
+   "agree_or_both_reject": 0,
+   "agree_svr4_only": 202
+  },
+  "blessed (npm)": {
+   "counts": {
+    "agree": 1281,
+    "differ": 524,
+    "rejects-valid": 38
+   },
+   "parts": {
+    "bools-missing-ext": 169,
+    "nums-extra-std": 177,
+    "nums-extra-ext": 46,
+    "strs-missing-ext": 171,
+    "nums-missing-std": 41,
+    "nums-value-std": 41,
+    "strs-missing-std": 41,
+    "strs-extra-std": 54,
+    "strs-value-std": 307,
+    "strs-missing-obs": 17,
+    "bools-extra-std": 44,
+    "nums-missing-ext": 27,
+    "strs-value-ext": 10,
+    "strs-extra-ext": 6,
+    "nums-extra-obs": 1
+   },
+   "agree_or_both_reject": 1281,
+   "agree_svr4_only": 1348
+  },
+  "term (Rust)": {
+   "counts": {
+    "agree": 1186,
+    "differ": 657
+   },
+   "parts": {
+    "bools-missing-ext": 296,
+    "nums-extra-std": 149,
+    "strs-missing-ext": 395,
+    "strs-extra-std": 245,
+    "nums-missing-obs": 5,
+    "bools-missing-std": 15,
+    "bools-extra-std": 15,
+    "strs-missing-obs": 11,
+    "strs-extra-obs": 13,
+    "nums-missing-ext": 83,
+    "nums-extra-obs": 1
+   },
+   "agree_or_both_reject": 1186,
+   "agree_svr4_only": 1499
+  },
+  "terminfo (Rust)": {
+   "counts": {
+    "agree": 1764,
+    "differ": 79
+   },
+   "parts": {
+    "bools-extra-std": 79
+   },
+   "agree_or_both_reject": 1764,
+   "agree_svr4_only": 1764
+  },
+  "terminfo-lean (Rust)": {
+   "counts": {
+    "agree": 1730,
+    "differ": 113
+   },
+   "parts": {
+    "nums-missing-std": 86,
+    "nums-missing-obs": 5,
+    "nums-extra-std": 3,
+    "bools-missing-std": 15,
+    "bools-extra-std": 15,
+    "strs-missing-obs": 11,
+    "strs-extra-obs": 11
+   },
+   "agree_or_both_reject": 1730,
+   "agree_svr4_only": 1739
+  },
+  "termini (Rust)": {
+   "counts": {
+    "differ": 837,
+    "agree": 1006
+   },
+   "parts": {
+    "strs-missing-obs": 168,
+    "bools-missing-obs": 756,
+    "nums-missing-obs": 33,
+    "bools-missing-ext": 98,
+    "nums-missing-ext": 18,
+    "strs-missing-ext": 19,
+    "strs-extra-ext": 13,
+    "strs-value-ext": 16
+   },
+   "agree_or_both_reject": 1006,
+   "agree_svr4_only": 1843
+  },
+  "xo/terminfo (Go)": {
+   "counts": {
+    "agree": 1787,
+    "differ": 56
+   },
+   "parts": {
+    "strs-missing-std": 53,
+    "strs-value-std": 3
+   },
+   "agree_or_both_reject": 1787,
+   "agree_svr4_only": 1787
+  }
+ }
+}

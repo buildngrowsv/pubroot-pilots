@@ -1,0 +1,10 @@
+1843 entries
+has a number > 32767: 77
+has a string byte >= 0x80: 273
+has extended capabilities: 476
+magic 0o1036: 77
+magic 0o432: 1766
+ref ok: 1843
+setupterm cross-check: refused (err=0): 2
+setupterm cross-check: refused (err=1): 34
+setupterm cross-check: same: 1807

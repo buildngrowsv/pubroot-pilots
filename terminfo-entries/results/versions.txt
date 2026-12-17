@@ -1,0 +1,9 @@
+reference: ncurses 6.5.20250216 libtinfo.so.6 (Debian libtinfo6 6.5+20250216-2)
+term (Rust) 1.2.1
+terminfo (Rust) 0.9.0
+termini (Rust) 1.0.0
+terminfo-lean (Rust) 0.1.2
+github.com/xo/terminfo v1.3.1
+github.com/Nvveen/Gotty v0.0.0-20120604004816-cd527374f1e5
+blessed (npm) 0.1.81
+go1.27.3, node v24.22.3, rust 1.100.1, python 3.13.5

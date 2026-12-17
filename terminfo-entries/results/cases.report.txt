@@ -1,0 +1,114 @@
+94 cases; reference ok 77, rejected 17
+Gotty (Go)             agree(+both-reject)    11  SVr4-only    33  {"accepts-invalid": 1, "agree": 1, "both-reject": 10, "crash": 28, "differ": 36, "rejects-valid": 18}
+blessed (npm)          agree(+both-reject)    47  SVr4-only    51  {"accepts-invalid": 9, "agree": 39, "both-reject": 8, "differ": 12, "rejects-valid": 26}
+term (Rust)            agree(+both-reject)    50  SVr4-only    67  {"accepts-invalid": 3, "agree": 39, "both-reject": 11, "crash": 5, "differ": 32, "rejects-valid": 4}
+terminfo (Rust)        agree(+both-reject)    71  SVr4-only    75  {"accepts-invalid": 6, "agree": 60, "both-reject": 11, "crash": 3, "differ": 5, "rejects-valid": 9}
+terminfo-lean (Rust)   agree(+both-reject)    84  SVr4-only    86  {"accepts-invalid": 1, "agree": 68, "both-reject": 16, "differ": 3, "rejects-valid": 6}
+termini (Rust)         agree(+both-reject)    70  SVr4-only    82  {"accepts-invalid": 6, "agree": 59, "both-reject": 11, "differ": 13, "rejects-valid": 5}
+xo/terminfo (Go)       agree(+both-reject)    83  SVr4-only    85  {"accepts-invalid": 2, "agree": 68, "both-reject": 15, "differ": 3, "rejects-valid": 6}
+
+parts that differ (cases):
+Gotty (Go)             {"bools-missing-ext": 4, "names": 36, "nums-extra-std": 1, "nums-missing-ext": 4, "nums-missing-std": 1, "nums-value-std": 12, "strs-missing-ext": 7}
+blessed (npm)          {"bools-missing-ext": 1, "names": 1, "nums-extra-std": 5, "nums-missing-ext": 2, "strs-extra-ext": 2, "strs-missing-ext": 1, "strs-value-std": 3}
+term (Rust)            {"bools-missing-ext": 10, "nums-extra-std": 14, "nums-missing-ext": 10, "strs-extra-std": 2, "strs-missing-ext": 14}
+terminfo (Rust)        {"bools-extra-std": 1, "names": 2, "strs-extra-ext": 1, "strs-missing-ext": 1}
+terminfo-lean (Rust)   {"nums-missing-ext": 1, "nums-missing-std": 1, "strs-extra-ext": 1}
+termini (Rust)         {"bools-missing-ext": 4, "bools-missing-obs": 1, "names": 1, "nums-missing-ext": 5, "strs-extra-ext": 1, "strs-extra-std": 1, "strs-missing-ext": 1, "strs-missing-obs": 1}
+xo/terminfo (Go)       {"names": 1, "strs-extra-ext": 1, "strs-value-std": 1}
+
+verdict matrix (A agree, R both reject, D differ, V rejects valid, I accepts invalid, C crash, H hang):
+id    ref | 1 2 3 4 5 6 7   1=Gotty (Go)  2=blessed (npm)  3=term (Rust)  4=terminfo (Rust)  5=terminfo-lean (Rust)  6=termini (Rust)  7=xo/terminfo (Go)
+s001  ok  | D A A A A A A   minimal entry, one number
+s002  ok  | V V A A A A A   booleans only
+s003  ok  | D A A D A D A   no description field (single name)
+s004  ok  | D A A A A A A   many aliases
+s005  ok  | C A A A A A A   description with punctuation
+s006  ok  | D A A A D A A   cols#0
+s007  ok  | D V A A A A A   cols#32767 (largest 16-bit value)
+s008  ok  | V V D A A A A   pairs#32768 (needs 32-bit number format)
+s009  ok  | V V D A A A A   pairs#65536, colors#16777216 (direct colour)
+s010  ok  | V V D A A A A   colors#2147483647
+s011  ok  | D A A A A A A   number in hex and octal source syntax
+s012  ok  | V V A A A A A   highest standard boolean index
+s013  ok  | C A A A A A A   simple strings with escapes
+s014  ok  | D A A A A A A   escaped comma, colon, caret, backslash, space
+s015  ok  | C D A A A A A   \0 in a string (stored as \200)
+s016  ok  | D D A A A A A   high byte \377 and \200 octal escapes
+s017  ok  | C D A A A A D   UTF-8 bytes in acsc
+s018  ok  | C A A A A A A   padding delays $<5> and $<2*/>
+s019  ok  | D A A A A A A   parameterized strings
+s020  ok  | D A A A A A A   empty string value
+s021  ok  | C A A A A A A   long string (900 bytes)
+s022  ok  | C A A A A A A   highest standard string index
+s023  ok  | D A A A A A A   obsolete termcap-only capabilities
+s024  ok  | D A A A A A A   strings at both ends of the table
+s025  ok  | D D D A A A A   cancelled capability via use=
+s026  ok  | D A A A A A A   use= merges two entries
+s027  ok  | D V D A A D A   extended boolean (XT), -x
+s028  ok  | D D D A A D A   extended number, -x
+s029  ok  | D D D A D D A   extended number > 32767, -x
+s030  ok  | C A D A A A A   extended strings Smulx Ss Se Ms, -x
+s031  ok  | C A D A A A A   all three extended types, -x
+s032  ok  | D A D A A A A   extended capability with empty string, -x
+s033  ok  | D A D A A A A   long extended name (30 chars), -x
+s034  ok  | D A D A A A A   extended names with digits and underscore, -x
+s035  ok  | D A D A A A A   50 extended strings, -x
+s036  ok  | D A D A A A A   extended only (no standard capabilities), -x
+s037  ok  | D D D A A D A   extended capability cancelled via use=, -x
+s038  ok  | D A A A A A A   same extended source compiled without -x
+s039  ok  | V V D A A D A   extended number 32-bit file + standard pairs#65536, -x
+s040  ok  | V V D D A D A   xterm-like entry with many capabilities, -x
+s041  ok  | V V A A A A A   odd names length, odd boolean count
+s042  ok  | D V A A A A A   odd names length, even boolean count
+s043  ok  | V V A A A A A   even names length, odd boolean count
+s044  ok  | D V A A A A A   even names length, even boolean count
+b001  ok  | V A A A A A A   well-formed legacy entry built by hand
+b002  ok  | V V D A A A A   well-formed 32-bit entry built by hand
+b003  ok  | C A D A A A A   well-formed legacy entry with extended section
+b004  ok  | V V D A A A A   well-formed 32-bit entry with extended section
+b005  rej | R I R R R R R   bad magic 0x1234
+b006  rej | R I R R R R R   byte-swapped magic (big-endian 0432)
+b007  rej | R I C R R R R   32-bit magic on a body written with 16-bit numbers
+b008  ok  | C V C C V V V   legacy magic on a body written with 32-bit numbers
+b009  rej | R R R R R R R   file shorter than the header (8 bytes)
+b010  rej | R R R R R R R   file cut inside the names section
+b011  rej | R R C R R R R   file cut inside the string table
+b012  rej | C I I I R I R   file cut inside the extended section
+b013  ok  | C A A A A A V   one trailing garbage byte after legacy data
+b014  ok  | C A A A A A A   ten trailing zero bytes after legacy data (looks like an empty extended header)
+b015  ok  | C A A A A A A   empty extended section (all counts 0)
+b016  ok  | C V C C V V V   string offset beyond the string table
+b017  ok  | C A D A A A A   string offset -2 (cancelled)
+b018  rej | C R C R R R I   string offset -3 (other negative)
+b019  ok  | C V V C V D V   last string has no NUL terminator
+b020  ok  | D A A A A A A   two capabilities share one string offset
+b021  ok  | C A A A A A A   string offset into the middle of another string
+b022  ok  | D V D V A A A   number 0x8000 in legacy format
+b023  ok  | D D D A A A A   number -2 (cancelled) in legacy format
+b024  ok  | D D D V A A A   number -3 in legacy format
+b025  ok  | V V D V A A A   number -3 in 32-bit format
+b026  ok  | V V D V A A A   number 0x80000000 in 32-bit format
+b027  ok  | V V A A A A A   number 70000 in 32-bit format
+b028  ok  | D A A V V A A   boolean byte 2
+b029  ok  | D V A V V A A   boolean byte 0xFE (cancelled)
+b030  ok  | D V A V V A A   boolean byte 0xFF
+b031  ok  | V V V V A V V   names section without NUL terminator
+b032  ok  | A A V V A V V   names size 0
+b033  ok  | V D V D A V D   names with embedded high bytes (latin-1)
+b034  rej | R I I I I I I   names section 600 bytes
+b035  rej | I R R R R R R   missing alignment byte (odd names+booleans, no pad)
+b036  ok  | D A A A A A A   alignment byte present although not needed
+b037  rej | C I R I R I R   boolean count 50 (more than ncurses knows)
+b038  rej | C I R I R I R   number count 45 (more than ncurses knows)
+b039  rej | C I R I R I R   string count 500 (more than ncurses knows)
+b040  rej | R R R R R R R   negative boolean count in header
+b041  rej | R R R R R R R   string count 32767 with a short file
+b042  rej | R R R R R R R   string table size larger than the file
+b043  ok  | D A D A A A A   extended section on an odd boundary without padding
+b044  rej | C I I I R I R   extended name offset beyond the table
+b045  ok  | C D D A A A A   extended value offset -1 (absent extended string)
+b046  ok  | C A D D A D A   duplicate extended names
+b047  ok  | D D A D D D D   extended name equal to a standard name (bel)
+b048  ok  | C A D A A D A   extended boolean byte 0
+b049  ok  | C A D A A D A   extended number -1 (absent)
+b050  ok  | V V D A A D A   extended 32-bit number 100000

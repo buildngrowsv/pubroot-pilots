@@ -1,0 +1,254 @@
+s001 [Gotty (Go)] names ref=['s001', 'minimal'] lib=['s001', 'minimal\x00'] | nums value std: cols ref=80 lib=20480
+s002 [Gotty (Go)] rejects-valid: reject: EOF (ref: ok)
+s002 [blessed (npm)] rejects-valid: reject: 1 == 0 (ref: ok)
+s003 [Gotty (Go)] names ref=['s003'] lib=['s003\x00'] | nums value std: cols ref=80 lib=20480
+s003 [terminfo (Rust)] names ref=['s003'] lib=['s003', '']
+s003 [termini (Rust)] names ref=['s003'] lib=['s003', '']
+s004 [Gotty (Go)] names ref=['s004', 'alias-one', 'alias-two', 'alias-three', 'alias-four', 'alias-five', 'description with spaces'] lib=['s004', 'alias-one', 'alias-two', 'alias-three', 'alias-four', 'alias-five', 'description with spaces\x00'] | nums value std: cols ref=80 lib=20480
+s005 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 2 (ref: ok)
+s006 [Gotty (Go)] names ref=['s006', 'zero number'] lib=['s006', 'zero number\x00'] | nums value std: lines ref=24 lib=6399
+s006 [terminfo-lean (Rust)] nums missing std: cols ref=0 lib=None
+s007 [Gotty (Go)] names ref=['s007', 'max legacy number'] lib=['s007', 'max legacy number\x00'] | nums missing std: cols ref=32767 lib=None
+s007 [blessed (npm)] rejects-valid: reject: 127 == 0 (ref: ok)
+s008 [Gotty (Go)] rejects-valid: reject: Wrong filetype (ref: ok)
+s008 [blessed (npm)] rejects-valid: reject: 255 == 0 (ref: ok)
+s008 [term (Rust)] nums extra std: cols ref=None lib=4294967295; it ref=None lib=4294967295; lh ref=None lib=4294967295; lines ref=None lib=4294967295; lm ref=None lib=4294967295; lw ref=None lib=4294967295
+s009 [Gotty (Go)] rejects-valid: reject: Wrong filetype (ref: ok)
+s009 [blessed (npm)] rejects-valid: reject: 255 == 0 (ref: ok)
+s009 [term (Rust)] nums extra std: cols ref=None lib=4294967295; it ref=None lib=4294967295; lh ref=None lib=4294967295; lines ref=None lib=4294967295; lm ref=None lib=4294967295; lw ref=None lib=4294967295
+s010 [Gotty (Go)] rejects-valid: reject: Wrong filetype (ref: ok)
+s010 [blessed (npm)] rejects-valid: reject: 255 == 0 (ref: ok)
+s010 [term (Rust)] nums extra std: cols ref=None lib=4294967295; it ref=None lib=4294967295; lh ref=None lib=4294967295; lines ref=None lib=4294967295; lm ref=None lib=4294967295; lw ref=None lib=4294967295
+s011 [Gotty (Go)] names ref=['s011', 'radix'] lib=['s011', 'radix\x00'] | nums value std: cols ref=80 lib=20480; lines ref=24 lib=6399
+s012 [Gotty (Go)] rejects-valid: reject: EOF (ref: ok)
+s012 [blessed (npm)] rejects-valid: reject: 1 == 0 (ref: ok)
+s013 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 16 (ref: ok)
+s014 [Gotty (Go)] names ref=['s014', 'specials'] lib=['s014', 'specials\x00']
+s015 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 62 (ref: ok)
+s015 [blessed (npm)] strs value std: smacs ref='1b283080' lib='1b283000'
+s016 [Gotty (Go)] names ref=['s016', 'high bytes'] lib=['s016', 'high bytes\x00']
+s016 [blessed (npm)] strs value std: rmso ref='9b6d' lib='1b6d'; smso ref='ff8081' lib='7f0001'
+s017 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 9 (ref: ok)
+s017 [blessed (npm)] strs value std: acsc ref='71e2948078e29482' lib='7162140078621402'
+s017 [xo/terminfo (Go)] strs value std: acsc ref='71e2948078e29482' lib='71e278e29482'
+s018 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 25 (ref: ok)
+s019 [Gotty (Go)] names ref=['s019', 'params'] lib=['s019', 'params\x00']
+s020 [Gotty (Go)] names ref=['s020', 'empty string'] lib=['s020', 'empty string\x00']
+s021 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [676] with length 676 (ref: ok)
+s022 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 3 (ref: ok)
+s023 [Gotty (Go)] names ref=['s023', 'termcap leftovers'] lib=['s023', 'termcap leftovers\x00']
+s024 [Gotty (Go)] names ref=['s024', 'spread'] lib=['s024', 'spread\x00']
+s025 [Gotty (Go)] names ref=['s025', 'cancel'] lib=['s025', 'cancel\x00']
+s025 [blessed (npm)] nums extra std: cols ref=None lib=65534
+s025 [term (Rust)] nums extra std: cols ref=None lib=65534 | strs extra std: bel ref=None lib=''
+s026 [Gotty (Go)] names ref=['s026', 'merged'] lib=['s026', 'merged\x00']
+s027 [Gotty (Go)] names ref=['s027', 'ext bool'] lib=['s027', 'ext bool\x00'] | bools missing ext: XT ref=True lib=False
+s027 [blessed (npm)] rejects-valid: reject: 1 == 0 (ref: ok)
+s027 [term (Rust)] bools missing ext: XT ref=True lib=False
+s027 [termini (Rust)] bools missing ext: XT ref=True lib=False
+s028 [Gotty (Go)] names ref=['s028', 'ext number'] lib=['s028', 'ext number\x00'] | nums missing ext: U8 ref=1 lib=None
+s028 [blessed (npm)] nums missing ext: U8 ref=1 lib=None | nums extra std: 8 ref=None lib=1
+s028 [term (Rust)] nums missing ext: U8 ref=1 lib=None
+s028 [termini (Rust)] nums missing ext: U8 ref=1 lib=None
+s029 [Gotty (Go)] names ref=['s029', 'ext big number'] lib=['s029', 'ext big number\x00'] | nums missing ext: RGB ref=0 lib=None
+s029 [blessed (npm)] nums missing ext: RGB ref=0 lib=None | nums extra std: GB ref=None lib=0
+s029 [term (Rust)] nums missing ext: RGB ref=0 lib=None
+s029 [terminfo-lean (Rust)] nums missing ext: RGB ref=0 lib=None
+s029 [termini (Rust)] nums missing ext: RGB ref=0 lib=None
+s030 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 2 (ref: ok)
+s030 [term (Rust)] strs missing ext: Ms ref='1b5d35323b25703125733b257032257307' lib=None; Se ref='1b5b322071' lib=None; Smulx ref='1b5b343a25703125646d' lib=None; Ss ref='1b5b25703125642071' lib=None
+s031 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 2 (ref: ok)
+s031 [term (Rust)] bools missing ext: AX ref=True lib=False; Tc ref=True lib=False; XT ref=True lib=False | nums missing ext: U8 ref=1 lib=None | strs missing ext: Setulc ref='1b5b35383a323a3a257031257b36353533367d252f25643a257031257b3235367d252f257b3235357d252625643a257031257b3235357d25262564253b6d' lib=None
+s032 [Gotty (Go)] names ref=['s032', 'ext empty'] lib=['s032', 'ext empty\x00'] | nums value std: cols ref=80 lib=20480 | strs missing ext: E3 ref='' lib=None
+s032 [term (Rust)] strs missing ext: E3 ref='' lib=None
+s033 [Gotty (Go)] names ref=['s033', 'ext long name'] lib=['s033', 'ext long name\x00'] | nums value std: cols ref=80 lib=20480 | strs missing ext: abcdefghijklmnopqrstuvwxyz0123 ref='1b78' lib=None
+s033 [term (Rust)] strs missing ext: abcdefghijklmnopqrstuvwxyz0123 ref='1b78' lib=None
+s034 [Gotty (Go)] names ref=['s034', 'ext names'] lib=['s034', 'ext names\x00'] | nums value std: cols ref=80 lib=20480 | strs missing ext: kDN5 ref='1b5b313b3542' lib=None; kUP5 ref='1b5b313b3541' lib=None; x_y ref='1b78' lib=None
+s034 [term (Rust)] strs missing ext: kDN5 ref='1b5b313b3542' lib=None; kUP5 ref='1b5b313b3541' lib=None; x_y ref='1b78' lib=None
+s035 [Gotty (Go)] names ref=['s035', 'ext many'] lib=['s035', 'ext many\x00'] | strs missing ext: Zz00 ref='1b5b307e' lib=None; Zz01 ref='1b5b317e' lib=None; Zz02 ref='1b5b327e' lib=None; Zz03 ref='1b5b337e' lib=None; Zz04 ref='1b5b347e' lib=None; Zz05 ref='1b5b357e' lib=None
+s035 [term (Rust)] strs missing ext: Zz00 ref='1b5b307e' lib=None; Zz01 ref='1b5b317e' lib=None; Zz02 ref='1b5b327e' lib=None; Zz03 ref='1b5b337e' lib=None; Zz04 ref='1b5b347e' lib=None; Zz05 ref='1b5b357e' lib=None
+s036 [Gotty (Go)] names ref=['s036', 'ext only'] lib=['s036', 'ext only\x00'] | bools missing ext: XT ref=True lib=False | nums missing ext: U8 ref=1 lib=None | strs missing ext: Ss ref='1b5b25703125642071' lib=None
+s036 [term (Rust)] bools missing ext: XT ref=True lib=False | nums missing ext: U8 ref=1 lib=None | strs missing ext: Ss ref='1b5b25703125642071' lib=None
+s037 [Gotty (Go)] names ref=['s037', 'ext cancel'] lib=['s037', 'ext cancel\x00'] | bools missing ext: XT ref=True lib=False | strs missing ext: Se ref='1b5b322071' lib=None
+s037 [blessed (npm)] bools missing ext: XT ref=True lib=False | strs missing ext: Se ref='1b5b322071' lib=None
+s037 [term (Rust)] bools missing ext: XT ref=True lib=False | strs missing ext: Se ref='1b5b322071' lib=None
+s037 [termini (Rust)] bools missing ext: XT ref=True lib=False | strs missing ext: Se ref='1b5b322071' lib=None
+s038 [Gotty (Go)] names ref=['s038', 'ext dropped'] lib=['s038', 'ext dropped\x00'] | nums value std: cols ref=80 lib=20480
+s039 [Gotty (Go)] rejects-valid: reject: Wrong filetype (ref: ok)
+s039 [blessed (npm)] rejects-valid: reject: 255 == 0 (ref: ok)
+s039 [term (Rust)] nums missing ext: RGB ref=8 lib=None; U8 ref=1 lib=None | nums extra std: cols ref=None lib=4294967295; it ref=None lib=4294967295; lh ref=None lib=4294967295; lines ref=None lib=4294967295; lm ref=None lib=4294967295; lw ref=None lib=4294967295
+s039 [termini (Rust)] nums missing ext: RGB ref=8 lib=None; U8 ref=1 lib=None
+s040 [Gotty (Go)] rejects-valid: reject: Wrong filetype (ref: ok)
+s040 [blessed (npm)] rejects-valid: reject: 109 == 0 (ref: ok)
+s040 [term (Rust)] bools missing ext: AX ref=True lib=False; XF ref=True lib=False; XT ref=True lib=False | nums extra std: lh ref=None lib=4294967295; lm ref=None lib=4294967295; lw ref=None lib=4294967295; ma ref=None lib=4294967295; nlab ref=None lib=4294967295; pb ref=None lib=4294967295 | strs missing ext: BD ref='1b5b3f323030346c' lib=None; BE ref='1b5b3f3230303468' lib=None; Cr ref='1b5d31313207' lib=None; Cs ref='1b5d31323b257031257307' lib=None; E3 ref='1b5b334a' lib=None; Ms ref='1b5d35323b25703125733b257032257307' lib=None
+s040 [terminfo (Rust)] bools extra std: xoffc ref=False lib=True
+s040 [termini (Rust)] bools missing obs: OTbs ref=True lib=False | strs missing obs: meml ref='1b6c' lib=None; memu ref='1b6d' lib=None
+s041 [Gotty (Go)] rejects-valid: reject: EOF (ref: ok)
+s041 [blessed (npm)] rejects-valid: reject: 1 == 0 (ref: ok)
+s042 [Gotty (Go)] names ref=['s042', 'abcd'] lib=['s042', 'abcd\x00']
+s042 [blessed (npm)] rejects-valid: reject: 1 == 0 (ref: ok)
+s043 [Gotty (Go)] rejects-valid: reject: EOF (ref: ok)
+s043 [blessed (npm)] rejects-valid: reject: 1 == 0 (ref: ok)
+s044 [Gotty (Go)] names ref=['s044', 'abcdef'] lib=['s044', 'abcdef\x00']
+s044 [blessed (npm)] rejects-valid: reject: 1 == 0 (ref: ok)
+b001 [Gotty (Go)] rejects-valid: reject: unexpected EOF (ref: ok)
+b002 [Gotty (Go)] rejects-valid: reject: Wrong filetype (ref: ok)
+b002 [blessed (npm)] rejects-valid: reject: The expression evaluated to a falsy value:
+
+  assert(j < data.length)
+ (ref: ok)
+b002 [term (Rust)] nums extra std: it ref=None lib=4294967295
+b003 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 12 (ref: ok)
+b003 [term (Rust)] bools missing ext: XT ref=True lib=False | nums missing ext: U8 ref=1 lib=None | strs missing ext: Se ref='1b5b322071' lib=None; Ss ref='1b5b25703125642071' lib=None
+b004 [Gotty (Go)] rejects-valid: reject: Wrong filetype (ref: ok)
+b004 [blessed (npm)] rejects-valid: reject: 91 == 0 (ref: ok)
+b004 [term (Rust)] bools missing ext: XT ref=True lib=False | nums missing ext: U8 ref=1 lib=None | nums extra std: it ref=None lib=4294967295 | strs missing ext: Se ref='1b5b322071' lib=None; Ss ref='1b5b25703125642071' lib=None
+b005 [blessed (npm)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b006 [blessed (npm)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b007 [blessed (npm)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b007 [term (Rust)] crash: CRASH panic: range end index 12 out of range for slice of length 6 (ref: reject (_nc_read_file_entry))
+b008 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [6399] with length 12 (ref: ok)
+b008 [blessed (npm)] rejects-valid: reject: The expression evaluated to a falsy value:
+
+  assert(j < data.length)
+ (ref: ok)
+b008 [term (Rust)] crash: CRASH panic: range start index 24 out of range for slice of length 12 (ref: ok)
+b008 [terminfo (Rust)] crash: CRASH panic: range start index 24 out of range for slice of length 12 (ref: ok)
+b008 [terminfo-lean (Rust)] rejects-valid: reject: UnsupportedFormat (ref: ok)
+b008 [termini (Rust)] rejects-valid: reject: OutOfBoundString { off: 24, table_size: 12 } (ref: ok)
+b008 [xo/terminfo (Go)] rejects-valid: reject: invalid string table (ref: ok)
+b011 [term (Rust)] crash: CRASH panic: range end index 12 out of range for slice of length 8 (ref: reject (_nc_read_file_entry))
+b012 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 12 (ref: reject (_nc_read_file_entry))
+b012 [blessed (npm)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b012 [term (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b012 [terminfo (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b012 [termini (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b013 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 12 (ref: ok)
+b013 [xo/terminfo (Go)] rejects-valid: reject: unexpected file end (ref: ok)
+b014 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 12 (ref: ok)
+b015 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 12 (ref: ok)
+b016 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [40] with length 2 (ref: ok)
+b016 [blessed (npm)] rejects-valid: reject: The expression evaluated to a falsy value:
+
+  assert(j < data.length)
+ (ref: ok)
+b016 [term (Rust)] crash: CRASH panic: range start index 40 out of range for slice of length 2 (ref: ok)
+b016 [terminfo (Rust)] crash: CRASH panic: range start index 40 out of range for slice of length 2 (ref: ok)
+b016 [terminfo-lean (Rust)] rejects-valid: reject: UnsupportedFormat (ref: ok)
+b016 [termini (Rust)] rejects-valid: reject: OutOfBoundString { off: 40, table_size: 2 } (ref: ok)
+b016 [xo/terminfo (Go)] rejects-valid: reject: invalid string table (ref: ok)
+b017 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [767] with length 4 (ref: ok)
+b017 [term (Rust)] strs extra std: bel ref=None lib=''
+b018 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [767] with length 4 (ref: reject (_nc_read_file_entry))
+b018 [term (Rust)] crash: CRASH panic: range start index 65533 out of range for slice of length 4 (ref: reject (_nc_read_file_entry))
+b018 [xo/terminfo (Go)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b019 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [2] with length 2 (ref: ok)
+b019 [blessed (npm)] rejects-valid: reject: The expression evaluated to a falsy value:
+
+  assert(j < data.length)
+ (ref: ok)
+b019 [term (Rust)] rejects-valid: reject: string table missing NUL terminator (ref: ok)
+b019 [terminfo (Rust)] crash: CRASH panic: called `Option::unwrap()` on a `None` value (ref: ok)
+b019 [terminfo-lean (Rust)] rejects-valid: reject: UnterminatedString (ref: ok)
+b019 [termini (Rust)] strs extra std: bel ref=None lib='0758'
+b019 [xo/terminfo (Go)] rejects-valid: reject: invalid string table (ref: ok)
+b020 [Gotty (Go)] names ref=['bxxx', 'shared'] lib=['bxxx', 'shared\x00']
+b021 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [1023] with length 8 (ref: ok)
+b022 [Gotty (Go)] names ref=['bxxx', 'n8000'] lib=['bxxx', 'n8000\x00'] | nums extra std: cols ref=None lib=0
+b022 [blessed (npm)] rejects-valid: reject: 128 == 0 (ref: ok)
+b022 [term (Rust)] nums extra std: cols ref=None lib=32768
+b022 [terminfo (Rust)] rejects-valid: reject: Failed to parse capability database. (ref: ok)
+b023 [Gotty (Go)] names ref=['bxxx', 'nneg2'] lib=['bxxx', 'nneg2\x00'] | nums value std: lines ref=24 lib=6399
+b023 [blessed (npm)] nums extra std: cols ref=None lib=65534
+b023 [term (Rust)] nums extra std: cols ref=None lib=65534
+b024 [Gotty (Go)] names ref=['bxxx', 'nneg3'] lib=['bxxx', 'nneg3\x00'] | nums value std: lines ref=24 lib=6399
+b024 [blessed (npm)] nums extra std: cols ref=None lib=65533
+b024 [term (Rust)] nums extra std: cols ref=None lib=65533
+b024 [terminfo (Rust)] rejects-valid: reject: Failed to parse capability database. (ref: ok)
+b025 [Gotty (Go)] rejects-valid: reject: Wrong filetype (ref: ok)
+b025 [blessed (npm)] rejects-valid: reject: 255 == 0 (ref: ok)
+b025 [term (Rust)] nums extra std: cols ref=None lib=4294967293; it ref=None lib=4294967295
+b025 [terminfo (Rust)] rejects-valid: reject: Failed to parse capability database. (ref: ok)
+b026 [Gotty (Go)] rejects-valid: reject: Wrong filetype (ref: ok)
+b026 [blessed (npm)] rejects-valid: reject: 255 == 0 (ref: ok)
+b026 [term (Rust)] nums extra std: cols ref=None lib=2147483648; it ref=None lib=4294967295
+b026 [terminfo (Rust)] rejects-valid: reject: Failed to parse capability database. (ref: ok)
+b027 [Gotty (Go)] rejects-valid: reject: Wrong filetype (ref: ok)
+b027 [blessed (npm)] rejects-valid: reject: 17 == 0 (ref: ok)
+b028 [Gotty (Go)] names ref=['bxxx', 'bool2'] lib=['bxxx', 'bool2\x00']
+b028 [terminfo (Rust)] rejects-valid: reject: Failed to parse capability database. (ref: ok)
+b028 [terminfo-lean (Rust)] rejects-valid: reject: InvalidBooleanValue(2) (ref: ok)
+b029 [Gotty (Go)] names ref=['bxxx', 'boolfe'] lib=['bxxx', 'boolfe\x00']
+b029 [blessed (npm)] rejects-valid: reject: 1 == 0 (ref: ok)
+b029 [terminfo (Rust)] rejects-valid: reject: Failed to parse capability database. (ref: ok)
+b029 [terminfo-lean (Rust)] rejects-valid: reject: InvalidBooleanValue(254) (ref: ok)
+b030 [Gotty (Go)] names ref=['bxxx', 'boolff'] lib=['bxxx', 'boolff\x00']
+b030 [blessed (npm)] rejects-valid: reject: 1 == 0 (ref: ok)
+b030 [terminfo (Rust)] rejects-valid: reject: Failed to parse capability database. (ref: ok)
+b030 [terminfo-lean (Rust)] rejects-valid: reject: InvalidBooleanValue(255) (ref: ok)
+b031 [Gotty (Go)] rejects-valid: reject: unexpected EOF (ref: ok)
+b031 [blessed (npm)] rejects-valid: reject: 108 == 0 (ref: ok)
+b031 [term (Rust)] rejects-valid: reject: names table missing NUL terminator (ref: ok)
+b031 [terminfo (Rust)] rejects-valid: reject: Failed to parse capability database. (ref: ok)
+b031 [termini (Rust)] rejects-valid: reject: NamesMissingNull (ref: ok)
+b031 [xo/terminfo (Go)] rejects-valid: reject: invalid names (ref: ok)
+b032 [term (Rust)] rejects-valid: reject: no names exposed, need at least one (ref: ok)
+b032 [terminfo (Rust)] rejects-valid: reject: Failed to parse capability database. (ref: ok)
+b032 [termini (Rust)] rejects-valid: reject: NoNames (ref: ok)
+b032 [xo/terminfo (Go)] rejects-valid: reject: invalid names (ref: ok)
+b033 [Gotty (Go)] rejects-valid: reject: unexpected EOF (ref: ok)
+b033 [blessed (npm)] names ref=['bxxx', 'café terminal'] lib=['bxxx', 'cafi terminal']
+b033 [term (Rust)] rejects-valid: reject: invalid utf-8 sequence of 1 bytes from index 8 (ref: ok)
+b033 [terminfo (Rust)] names ref=['bxxx', 'café terminal'] lib=['bxxx', 'caf� terminal']
+b033 [termini (Rust)] rejects-valid: reject: InvalidUtf8(FromUtf8Error { bytes: [98, 120, 120, 120, 124, 99, 97, 102, 233, 32, 116, 101,  (ref: ok)
+b033 [xo/terminfo (Go)] names ref=['bxxx', 'café terminal'] lib=['bxxx', 'caf� terminal']
+b034 [blessed (npm)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b034 [term (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b034 [terminfo (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b034 [terminfo-lean (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b034 [termini (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b034 [xo/terminfo (Go)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b035 [Gotty (Go)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b036 [Gotty (Go)] names ref=['bxxx', 'evenpad'] lib=['bxxx', 'evenpad\x00'] | nums value std: cols ref=80 lib=20480
+b037 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [89] with length 88 (ref: reject (_nc_read_file_entry))
+b037 [blessed (npm)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b037 [terminfo (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b037 [termini (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b038 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [79] with length 78 (ref: reject (_nc_read_file_entry))
+b038 [blessed (npm)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b038 [terminfo (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b038 [termini (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b039 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 2 (ref: reject (_nc_read_file_entry))
+b039 [blessed (npm)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b039 [terminfo (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b039 [termini (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b043 [Gotty (Go)] names ref=['bxxx', 'extodd'] lib=['bxxx', 'extodd\x00'] | bools missing ext: XT ref=True lib=False | nums missing ext: U8 ref=1 lib=None | strs missing ext: Se ref='1b5b322071' lib=None; Ss ref='1b5b25703125642071' lib=None
+b043 [term (Rust)] bools missing ext: XT ref=True lib=False | nums missing ext: U8 ref=1 lib=None | strs missing ext: Se ref='1b5b322071' lib=None; Ss ref='1b5b25703125642071' lib=None
+b044 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 12 (ref: reject (_nc_read_file_entry))
+b044 [blessed (npm)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b044 [term (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b044 [terminfo (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b044 [termini (Rust)] accepts-invalid: ok (ref: reject (_nc_read_file_entry))
+b045 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 12 (ref: ok)
+b045 [blessed (npm)] strs extra ext: Ss ref=None lib=''
+b045 [term (Rust)] strs missing ext: Se ref='1b5b322071' lib=None
+b046 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 12 (ref: ok)
+b046 [term (Rust)] bools missing ext: XT ref=True lib=False | strs missing ext: XT ref='1b5b78' lib=None
+b046 [terminfo (Rust)] strs missing ext: XT ref='1b5b78' lib=None
+b046 [termini (Rust)] bools missing ext: XT ref=True lib=False
+b047 [Gotty (Go)] names ref=['bxxx', 'extstd'] lib=['bxxx', 'extstd\x00']
+b047 [blessed (npm)] strs extra ext: bel ref=None lib='1b5b62656c6c'
+b047 [terminfo (Rust)] strs extra ext: bel ref=None lib='1b5b62656c6c'
+b047 [terminfo-lean (Rust)] strs extra ext: bel ref=None lib='1b5b62656c6c'
+b047 [termini (Rust)] strs extra ext: bel ref=None lib='1b5b62656c6c'
+b047 [xo/terminfo (Go)] strs extra ext: bel ref=None lib='1b5b62656c6c'
+b048 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 12 (ref: ok)
+b048 [term (Rust)] bools missing ext: AX ref=True lib=False
+b048 [termini (Rust)] bools missing ext: AX ref=True lib=False
+b049 [Gotty (Go)] crash: CRASH panic: runtime error: index out of range [255] with length 12 (ref: ok)
+b049 [term (Rust)] nums missing ext: RGB ref=8 lib=None
+b049 [termini (Rust)] nums missing ext: RGB ref=8 lib=None
+b050 [Gotty (Go)] rejects-valid: reject: Wrong filetype (ref: ok)
+b050 [blessed (npm)] rejects-valid: reject: 91 == 0 (ref: ok)
+b050 [term (Rust)] nums missing ext: RGB ref=100000 lib=None | nums extra std: it ref=None lib=4294967295
+b050 [termini (Rust)] nums missing ext: RGB ref=100000 lib=None

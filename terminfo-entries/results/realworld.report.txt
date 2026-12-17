@@ -1,0 +1,17 @@
+1843 cases; reference ok 1843, rejected 0
+Gotty (Go)             agree(+both-reject)     0  SVr4-only   202  {"crash": 536, "differ": 919, "rejects-valid": 388}
+blessed (npm)          agree(+both-reject)  1281  SVr4-only  1348  {"agree": 1281, "differ": 524, "rejects-valid": 38}
+term (Rust)            agree(+both-reject)  1186  SVr4-only  1499  {"agree": 1186, "differ": 657}
+terminfo (Rust)        agree(+both-reject)  1764  SVr4-only  1764  {"agree": 1764, "differ": 79}
+terminfo-lean (Rust)   agree(+both-reject)  1730  SVr4-only  1739  {"agree": 1730, "differ": 113}
+termini (Rust)         agree(+both-reject)  1006  SVr4-only  1843  {"agree": 1006, "differ": 837}
+xo/terminfo (Go)       agree(+both-reject)  1787  SVr4-only  1787  {"agree": 1787, "differ": 56}
+
+parts that differ (cases):
+Gotty (Go)             {"bools-extra-std": 352, "bools-missing-ext": 98, "bools-missing-obs": 365, "bools-missing-std": 355, "names": 919, "nums-missing-ext": 19, "nums-missing-obs": 17, "nums-missing-std": 3, "nums-value-std": 9, "strs-extra-std": 239, "strs-missing-ext": 161, "strs-missing-obs": 68, "strs-missing-std": 692}
+blessed (npm)          {"bools-extra-std": 44, "bools-missing-ext": 169, "nums-extra-ext": 46, "nums-extra-obs": 1, "nums-extra-std": 177, "nums-missing-ext": 27, "nums-missing-std": 41, "nums-value-std": 41, "strs-extra-ext": 6, "strs-extra-std": 54, "strs-missing-ext": 171, "strs-missing-obs": 17, "strs-missing-std": 41, "strs-value-ext": 10, "strs-value-std": 307}
+term (Rust)            {"bools-extra-std": 15, "bools-missing-ext": 296, "bools-missing-std": 15, "nums-extra-obs": 1, "nums-extra-std": 149, "nums-missing-ext": 83, "nums-missing-obs": 5, "strs-extra-obs": 13, "strs-extra-std": 245, "strs-missing-ext": 395, "strs-missing-obs": 11}
+terminfo (Rust)        {"bools-extra-std": 79}
+terminfo-lean (Rust)   {"bools-extra-std": 15, "bools-missing-std": 15, "nums-extra-std": 3, "nums-missing-obs": 5, "nums-missing-std": 86, "strs-extra-obs": 11, "strs-missing-obs": 11}
+termini (Rust)         {"bools-missing-ext": 98, "bools-missing-obs": 756, "nums-missing-ext": 18, "nums-missing-obs": 33, "strs-extra-ext": 13, "strs-missing-ext": 19, "strs-missing-obs": 168, "strs-value-ext": 16}
+xo/terminfo (Go)       {"strs-missing-std": 53, "strs-value-std": 3}
