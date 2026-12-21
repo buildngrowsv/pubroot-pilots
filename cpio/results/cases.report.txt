@@ -1,0 +1,113 @@
+Libraries: L1 = pycpio 1.7.0; L2 = archivey 0.6.2; L3 = fs-explorer 0.5.0; L4 = cavaliergopher/cpio v1.0.1; L5 = aibor/cpio v0.1.0; L6 = cpio 0.5.0 (Rust); L7 = cpio_reader 0.1.2; L8 = cpio-stream 1.4.3; L9 = node-cpio 1.0.0
+Verdicts: A agree, Ao same entries different order, D entries differ, V library fails on an archive cpio lists, F library lists an archive cpio rejects, R both reject, C crash/hang/no output
+
+case  ref  L1  L2  L3  L4  L5  L6  L7  L8  L9   description
+A01   ok   A   A   A   A   A   A   A   A   A    four entries plus trailer, newc format
+A06   ok   A   A   A   A   A   A   A   A   A    trailer only, newc format
+A02   ok   V   A   A   A   A   A   A   A   V    four entries plus trailer, crc format
+A07   ok   A   A   A   A   A   A   A   A   V    trailer only, crc format
+A03   ok   V   A   A   V   V   V   A   A   A    four entries plus trailer, odc format
+A08   ok   A   A   A   V   V   V   A   A   A    trailer only, odc format
+A04   ok   V   A   A   V   V   V   A   V   V    four entries plus trailer, binle format
+A09   ok   A   A   A   V   V   V   A   V   A    trailer only, binle format
+A05   ok   V   A   A   V   V   V   A   V   V    four entries plus trailer, binbe format
+A010  ok   A   A   A   V   V   V   A   V   V    trailer only, binbe format
+A11   ok   D   V   V   V   V   V   A   V   V    newc magic replaced by 070703
+A12   err  F   R   R   F   F   R   F   F   R    empty file
+A13   err  F   R   R   R   R   R   F   R   R    512 zero bytes
+A14   err  F   R   R   R   R   R   F   R   R    text file, not cpio
+A15   err  F   R   R   R   R   R   F   R   R    newc archive with no trailer
+A16   err  F   R   R   R   R   R   F   R   R    odc archive with no trailer
+A17   err  F   R   F   F   F   R   F   F   R    newc archive with no trailer and no block padding
+A18   err  F   R   R   R   R   R   F   F   R    newc truncated inside the header of the second entry
+A19   err  F   R   R   R   R   R   F   F   R    newc truncated inside the data of a.txt
+A20   err  F   R   R   R   R   R   F   F   R    newc truncated inside the trailer
+A21   err  F   R   R   R   R   R   F   F   R    newc first 8 bytes only
+A22   ok   A   A   A   A   A   A   A   A   A    newc entry after the trailer
+A23   ok   A   A   A   A   A   A   A   A   A    two newc archives concatenated, each with its trailer
+A24   ok   A   A   A   A   A   A   A   A   A    newc followed by 512 garbage bytes 0x5a after the trailer
+A25   err  F   R   F   R   R   R   F   F   R    odc archive whose entries are followed by newc entries
+B01   ok   V   V   V   A   A   V   V   A   V    newc non-hex character G in the mode field
+B02   ok   A   A   A   A   A   A   A   A   A    newc lowercase hex digits in all fields
+B03   ok   V   V   V   V   V   V   A   V   V    newc namesize 0
+B04   ok   V   D   V   D   D   D   D   D   D    newc namesize 1 (empty name, only the NUL)
+B05   err  F   R   R   R   R   R   F   F   R    newc namesize larger than the bytes present
+B06   ok   D   V   D   D   D   V   D   D   D    newc namesize 4 but name a.txt (name cut short)
+B07   err  F   R   R   F   F   R   F   C   R    newc filesize larger than the bytes present
+B08   err  F   R   R   F   F   R   F   C   R    newc filesize 0xFFFFFFFF
+B09   ok   D   V   V   V   V   V   D   V   V    newc name not NUL-terminated (namesize excludes room for NUL, byte after name is x)
+B10   ok   A   A   A   A   A   A   A   A   A    newc negative mtime field FFFFFFFF
+B11   ok   V   V   A   A   A   A   V   A   V    crc wrong checksum
+B12   ok   V   A   A   A   A   A   A   A   V    crc correct checksum
+B13   ok   A   V   V   V   V   V   A   V   V    newc header padding bytes set to 0x5a instead of NUL
+B14   ok   V   V   V   V   V   V   V   A   V    odc non-octal digit 9 in the mode field
+B15   err  R   R   R   R   R   R   F   C   R    odc filesize larger than the bytes present
+B16   err  F   R   R   R   R   R   F   R   R    newc no padding: fields written but alignment padding omitted
+C01   ok   A   A   D   A   A   A   A   A   A    name with ./ prefix
+C02   ok   V   A   D   A   A   A   A   A   A    absolute name
+C03   ok   A   A   V   A   A   A   A   A   A    name starting with ..
+C04   ok   A   A   V   A   A   A   A   A   A    name with .. inside
+C05   ok   A   A   D   A   A   A   A   A   A    double slash
+C06   ok   A   A   D   A   A   A   A   A   A    trailing slash on a regular file
+C07   ok   A   A   A   A   A   A   A   A   A    space in name
+C08   ok   A   A   A   A   A   A   A   A   A    tab in name
+C09   ok   A   A   A   A   A   A   A   A   A    newline in name
+C10   ok   V   A   A   A   A   A   A   D   D    UTF-8 name
+C11   ok   V   A   A   A   A   V   V   D   D    invalid UTF-8 name
+C12   ok   A   A   D   A   A   A   A   A   A    backslash in name
+C13   ok   A   A   V   A   A   A   A   A   A    name . (directory)
+C14   ok   A   A   A   A   A   A   A   A   A    name starting with TRAILER!!!
+C15   ok   A   A   A   A   A   A   A   A   A    name -
+C16   ok   A   A   D   A   A   A   A   A   A    name with /./ inside
+C17   ok   A   A   A   A   A   A   A   A   A    name of 300 bytes
+C18   ok   V   A   D   A   A   A   A   A   A    duplicate name twice with different content
+C19   ok   V   A   D   A   A   A   A   A   A    same name as file then as directory
+D01   ok   A   A   A   A   A   A   A   A   A    regular 100644
+D02   ok   A   A   A   A   A   A   A   A   A    executable 100755
+D03   ok   A   A   A   A   A   A   A   A   A    setuid 104644
+D04   ok   A   A   A   A   A   A   A   A   A    setgid 102644
+D05   ok   A   A   A   A   A   A   A   A   A    sticky 101644
+D06   ok   A   A   A   A   A   A   A   A   A    directory
+D07   ok   A   A   A   A   A   A   A   A   A    symlink
+D08   ok   A   D   A   A   A   A   A   A   A    FIFO
+D09   ok   A   D   A   A   A   A   A   A   V    character device
+D10   ok   A   D   A   A   A   A   A   A   V    block device
+D11   ok   A   D   A   A   A   A   A   A   A    socket
+D12   ok   V   D   D   A   A   A   A   A   V    mode with no file type bits
+D13   ok   A   D   A   A   A   A   A   A   V    unknown file type 0110644
+D14   ok   A   A   A   A   A   A   A   A   A    regular file with permissions 000
+D15   ok   A   A   A   V   A   A   A   A   A    symlink with empty target
+D16   ok   A   A   A   A   A   A   A   A   A    symlink whose target contains ..
+D17   ok   A   A   A   A   A   A   A   A   A    directory with size field 3 and data
+E01   ok   A   D   D   A   A   A   A   A   A    hard link pair: h1 (nlink 2, size 0) then h2 (nlink 2, data), same inode
+E02   ok   A   A   D   A   A   A   A   A   A    hard link pair in reverse: data on the first entry
+E03   ok   A   A   A   A   A   A   A   A   A    nlink 2, size 0, no later link with the same inode
+E04   ok   A   D   D   A   A   A   A   A   A    three links, data on the last
+E05   ok   V   A   D   V   V   V   D   D   A    odc hard link pair with same inode
+F01   ok   A   A   A   A   A   A   A   A   A    file of 1 bytes (padding to 4-byte boundary)
+F02   ok   A   A   A   A   A   A   A   A   A    file of 2 bytes (padding to 4-byte boundary)
+F03   ok   A   A   A   A   A   A   A   A   A    file of 3 bytes (padding to 4-byte boundary)
+F04   ok   A   A   A   A   A   A   A   A   A    file of 4 bytes (padding to 4-byte boundary)
+F05   ok   A   A   A   A   A   A   A   A   A    file of 5 bytes (padding to 4-byte boundary)
+F06   ok   A   A   A   A   A   A   A   A   A    file of 100000 bytes
+F07   ok   A   A   A   A   A   A   A   A   A    binary data with NUL bytes
+F08   ok   A   A   A   A   A   A   A   A   A    empty regular file
+F09   ok   A   A   A   A   A   A   A   A   A    name length 1 (single letter)
+F10   ok   A   A   A   A   A   A   A   A   A    name length 2
+F11   ok   A   A   A   A   A   A   A   A   A    name length 3
+G01   ok   A   A   A   A   A   A   A   A   A    uid and gid 0
+G02   ok   A   A   A   A   A   A   A   A   A    uid and gid 0xFFFFFFFF
+G03   ok   A   A   A   A   A   A   A   A   A    mtime 0
+G04   ok   A   A   A   A   A   A   A   A   A    mtime 0x7FFFFFFF
+G05   ok   A   A   A   A   A   A   A   A   A    inode 0 for a regular file
+G06   ok   V   A   A   V   V   V   A   A   A    odc mtime beyond 32 bits is impossible; mtime 0o37777777777
+
+pycpio 1.7.0: A 62, D 3, F 15, R 1, V 18
+archivey 0.6.2: A 66, D 9, R 16, V 8
+fs-explorer 0.5.0: A 59, D 14, F 2, R 14, V 10
+cavaliergopher/cpio v1.0.1: A 67, D 2, F 4, R 12, V 14
+aibor/cpio v0.1.0: A 68, D 2, F 4, R 12, V 13
+cpio 0.5.0 (Rust): A 66, D 1, R 16, V 16
+cpio_reader 0.1.2: A 75, D 4, F 16, V 4
+cpio-stream 1.4.3: A 70, C 3, D 5, F 8, R 5, V 8
+node-cpio 1.0.0: A 62, D 4, R 16, V 17

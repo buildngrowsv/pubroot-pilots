@@ -1,0 +1,10 @@
+[package]
+name = "rs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cpio = "=0.5.0"
+cpio_reader = "=0.1.2"
+serde_json = "1.0.157"
+sha2 = "=0.10.9"

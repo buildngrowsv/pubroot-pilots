@@ -1,0 +1,35 @@
+Libraries: L1 = pycpio 1.7.0; L2 = archivey 0.6.2; L3 = fs-explorer 0.5.0; L4 = cavaliergopher/cpio v1.0.1; L5 = aibor/cpio v0.1.0; L6 = cpio 0.5.0 (Rust); L7 = cpio_reader 0.1.2; L8 = cpio-stream 1.4.3; L9 = node-cpio 1.0.0
+Verdicts: A agree, Ao same entries different order, D entries differ, V library fails on an archive cpio lists, F library lists an archive cpio rejects, R both reject, C crash/hang/no output
+
+case  ref  L1  L2  L3  L4  L5  L6  L7  L8  L9   description
+W001  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM a/alternatives-1.24-2.el9.x86_64.rpm
+W002  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM a/audit-libs-3.1.5-9.el9.x86_64.rpm
+W003  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM c/cachefilesd-0.10.10-12.el9.x86_64.rpm
+W004  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM c/crontabs-1.11-27.20190603git.el9.noarch.rpm
+W005  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM d/dos2unix-7.4.2-4.el9.x86_64.rpm
+W006  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM e/exfatprogs-1.2.2-2.el9.x86_64.rpm
+W007  ok   D   D   D   D   D   D   D   D   D    cpio payload of Rocky Linux 9 RPM f/filesystem-3.16-5.el9.x86_64.rpm
+W008  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM f/fuse-common-3.10.2-9.el9.x86_64.rpm
+W009  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM h/hostname-3.23-6.el9.x86_64.rpm
+W010  ok   A   A   D   A   A   A   A   A   V    cpio payload of Rocky Linux 9 RPM j/jq-1.6-21.el9_9.x86_64.rpm
+W011  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM l/less-590-6.el9.x86_64.rpm
+W012  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM l/lsof-4.94.0-4.el9.x86_64.rpm
+W013  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM n/nano-5.6.1-7.el9.x86_64.rpm
+W014  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM p/pciutils-3.7.0-8.el9.x86_64.rpm
+W015  ok   A   A   D   A   A   A   A   A   V    cpio payload of Rocky Linux 9 RPM p/psmisc-23.4-3.el9.x86_64.rpm
+W016  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM r/rsync-3.2.7-1.el9_8.x86_64.rpm
+W017  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM t/time-1.9-19.el9.x86_64.rpm
+W018  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM t/tree-1.8.0-10.el9.x86_64.rpm
+W019  ok   A   D   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM u/unzip-6.0-60.el9_8.x86_64.rpm
+W020  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM w/which-2.21-30.el9_6.x86_64.rpm
+W021  ok   A   A   D   A   A   A   A   A   A    cpio payload of Rocky Linux 9 RPM z/zip-3.0-35.el9.x86_64.rpm
+
+pycpio 1.7.0: A 20, D 1
+archivey 0.6.2: A 19, D 2
+fs-explorer 0.5.0: D 21
+cavaliergopher/cpio v1.0.1: A 20, D 1
+aibor/cpio v0.1.0: A 20, D 1
+cpio 0.5.0 (Rust): A 20, D 1
+cpio_reader 0.1.2: A 20, D 1
+cpio-stream 1.4.3: A 20, D 1
+node-cpio 1.0.0: A 18, D 1, V 2

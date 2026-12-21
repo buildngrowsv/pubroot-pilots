@@ -1,0 +1,497 @@
+[
+ {
+  "id": "A01",
+  "group": "format",
+  "desc": "four entries plus trailer, newc format"
+ },
+ {
+  "id": "A06",
+  "group": "format",
+  "desc": "trailer only, newc format"
+ },
+ {
+  "id": "A02",
+  "group": "format",
+  "desc": "four entries plus trailer, crc format"
+ },
+ {
+  "id": "A07",
+  "group": "format",
+  "desc": "trailer only, crc format"
+ },
+ {
+  "id": "A03",
+  "group": "format",
+  "desc": "four entries plus trailer, odc format"
+ },
+ {
+  "id": "A08",
+  "group": "format",
+  "desc": "trailer only, odc format"
+ },
+ {
+  "id": "A04",
+  "group": "format",
+  "desc": "four entries plus trailer, binle format"
+ },
+ {
+  "id": "A09",
+  "group": "format",
+  "desc": "trailer only, binle format"
+ },
+ {
+  "id": "A05",
+  "group": "format",
+  "desc": "four entries plus trailer, binbe format"
+ },
+ {
+  "id": "A010",
+  "group": "format",
+  "desc": "trailer only, binbe format"
+ },
+ {
+  "id": "A11",
+  "group": "format",
+  "desc": "newc magic replaced by 070703"
+ },
+ {
+  "id": "A12",
+  "group": "format",
+  "desc": "empty file"
+ },
+ {
+  "id": "A13",
+  "group": "format",
+  "desc": "512 zero bytes"
+ },
+ {
+  "id": "A14",
+  "group": "format",
+  "desc": "text file, not cpio"
+ },
+ {
+  "id": "A15",
+  "group": "format",
+  "desc": "newc archive with no trailer"
+ },
+ {
+  "id": "A16",
+  "group": "format",
+  "desc": "odc archive with no trailer"
+ },
+ {
+  "id": "A17",
+  "group": "format",
+  "desc": "newc archive with no trailer and no block padding"
+ },
+ {
+  "id": "A18",
+  "group": "format",
+  "desc": "newc truncated inside the header of the second entry"
+ },
+ {
+  "id": "A19",
+  "group": "format",
+  "desc": "newc truncated inside the data of a.txt"
+ },
+ {
+  "id": "A20",
+  "group": "format",
+  "desc": "newc truncated inside the trailer"
+ },
+ {
+  "id": "A21",
+  "group": "format",
+  "desc": "newc first 8 bytes only"
+ },
+ {
+  "id": "A22",
+  "group": "format",
+  "desc": "newc entry after the trailer"
+ },
+ {
+  "id": "A23",
+  "group": "format",
+  "desc": "two newc archives concatenated, each with its trailer"
+ },
+ {
+  "id": "A24",
+  "group": "format",
+  "desc": "newc followed by 512 garbage bytes 0x5a after the trailer"
+ },
+ {
+  "id": "A25",
+  "group": "format",
+  "desc": "odc archive whose entries are followed by newc entries"
+ },
+ {
+  "id": "B01",
+  "group": "header",
+  "desc": "newc non-hex character G in the mode field"
+ },
+ {
+  "id": "B02",
+  "group": "header",
+  "desc": "newc lowercase hex digits in all fields"
+ },
+ {
+  "id": "B03",
+  "group": "header",
+  "desc": "newc namesize 0"
+ },
+ {
+  "id": "B04",
+  "group": "header",
+  "desc": "newc namesize 1 (empty name, only the NUL)"
+ },
+ {
+  "id": "B05",
+  "group": "header",
+  "desc": "newc namesize larger than the bytes present"
+ },
+ {
+  "id": "B06",
+  "group": "header",
+  "desc": "newc namesize 4 but name a.txt (name cut short)"
+ },
+ {
+  "id": "B07",
+  "group": "header",
+  "desc": "newc filesize larger than the bytes present"
+ },
+ {
+  "id": "B08",
+  "group": "header",
+  "desc": "newc filesize 0xFFFFFFFF"
+ },
+ {
+  "id": "B09",
+  "group": "header",
+  "desc": "newc name not NUL-terminated (namesize excludes room for NUL, byte after name is x)"
+ },
+ {
+  "id": "B10",
+  "group": "header",
+  "desc": "newc negative mtime field FFFFFFFF"
+ },
+ {
+  "id": "B11",
+  "group": "header",
+  "desc": "crc wrong checksum"
+ },
+ {
+  "id": "B12",
+  "group": "header",
+  "desc": "crc correct checksum"
+ },
+ {
+  "id": "B13",
+  "group": "header",
+  "desc": "newc header padding bytes set to 0x5a instead of NUL"
+ },
+ {
+  "id": "B14",
+  "group": "header",
+  "desc": "odc non-octal digit 9 in the mode field"
+ },
+ {
+  "id": "B15",
+  "group": "header",
+  "desc": "odc filesize larger than the bytes present"
+ },
+ {
+  "id": "B16",
+  "group": "header",
+  "desc": "newc no padding: fields written but alignment padding omitted"
+ },
+ {
+  "id": "C01",
+  "group": "name",
+  "desc": "name with ./ prefix"
+ },
+ {
+  "id": "C02",
+  "group": "name",
+  "desc": "absolute name"
+ },
+ {
+  "id": "C03",
+  "group": "name",
+  "desc": "name starting with .."
+ },
+ {
+  "id": "C04",
+  "group": "name",
+  "desc": "name with .. inside"
+ },
+ {
+  "id": "C05",
+  "group": "name",
+  "desc": "double slash"
+ },
+ {
+  "id": "C06",
+  "group": "name",
+  "desc": "trailing slash on a regular file"
+ },
+ {
+  "id": "C07",
+  "group": "name",
+  "desc": "space in name"
+ },
+ {
+  "id": "C08",
+  "group": "name",
+  "desc": "tab in name"
+ },
+ {
+  "id": "C09",
+  "group": "name",
+  "desc": "newline in name"
+ },
+ {
+  "id": "C10",
+  "group": "name",
+  "desc": "UTF-8 name"
+ },
+ {
+  "id": "C11",
+  "group": "name",
+  "desc": "invalid UTF-8 name"
+ },
+ {
+  "id": "C12",
+  "group": "name",
+  "desc": "backslash in name"
+ },
+ {
+  "id": "C13",
+  "group": "name",
+  "desc": "name . (directory)"
+ },
+ {
+  "id": "C14",
+  "group": "name",
+  "desc": "name starting with TRAILER!!!"
+ },
+ {
+  "id": "C15",
+  "group": "name",
+  "desc": "name -"
+ },
+ {
+  "id": "C16",
+  "group": "name",
+  "desc": "name with /./ inside"
+ },
+ {
+  "id": "C17",
+  "group": "name",
+  "desc": "name of 300 bytes"
+ },
+ {
+  "id": "C18",
+  "group": "name",
+  "desc": "duplicate name twice with different content"
+ },
+ {
+  "id": "C19",
+  "group": "name",
+  "desc": "same name as file then as directory"
+ },
+ {
+  "id": "D01",
+  "group": "type",
+  "desc": "regular 100644"
+ },
+ {
+  "id": "D02",
+  "group": "type",
+  "desc": "executable 100755"
+ },
+ {
+  "id": "D03",
+  "group": "type",
+  "desc": "setuid 104644"
+ },
+ {
+  "id": "D04",
+  "group": "type",
+  "desc": "setgid 102644"
+ },
+ {
+  "id": "D05",
+  "group": "type",
+  "desc": "sticky 101644"
+ },
+ {
+  "id": "D06",
+  "group": "type",
+  "desc": "directory"
+ },
+ {
+  "id": "D07",
+  "group": "type",
+  "desc": "symlink"
+ },
+ {
+  "id": "D08",
+  "group": "type",
+  "desc": "FIFO"
+ },
+ {
+  "id": "D09",
+  "group": "type",
+  "desc": "character device"
+ },
+ {
+  "id": "D10",
+  "group": "type",
+  "desc": "block device"
+ },
+ {
+  "id": "D11",
+  "group": "type",
+  "desc": "socket"
+ },
+ {
+  "id": "D12",
+  "group": "type",
+  "desc": "mode with no file type bits"
+ },
+ {
+  "id": "D13",
+  "group": "type",
+  "desc": "unknown file type 0110644"
+ },
+ {
+  "id": "D14",
+  "group": "type",
+  "desc": "regular file with permissions 000"
+ },
+ {
+  "id": "D15",
+  "group": "type",
+  "desc": "symlink with empty target"
+ },
+ {
+  "id": "D16",
+  "group": "type",
+  "desc": "symlink whose target contains .."
+ },
+ {
+  "id": "D17",
+  "group": "type",
+  "desc": "directory with size field 3 and data"
+ },
+ {
+  "id": "E01",
+  "group": "hardlink",
+  "desc": "hard link pair: h1 (nlink 2, size 0) then h2 (nlink 2, data), same inode"
+ },
+ {
+  "id": "E02",
+  "group": "hardlink",
+  "desc": "hard link pair in reverse: data on the first entry"
+ },
+ {
+  "id": "E03",
+  "group": "hardlink",
+  "desc": "nlink 2, size 0, no later link with the same inode"
+ },
+ {
+  "id": "E04",
+  "group": "hardlink",
+  "desc": "three links, data on the last"
+ },
+ {
+  "id": "E05",
+  "group": "hardlink",
+  "desc": "odc hard link pair with same inode"
+ },
+ {
+  "id": "F01",
+  "group": "size",
+  "desc": "file of 1 bytes (padding to 4-byte boundary)"
+ },
+ {
+  "id": "F02",
+  "group": "size",
+  "desc": "file of 2 bytes (padding to 4-byte boundary)"
+ },
+ {
+  "id": "F03",
+  "group": "size",
+  "desc": "file of 3 bytes (padding to 4-byte boundary)"
+ },
+ {
+  "id": "F04",
+  "group": "size",
+  "desc": "file of 4 bytes (padding to 4-byte boundary)"
+ },
+ {
+  "id": "F05",
+  "group": "size",
+  "desc": "file of 5 bytes (padding to 4-byte boundary)"
+ },
+ {
+  "id": "F06",
+  "group": "size",
+  "desc": "file of 100000 bytes"
+ },
+ {
+  "id": "F07",
+  "group": "size",
+  "desc": "binary data with NUL bytes"
+ },
+ {
+  "id": "F08",
+  "group": "size",
+  "desc": "empty regular file"
+ },
+ {
+  "id": "F09",
+  "group": "size",
+  "desc": "name length 1 (single letter)"
+ },
+ {
+  "id": "F10",
+  "group": "size",
+  "desc": "name length 2"
+ },
+ {
+  "id": "F11",
+  "group": "size",
+  "desc": "name length 3"
+ },
+ {
+  "id": "G01",
+  "group": "meta",
+  "desc": "uid and gid 0"
+ },
+ {
+  "id": "G02",
+  "group": "meta",
+  "desc": "uid and gid 0xFFFFFFFF"
+ },
+ {
+  "id": "G03",
+  "group": "meta",
+  "desc": "mtime 0"
+ },
+ {
+  "id": "G04",
+  "group": "meta",
+  "desc": "mtime 0x7FFFFFFF"
+ },
+ {
+  "id": "G05",
+  "group": "meta",
+  "desc": "inode 0 for a regular file"
+ },
+ {
+  "id": "G06",
+  "group": "meta",
+  "desc": "odc mtime beyond 32 bits is impossible; mtime 0o37777777777"
+ }
+]
