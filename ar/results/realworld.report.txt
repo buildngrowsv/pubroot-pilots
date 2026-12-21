@@ -1,0 +1,37 @@
+Libraries: L1 = unix-ar 0.2.1; L2 = arpy 2.4.0; L3 = ar 1.0.1 (Python); L4 = archivey 0.6.2; L5 = blakesmith/ar (Go); L6 = anchore/ar v0.1.0; L7 = ar 0.9.0 (Rust); L8 = ar-async 0.1.4
+Verdicts: A agree, Ao same entries different order, D entries differ, V library fails on an archive ar lists, F library lists an archive ar rejects, R both reject, C crash/hang/no output
+
+case  ref  L1  L2  L3  L4  L5  L6  L7  L8   description
+W001  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/a/avifile/libavifile-0.7-bin_0.7.48~20090503.ds-29_amd64.deb
+W002  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/c/cfourcc/cfourcc_0.1.3.1+20161021+git82fbcfd-1_amd64.deb
+W003  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/e/emacs-calfw/emacs-calfw_1.6+git20180118-2_all.deb
+W004  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/f/flatpak/gir1.2-flatpak-1.0_1.16.6-1~deb13u3_amd64.deb
+W005  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/g/golang-github-arceliar-phony/golang-github-arceliar-phony-dev_0.0~git20220903.530938a-1_all.deb
+W006  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/g/golang-github-data-dog-go-sqlmock/golang-github-data-dog-go-sqlmock-dev_1.4.1-1_all.deb
+W007  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/g/golang-github-restic-chunker/golang-github-restic-chunker-dev_0.4.0-2_all.deb
+W008  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/g/golang-github-ryanuber-go-glob/golang-github-ryanuber-go-glob-dev_1.0.0-2_all.deb
+W009  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/h/haskell-rvar/libghc-rvar-doc_0.3.0.2-2_all.deb
+W010  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/h/haskell-split/libghc-split-prof_0.2.5-1+b1_amd64.deb
+W011  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/j/jsonm/libjsonm-ocaml-doc_1.0.2-2_all.deb
+W012  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/k/kosmindoormap/libkosm1_25.04.3-1_amd64.deb
+W013  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/lib2/lib25519/ed25519_0~20241004-2_amd64.deb
+W014  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/libe/libev/libev-libevent-dev_4.33-2.1_all.deb
+W015  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/libf/libfile-zglob-perl/libfile-zglob-perl_0.11-2_all.deb
+W016  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/libj/libjgoodies-common-java/libjgoodies-common-java-doc_1.8.1-3_all.deb
+W017  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/libn/libnative-platform-java/libnative-platform-java_0.14-6_all.deb
+W018  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/libn/libnginx-mod-http-headers-more-filter/libnginx-mod-http-headers-more-filter_0.38-2_amd64.deb
+W019  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/p/plexus-ant-factory/libplexus-ant-factory-java_1.0~alpha2.1-5_all.deb
+W020  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/p/python-aioitertools/python3-aioitertools_0.12.0-1_all.deb
+W021  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/r/rust-addr2line/librust-addr2line-dev_0.24.2-2_amd64.deb
+W022  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/t/tasksel/task-swedish-desktop_3.81_all.deb
+W023  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/x/x2goserver/x2goserver-common_4.1.0.6-1.1_all.deb
+W024  ok   A   A   A   D   A   A   A   A    Debian 13 .deb pool/main/z/zeparser.js/libjs-zeparser_0.0.7+dfsg-6_all.deb
+
+unix-ar 0.2.1: A 24
+arpy 2.4.0: A 24
+ar 1.0.1 (Python): A 24
+archivey 0.6.2: D 24
+blakesmith/ar (Go): A 24
+anchore/ar v0.1.0: A 24
+ar 0.9.0 (Rust): A 24
+ar-async 0.1.4: A 24

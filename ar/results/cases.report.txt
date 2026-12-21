@@ -1,0 +1,90 @@
+Libraries: L1 = unix-ar 0.2.1; L2 = arpy 2.4.0; L3 = ar 1.0.1 (Python); L4 = archivey 0.6.2; L5 = blakesmith/ar (Go); L6 = anchore/ar v0.1.0; L7 = ar 0.9.0 (Rust); L8 = ar-async 0.1.4
+Verdicts: A agree, Ao same entries different order, D entries differ, V library fails on an archive ar lists, F library lists an archive ar rejects, R both reject, C crash/hang/no output
+
+case  ref  L1  L2  L3  L4  L5  L6  L7  L8   description
+A01   ok   A   A   A   A   A   A   A   A    empty archive (magic only)
+A02   ok   A   A   A   A   A   A   A   A    one short-name member
+A03   ok   A   A   A   A   A   A   A   A    three short-name members
+A04   err  R   R   R   R   F   R   R   F    empty file (0 bytes)
+A05   err  R   R   R   R   F   R   R   F    magic only, 4 bytes
+A06   err  R   R   R   R   F   R   R   F    wrong magic
+A07   err  R   R   R   R   R   R   R   F    text file, not ar
+A08   err  R   R   R   R   F   R   R   F    thin archive magic with one member
+A09   ok   V   V   A   V   V   V   V   A    truncated inside a member header
+A10   ok   A   V   A   V   A   V   A   D    truncated inside member data
+A11   ok   A   V   A   V   A   V   A   D    header ends exactly at end of file, no data although size 6
+A12   ok   V   V   A   V   V   V   V   A    trailing bytes after last member (odd count, 3 bytes)
+A13   ok   V   V   A   V   V   V   V   A    trailing NUL padding block of 8 bytes
+A14   err  R   R   R   R   R   R   R   C    two archives concatenated
+A15   ok   A   A   A   A   A   A   A   A    member with odd size, last byte missing (no padding)
+A16   ok   A   A   A   A   A   A   V   A    member with odd size and padding byte 0x00 instead of newline
+A17   ok   A   A   A   A   A   A   V   A    member with odd size and padding byte 'X'
+A18   ok   A   A   A   A   A   A   A   A    duplicate member names
+A19   err  R   R   R   R   F   R   R   C    magic followed by NUL bytes
+B01   ok   D   A   A   A   D   D   A   A    GNU long-name table, one long name with spaces
+B02   ok   D   A   A   A   D   D   A   A    GNU long-name table, two long names, plus short name
+B03   ok   A   A   A   A   A   A   A   A    GNU name of exactly 15 characters
+B04   ok   D   A   A   A   D   D   A   A    GNU name of exactly 16 characters stored via table
+B05   ok   D   A   A   A   D   D   A   A    BSD extended name
+B06   ok   D   A   A   A   D   D   V   A    BSD extended name with odd total length
+B07   ok   D   A   A   V   D   D   A   A    BSD name length 0 (#1/0)
+B08   err  F   R   R   R   F   F   R   C    BSD name length larger than member size
+B09   ok   D   V   V   V   D   D   V   C    BSD name length not a number (#1/x)
+B10   err  F   R   F   R   F   F   C   F    GNU long-name offset beyond end of table
+B11   ok   D   V   V   V   D   D   A   D    GNU long-name reference without a table
+B12   ok   D   V   A   A   D   D   A   A    GNU long-name offset pointing into the middle of a name
+B13   ok   D   A   A   A   D   D   A   A    name with trailing slash stored as directory-like 'dir/'
+B14   ok   A   A   A   A   A   A   A   A    name without trailing slash, space padded (System V style)
+B15   ok   A   A   A   A   A   A   A   A    UTF-8 name
+B16   ok   A   A   V   A   A   A   A   D    invalid UTF-8 name
+B17   ok   D   V   V   D   D   D   V   D    name starting with '/' but not a number
+B18   ok   D   A   A   A   D   D   A   D    name '/' only (GNU symbol table marker) with data
+B19   ok   D   A   D   A   D   D   D   A    GNU long name containing a slash (path)
+B20   ok   D   A   A   A   D   D   V   A    BSD extended name containing a slash
+B21   ok   A   A   A   A   A   A   A   D    name with leading spaces
+B22   ok   A   A   A   V   D   A   A   A    empty name (16 spaces)
+B23   ok   D   A   A   A   D   D   A   D    GNU long-name table with BSD-style terminator (NUL) instead of /\n
+B24   ok   D   V   V   V   D   D   D   D    GNU long-name table placed after the members
+C01   ok   V   V   A   A   D   D   V   A    blank mtime, uid, gid (spaces)
+C02   ok   V   V   A   A   V   D   V   A    blank mode
+C03   ok   V   V   A   V   A   V   V   A    non-numeric mtime
+C04   ok   V   V   A   V   D   V   V   A    non-octal mode (contains 9)
+C05   ok   A   A   A   A   A   A   A   A    mode in decimal-looking large value 100644
+C06   ok   A   A   A   A   D   A   A   A    mode 000644 (no file type bits)
+C07   ok   A   A   A   A   A   A   A   A    executable mode 100755
+C08   ok   A   A   A   A   A   A   A   A    uid and gid 0
+C09   ok   D   D   A   V   D   D   V   D    large uid 4294967295 (does not fit in 6 characters) written as -1
+C10   ok   A   A   A   A   A   A   A   A    mtime 0
+C11   ok   A   A   A   A   A   A   A   A    mtime 2147483647
+C12   ok   A   A   A   V   A   A   V   A    negative mtime -1
+C13   ok   V   V   V   V   V   V   V   A    non-numeric size
+C14   err  R   R   R   R   R   R   R   R    negative size
+C15   err  R   R   F   R   F   R   F   C    wrong header terminator (newline missing)
+C16   err  R   R   F   R   F   R   F   C    wrong header terminator (backtick missing)
+C17   err  R   R   F   R   F   R   F   C    header terminator both wrong
+C18   ok   A   A   A   A   A   A   A   A    mtime in octal-looking form with leading zeros
+C19   ok   A   A   A   A   V   V   V   A    size field with leading spaces
+C20   ok   A   A   A   A   A   A   A   A    uid field with trailing spaces and leading digit
+D01   ok   A   A   A   A   A   A   A   A    size 1 (odd), padded
+D02   ok   A   A   A   A   A   A   A   A    size 2 (even)
+D03   ok   A   A   A   A   A   A   A   A    binary content with NUL bytes
+D04   ok   A   A   A   A   A   A   A   A    content of 100000 bytes
+D05   ok   A   V   A   V   A   V   A   D    size larger than remaining data, last member
+D06   ok   A   A   A   A   A   A   A   V    size 0 member followed by another
+D07   ok   A   A   A   A   A   A   A   A    member whose data contains an ar header
+D08   ok   A   A   A   A   A   A   A   A    newline-only content
+E01   ok   D   A   A   A   D   D   A   D    GNU symbol table '/' followed by one object member
+E02   err  F   F   F   F   F   F   F   F    BSD symbol table '__.SYMDEF'
+E03   err  F   F   R   F   F   F   R   F    GNU symbol table '/SYM64/'
+E04   err  F   F   F   F   F   F   F   R    member named '/' with empty content
+F01   ok   A   A   A   V   A   A   A   A    Debian package layout: debian-binary, control.tar.xz, data.tar.xz
+F02   ok   D   D   D   V   D   D   D   D    Debian package with long member name in data
+
+unix-ar 0.2.1: A 34, D 19, F 5, R 11, V 8
+arpy 2.4.0: A 43, D 2, F 3, R 13, V 16
+ar 1.0.1 (Python): A 53, D 2, F 6, R 10, V 6
+archivey 0.6.2: A 42, D 1, F 3, R 13, V 18
+blakesmith/ar (Go): A 32, D 23, F 13, R 3, V 6
+anchore/ar v0.1.0: A 30, D 21, F 5, R 11, V 10
+ar 0.9.0 (Rust): A 41, C 1, D 3, F 5, R 10, V 17
+ar-async 0.1.4: A 46, C 7, D 13, F 8, R 2, V 1

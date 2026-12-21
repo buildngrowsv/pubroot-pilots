@@ -1,0 +1,214 @@
+A04 blakesmith/ar (Go) F: lib=[]
+A04 ar-async 0.1.4 F: lib=[]
+A05 blakesmith/ar (Go) F: lib=[]
+A05 ar-async 0.1.4 F: lib=[]
+A06 blakesmith/ar (Go) F: lib=[a.txt]
+A06 ar-async 0.1.4 F: lib=[a.txt]
+A07 ar-async 0.1.4 F: lib=[]
+A08 blakesmith/ar (Go) F: lib=[a.txt]
+A08 ar-async 0.1.4 F: lib=[a.txt]
+A09 unix-ar 0.2.1 V: ValueError: Truncated archive?
+A09 arpy 2.4.0 V: ArchiveFormatError: file header too short
+A09 archivey 0.6.2 V: TruncatedError: ar archive ends 30 bytes into the header at offset 74 (archive='cases/A09.a', format
+A09 blakesmith/ar (Go) V: unexpected EOF
+A09 anchore/ar v0.1.0 V: unexpected EOF
+A09 ar 0.9.0 (Rust) V: unexpected EOF in the middle of archive entry header
+A10 arpy 2.4.0 V: ArchiveAccessError: incorrect archive file
+A10 archivey 0.6.2 V: TruncatedError: the archive ends at offset 139, inside the 100 bytes from offset 134 (archive='cases
+A10 anchore/ar v0.1.0 V: unexpected EOF
+A10 ar-async 0.1.4 D: size ref=[a.txt, b.txt] lib=[a.txt, b.txt]
+A11 arpy 2.4.0 V: ArchiveAccessError: incorrect archive file
+A11 archivey 0.6.2 V: TruncatedError: the archive ends at offset 134, inside the 6 bytes from offset 134 (archive='cases/A
+A11 anchore/ar v0.1.0 V: unexpected EOF
+A11 ar-async 0.1.4 D: size ref=[a.txt, b.txt] lib=[a.txt, b.txt]
+A12 unix-ar 0.2.1 V: ValueError: Truncated archive?
+A12 arpy 2.4.0 V: ArchiveFormatError: file header too short
+A12 archivey 0.6.2 V: TruncatedError: ar archive ends 3 bytes into the header at offset 74 (archive='cases/A12.a', format=
+A12 blakesmith/ar (Go) V: unexpected EOF
+A12 anchore/ar v0.1.0 V: unexpected EOF
+A12 ar 0.9.0 (Rust) V: unexpected EOF in the middle of archive entry header
+A13 unix-ar 0.2.1 V: ValueError: Truncated archive?
+A13 arpy 2.4.0 V: ArchiveFormatError: file header too short
+A13 archivey 0.6.2 V: TruncatedError: ar archive ends 8 bytes into the header at offset 74 (archive='cases/A13.a', format=
+A13 blakesmith/ar (Go) V: unexpected EOF
+A13 anchore/ar v0.1.0 V: unexpected EOF
+A13 ar 0.9.0 (Rust) V: unexpected EOF in the middle of archive entry header
+A16 ar 0.9.0 (Rust) V: invalid padding byte (0)
+A17 ar 0.9.0 (Rust) V: invalid padding byte (88)
+A19 blakesmith/ar (Go) F: lib=[\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00]
+B01 unix-ar 0.2.1 D: ref=[long file name with spaces.txt] lib=[/, /0]
+B01 blakesmith/ar (Go) D: ref=[long file name with spaces.txt] lib=[/, /0]
+B01 anchore/ar v0.1.0 D: ref=[long file name with spaces.txt] lib=[/, /0]
+B02 unix-ar 0.2.1 D: ref=[this_is_a_very_long_filename_1.txt, another very long file name 2.txt, a.txt] lib=[/, /0, /36, a.txt]
+B02 blakesmith/ar (Go) D: ref=[this_is_a_very_long_filename_1.txt, another very long file name 2.txt, a.txt] lib=[/, /0, /36, a.txt]
+B02 anchore/ar v0.1.0 D: ref=[this_is_a_very_long_filename_1.txt, another very long file name 2.txt, a.txt] lib=[/, /0, /36, a.txt]
+B04 unix-ar 0.2.1 D: ref=[abcdefghijklmnop] lib=[/, /0]
+B04 blakesmith/ar (Go) D: ref=[abcdefghijklmnop] lib=[/, /0]
+B04 anchore/ar v0.1.0 D: ref=[abcdefghijklmnop] lib=[/, /0]
+B05 unix-ar 0.2.1 D: name ref=[long bsd file name!!, short] lib=[#1/20, short]
+B05 blakesmith/ar (Go) D: name ref=[long bsd file name!!, short] lib=[#1/20, short]
+B05 anchore/ar v0.1.0 D: name ref=[long bsd file name!!, short] lib=[#1/20, short]
+B06 unix-ar 0.2.1 D: name ref=[bsdname] lib=[#1/7]
+B06 blakesmith/ar (Go) D: name ref=[bsdname] lib=[#1/7]
+B06 anchore/ar v0.1.0 D: name ref=[bsdname] lib=[#1/7]
+B06 ar 0.9.0 (Rust) V: unexpected EOF in the middle of archive entry header
+B07 unix-ar 0.2.1 D: name ref=[] lib=[#1/0]
+B07 archivey 0.6.2 V: CorruptionError: ar header at offset 8: a name of 0 bytes in a member of 3 (archive='cases/B07.a', f
+B07 blakesmith/ar (Go) D: name ref=[] lib=[#1/0]
+B07 anchore/ar v0.1.0 D: name ref=[] lib=[#1/0]
+B08 unix-ar 0.2.1 F: lib=[#1/40]
+B08 blakesmith/ar (Go) F: lib=[#1/40]
+B08 anchore/ar v0.1.0 F: lib=[#1/40]
+B09 unix-ar 0.2.1 D: name ref=[#1] lib=[#1/x]
+B09 arpy 2.4.0 V: ValueError: invalid literal for int() with base 10: b'x'
+B09 ar 1.0.1 (Python) V: ValueError: invalid literal for int() with base 10: 'x'
+B09 archivey 0.6.2 V: CorruptionError: ar header at offset 8: the name length field 'x' is not a number (archive='cases/B0
+B09 blakesmith/ar (Go) D: name ref=[#1] lib=[#1/x]
+B09 anchore/ar v0.1.0 D: name ref=[#1] lib=[#1/x]
+B09 ar 0.9.0 (Rust) V: Invalid BSD filename length field in entry header ("x            ")
+B10 unix-ar 0.2.1 F: lib=[/, /500]
+B10 ar 1.0.1 (Python) F: lib=[long file name.txt/\n]
+B10 blakesmith/ar (Go) F: lib=[/, /500]
+B10 anchore/ar v0.1.0 F: lib=[/, /500]
+B10 ar-async 0.1.4 F: lib=[]
+B11 unix-ar 0.2.1 D: name ref=[] lib=[/0]
+B11 arpy 2.4.0 V: ArchiveFormatError: file references a name not present in the index
+B11 ar 1.0.1 (Python) V: ArchiveError: GNU long filename not allowed before lookup table
+B11 archivey 0.6.2 V: CorruptionError: ar header at offset 8 names entry 0 of a long-name table the archive has not given 
+B11 blakesmith/ar (Go) D: name ref=[] lib=[/0]
+B11 anchore/ar v0.1.0 D: name ref=[] lib=[/0]
+B11 ar-async 0.1.4 D: name ref=[] lib=[/0]
+B12 unix-ar 0.2.1 D: ref=[file name.txt] lib=[/, /5]
+B12 arpy 2.4.0 V: ArchiveFormatError: file references a name not present in the index
+B12 blakesmith/ar (Go) D: ref=[file name.txt] lib=[/, /5]
+B12 anchore/ar v0.1.0 D: ref=[file name.txt] lib=[/, /5]
+B13 unix-ar 0.2.1 D: name ref=[dir] lib=[dir/]
+B13 blakesmith/ar (Go) D: name ref=[dir] lib=[dir/]
+B13 anchore/ar v0.1.0 D: name ref=[dir] lib=[dir/]
+B16 ar 1.0.1 (Python) V: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 4: invalid start byte
+B16 ar-async 0.1.4 D: name ref=[bad-\xff\xfe] lib=[bad-\xef\xbf\xbd\xef\xbf\xbd]
+B17 unix-ar 0.2.1 D: name ref=[] lib=[/abc]
+B17 arpy 2.4.0 V: ValueError: invalid literal for int() with base 10: b'abc'
+B17 ar 1.0.1 (Python) V: ValueError: invalid literal for int() with base 10: 'abc'
+B17 archivey 0.6.2 D: name ref=[] lib=[/abc]
+B17 blakesmith/ar (Go) D: name ref=[] lib=[/abc]
+B17 anchore/ar v0.1.0 D: name ref=[] lib=[/abc]
+B17 ar 0.9.0 (Rust) V: Invalid GNU filename index field in entry header ("abc            ")
+B17 ar-async 0.1.4 D: name ref=[] lib=[/abc]
+B18 unix-ar 0.2.1 D: ref=[] lib=[/]
+B18 blakesmith/ar (Go) D: ref=[] lib=[/]
+B18 anchore/ar v0.1.0 D: ref=[] lib=[/]
+B18 ar-async 0.1.4 D: ref=[] lib=[]
+B19 unix-ar 0.2.1 D: ref=[dir/sub/long file name.txt] lib=[/, /0]
+B19 ar 1.0.1 (Python) D: name ref=[dir/sub/long file name.txt] lib=[dir]
+B19 blakesmith/ar (Go) D: ref=[dir/sub/long file name.txt] lib=[/, /0]
+B19 anchore/ar v0.1.0 D: ref=[dir/sub/long file name.txt] lib=[/, /0]
+B19 ar 0.9.0 (Rust) D: name ref=[dir/sub/long file name.txt] lib=[dir]
+B20 unix-ar 0.2.1 D: name ref=[dir/bsd long name.txt] lib=[#1/21]
+B20 blakesmith/ar (Go) D: name ref=[dir/bsd long name.txt] lib=[#1/21]
+B20 anchore/ar v0.1.0 D: name ref=[dir/bsd long name.txt] lib=[#1/21]
+B20 ar 0.9.0 (Rust) V: unexpected EOF in the middle of archive entry header
+B21 ar-async 0.1.4 D: name ref=[  lead] lib=[lead]
+B22 archivey 0.6.2 V: CorruptionError: ar header at offset 8 has no name (archive='cases/B22.a', format=AR)
+B22 blakesmith/ar (Go) D: name ref=[] lib=[ ]
+B23 unix-ar 0.2.1 D: ref=[long file name.txt] lib=[/, /0]
+B23 blakesmith/ar (Go) D: ref=[long file name.txt] lib=[/, /0]
+B23 anchore/ar v0.1.0 D: ref=[long file name.txt] lib=[/, /0]
+B23 ar-async 0.1.4 D: name ref=[long file name.txt] lib=[]
+B24 unix-ar 0.2.1 D: name ref=[, ] lib=[/0, /]
+B24 arpy 2.4.0 V: ArchiveFormatError: file references a name not present in the index
+B24 ar 1.0.1 (Python) V: ArchiveError: GNU long filename not allowed before lookup table
+B24 archivey 0.6.2 V: CorruptionError: ar header at offset 8 names entry 0 of a long-name table the archive has not given 
+B24 blakesmith/ar (Go) D: name ref=[, ] lib=[/0, /]
+B24 anchore/ar v0.1.0 D: name ref=[, ] lib=[/0, /]
+B24 ar 0.9.0 (Rust) D: ref=[, ] lib=[]
+B24 ar-async 0.1.4 D: ref=[, ] lib=[/0]
+C01 unix-ar 0.2.1 V: ValueError: invalid literal for int() with base 10: b'            '
+C01 arpy 2.4.0 V: ArchiveFormatError: cannot convert file header fields to integers
+C01 blakesmith/ar (Go) D: uid ref=[a.txt] lib=[a.txt]
+C01 anchore/ar v0.1.0 D: uid ref=[a.txt] lib=[a.txt]
+C01 ar 0.9.0 (Rust) V: Invalid timestamp field in entry header ("            ")
+C02 unix-ar 0.2.1 V: ValueError: invalid literal for int() with base 8: b'        '
+C02 arpy 2.4.0 V: ArchiveFormatError: cannot convert file header fields to integers
+C02 blakesmith/ar (Go) V: panic: runtime error: slice bounds out of range [3:1]
+C02 anchore/ar v0.1.0 D: perm ref=[a.txt] lib=[a.txt]
+C02 ar 0.9.0 (Rust) V: Invalid file mode field in entry header ("        ")
+C03 unix-ar 0.2.1 V: ValueError: invalid literal for int() with base 10: b'12x4        '
+C03 arpy 2.4.0 V: ArchiveFormatError: cannot convert file header fields to integers
+C03 archivey 0.6.2 V: CorruptionError: ar header at offset 8: the mtime field '12x4        ' is not a number (archive='cas
+C03 anchore/ar v0.1.0 V: ar: invalid header: modification time field "12x4" is not a valid number
+C03 ar 0.9.0 (Rust) V: Invalid timestamp field in entry header ("12x4        ")
+C04 unix-ar 0.2.1 V: ValueError: invalid literal for int() with base 8: b'1009    '
+C04 arpy 2.4.0 V: ArchiveFormatError: cannot convert file header fields to integers
+C04 archivey 0.6.2 V: CorruptionError: ar header at offset 8: the mode field '1009    ' is not a number (archive='cases/C0
+C04 blakesmith/ar (Go) D: perm ref=[a.txt] lib=[a.txt]
+C04 anchore/ar v0.1.0 V: ar: invalid header: mode field "1009" is not a valid number
+C04 ar 0.9.0 (Rust) V: Invalid file mode field in entry header ("1009    ")
+C06 blakesmith/ar (Go) D: perm ref=[a.txt] lib=[a.txt]
+C09 unix-ar 0.2.1 D: uid ref=[a.txt] lib=[a.txt]
+C09 arpy 2.4.0 D: uid ref=[a.txt] lib=[a.txt]
+C09 archivey 0.6.2 V: CorruptionError: ar header at offset 8: the uid field '-1    ' is not a number (archive='cases/C09.a
+C09 blakesmith/ar (Go) D: uid ref=[a.txt] lib=[a.txt]
+C09 anchore/ar v0.1.0 D: uid ref=[a.txt] lib=[a.txt]
+C09 ar 0.9.0 (Rust) V: Invalid owner ID field in entry header ("-1    ")
+C09 ar-async 0.1.4 D: uid ref=[a.txt] lib=[a.txt]
+C12 archivey 0.6.2 V: CorruptionError: ar header at offset 8: the mtime field '-1          ' is not a number (archive='cas
+C12 ar 0.9.0 (Rust) V: Invalid timestamp field in entry header ("-1          ")
+C13 unix-ar 0.2.1 V: ValueError: invalid literal for int() with base 10: b'6x        '
+C13 arpy 2.4.0 V: ArchiveFormatError: cannot convert file header fields to integers
+C13 ar 1.0.1 (Python) V: ValueError: invalid literal for int() with base 10: '6x'
+C13 archivey 0.6.2 V: CorruptionError: ar header at offset 8: the size field '6x        ' is not a number (archive='cases/
+C13 blakesmith/ar (Go) V: unexpected EOF
+C13 anchore/ar v0.1.0 V: ar: invalid header: size field "6x" is not a valid number
+C13 ar 0.9.0 (Rust) V: Invalid file size field in entry header ("6x        ")
+C15 ar 1.0.1 (Python) F: lib=[a.txt]
+C15 blakesmith/ar (Go) F: lib=[a.txt]
+C15 ar 0.9.0 (Rust) F: lib=[a.txt]
+C16 ar 1.0.1 (Python) F: lib=[a.txt]
+C16 blakesmith/ar (Go) F: lib=[a.txt]
+C16 ar 0.9.0 (Rust) F: lib=[a.txt]
+C17 ar 1.0.1 (Python) F: lib=[a.txt]
+C17 blakesmith/ar (Go) F: lib=[a.txt]
+C17 ar 0.9.0 (Rust) F: lib=[a.txt]
+C19 blakesmith/ar (Go) V: unexpected EOF
+C19 anchore/ar v0.1.0 V: ar: invalid header: size field "         6" is not a valid number
+C19 ar 0.9.0 (Rust) V: Invalid file size field in entry header ("         6")
+D05 arpy 2.4.0 V: ArchiveAccessError: incorrect archive file
+D05 archivey 0.6.2 V: TruncatedError: the archive ends at offset 74, inside the 1000 bytes from offset 68 (archive='cases/
+D05 anchore/ar v0.1.0 V: unexpected EOF
+D05 ar-async 0.1.4 D: size ref=[a.txt] lib=[a.txt]
+D06 ar-async 0.1.4 V: RangeError [ERR_OUT_OF_RANGE]: The value of "start" is out of range. It must be <= "end" (here: 67).
+E01 unix-ar 0.2.1 D: ref=[f.o] lib=[/, f.o]
+E01 blakesmith/ar (Go) D: ref=[f.o] lib=[/, f.o]
+E01 anchore/ar v0.1.0 D: ref=[f.o] lib=[/, f.o]
+E01 ar-async 0.1.4 D: ref=[f.o] lib=[, f.o]
+E02 unix-ar 0.2.1 F: lib=[__.SYMDEF, f.o]
+E02 arpy 2.4.0 F: lib=[__.SYMDEF, f.o]
+E02 ar 1.0.1 (Python) F: lib=[__.SYMDEF, f.o]
+E02 archivey 0.6.2 F: lib=[__.SYMDEF, f.o]
+E02 blakesmith/ar (Go) F: lib=[__.SYMDEF, f.o]
+E02 anchore/ar v0.1.0 F: lib=[__.SYMDEF, f.o]
+E02 ar 0.9.0 (Rust) F: lib=[__.SYMDEF, f.o]
+E02 ar-async 0.1.4 F: lib=[__.SYMDEF, f.o]
+E03 unix-ar 0.2.1 F: lib=[/SYM64, f.o]
+E03 arpy 2.4.0 F: lib=[f.o]
+E03 archivey 0.6.2 F: lib=[f.o]
+E03 blakesmith/ar (Go) F: lib=[/SYM64, f.o]
+E03 anchore/ar v0.1.0 F: lib=[/SYM64, f.o]
+E03 ar-async 0.1.4 F: lib=[/SYM64, f.o]
+E04 unix-ar 0.2.1 F: lib=[/, a.txt]
+E04 arpy 2.4.0 F: lib=[a.txt]
+E04 ar 1.0.1 (Python) F: lib=[a.txt]
+E04 archivey 0.6.2 F: lib=[a.txt]
+E04 blakesmith/ar (Go) F: lib=[/, a.txt]
+E04 anchore/ar v0.1.0 F: lib=[/, a.txt]
+E04 ar 0.9.0 (Rust) F: lib=[a.txt]
+F01 archivey 0.6.2 V: CorruptionError: XZ stream header error: Corrupt input data (archive='cases/F01.a', format=TAR_XZ)
+F02 unix-ar 0.2.1 D: name ref=[debian-binary, , ] lib=[debian-binary, /, /0]
+F02 arpy 2.4.0 D: ref=[debian-binary, , ] lib=[debian-binary, data.tar.xz]
+F02 ar 1.0.1 (Python) D: ref=[debian-binary, , ] lib=[debian-binary, data.tar.xz]
+F02 archivey 0.6.2 V: CorruptionError: Debian package has no control.tar member after debian-binary (archive='cases/F02.a'
+F02 blakesmith/ar (Go) D: name ref=[debian-binary, , ] lib=[debian-binary, /, /0]
+F02 anchore/ar v0.1.0 D: name ref=[debian-binary, , ] lib=[debian-binary, /, /0]
+F02 ar 0.9.0 (Rust) D: ref=[debian-binary, , ] lib=[debian-binary, data.tar.xz]
+F02 ar-async 0.1.4 D: ref=[debian-binary, , ] lib=[debian-binary, data.tar.xz]

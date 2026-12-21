@@ -1,0 +1,387 @@
+[
+ {
+  "id": "A01",
+  "group": "A",
+  "desc": "empty archive (magic only)"
+ },
+ {
+  "id": "A02",
+  "group": "A",
+  "desc": "one short-name member"
+ },
+ {
+  "id": "A03",
+  "group": "A",
+  "desc": "three short-name members"
+ },
+ {
+  "id": "A04",
+  "group": "A",
+  "desc": "empty file (0 bytes)"
+ },
+ {
+  "id": "A05",
+  "group": "A",
+  "desc": "magic only, 4 bytes"
+ },
+ {
+  "id": "A06",
+  "group": "A",
+  "desc": "wrong magic"
+ },
+ {
+  "id": "A07",
+  "group": "A",
+  "desc": "text file, not ar"
+ },
+ {
+  "id": "A08",
+  "group": "A",
+  "desc": "thin archive magic with one member"
+ },
+ {
+  "id": "A09",
+  "group": "A",
+  "desc": "truncated inside a member header"
+ },
+ {
+  "id": "A10",
+  "group": "A",
+  "desc": "truncated inside member data"
+ },
+ {
+  "id": "A11",
+  "group": "A",
+  "desc": "header ends exactly at end of file, no data although size 6"
+ },
+ {
+  "id": "A12",
+  "group": "A",
+  "desc": "trailing bytes after last member (odd count, 3 bytes)"
+ },
+ {
+  "id": "A13",
+  "group": "A",
+  "desc": "trailing NUL padding block of 8 bytes"
+ },
+ {
+  "id": "A14",
+  "group": "A",
+  "desc": "two archives concatenated"
+ },
+ {
+  "id": "A15",
+  "group": "A",
+  "desc": "member with odd size, last byte missing (no padding)"
+ },
+ {
+  "id": "A16",
+  "group": "A",
+  "desc": "member with odd size and padding byte 0x00 instead of newline"
+ },
+ {
+  "id": "A17",
+  "group": "A",
+  "desc": "member with odd size and padding byte 'X'"
+ },
+ {
+  "id": "A18",
+  "group": "A",
+  "desc": "duplicate member names"
+ },
+ {
+  "id": "A19",
+  "group": "A",
+  "desc": "magic followed by NUL bytes"
+ },
+ {
+  "id": "B01",
+  "group": "B",
+  "desc": "GNU long-name table, one long name with spaces"
+ },
+ {
+  "id": "B02",
+  "group": "B",
+  "desc": "GNU long-name table, two long names, plus short name"
+ },
+ {
+  "id": "B03",
+  "group": "B",
+  "desc": "GNU name of exactly 15 characters"
+ },
+ {
+  "id": "B04",
+  "group": "B",
+  "desc": "GNU name of exactly 16 characters stored via table"
+ },
+ {
+  "id": "B05",
+  "group": "B",
+  "desc": "BSD extended name"
+ },
+ {
+  "id": "B06",
+  "group": "B",
+  "desc": "BSD extended name with odd total length"
+ },
+ {
+  "id": "B07",
+  "group": "B",
+  "desc": "BSD name length 0 (#1/0)"
+ },
+ {
+  "id": "B08",
+  "group": "B",
+  "desc": "BSD name length larger than member size"
+ },
+ {
+  "id": "B09",
+  "group": "B",
+  "desc": "BSD name length not a number (#1/x)"
+ },
+ {
+  "id": "B10",
+  "group": "B",
+  "desc": "GNU long-name offset beyond end of table"
+ },
+ {
+  "id": "B11",
+  "group": "B",
+  "desc": "GNU long-name reference without a table"
+ },
+ {
+  "id": "B12",
+  "group": "B",
+  "desc": "GNU long-name offset pointing into the middle of a name"
+ },
+ {
+  "id": "B13",
+  "group": "B",
+  "desc": "name with trailing slash stored as directory-like 'dir/'"
+ },
+ {
+  "id": "B14",
+  "group": "B",
+  "desc": "name without trailing slash, space padded (System V style)"
+ },
+ {
+  "id": "B15",
+  "group": "B",
+  "desc": "UTF-8 name"
+ },
+ {
+  "id": "B16",
+  "group": "B",
+  "desc": "invalid UTF-8 name"
+ },
+ {
+  "id": "B17",
+  "group": "B",
+  "desc": "name starting with '/' but not a number"
+ },
+ {
+  "id": "B18",
+  "group": "B",
+  "desc": "name '/' only (GNU symbol table marker) with data"
+ },
+ {
+  "id": "B19",
+  "group": "B",
+  "desc": "GNU long name containing a slash (path)"
+ },
+ {
+  "id": "B20",
+  "group": "B",
+  "desc": "BSD extended name containing a slash"
+ },
+ {
+  "id": "B21",
+  "group": "B",
+  "desc": "name with leading spaces"
+ },
+ {
+  "id": "B22",
+  "group": "B",
+  "desc": "empty name (16 spaces)"
+ },
+ {
+  "id": "B23",
+  "group": "B",
+  "desc": "GNU long-name table with BSD-style terminator (NUL) instead of /\\n"
+ },
+ {
+  "id": "B24",
+  "group": "B",
+  "desc": "GNU long-name table placed after the members"
+ },
+ {
+  "id": "C01",
+  "group": "C",
+  "desc": "blank mtime, uid, gid (spaces)"
+ },
+ {
+  "id": "C02",
+  "group": "C",
+  "desc": "blank mode"
+ },
+ {
+  "id": "C03",
+  "group": "C",
+  "desc": "non-numeric mtime"
+ },
+ {
+  "id": "C04",
+  "group": "C",
+  "desc": "non-octal mode (contains 9)"
+ },
+ {
+  "id": "C05",
+  "group": "C",
+  "desc": "mode in decimal-looking large value 100644"
+ },
+ {
+  "id": "C06",
+  "group": "C",
+  "desc": "mode 000644 (no file type bits)"
+ },
+ {
+  "id": "C07",
+  "group": "C",
+  "desc": "executable mode 100755"
+ },
+ {
+  "id": "C08",
+  "group": "C",
+  "desc": "uid and gid 0"
+ },
+ {
+  "id": "C09",
+  "group": "C",
+  "desc": "large uid 4294967295 (does not fit in 6 characters) written as -1"
+ },
+ {
+  "id": "C10",
+  "group": "C",
+  "desc": "mtime 0"
+ },
+ {
+  "id": "C11",
+  "group": "C",
+  "desc": "mtime 2147483647"
+ },
+ {
+  "id": "C12",
+  "group": "C",
+  "desc": "negative mtime -1"
+ },
+ {
+  "id": "C13",
+  "group": "C",
+  "desc": "non-numeric size"
+ },
+ {
+  "id": "C14",
+  "group": "C",
+  "desc": "negative size"
+ },
+ {
+  "id": "C15",
+  "group": "C",
+  "desc": "wrong header terminator (newline missing)"
+ },
+ {
+  "id": "C16",
+  "group": "C",
+  "desc": "wrong header terminator (backtick missing)"
+ },
+ {
+  "id": "C17",
+  "group": "C",
+  "desc": "header terminator both wrong"
+ },
+ {
+  "id": "C18",
+  "group": "C",
+  "desc": "mtime in octal-looking form with leading zeros"
+ },
+ {
+  "id": "C19",
+  "group": "C",
+  "desc": "size field with leading spaces"
+ },
+ {
+  "id": "C20",
+  "group": "C",
+  "desc": "uid field with trailing spaces and leading digit"
+ },
+ {
+  "id": "D01",
+  "group": "D",
+  "desc": "size 1 (odd), padded"
+ },
+ {
+  "id": "D02",
+  "group": "D",
+  "desc": "size 2 (even)"
+ },
+ {
+  "id": "D03",
+  "group": "D",
+  "desc": "binary content with NUL bytes"
+ },
+ {
+  "id": "D04",
+  "group": "D",
+  "desc": "content of 100000 bytes"
+ },
+ {
+  "id": "D05",
+  "group": "D",
+  "desc": "size larger than remaining data, last member"
+ },
+ {
+  "id": "D06",
+  "group": "D",
+  "desc": "size 0 member followed by another"
+ },
+ {
+  "id": "D07",
+  "group": "D",
+  "desc": "member whose data contains an ar header"
+ },
+ {
+  "id": "D08",
+  "group": "D",
+  "desc": "newline-only content"
+ },
+ {
+  "id": "E01",
+  "group": "E",
+  "desc": "GNU symbol table '/' followed by one object member"
+ },
+ {
+  "id": "E02",
+  "group": "E",
+  "desc": "BSD symbol table '__.SYMDEF'"
+ },
+ {
+  "id": "E03",
+  "group": "E",
+  "desc": "GNU symbol table '/SYM64/'"
+ },
+ {
+  "id": "E04",
+  "group": "E",
+  "desc": "member named '/' with empty content"
+ },
+ {
+  "id": "F01",
+  "group": "F",
+  "desc": "Debian package layout: debian-binary, control.tar.xz, data.tar.xz"
+ },
+ {
+  "id": "F02",
+  "group": "F",
+  "desc": "Debian package with long member name in data"
+ }
+]

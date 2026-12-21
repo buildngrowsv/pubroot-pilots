@@ -1,0 +1,4 @@
+github.com/anchore/ar v0.1.0 h1:uRfN8bIzZnkzEmNJfE4mj7IDGfkBfh43JYTw/6L5owc=
+github.com/anchore/ar v0.1.0/go.mod h1:9ZWJL99GnY+QIZpv4+2zdSpYXchNHQuEKT9JO3eJzxg=
+github.com/blakesmith/ar v0.0.0-20190502131153-809d4375e1fb h1:m935MPodAbYS46DG4pJSv7WO+VECIWUQ7OJYSoTrMh4=
+github.com/blakesmith/ar v0.0.0-20190502131153-809d4375e1fb/go.mod h1:PkYb9DJNAwrSvRx5DYA+gUcOIgTGVMNkfSCbZM8cWpI=
