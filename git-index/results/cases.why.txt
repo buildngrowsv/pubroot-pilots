@@ -1,0 +1,191 @@
+A03 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+A03 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+A06 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+A06 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+A08 dulwich 1.2.22: F library lists 3 entries
+A08 GitPython 3.2.1: F library lists 3 entries
+A12 go-git v5.19.5: V invalid checksum
+A12 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+A13 GitPython 3.2.1: V AssertionError: Index Footer was not at least a sha on content as it was only 0 bytes in size
+A13 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+A13 go-git v5.19.5: V EOF
+A13 gix-index 0.47.0: V Shared index checksum mismatch
+A13 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+A14 dulwich 1.2.22: V error: unpack requires a buffer of 8 bytes
+A14 GitPython 3.2.1: V ValueError: Invalid index entry padding
+A14 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+A14 go-git v5.19.5: V EOF
+A14 gix-index 0.47.0: V Shared index checksum mismatch
+A14 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+A15 gix-index 0.47.0: C panic
+A16 gix-index 0.47.0: C panic
+A17 dulwich 1.2.22: F library lists 2 entries
+A17 isomorphic-git 1.45.14: F library lists 2 entries
+A18 dulwich 1.2.22: V error: unpack requires a buffer of 46 bytes
+A18 GitPython 3.2.1: V error: unpack requires a buffer of 46 bytes
+A18 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - header entries changed while parsing
+A18 go-git v5.19.5: V EOF
+A18 gix-index 0.47.0: V Could not parse entry at index 3
+A18 isomorphic-git 1.45.14: V ERR_OUT_OF_RANGE: The value of "offset" is out of range. It must be >= 0 and <= 244. Received 248
+A19 dulwich 1.2.22: F library lists 0 entries
+A19 isomorphic-git 1.45.14: F library lists 0 entries
+A20 GitPython 3.2.1: V ValueError: Truncated index extension header
+A20 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - extension is truncated
+A20 go-git v5.19.5: V invalid checksum
+A20 gix-index 0.47.0: V Index trailer should have been 20 bytes long, but was 24
+A21 GitPython 3.2.1: V ValueError: Truncated index extension header
+A21 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - extension is truncated
+A21 go-git v5.19.5: V invalid checksum
+A21 gix-index 0.47.0: V Index trailer should have been 20 bytes long, but was 21
+A22 dulwich 1.2.22: F library lists 3 entries
+B05 gix-index 0.47.0: D missing: m; extra/different: m
+B05 isomorphic-git 1.45.14: D missing: m; extra/different: m
+B06 isomorphic-git 1.45.14: D missing: m; extra/different: m
+B07 dulwich 1.2.22: F library lists 1 entries
+B07 GitPython 3.2.1: F library lists 1 entries
+B07 pygit2 1.21.1 (libgit2 1.9.8): F library lists 1 entries
+B07 go-git v5.19.5: F library lists 1 entries
+B07 gix-index 0.47.0: F library lists 1 entries
+B07 isomorphic-git 1.45.14: F library lists 0 entries
+B08 isomorphic-git 1.45.14: D missing: m; extra/different: m
+B09 gix-index 0.47.0: D missing: m; extra/different: m
+B09 isomorphic-git 1.45.14: D missing: m; extra/different: m
+B10 isomorphic-git 1.45.14: D missing: m; extra/different: m
+C01 isomorphic-git 1.45.14: D missing: f, f
+C02 isomorphic-git 1.45.14: D missing: f
+C04 dulwich 1.2.22: V AssertionError: Non-conflicted entry for b'f' exists
+C04 isomorphic-git 1.45.14: D missing: f, f, f
+C05 isomorphic-git 1.45.14: D missing: f, f
+C06 isomorphic-git 1.45.14: D missing: a, b
+C07 GitPython 3.2.1: D missing: f
+C07 isomorphic-git 1.45.14: D missing: f
+D06 dulwich 1.2.22: V AssertionError: extended flag set in index with version < 3
+D07 dulwich 1.2.22: F library lists 1 entries
+D07 GitPython 3.2.1: F library lists 1 entries
+D07 pygit2 1.21.1 (libgit2 1.9.8): F library lists 1 entries
+D07 go-git v5.19.5: F library lists 1 entries
+D08 dulwich 1.2.22: F library lists 1 entries
+D08 GitPython 3.2.1: F library lists 1 entries
+D08 pygit2 1.21.1 (libgit2 1.9.8): F library lists 1 entries
+D08 go-git v5.19.5: F library lists 1 entries
+D09 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+D09 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+D10 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+D10 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+D11 dulwich 1.2.22: F library lists 1 entries
+D11 pygit2 1.21.1 (libgit2 1.9.8): F library lists 1 entries
+D11 go-git v5.19.5: F library lists 1 entries
+D11 gix-index 0.47.0: F library lists 1 entries
+D11 isomorphic-git 1.45.14: F library lists 0 entries
+E04 GitPython 3.2.1: V UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe9 in position 3: invalid continuation byte
+E04 isomorphic-git 1.45.14: D missing: caf\xe9.txt; extra/different: caf\xef\xbf\xbd.txt
+E05 GitPython 3.2.1: V UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe9 in position 3: invalid continuation byte
+E05 isomorphic-git 1.45.14: D missing: caf\xe9.txt; extra/different: caf\xef\xbf\xbd.txt
+E09 GitPython 3.2.1: V ValueError: Invalid repository path 'a//b'
+E10 GitPython 3.2.1: V ValueError: Invalid repository path './a'
+E10 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+E11 GitPython 3.2.1: V ValueError: Repository path aliases Git metadata: '.git'
+E11 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+E12 GitPython 3.2.1: V ValueError: Repository path aliases Git metadata: '.git/config'
+E12 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+E13 GitPython 3.2.1: V ValueError: Repository path aliases Git metadata: '.GIT/config'
+E13 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+E14 GitPython 3.2.1: V ValueError: Repository path aliases Git metadata: '.git.'
+E14 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+E15 GitPython 3.2.1: V ValueError: Invalid repository path 'a/../b'
+E15 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+E15 isomorphic-git 1.45.14: V UnsafeFilepathError: The filepath "a/../b" contains unsafe character sequences
+E16 GitPython 3.2.1: V ValueError: Invalid repository path '/abs'
+E16 isomorphic-git 1.45.14: D missing: /abs
+E17 GitPython 3.2.1: V ValueError: Invalid repository path 'dir/'
+E18 dulwich 1.2.22: D missing: ./; extra/different: 
+E18 GitPython 3.2.1: V ValueError: Invalid repository path ''
+E18 pygit2 1.21.1 (libgit2 1.9.8): D missing: ./; extra/different: 
+E18 go-git v5.19.5: D missing: ./; extra/different: 
+E18 gix-index 0.47.0: D missing: ./; extra/different: 
+E18 isomorphic-git 1.45.14: D missing: ./; extra/different: \x00
+E19 GitPython 3.2.1: V ValueError: Invalid repository path '.'
+E19 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+E19 isomorphic-git 1.45.14: D missing: .
+E20 GitPython 3.2.1: V ValueError: Repository path aliases Git metadata: '.git /x'
+E20 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+E21 GitPython 3.2.1: V ValueError: Repository path aliases Git metadata: '.git\\config'
+E21 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+E22 GitPython 3.2.1: V ValueError: Repository path aliases Git metadata: 'd/.Git/x'
+E22 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+E23 GitPython 3.2.1: V ValueError: Invalid repository path 'a:b'
+E26 gix-index 0.47.0: V Index trailer should have been 20 bytes long, but was 22
+E27 dulwich 1.2.22: D missing: cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc; extra/different: ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+E27 gix-index 0.47.0: V Index trailer should have been 20 bytes long, but was 21
+E28 dulwich 1.2.22: D missing: abcd; extra/different: abc
+E28 GitPython 3.2.1: V ValueError: Unterminated index entry path
+E28 pygit2 1.21.1 (libgit2 1.9.8): D missing: abcd; extra/different: abcde
+E28 go-git v5.19.5: D missing: abcd; extra/different: abc
+E28 gix-index 0.47.0: D missing: abcd; extra/different: abc
+E28 isomorphic-git 1.45.14: D missing: abcd; extra/different: abcde
+E29 dulwich 1.2.22: D missing: abcde; extra/different: abcde\x00\x00
+E29 GitPython 3.2.1: V ValueError: Invalid repository path 'abcde\x00\x00'
+E29 go-git v5.19.5: D missing: abcde; extra/different: abcde\x00\x00
+E29 gix-index 0.47.0: D missing: abcde; extra/different: abcde\x00\x00
+E30 dulwich 1.2.22: F library lists 1 entries
+E30 isomorphic-git 1.45.14: F library lists 1 entries
+F01 GitPython 3.2.1: V ValueError: Invalid index entry padding
+F01 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+F01 go-git v5.19.5: V unexpected EOF
+F01 gix-index 0.47.0: V Index trailer should have been 20 bytes long, but was 14
+F01 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+F02 GitPython 3.2.1: V ValueError: Invalid index entry padding
+F02 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+F03 dulwich 1.2.22: F library lists 1 entries
+F03 gix-index 0.47.0: F library lists 1 entries
+F03 isomorphic-git 1.45.14: F library lists 1 entries
+F04 dulwich 1.2.22: D missing: abcx; extra/different: abc
+F04 GitPython 3.2.1: V ValueError: Unterminated index entry path
+F04 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+F04 go-git v5.19.5: V unexpected EOF
+F04 gix-index 0.47.0: V Index trailer should have been 20 bytes long, but was 17
+F04 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+G01 isomorphic-git 1.45.14: Ao same entries, different order
+G03 isomorphic-git 1.45.14: Ao same entries, different order
+G04 isomorphic-git 1.45.14: Ao same entries, different order
+G06 isomorphic-git 1.45.14: Ao same entries, different order
+G07 isomorphic-git 1.45.14: D missing: d/x
+H01 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+H01 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+H03 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+H03 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+H04 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+H04 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+H05 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+H05 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+H06 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+H06 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+H07 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+H07 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - invalid entry
+H07 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+I03 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - reading reuc entry stage
+I03 go-git v5.19.5: V strconv.ParseInt: parsing "100644\b0644\b0644": invalid syntax
+I05 dulwich 1.2.22: F library lists 3 entries
+I05 isomorphic-git 1.45.14: F library lists 3 entries
+I06 GitPython 3.2.1: V ValueError: Truncated index extension b'TREE'
+I06 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - extension is truncated
+I06 go-git v5.19.5: V EOF
+I06 gix-index 0.47.0: V Index trailer should have been 20 bytes long, but was 23
+I07 pygit2 1.21.1 (libgit2 1.9.8): V GitError: invalid data in index - reading reuc entry stage
+I07 go-git v5.19.5: V strconv.ParseInt: parsing "100644\b0644\b0644": invalid syntax
+I09 GitPython 3.2.1: V ValueError: Unsupported mandatory index extension b'sdir'
+I09 pygit2 1.21.1 (libgit2 1.9.8): V GitError: unsupported mandatory extension: 'sdir'
+I09 go-git v5.19.5: V unknown extension
+I10 dulwich 1.2.22: F library lists 3 entries
+I10 gix-index 0.47.0: F library lists 3 entries
+I10 isomorphic-git 1.45.14: F library lists 3 entries
+I11 pygit2 1.21.1 (libgit2 1.9.8): V GitError: corrupted TREE extension in index
+I12 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+I12 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+J03 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+J03 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+J04 dulwich 1.2.22: F library lists 6 entries
+J05 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+J05 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+J06 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+J06 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi

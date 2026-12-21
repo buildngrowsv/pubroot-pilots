@@ -1,0 +1,4 @@
+.bin-go
+results/.rw/
+results/.raw/
+__pycache__/

@@ -1,0 +1,587 @@
+[
+ {
+  "id": "A01",
+  "group": "header",
+  "desc": "empty index, version 2"
+ },
+ {
+  "id": "A02",
+  "group": "header",
+  "desc": "empty index, version 3"
+ },
+ {
+  "id": "A03",
+  "group": "header",
+  "desc": "empty index, version 4"
+ },
+ {
+  "id": "A04",
+  "group": "header",
+  "desc": "three entries, version 2"
+ },
+ {
+  "id": "A05",
+  "group": "header",
+  "desc": "three entries, version 3"
+ },
+ {
+  "id": "A06",
+  "group": "header",
+  "desc": "three entries, version 4"
+ },
+ {
+  "id": "A07",
+  "group": "header",
+  "desc": "one entry, version 2"
+ },
+ {
+  "id": "A08",
+  "group": "header",
+  "desc": "version 1 (removed in git 2.x?)"
+ },
+ {
+  "id": "A09",
+  "group": "header",
+  "desc": "version 5"
+ },
+ {
+  "id": "A10",
+  "group": "header",
+  "desc": "version 0"
+ },
+ {
+  "id": "A11",
+  "group": "header",
+  "desc": "bad signature DIRD"
+ },
+ {
+  "id": "A12",
+  "group": "header",
+  "desc": "wrong checksum"
+ },
+ {
+  "id": "A13",
+  "group": "header",
+  "desc": "checksum replaced by zero-length? truncated checksum (last 20 bytes missing)"
+ },
+ {
+  "id": "A14",
+  "group": "header",
+  "desc": "truncated inside the second entry"
+ },
+ {
+  "id": "A15",
+  "group": "header",
+  "desc": "truncated header (8 bytes)"
+ },
+ {
+  "id": "A16",
+  "group": "header",
+  "desc": "empty file"
+ },
+ {
+  "id": "A17",
+  "group": "header",
+  "desc": "header entry count 2 but 3 entries present"
+ },
+ {
+  "id": "A18",
+  "group": "header",
+  "desc": "header entry count 4 but 3 entries present"
+ },
+ {
+  "id": "A19",
+  "group": "header",
+  "desc": "header entry count 0 but 3 entries present"
+ },
+ {
+  "id": "A20",
+  "group": "header",
+  "desc": "4 extra zero bytes between entries and checksum"
+ },
+ {
+  "id": "A21",
+  "group": "header",
+  "desc": "1 extra garbage byte before checksum"
+ },
+ {
+  "id": "A22",
+  "group": "header",
+  "desc": "20 extra bytes after checksum"
+ },
+ {
+  "id": "B01",
+  "group": "mode",
+  "desc": "regular 100644"
+ },
+ {
+  "id": "B02",
+  "group": "mode",
+  "desc": "executable 100755"
+ },
+ {
+  "id": "B03",
+  "group": "mode",
+  "desc": "symlink 120000"
+ },
+ {
+  "id": "B04",
+  "group": "mode",
+  "desc": "gitlink 160000"
+ },
+ {
+  "id": "B05",
+  "group": "mode",
+  "desc": "regular 100664 (non-canonical permission)"
+ },
+ {
+  "id": "B06",
+  "group": "mode",
+  "desc": "regular 100600"
+ },
+ {
+  "id": "B07",
+  "group": "mode",
+  "desc": "directory mode 040000"
+ },
+ {
+  "id": "B08",
+  "group": "mode",
+  "desc": "mode 0"
+ },
+ {
+  "id": "B09",
+  "group": "mode",
+  "desc": "regular 100777"
+ },
+ {
+  "id": "B10",
+  "group": "mode",
+  "desc": "object type 6 (invalid)"
+ },
+ {
+  "id": "C01",
+  "group": "stage",
+  "desc": "conflict: stages 1, 2, 3 of one path"
+ },
+ {
+  "id": "C02",
+  "group": "stage",
+  "desc": "conflict: stages 2 and 3 only"
+ },
+ {
+  "id": "C03",
+  "group": "stage",
+  "desc": "conflict: stage 1 only"
+ },
+ {
+  "id": "C04",
+  "group": "stage",
+  "desc": "stage 0 entry followed by stages 1-3 of the same path"
+ },
+ {
+  "id": "C05",
+  "group": "stage",
+  "desc": "stages in wrong order: 3, 2, 1"
+ },
+ {
+  "id": "C06",
+  "group": "stage",
+  "desc": "conflict entries for two paths interleaved by path"
+ },
+ {
+  "id": "C07",
+  "group": "stage",
+  "desc": "duplicate stage 0 entries with the same path"
+ },
+ {
+  "id": "D01",
+  "group": "flags",
+  "desc": "assume-valid bit set, version 2"
+ },
+ {
+  "id": "D02",
+  "group": "flags",
+  "desc": "version 3, skip-worktree"
+ },
+ {
+  "id": "D03",
+  "group": "flags",
+  "desc": "version 3, intent-to-add"
+ },
+ {
+  "id": "D04",
+  "group": "flags",
+  "desc": "version 3, skip-worktree and intent-to-add"
+ },
+ {
+  "id": "D05",
+  "group": "flags",
+  "desc": "version 3, extended flag set, extended flags zero"
+ },
+ {
+  "id": "D06",
+  "group": "flags",
+  "desc": "version 2, extended flag set (forbidden in v2)"
+ },
+ {
+  "id": "D07",
+  "group": "flags",
+  "desc": "version 3, reserved bit 0x8000 in extended flags"
+ },
+ {
+  "id": "D08",
+  "group": "flags",
+  "desc": "version 3, reserved low bit 0x0001 in extended flags"
+ },
+ {
+  "id": "D09",
+  "group": "flags",
+  "desc": "version 4, skip-worktree"
+ },
+ {
+  "id": "D10",
+  "group": "flags",
+  "desc": "version 4, intent-to-add"
+ },
+ {
+  "id": "D11",
+  "group": "flags",
+  "desc": "sparse directory entry: mode 040000, skip-worktree, path ends in '/'"
+ },
+ {
+  "id": "E01",
+  "group": "name",
+  "desc": "space in name"
+ },
+ {
+  "id": "E02",
+  "group": "name",
+  "desc": "tab in name"
+ },
+ {
+  "id": "E03",
+  "group": "name",
+  "desc": "newline in name"
+ },
+ {
+  "id": "E04",
+  "group": "name",
+  "desc": "non-ASCII UTF-8 name"
+ },
+ {
+  "id": "E05",
+  "group": "name",
+  "desc": "invalid UTF-8 name (latin-1 0xE9)"
+ },
+ {
+  "id": "E06",
+  "group": "name",
+  "desc": "name starting with '-'"
+ },
+ {
+  "id": "E07",
+  "group": "name",
+  "desc": "name '.gitignore'"
+ },
+ {
+  "id": "E08",
+  "group": "name",
+  "desc": "backslash in name"
+ },
+ {
+  "id": "E09",
+  "group": "name",
+  "desc": "double slash"
+ },
+ {
+  "id": "E10",
+  "group": "name",
+  "desc": "leading './'"
+ },
+ {
+  "id": "E11",
+  "group": "name",
+  "desc": "name '.git'"
+ },
+ {
+  "id": "E12",
+  "group": "name",
+  "desc": "name '.git/config'"
+ },
+ {
+  "id": "E13",
+  "group": "name",
+  "desc": "name '.GIT/config'"
+ },
+ {
+  "id": "E14",
+  "group": "name",
+  "desc": "name '.git.' "
+ },
+ {
+  "id": "E15",
+  "group": "name",
+  "desc": "component '..'"
+ },
+ {
+  "id": "E16",
+  "group": "name",
+  "desc": "leading '/'"
+ },
+ {
+  "id": "E17",
+  "group": "name",
+  "desc": "trailing '/'"
+ },
+ {
+  "id": "E18",
+  "group": "name",
+  "desc": "empty name"
+ },
+ {
+  "id": "E19",
+  "group": "name",
+  "desc": "name '.'"
+ },
+ {
+  "id": "E20",
+  "group": "name",
+  "desc": "component '.git ' (trailing space)"
+ },
+ {
+  "id": "E21",
+  "group": "name",
+  "desc": "name '.git\\config'"
+ },
+ {
+  "id": "E22",
+  "group": "name",
+  "desc": "component '.Git'"
+ },
+ {
+  "id": "E23",
+  "group": "name",
+  "desc": "colon in name"
+ },
+ {
+  "id": "E24",
+  "group": "name",
+  "desc": "quote in name"
+ },
+ {
+  "id": "E25",
+  "group": "name",
+  "desc": "name of 4094 bytes (0xFFE)"
+ },
+ {
+  "id": "E26",
+  "group": "name",
+  "desc": "name of 4095 bytes (0xFFF, length field saturates)"
+ },
+ {
+  "id": "E27",
+  "group": "name",
+  "desc": "name of 5000 bytes"
+ },
+ {
+  "id": "E28",
+  "group": "name",
+  "desc": "name length field says 3 but name is 5 bytes"
+ },
+ {
+  "id": "E29",
+  "group": "name",
+  "desc": "name length field says 7 but name is 5 bytes"
+ },
+ {
+  "id": "E30",
+  "group": "name",
+  "desc": "name length field 0 for a 5-byte name"
+ },
+ {
+  "id": "F01",
+  "group": "padding",
+  "desc": "no NUL padding after the name (entry not aligned)"
+ },
+ {
+  "id": "F02",
+  "group": "padding",
+  "desc": "padding byte is nonzero"
+ },
+ {
+  "id": "F03",
+  "group": "padding",
+  "desc": "one extra NUL of padding (8 more bytes)"
+ },
+ {
+  "id": "F04",
+  "group": "padding",
+  "desc": "name not NUL terminated (padding replaced by 'x' and no terminator)"
+ },
+ {
+  "id": "G01",
+  "group": "order",
+  "desc": "entries out of order: d/b.txt before a.txt"
+ },
+ {
+  "id": "G02",
+  "group": "order",
+  "desc": "byte order: 'Z' (0x5A) before 'a' (0x61)"
+ },
+ {
+  "id": "G03",
+  "group": "order",
+  "desc": "byte order reversed: 'a' before 'Z'"
+ },
+ {
+  "id": "G04",
+  "group": "order",
+  "desc": "directory vs flat: 'd.x' (0x2E) vs 'd/x' (0x2F)"
+ },
+ {
+  "id": "G05",
+  "group": "order",
+  "desc": "directory vs flat reversed"
+ },
+ {
+  "id": "G06",
+  "group": "order",
+  "desc": "'d/x' vs 'd-x' (0x2D)"
+ },
+ {
+  "id": "G07",
+  "group": "order",
+  "desc": "prefix: 'd' before 'd/x'"
+ },
+ {
+  "id": "H01",
+  "group": "v4",
+  "desc": "version 4, five entries with shared prefixes"
+ },
+ {
+  "id": "H02",
+  "group": "v4",
+  "desc": "version 4, strip count larger than the previous name"
+ },
+ {
+  "id": "H03",
+  "group": "v4",
+  "desc": "version 4, strip count 0 everywhere (no compression)"
+ },
+ {
+  "id": "H04",
+  "group": "v4",
+  "desc": "version 4, long shared prefix (names of 300 bytes)"
+ },
+ {
+  "id": "H05",
+  "group": "v4",
+  "desc": "version 4, entries out of order"
+ },
+ {
+  "id": "H06",
+  "group": "v4",
+  "desc": "version 4, conflict stages of one path"
+ },
+ {
+  "id": "H07",
+  "group": "v4",
+  "desc": "version 4, name of 5000 bytes"
+ },
+ {
+  "id": "H08",
+  "group": "v4",
+  "desc": "version 4 data labelled as version 2"
+ },
+ {
+  "id": "I01",
+  "group": "extension",
+  "desc": "TREE cache-tree extension"
+ },
+ {
+  "id": "I02",
+  "group": "extension",
+  "desc": "TREE cache-tree with invalid root (-1)"
+ },
+ {
+  "id": "I03",
+  "group": "extension",
+  "desc": "REUC resolve-undo extension"
+ },
+ {
+  "id": "I04",
+  "group": "extension",
+  "desc": "unknown optional extension 'ZZZZ'"
+ },
+ {
+  "id": "I05",
+  "group": "extension",
+  "desc": "unknown mandatory extension 'zzzz'"
+ },
+ {
+  "id": "I06",
+  "group": "extension",
+  "desc": "extension size larger than remaining data"
+ },
+ {
+  "id": "I07",
+  "group": "extension",
+  "desc": "two extensions: TREE then REUC"
+ },
+ {
+  "id": "I08",
+  "group": "extension",
+  "desc": "UNTR untracked-cache extension with empty data"
+ },
+ {
+  "id": "I09",
+  "group": "extension",
+  "desc": "sdir sparse-directory extension (empty)"
+ },
+ {
+  "id": "I10",
+  "group": "extension",
+  "desc": "extension signature starting with a digit '1ABC'"
+ },
+ {
+  "id": "I11",
+  "group": "extension",
+  "desc": "TREE extension with garbage content"
+ },
+ {
+  "id": "I12",
+  "group": "extension",
+  "desc": "version 4 with TREE extension"
+ },
+ {
+  "id": "J01",
+  "group": "git-written",
+  "desc": "written by git 2.47: git add + commit + write-tree (TREE extension)"
+ },
+ {
+  "id": "J02",
+  "group": "git-written",
+  "desc": "written by git: skip-worktree on a.txt, version 3"
+ },
+ {
+  "id": "J03",
+  "group": "git-written",
+  "desc": "written by git: intent-to-add later.txt, version 4"
+ },
+ {
+  "id": "J04",
+  "group": "git-written",
+  "desc": "written by git: split index (link extension), index file only"
+ },
+ {
+  "id": "J05",
+  "group": "git-written",
+  "desc": "written by git: the shared index file of the split index"
+ },
+ {
+  "id": "J06",
+  "group": "git-written",
+  "desc": "written by git: with untracked cache (UNTR extension)"
+ }
+]

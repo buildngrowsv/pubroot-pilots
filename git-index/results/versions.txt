@@ -1,0 +1,7 @@
+reference: git version 2.47.3
+dulwich 1.2.22
+GitPython 3.2.1
+pygit2 1.21.1 libgit2 1.9.8
+go-git v5.19.5; go1.27.3
+gix-index 0.47.0; rustc 1.85.1
+isomorphic-git 1.45.14; node v24.22.3

@@ -1,0 +1,73 @@
+Libraries: L1 = dulwich 1.2.22; L2 = GitPython 3.2.1; L3 = pygit2 1.21.1 (libgit2 1.9.8); L4 = go-git v5.19.5; L5 = gix-index 0.47.0; L6 = isomorphic-git 1.45.14
+Verdicts: A agree, Ao same entries different order, D entries differ, S entries agree but stage/flags differ, V library rejects what git reads, F library reads what git rejects, R both reject, C crash
+
+case  ref  L1  L2  L3  L4  L5  L6   description
+W001  ok   A   A   A   A   A   Ao   
+W002  ok   A   V   A   A   A   V    
+W003  ok   A   A   A   A   A   Ao   
+W004  ok   A   A   A   A   A   Ao   
+W005  ok   A   V   A   A   A   V    
+W006  ok   A   A   A   A   A   Ao   
+W007  ok   A   A   A   A   A   Ao   
+W008  ok   A   V   A   A   A   V    
+W009  ok   A   A   A   A   A   Ao   
+W010  ok   A   A   A   A   A   Ao   
+W011  ok   A   V   A   A   A   V    
+W012  ok   A   A   A   A   A   Ao   
+W013  ok   A   A   A   A   A   A    
+W014  ok   A   V   A   A   A   V    
+W015  ok   A   A   A   A   A   A    
+W016  ok   A   A   A   A   A   Ao   
+W017  ok   A   V   A   A   A   V    
+W018  ok   A   A   A   A   A   Ao   
+W019  ok   A   A   A   A   A   Ao   
+W020  ok   A   V   A   A   A   V    
+W021  ok   A   A   A   A   A   Ao   
+W022  ok   A   A   A   A   A   Ao   
+W023  ok   A   V   A   A   A   V    
+W024  ok   A   A   A   A   A   Ao   
+W025  ok   A   A   A   A   A   Ao   
+W026  ok   A   V   A   A   A   V    
+W027  ok   A   A   A   A   A   Ao   
+W028  ok   A   A   A   A   A   Ao   
+W029  ok   A   V   A   A   A   V    
+W030  ok   A   A   A   A   A   Ao   
+W031  ok   A   A   A   A   A   Ao   
+W032  ok   V   V   A   A   A   V    
+W033  ok   A   A   A   A   A   Ao   
+W034  ok   A   A   A   A   A   Ao   
+W035  ok   A   V   A   A   A   V    
+W036  ok   A   A   A   A   A   Ao   
+W037  ok   A   A   A   A   A   A    
+W038  ok   A   V   A   A   A   V    
+W039  ok   A   A   A   A   A   A    
+W040  ok   A   A   A   A   A   Ao   
+W041  ok   A   V   A   A   A   V    
+W042  ok   A   A   A   A   A   Ao   
+W043  ok   A   A   A   A   A   Ao   
+W044  ok   A   V   A   A   A   V    
+W045  ok   A   A   A   A   A   Ao   
+W046  ok   A   A   A   A   A   A    
+W047  ok   A   V   A   A   A   V    
+W048  ok   A   A   A   A   A   A    
+W049  ok   A   A   A   A   A   Ao   
+W050  ok   A   V   A   A   A   V    
+W051  ok   A   A   A   A   A   Ao   
+W052  ok   A   A   A   A   A   A    
+W053  ok   A   V   A   A   A   V    
+W054  ok   A   A   A   A   A   A    
+W055  ok   A   A   A   A   A   Ao   
+W056  ok   A   V   A   A   A   V    
+W057  ok   A   A   A   A   A   Ao   
+W058  ok   A   A   A   A   A   Ao   
+W059  ok   A   V   A   A   A   V    
+W060  ok   A   A   A   A   A   Ao   
+
+Summary (counts per verdict)
+library                          A   Ao    D    S    V    F    R    C   agree/total
+dulwich 1.2.22                  59    0    0    0    1    0    0    0   59/60
+GitPython 3.2.1                 40    0    0    0   20    0    0    0   40/60
+pygit2 1.21.1 (libgit2 1.9.8)   60    0    0    0    0    0    0    0   60/60
+go-git v5.19.5                  60    0    0    0    0    0    0    0   60/60
+gix-index 0.47.0                60    0    0    0    0    0    0    0   60/60
+isomorphic-git 1.45.14           8   32    0    0   20    0    0    0   8/60

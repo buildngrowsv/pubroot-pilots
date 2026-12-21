@@ -1,0 +1,73 @@
+W001 isomorphic-git 1.45.14: Ao same entries, different order
+W002 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W002 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W003 isomorphic-git 1.45.14: Ao same entries, different order
+W004 isomorphic-git 1.45.14: Ao same entries, different order
+W005 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W005 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W006 isomorphic-git 1.45.14: Ao same entries, different order
+W007 isomorphic-git 1.45.14: Ao same entries, different order
+W008 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W008 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W009 isomorphic-git 1.45.14: Ao same entries, different order
+W010 isomorphic-git 1.45.14: Ao same entries, different order
+W011 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W011 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W012 isomorphic-git 1.45.14: Ao same entries, different order
+W014 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W014 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W016 isomorphic-git 1.45.14: Ao same entries, different order
+W017 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W017 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W018 isomorphic-git 1.45.14: Ao same entries, different order
+W019 isomorphic-git 1.45.14: Ao same entries, different order
+W020 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W020 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W021 isomorphic-git 1.45.14: Ao same entries, different order
+W022 isomorphic-git 1.45.14: Ao same entries, different order
+W023 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W023 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W024 isomorphic-git 1.45.14: Ao same entries, different order
+W025 isomorphic-git 1.45.14: Ao same entries, different order
+W026 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W026 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W027 isomorphic-git 1.45.14: Ao same entries, different order
+W028 isomorphic-git 1.45.14: Ao same entries, different order
+W029 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W029 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W030 isomorphic-git 1.45.14: Ao same entries, different order
+W031 isomorphic-git 1.45.14: Ao same entries, different order
+W032 dulwich 1.2.22: V ValueError: Invalid path compression: trying to remove 1280 bytes from 138-byte path
+W032 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W032 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W033 isomorphic-git 1.45.14: Ao same entries, different order
+W034 isomorphic-git 1.45.14: Ao same entries, different order
+W035 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W035 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W036 isomorphic-git 1.45.14: Ao same entries, different order
+W038 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W038 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W040 isomorphic-git 1.45.14: Ao same entries, different order
+W041 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W041 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W042 isomorphic-git 1.45.14: Ao same entries, different order
+W043 isomorphic-git 1.45.14: Ao same entries, different order
+W044 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W044 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W045 isomorphic-git 1.45.14: Ao same entries, different order
+W047 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W047 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W049 isomorphic-git 1.45.14: Ao same entries, different order
+W050 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W050 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W051 isomorphic-git 1.45.14: Ao same entries, different order
+W053 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W053 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W055 isomorphic-git 1.45.14: Ao same entries, different order
+W056 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W056 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W057 isomorphic-git 1.45.14: Ao same entries, different order
+W058 isomorphic-git 1.45.14: Ao same entries, different order
+W059 GitPython 3.2.1: V AssertionError: Unsupported git index version 4, only 1, 2, and 3 are supported
+W059 isomorphic-git 1.45.14: V InternalError: If you're a developer and you believe this is a bug in isomorphic-git, please file an issue at https://gi
+W060 isomorphic-git 1.45.14: Ao same entries, different order
