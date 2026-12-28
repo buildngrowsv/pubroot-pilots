@@ -1,0 +1,4 @@
+github.com/antage/mntent v0.0.0-20141129103236-834970000c6c h1:6g5LfUYqDR1rEL54hKdK7edwAp2R4baYmtDpJgm6+5Q=
+github.com/antage/mntent v0.0.0-20141129103236-834970000c6c/go.mod h1:AsQhRqephGS4znB7Z793C63GgcW2I6xUsInepL9EOdE=
+github.com/d-tux/go-fstab v0.0.0-20141204152952-eb4090f26517 h1:n6PaSJ+LKDvC7d70ZvddZ5lvEImrgQcHrIzmhl/gMmI=
+github.com/d-tux/go-fstab v0.0.0-20141204152952-eb4090f26517/go.mod h1:gTa6pRNTe3OacxnMjwPDS1lS6xcRkF6nxm/tkZ6/l8U=

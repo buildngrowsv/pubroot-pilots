@@ -1,0 +1,530 @@
+[
+  {
+    "id": "F001",
+    "cat": "whitespace",
+    "desc": "single standard 6-field line",
+    "size": 30
+  },
+  {
+    "id": "F002",
+    "cat": "whitespace",
+    "desc": "tab-separated fields",
+    "size": 30
+  },
+  {
+    "id": "F003",
+    "cat": "whitespace",
+    "desc": "mixed tabs and multiple spaces",
+    "size": 40
+  },
+  {
+    "id": "F004",
+    "cat": "whitespace",
+    "desc": "leading spaces before entry",
+    "size": 33
+  },
+  {
+    "id": "F005",
+    "cat": "whitespace",
+    "desc": "leading tab before entry",
+    "size": 31
+  },
+  {
+    "id": "F006",
+    "cat": "whitespace",
+    "desc": "trailing spaces and tabs",
+    "size": 36
+  },
+  {
+    "id": "F007",
+    "cat": "whitespace",
+    "desc": "CRLF line endings",
+    "size": 66
+  },
+  {
+    "id": "F008",
+    "cat": "whitespace",
+    "desc": "no trailing newline",
+    "size": 29
+  },
+  {
+    "id": "F009",
+    "cat": "whitespace",
+    "desc": "empty file",
+    "size": 0
+  },
+  {
+    "id": "F010",
+    "cat": "whitespace",
+    "desc": "blank and whitespace-only lines",
+    "size": 39
+  },
+  {
+    "id": "F011",
+    "cat": "comments",
+    "desc": "comment-only file",
+    "size": 62
+  },
+  {
+    "id": "F012",
+    "cat": "comments",
+    "desc": "indented comment with spaces",
+    "size": 52
+  },
+  {
+    "id": "F013",
+    "cat": "comments",
+    "desc": "indented comment with tab",
+    "size": 45
+  },
+  {
+    "id": "F014",
+    "cat": "comments",
+    "desc": "inline comment after 6th field",
+    "size": 40
+  },
+  {
+    "id": "F015",
+    "cat": "comments",
+    "desc": "inline comment without space after 6th field",
+    "size": 35
+  },
+  {
+    "id": "F016",
+    "cat": "comments",
+    "desc": "inline comment after 4th field",
+    "size": 41
+  },
+  {
+    "id": "F017",
+    "cat": "comments",
+    "desc": "hash inside source (sshfs#user@host)",
+    "size": 55
+  },
+  {
+    "id": "F018",
+    "cat": "comments",
+    "desc": "hash inside mountpoint path",
+    "size": 39
+  },
+  {
+    "id": "F019",
+    "cat": "comments",
+    "desc": "hash inside options field",
+    "size": 45
+  },
+  {
+    "id": "F020",
+    "cat": "escapes",
+    "desc": "octal space \\040 in target",
+    "size": 43
+  },
+  {
+    "id": "F021",
+    "cat": "escapes",
+    "desc": "octal tab \\011 in target",
+    "size": 40
+  },
+  {
+    "id": "F022",
+    "cat": "escapes",
+    "desc": "octal newline \\012 in target",
+    "size": 40
+  },
+  {
+    "id": "F023",
+    "cat": "escapes",
+    "desc": "octal backslash \\134 in target",
+    "size": 40
+  },
+  {
+    "id": "F024",
+    "cat": "escapes",
+    "desc": "octal hash \\043 in target",
+    "size": 41
+  },
+  {
+    "id": "F025",
+    "cat": "escapes",
+    "desc": "octal space \\040 in source (CIFS share)",
+    "size": 43
+  },
+  {
+    "id": "F026",
+    "cat": "escapes",
+    "desc": "octal space \\040 in options",
+    "size": 54
+  },
+  {
+    "id": "F027",
+    "cat": "escapes",
+    "desc": "multiple escapes in one target",
+    "size": 50
+  },
+  {
+    "id": "F028",
+    "cat": "escapes",
+    "desc": "octal followed by digit (\\0401)",
+    "size": 42
+  },
+  {
+    "id": "F029",
+    "cat": "escapes",
+    "desc": "literal backslash-space (not octal)",
+    "size": 41
+  },
+  {
+    "id": "F030",
+    "cat": "escapes",
+    "desc": "invalid octal \\999 in target",
+    "size": 40
+  },
+  {
+    "id": "F031",
+    "cat": "escapes",
+    "desc": "short escape \\04 at end of target",
+    "size": 38
+  },
+  {
+    "id": "F032",
+    "cat": "fields",
+    "desc": "5 fields (omit passno)",
+    "size": 28
+  },
+  {
+    "id": "F033",
+    "cat": "fields",
+    "desc": "4 fields (omit freq and passno)",
+    "size": 26
+  },
+  {
+    "id": "F034",
+    "cat": "fields",
+    "desc": "3 fields (omit options, freq, passno)",
+    "size": 17
+  },
+  {
+    "id": "F035",
+    "cat": "fields",
+    "desc": "2 fields only",
+    "size": 12
+  },
+  {
+    "id": "F036",
+    "cat": "fields",
+    "desc": "1 field only",
+    "size": 10
+  },
+  {
+    "id": "F037",
+    "cat": "fields",
+    "desc": "7 fields (extra trailing token)",
+    "size": 36
+  },
+  {
+    "id": "F038",
+    "cat": "fields",
+    "desc": "5 fields with non-zero freq",
+    "size": 28
+  },
+  {
+    "id": "F039",
+    "cat": "fields",
+    "desc": "4 fields with tabs",
+    "size": 29
+  },
+  {
+    "id": "F040",
+    "cat": "fields",
+    "desc": "empty options placeholder via comma",
+    "size": 23
+  },
+  {
+    "id": "F041",
+    "cat": "sources",
+    "desc": "UUID= tag",
+    "size": 62
+  },
+  {
+    "id": "F042",
+    "cat": "sources",
+    "desc": "LABEL= tag",
+    "size": 34
+  },
+  {
+    "id": "F043",
+    "cat": "sources",
+    "desc": "PARTUUID= tag",
+    "size": 51
+  },
+  {
+    "id": "F044",
+    "cat": "sources",
+    "desc": "PARTLABEL= tag",
+    "size": 44
+  },
+  {
+    "id": "F045",
+    "cat": "sources",
+    "desc": "ID= tag",
+    "size": 45
+  },
+  {
+    "id": "F046",
+    "cat": "sources",
+    "desc": "PATH= tag",
+    "size": 54
+  },
+  {
+    "id": "F047",
+    "cat": "sources",
+    "desc": "quoted LABEL= with space",
+    "size": 44
+  },
+  {
+    "id": "F048",
+    "cat": "sources",
+    "desc": "quoted UUID= value",
+    "size": 64
+  },
+  {
+    "id": "F049",
+    "cat": "sources",
+    "desc": "CIFS UNC path",
+    "size": 49
+  },
+  {
+    "id": "F050",
+    "cat": "sources",
+    "desc": "NFS host:/export",
+    "size": 52
+  },
+  {
+    "id": "F051",
+    "cat": "sources",
+    "desc": "IPv6 NFS [::1]:/export",
+    "size": 46
+  },
+  {
+    "id": "F052",
+    "cat": "sources",
+    "desc": "pseudo-fs tmpfs source",
+    "size": 42
+  },
+  {
+    "id": "F053",
+    "cat": "sources",
+    "desc": "none source for proc",
+    "size": 29
+  },
+  {
+    "id": "F054",
+    "cat": "options",
+    "desc": "multiple comma-separated options",
+    "size": 51
+  },
+  {
+    "id": "F055",
+    "cat": "options",
+    "desc": "systemd x- options",
+    "size": 81
+  },
+  {
+    "id": "F056",
+    "cat": "options",
+    "desc": "quoted option value with colon",
+    "size": 72
+  },
+  {
+    "id": "F057",
+    "cat": "options",
+    "desc": "quoted option value with comma",
+    "size": 51
+  },
+  {
+    "id": "F058",
+    "cat": "options",
+    "desc": "quoted option value with space",
+    "size": 51
+  },
+  {
+    "id": "F059",
+    "cat": "options",
+    "desc": "trailing comma in options",
+    "size": 44
+  },
+  {
+    "id": "F060",
+    "cat": "options",
+    "desc": "leading comma in options",
+    "size": 44
+  },
+  {
+    "id": "F061",
+    "cat": "options",
+    "desc": "double comma in options",
+    "size": 44
+  },
+  {
+    "id": "F062",
+    "cat": "options",
+    "desc": "duplicate option key with different values",
+    "size": 41
+  },
+  {
+    "id": "F063",
+    "cat": "options",
+    "desc": "option with equals and slash",
+    "size": 67
+  },
+  {
+    "id": "F064",
+    "cat": "numeric",
+    "desc": "freq 1 passno 2",
+    "size": 34
+  },
+  {
+    "id": "F065",
+    "cat": "numeric",
+    "desc": "passno 3 (greater than 2)",
+    "size": 34
+  },
+  {
+    "id": "F066",
+    "cat": "numeric",
+    "desc": "passno 10 (multi-digit)",
+    "size": 35
+  },
+  {
+    "id": "F067",
+    "cat": "numeric",
+    "desc": "leading zeros 01 02",
+    "size": 36
+  },
+  {
+    "id": "F068",
+    "cat": "numeric",
+    "desc": "negative freq -1",
+    "size": 35
+  },
+  {
+    "id": "F069",
+    "cat": "numeric",
+    "desc": "non-numeric freq abc",
+    "size": 36
+  },
+  {
+    "id": "F070",
+    "cat": "numeric",
+    "desc": "non-numeric passno xyz",
+    "size": 36
+  },
+  {
+    "id": "F071",
+    "cat": "numeric",
+    "desc": "float freq 1.5",
+    "size": 36
+  },
+  {
+    "id": "F072",
+    "cat": "numeric",
+    "desc": "hex freq 0x1",
+    "size": 36
+  },
+  {
+    "id": "F073",
+    "cat": "special",
+    "desc": "swap with none target",
+    "size": 27
+  },
+  {
+    "id": "F074",
+    "cat": "special",
+    "desc": "swap with swap target",
+    "size": 33
+  },
+  {
+    "id": "F075",
+    "cat": "special",
+    "desc": "comma-separated fstype list (ext4,ext3)",
+    "size": 40
+  },
+  {
+    "id": "F076",
+    "cat": "special",
+    "desc": "auto fstype",
+    "size": 40
+  },
+  {
+    "id": "F077",
+    "cat": "special",
+    "desc": "bind mount with none fstype",
+    "size": 32
+  },
+  {
+    "id": "F078",
+    "cat": "special",
+    "desc": "btrfs subvolume",
+    "size": 60
+  },
+  {
+    "id": "F079",
+    "cat": "special",
+    "desc": "duplicate mountpoint (stacked mount)",
+    "size": 64
+  },
+  {
+    "id": "F080",
+    "cat": "special",
+    "desc": "duplicate source mounted twice",
+    "size": 58
+  },
+  {
+    "id": "F081",
+    "cat": "malformed",
+    "desc": "UTF-8 BOM before first entry",
+    "size": 33
+  },
+  {
+    "id": "F082",
+    "cat": "malformed",
+    "desc": "UTF-8 BOM before comment",
+    "size": 43
+  },
+  {
+    "id": "F083",
+    "cat": "malformed",
+    "desc": "non-UTF-8 byte in target",
+    "size": 38
+  },
+  {
+    "id": "F084",
+    "cat": "malformed",
+    "desc": "NUL byte in middle of line",
+    "size": 37
+  },
+  {
+    "id": "F085",
+    "cat": "malformed",
+    "desc": "mixed valid + 2-field bad line + valid",
+    "size": 80
+  },
+  {
+    "id": "F086",
+    "cat": "malformed",
+    "desc": "mixed valid + bad numeric line + valid",
+    "size": 100
+  },
+  {
+    "id": "F087",
+    "cat": "malformed",
+    "desc": "very long options line (>5000 bytes)",
+    "size": 6201
+  },
+  {
+    "id": "F088",
+    "cat": "malformed",
+    "desc": "vertical tab and form feed whitespace",
+    "size": 30
+  }
+]

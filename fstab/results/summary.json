@@ -1,0 +1,3798 @@
+{
+  "fixed": {
+    "by_cat": {
+      "comments": {
+        "go_fstab": 9,
+        "go_mntent": 8,
+        "n": 9,
+        "py_jc": 7,
+        "py_pyfstab": 8,
+        "rs_fstab": 8,
+        "rs_fstable": 6
+      },
+      "escapes": {
+        "go_fstab": 3,
+        "go_mntent": 11,
+        "n": 12,
+        "py_jc": 11,
+        "py_pyfstab": 3,
+        "rs_fstab": 3,
+        "rs_fstable": 3
+      },
+      "fields": {
+        "go_fstab": 8,
+        "go_mntent": 3,
+        "n": 9,
+        "py_jc": 9,
+        "py_pyfstab": 3,
+        "rs_fstab": 3,
+        "rs_fstable": 4
+      },
+      "malformed": {
+        "go_fstab": 6,
+        "go_mntent": 6,
+        "n": 8,
+        "py_jc": 6,
+        "py_pyfstab": 5,
+        "rs_fstab": 2,
+        "rs_fstable": 5
+      },
+      "numeric": {
+        "go_fstab": 9,
+        "go_mntent": 8,
+        "n": 9,
+        "py_jc": 5,
+        "py_pyfstab": 9,
+        "rs_fstab": 5,
+        "rs_fstable": 6
+      },
+      "options": {
+        "go_fstab": 9,
+        "go_mntent": 10,
+        "n": 10,
+        "py_jc": 9,
+        "py_pyfstab": 10,
+        "rs_fstab": 10,
+        "rs_fstable": 10
+      },
+      "sources": {
+        "go_fstab": 13,
+        "go_mntent": 13,
+        "n": 13,
+        "py_jc": 12,
+        "py_pyfstab": 13,
+        "rs_fstab": 13,
+        "rs_fstable": 13
+      },
+      "special": {
+        "go_fstab": 8,
+        "go_mntent": 8,
+        "n": 8,
+        "py_jc": 8,
+        "py_pyfstab": 8,
+        "rs_fstab": 8,
+        "rs_fstable": 8
+      },
+      "whitespace": {
+        "go_fstab": 10,
+        "go_mntent": 10,
+        "n": 10,
+        "py_jc": 10,
+        "py_pyfstab": 10,
+        "rs_fstab": 10,
+        "rs_fstable": 9
+      }
+    },
+    "matrix": {
+      "F001": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F002": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F003": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F004": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F005": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F006": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F007": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F008": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F009": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F010": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: ",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "F011": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # /etc/fstab: static file system inform",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "F012": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry:    # indented comment",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "F013": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: \t# tab comment",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "F014": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "lib_err:Each line must consist 6 fields but got 9",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "lib_err:InvalidFstabLine: ",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "rs_fstab": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F015": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F016": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F017": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F018": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F019": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F020": {
+        "go_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        }
+      },
+      "F021": {
+        "go_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        }
+      },
+      "F022": {
+        "go_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        }
+      },
+      "F023": {
+        "go_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        }
+      },
+      "F024": {
+        "go_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "go_mntent": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        }
+      },
+      "F025": {
+        "go_fstab": {
+          "reason": "field:source",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "field:source",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstab": {
+          "reason": "field:source",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "field:source",
+          "v": "D",
+          "v_optset": "D"
+        }
+      },
+      "F026": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "D"
+        }
+      },
+      "F027": {
+        "go_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        }
+      },
+      "F028": {
+        "go_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstab": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "field:target",
+          "v": "D",
+          "v_optset": "D"
+        }
+      },
+      "F029": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F030": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F031": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F032": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "lib_err:Each line must consist 6 fields but got 5",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "lib_err:InvalidFstabLine: ",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "rs_fstab": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: /dev/sda1 / ext4 defaults 0",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "F033": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "lib_err:Each line must consist 6 fields but got 4",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "lib_err:InvalidFstabLine: ",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "rs_fstab": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: /dev/sda1 / ext4 defaults",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "F034": {
+        "go_fstab": {
+          "reason": "lib_err:Syntax error at line 1: too few fields (3), at least 4 are e",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "go_mntent": {
+          "reason": "lib_err:Each line must consist 6 fields but got 3",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "lib_err:InvalidFstabLine: ",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "rs_fstab": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: /dev/sda1 / ext4",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "F035": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F036": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F037": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "lib_err:Each line must consist 6 fields but got 7",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "lib_err:InvalidFstabLine: ",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "rs_fstab": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F038": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "lib_err:Each line must consist 6 fields but got 5",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "lib_err:InvalidFstabLine: ",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "rs_fstab": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: /dev/sda1 / ext4 defaults 1",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "F039": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "lib_err:Each line must consist 6 fields but got 4",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "lib_err:InvalidFstabLine: ",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "rs_fstab": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: /dev/sda1\t/home\text4\tnoatime",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "F040": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F041": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F042": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F043": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F044": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F045": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F046": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F047": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F048": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F049": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F050": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F051": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F052": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F053": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F054": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F055": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F056": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F057": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F058": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F059": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F060": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F061": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F062": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F063": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F064": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F065": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fsck order: 3",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "F066": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fsck order: 10",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "F067": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F068": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "lib_err:Can't parse dump frequency field: strconv.ParseUint: parsing",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "field:freq",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: /dev/sda1 /data ext4 defaults -1 0",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "F069": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F070": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F071": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F072": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F073": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F074": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F075": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F076": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F077": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F078": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F079": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F080": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F081": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F082": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F083": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "lib_err:UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in ",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "rs_fstab": {
+          "reason": "lib_err:stream did not contain valid UTF-8",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:stream did not contain valid UTF-8",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "F084": {
+        "go_fstab": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "go_mntent": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_jc": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_pyfstab": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstab": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_optset": "D"
+        }
+      },
+      "F085": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "count:0vs2",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F086": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "count:0vs3",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "count:0vs3",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F087": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "F088": {
+        "go_fstab": {
+          "reason": "field:source,target,fstype,options,passno",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "go_mntent": {
+          "reason": "lib_err:Each line must consist 6 fields but got 5",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "lib_err:InvalidFstabLine: ",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "rs_fstab": {
+          "reason": "field:source,target,fstype,options,passno",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "field:source,target,fstype,options,passno",
+          "v": "D",
+          "v_optset": "D"
+        }
+      }
+    },
+    "n": 88,
+    "summary": {
+      "go_fstab": {
+        "A": 65,
+        "A_optset": 75,
+        "D": 22,
+        "E": 1
+      },
+      "go_mntent": {
+        "A": 77,
+        "A_optset": 77,
+        "D": 2,
+        "E": 9
+      },
+      "py_jc": {
+        "A": 77,
+        "A_optset": 77,
+        "D": 11,
+        "E": 0
+      },
+      "py_pyfstab": {
+        "A": 69,
+        "A_optset": 69,
+        "D": 10,
+        "E": 9
+      },
+      "rs_fstab": {
+        "A": 62,
+        "A_optset": 62,
+        "D": 25,
+        "E": 1
+      },
+      "rs_fstable": {
+        "A": 64,
+        "A_optset": 64,
+        "D": 11,
+        "E": 13
+      }
+    }
+  },
+  "realworld": {
+    "by_cat": {
+      "realworld": {
+        "go_fstab": 25,
+        "go_mntent": 23,
+        "n": 25,
+        "py_jc": 24,
+        "py_pyfstab": 23,
+        "rs_fstab": 23,
+        "rs_fstable": 7
+      }
+    },
+    "matrix": {
+      "W001": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "W002": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "W003": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # /etc/fstab: static file system inform",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W004": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "W005": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: ",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W006": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # a swapfile is not a swap partition, n",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W007": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "W008": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # /etc/fstab: static file system inform",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W009": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # /etc/fstab: static file system inform",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W010": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # Autor: Robson Vaamonde",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W011": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: ## vim: smc&:",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W012": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: ",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W013": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # <fs>        <mountpoint>    <type>   ",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W014": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # /etc/fstab: static file system inform",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W015": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # <file system> <mount point>   <type> ",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W016": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "lib_err:Each line must consist 6 fields but got 5",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "lib_err:InvalidFstabLine: ",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "rs_fstab": {
+          "reason": "count:13vs12",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # /etc/fstab: static file system inform",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W017": {
+        "go_fstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "count:0vs6",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "py_pyfstab": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "both_reject",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "W018": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # /etc/fstab -- what the kernel mounts ",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W019": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "W020": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "lib_err:Each line must consist 6 fields but got 4",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "lib_err:InvalidFstabLine: ",
+          "v": "E",
+          "v_optset": "E"
+        },
+        "rs_fstab": {
+          "reason": "count:5vs3",
+          "v": "D",
+          "v_optset": "D"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # a swapfile is not a swap partition, s",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W021": {
+        "go_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # FSTAB for Kernel 3.10.105-a64 (sd car",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W022": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # /etc/fstab: static file system inform",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W023": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # a swapfile is not a swap partition, n",
+          "v": "E",
+          "v_optset": "E"
+        }
+      },
+      "W024": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        }
+      },
+      "W025": {
+        "go_fstab": {
+          "reason": "field:options",
+          "v": "D",
+          "v_optset": "A"
+        },
+        "go_mntent": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_jc": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "py_pyfstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstab": {
+          "reason": "match",
+          "v": "A",
+          "v_optset": "A"
+        },
+        "rs_fstable": {
+          "reason": "lib_err:Invalid fstab entry: # ",
+          "v": "E",
+          "v_optset": "E"
+        }
+      }
+    },
+    "n": 25,
+    "summary": {
+      "go_fstab": {
+        "A": 10,
+        "A_optset": 25,
+        "D": 15,
+        "E": 0
+      },
+      "go_mntent": {
+        "A": 23,
+        "A_optset": 23,
+        "D": 0,
+        "E": 2
+      },
+      "py_jc": {
+        "A": 24,
+        "A_optset": 24,
+        "D": 1,
+        "E": 0
+      },
+      "py_pyfstab": {
+        "A": 23,
+        "A_optset": 23,
+        "D": 0,
+        "E": 2
+      },
+      "rs_fstab": {
+        "A": 23,
+        "A_optset": 23,
+        "D": 2,
+        "E": 0
+      },
+      "rs_fstable": {
+        "A": 7,
+        "A_optset": 7,
+        "D": 0,
+        "E": 18
+      }
+    }
+  }
+}
