@@ -1,0 +1,452 @@
+{
+  "C001": {
+    "disp": "attachment",
+    "filename": null,
+    "ok": true
+  },
+  "C002": {
+    "disp": "inline",
+    "filename": null,
+    "ok": true
+  },
+  "C003": {
+    "disp": "inline",
+    "filename": "a.txt",
+    "ok": true
+  },
+  "C004": {
+    "disp": "attachment",
+    "filename": "a.txt",
+    "ok": true
+  },
+  "C005": {
+    "disp": "form-data",
+    "filename": "a.txt",
+    "ok": true
+  },
+  "C006": {
+    "disp": "custom-disp",
+    "filename": "a.txt",
+    "ok": true
+  },
+  "C007": {
+    "disp": "",
+    "filename": null,
+    "ok": true
+  },
+  "C008": {
+    "disp": "filename=\"a.txt\"",
+    "filename": null,
+    "ok": true
+  },
+  "C009": {
+    "disp": "attachment",
+    "filename": "a.txt",
+    "ok": true
+  },
+  "C010": {
+    "disp": "attachment",
+    "filename": "a.txt",
+    "ok": true
+  },
+  "C011": {
+    "disp": "attachment",
+    "filename": "report.pdf",
+    "ok": true
+  },
+  "C012": {
+    "disp": "attachment",
+    "filename": "report.pdf",
+    "ok": true
+  },
+  "C013": {
+    "disp": "attachment",
+    "filename": "'report.pdf'",
+    "ok": true
+  },
+  "C014": {
+    "disp": "attachment",
+    "filename": "my report 2026.pdf",
+    "ok": true
+  },
+  "C015": {
+    "disp": "attachment",
+    "filename": "my",
+    "ok": true
+  },
+  "C016": {
+    "disp": "attachment",
+    "filename": "",
+    "ok": true
+  },
+  "C017": {
+    "disp": "attachment",
+    "filename": null,
+    "ok": true
+  },
+  "C018": {
+    "disp": "attachment",
+    "filename": "a.txt",
+    "ok": true
+  },
+  "C019": {
+    "disp": "attachment",
+    "filename": "a.txt",
+    "ok": true
+  },
+  "C020": {
+    "disp": "attachment",
+    "filename": null,
+    "ok": true
+  },
+  "C021": {
+    "disp": "attachment",
+    "filename": "a\"b.txt",
+    "ok": true
+  },
+  "C022": {
+    "disp": "attachment",
+    "filename": "a\\b.txt",
+    "ok": true
+  },
+  "C023": {
+    "disp": "attachment",
+    "filename": "ab.txt",
+    "ok": true
+  },
+  "C024": {
+    "disp": "attachment",
+    "filename": "a;b.txt",
+    "ok": true
+  },
+  "C025": {
+    "disp": "attachment",
+    "filename": "a=b.txt",
+    "ok": true
+  },
+  "C026": {
+    "disp": "attachment",
+    "filename": "a,b.txt",
+    "ok": true
+  },
+  "C027": {
+    "disp": "attachment",
+    "filename": "foo%20bar.txt",
+    "ok": true
+  },
+  "C028": {
+    "disp": "attachment",
+    "filename": "foo+bar.txt",
+    "ok": true
+  },
+  "C029": {
+    "disp": "attachment",
+    "filename": "=?UTF-8?Q?hello_world.txt?=",
+    "ok": true
+  },
+  "C030": {
+    "disp": "attachment",
+    "filename": null,
+    "ok": true
+  },
+  "C031": {
+    "disp": "attachment",
+    "filename": "\u20ac rates.pdf",
+    "ok": true
+  },
+  "C032": {
+    "disp": "attachment",
+    "filename": "\u20ac rates.pdf",
+    "ok": true
+  },
+  "C033": {
+    "disp": "attachment",
+    "filename": "hello world.txt",
+    "ok": true
+  },
+  "C034": {
+    "disp": "attachment",
+    "filename": "\u00a3 rates.pdf",
+    "ok": true
+  },
+  "C035": {
+    "disp": "attachment",
+    "filename": "\u20ac.txt",
+    "ok": true
+  },
+  "C036": {
+    "disp": "attachment",
+    "filename": "plain-file_1.txt",
+    "ok": true
+  },
+  "C037": {
+    "disp": "attachment",
+    "filename": "bad%ZZ.txt",
+    "ok": true
+  },
+  "C038": {
+    "disp": "attachment",
+    "filename": "bad%2",
+    "ok": true
+  },
+  "C039": {
+    "disp": "attachment",
+    "filename": "UTF-8'onlyone.txt",
+    "ok": true
+  },
+  "C040": {
+    "disp": "attachment",
+    "filename": "%82%A0.txt",
+    "ok": true
+  },
+  "C041": {
+    "disp": "attachment",
+    "filename": "\"UTF-8''quoted.txt\"",
+    "ok": true
+  },
+  "C042": {
+    "disp": "attachment",
+    "filename": "UTF-8''",
+    "ok": true
+  },
+  "C043": {
+    "disp": "attachment",
+    "filename": "preferred.txt",
+    "ok": true
+  },
+  "C044": {
+    "disp": "attachment",
+    "filename": "fallback.txt",
+    "ok": true
+  },
+  "C045": {
+    "disp": "attachment",
+    "filename": "second.txt",
+    "ok": true
+  },
+  "C046": {
+    "disp": "attachment",
+    "filename": "second.txt",
+    "ok": true
+  },
+  "C047": {
+    "disp": "attachment",
+    "filename": "bad%ZZ.txt",
+    "ok": true
+  },
+  "C048": {
+    "disp": "attachment",
+    "filename": "real.txt",
+    "ok": true
+  },
+  "C049": {
+    "disp": "attachment",
+    "filename": "UTF-8''",
+    "ok": true
+  },
+  "C050": {
+    "disp": "attachment",
+    "filename": "a.txt",
+    "ok": true
+  },
+  "C051": {
+    "disp": "attachment",
+    "filename": "HIGH.txt",
+    "ok": true
+  },
+  "C052": {
+    "disp": "attachment",
+    "filename": null,
+    "ok": true
+  },
+  "C053": {
+    "disp": "attachment",
+    "filename": "hello world.txt",
+    "ok": true
+  },
+  "C054": {
+    "disp": "attachment",
+    "filename": "\u20ac rates.pdf",
+    "ok": true
+  },
+  "C055": {
+    "disp": "attachment",
+    "filename": "world.txthello ",
+    "ok": true
+  },
+  "C056": {
+    "disp": "attachment",
+    "filename": "ac.txt",
+    "ok": true
+  },
+  "C057": {
+    "disp": "attachment",
+    "filename": "\u20ac rates.pdf",
+    "ok": true
+  },
+  "C058": {
+    "disp": "attachment",
+    "filename": "only.txt",
+    "ok": true
+  },
+  "C059": {
+    "disp": "attachment",
+    "filename": "cont.txt",
+    "ok": true
+  },
+  "C060": {
+    "disp": "attachment",
+    "filename": "zero.txt",
+    "ok": true
+  },
+  "C061": {
+    "disp": "attachment",
+    "filename": "../etc/passwd",
+    "ok": true
+  },
+  "C062": {
+    "disp": "attachment",
+    "filename": "/etc/passwd",
+    "ok": true
+  },
+  "C063": {
+    "disp": "attachment",
+    "filename": "....win.ini",
+    "ok": true
+  },
+  "C064": {
+    "disp": "attachment",
+    "filename": "dir/sub/file.txt",
+    "ok": true
+  },
+  "C065": {
+    "disp": "attachment",
+    "filename": "C:tempa.txt",
+    "ok": true
+  },
+  "C066": {
+    "disp": "attachment",
+    "filename": "../secret.txt",
+    "ok": true
+  },
+  "C067": {
+    "disp": "attachment",
+    "filename": "..\\secret.txt",
+    "ok": true
+  },
+  "C068": {
+    "disp": "attachment",
+    "filename": "a\u0000.txt",
+    "ok": true
+  },
+  "C069": {
+    "disp": "attachment",
+    "filename": "a\tb.txt",
+    "ok": true
+  },
+  "C070": {
+    "disp": "attachment",
+    "filename": "..",
+    "ok": true
+  },
+  "C071": {
+    "disp": "attachment",
+    "filename": "caf\u00e9.txt",
+    "ok": true
+  },
+  "C072": {
+    "disp": "attachment",
+    "filename": "\u65e5\u672c\u8a9e.txt",
+    "ok": true
+  },
+  "C073": {
+    "disp": "attachment",
+    "filename": "\ud83d\udcc4.pdf",
+    "ok": true
+  },
+  "C074": {
+    "disp": "attachment",
+    "filename": "cafe\u0301.txt",
+    "ok": true
+  },
+  "C075": {
+    "disp": "attachment",
+    "filename": "\u202efdp.exe",
+    "ok": true
+  },
+  "C076": {
+    "disp": "attachment",
+    "filename": "\u65e5\u672c\u8a9e.pdf",
+    "ok": true
+  },
+  "C077": {
+    "disp": "attachment",
+    "filename": "bad\ufffd.txt",
+    "ok": true
+  },
+  "C078": {
+    "disp": "attachment",
+    "filename": "\ufffd\ufffd.txt",
+    "ok": true
+  },
+  "C079": {
+    "disp": "attachment",
+    "filename": "caf\u00e9.txt",
+    "ok": true
+  },
+  "C080": {
+    "disp": "attachment",
+    "filename": "tabbed.txt",
+    "ok": true
+  },
+  "C081": {
+    "disp": "attachment filename=\"a.txt\"",
+    "filename": null,
+    "ok": true
+  },
+  "C082": {
+    "disp": "attachment, inline",
+    "filename": "a.txt",
+    "ok": true
+  },
+  "C083": {
+    "disp": "",
+    "filename": null,
+    "ok": true
+  },
+  "C084": {
+    "disp": "attachment",
+    "filename": "a.txt",
+    "ok": true
+  },
+  "C085": {
+    "disp": "attachment",
+    "filename": "a.txt",
+    "ok": true
+  },
+  "C086": {
+    "disp": "attachment",
+    "filename": "a",
+    "ok": true
+  },
+  "C087": {
+    "disp": "attachment",
+    "filename": "a",
+    "ok": true
+  },
+  "C088": {
+    "disp": "attachment",
+    "filename": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.txt",
+    "ok": true
+  },
+  "C089": {
+    "disp": "",
+    "filename": null,
+    "ok": true
+  },
+  "C090": {
+    "disp": "attachment",
+    "filename": "a",
+    "ok": true
+  }
+}

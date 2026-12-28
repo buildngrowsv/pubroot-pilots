@@ -1,0 +1,10 @@
+[package]
+name = "cd-pilot"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+content_disposition = "=0.4.0"
+http-content-disposition = "=0.2.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

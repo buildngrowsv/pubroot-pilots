@@ -1,0 +1,4086 @@
+{
+  "fixed": {
+    "by_cat": {
+      "disposition": {
+        "js_cd": 7,
+        "js_cdh": 9,
+        "js_cdp": 8,
+        "n": 10,
+        "py_aiohttp": 9,
+        "py_multipart": 7,
+        "py_werkzeug": 7,
+        "rs_cd": 7,
+        "rs_hcd": 9
+      },
+      "escapes": {
+        "js_cd": 8,
+        "js_cdh": 9,
+        "js_cdp": 6,
+        "n": 10,
+        "py_aiohttp": 9,
+        "py_multipart": 9,
+        "py_werkzeug": 8,
+        "rs_cd": 6,
+        "rs_hcd": 9
+      },
+      "ext_param": {
+        "js_cd": 10,
+        "js_cdh": 5,
+        "js_cdp": 6,
+        "n": 12,
+        "py_aiohttp": 7,
+        "py_multipart": 7,
+        "py_werkzeug": 5,
+        "rs_cd": 7,
+        "rs_hcd": 10
+      },
+      "malformed": {
+        "js_cd": 1,
+        "js_cdh": 10,
+        "js_cdp": 2,
+        "n": 10,
+        "py_aiohttp": 10,
+        "py_multipart": 1,
+        "py_werkzeug": 1,
+        "rs_cd": 1,
+        "rs_hcd": 10
+      },
+      "precedence": {
+        "js_cd": 8,
+        "js_cdh": 8,
+        "js_cdp": 6,
+        "n": 10,
+        "py_aiohttp": 9,
+        "py_multipart": 7,
+        "py_werkzeug": 4,
+        "rs_cd": 3,
+        "rs_hcd": 10
+      },
+      "quoting": {
+        "js_cd": 8,
+        "js_cdh": 10,
+        "js_cdp": 7,
+        "n": 10,
+        "py_aiohttp": 10,
+        "py_multipart": 8,
+        "py_werkzeug": 7,
+        "rs_cd": 8,
+        "rs_hcd": 10
+      },
+      "rfc2231": {
+        "js_cd": 1,
+        "js_cdh": 1,
+        "js_cdp": 1,
+        "n": 8,
+        "py_aiohttp": 1,
+        "py_multipart": 6,
+        "py_werkzeug": 5,
+        "rs_cd": 7,
+        "rs_hcd": 8
+      },
+      "security": {
+        "js_cd": 8,
+        "js_cdh": 7,
+        "js_cdp": 10,
+        "n": 10,
+        "py_aiohttp": 7,
+        "py_multipart": 9,
+        "py_werkzeug": 8,
+        "rs_cd": 10,
+        "rs_hcd": 8
+      },
+      "unicode": {
+        "js_cd": 7,
+        "js_cdh": 6,
+        "js_cdp": 7,
+        "n": 10,
+        "py_aiohttp": 6,
+        "py_multipart": 9,
+        "py_werkzeug": 9,
+        "rs_cd": 9,
+        "rs_hcd": 7
+      }
+    },
+    "matrix": {
+      "C001": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C002": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C003": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C004": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C005": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C006": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C007": {
+        "js_cd": {
+          "reason": "accepts_invalid::None",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid::None",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid::None",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid::None",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C008": {
+        "js_cd": {
+          "reason": "accepts_invalid:filename=\"a.txt\":None",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:filename=\"a.txt\":None",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:filename=\"a.txt\":None",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:filename=\"a.txt\":None",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:filename=\"a.txt\":None",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C009": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid parameter format",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "lib_err:invalid Content-Disposition: expected a parameter name ",
+          "v": "E"
+        }
+      },
+      "C010": {
+        "js_cd": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C011": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C012": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C013": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C014": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C015": {
+        "js_cd": {
+          "reason": "accepts_invalid:attachment:'my report.pdf'",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:attachment:'my report.pdf'",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:attachment:'my report.pdf'",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:attachment:'my'",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:attachment:'my report.pdf'",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C016": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C017": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C018": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C019": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C020": {
+        "js_cd": {
+          "reason": "accepts_invalid:attachment:''",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:attachment:None",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:attachment:''",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:attachment:None",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:attachment:''",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C021": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C022": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C023": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "filename",
+          "v": "D"
+        }
+      },
+      "C024": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C025": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C026": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C027": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C028": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C029": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C030": {
+        "js_cd": {
+          "reason": "accepts_invalid:attachment:None",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:attachment:'unclosed.txt'",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:attachment:'\"unclosed.txt'",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:attachment:None",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:attachment:'\"unclosed.txt'",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C031": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C032": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C033": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C034": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "filename",
+          "v": "D"
+        }
+      },
+      "C035": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C036": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C037": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid extended field value",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C038": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid extended field value",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C039": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid extended field value",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C040": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:unsupported charset in extended field",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C041": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid extended field value",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "filename",
+          "v": "D"
+        }
+      },
+      "C042": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid extended field value",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C043": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C044": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C045": {
+        "js_cd": {
+          "reason": "accepts_invalid:attachment:'first.txt'",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:attachment:'first.txt'",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:attachment:'second.txt'",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:attachment:'second.txt'",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:attachment:'second.txt'",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C046": {
+        "js_cd": {
+          "reason": "accepts_invalid:attachment:'first.txt'",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:attachment:'second.txt'",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:attachment:\"first.txtUTF-8''second.txt\"",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:attachment:'second.txt'",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:attachment:'second.txt'",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C047": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid extended field value",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C048": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C049": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid extended field value",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C050": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C051": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C052": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C053": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C054": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C055": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C056": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C057": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C058": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C059": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C060": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C061": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C062": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C063": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "filename",
+          "v": "D"
+        }
+      },
+      "C064": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C065": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "filename",
+          "v": "D"
+        }
+      },
+      "C066": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C067": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C068": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C069": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid parameter format",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C070": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C071": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C072": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid parameter format",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C073": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C074": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C075": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C076": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C077": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid encoded utf-8",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "filename",
+          "v": "D"
+        }
+      },
+      "C078": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid encoded utf-8",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "filename",
+          "v": "D"
+        }
+      },
+      "C079": {
+        "js_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "js_cdp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_multipart": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "filename",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "filename",
+          "v": "D"
+        }
+      },
+      "C080": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "lib_err:None",
+          "v": "E"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C081": {
+        "js_cd": {
+          "reason": "accepts_invalid:attachment filename=\"a.txt\":None",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:attachment filename=\"a.txt\":None",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:attachment filename=\"a.txt\":None",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:attachment filename=\"a.txt\":None",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:attachment filename=\"a.txt\":None",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C082": {
+        "js_cd": {
+          "reason": "accepts_invalid:attachment, inline:'a.txt'",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:attachment, inline:'a.txt'",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:attachment, inline:'a.txt'",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:attachment, inline:'a.txt'",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:attachment, inline:'a.txt'",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C083": {
+        "js_cd": {
+          "reason": "accepts_invalid::'a.txt'",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:filename=\"a.txt\":None",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid::'a.txt'",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid::None",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid::'a.txt'",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C084": {
+        "js_cd": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C085": {
+        "js_cd": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:attachment:'a.txt'",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C086": {
+        "js_cd": {
+          "reason": "accepts_invalid:attachment:'a'",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:attachment:'a'",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:attachment:'a'",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:attachment:'a'",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:attachment:'a'",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C087": {
+        "js_cd": {
+          "reason": "accepts_invalid:attachment:'a/b.txt'",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:attachment:'a/b.txt'",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:attachment:'a/b.txt'",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:attachment:'a'",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:attachment:'a/b.txt'",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C088": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "C089": {
+        "js_cd": {
+          "reason": "accepts_invalid::None",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid::None",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid::None",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid::None",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      },
+      "C090": {
+        "js_cd": {
+          "reason": "accepts_invalid:attachment:'a\"b.txt'",
+          "v": "D"
+        },
+        "js_cdh": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "accepts_invalid:attachment:'a\"b.txt'",
+          "v": "D"
+        },
+        "py_aiohttp": {
+          "reason": "both_reject",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "accepts_invalid:attachment:'a\"b.txt'",
+          "v": "D"
+        },
+        "py_werkzeug": {
+          "reason": "accepts_invalid:attachment:'a'",
+          "v": "D"
+        },
+        "rs_cd": {
+          "reason": "accepts_invalid:attachment:'a\"b.txt'",
+          "v": "D"
+        },
+        "rs_hcd": {
+          "reason": "both_reject",
+          "v": "A"
+        }
+      }
+    },
+    "n": 90,
+    "summary": {
+      "js_cd": {
+        "A": 58,
+        "D": 32,
+        "E": 0
+      },
+      "js_cdh": {
+        "A": 65,
+        "D": 12,
+        "E": 13
+      },
+      "js_cdp": {
+        "A": 53,
+        "D": 37,
+        "E": 0
+      },
+      "py_aiohttp": {
+        "A": 68,
+        "D": 21,
+        "E": 1
+      },
+      "py_multipart": {
+        "A": 63,
+        "D": 27,
+        "E": 0
+      },
+      "py_werkzeug": {
+        "A": 54,
+        "D": 36,
+        "E": 0
+      },
+      "rs_cd": {
+        "A": 58,
+        "D": 32,
+        "E": 0
+      },
+      "rs_hcd": {
+        "A": 81,
+        "D": 8,
+        "E": 1
+      }
+    }
+  },
+  "realworld": {
+    "by_cat": {
+      "realworld": {
+        "js_cd": 24,
+        "js_cdh": 19,
+        "js_cdp": 24,
+        "n": 24,
+        "py_aiohttp": 24,
+        "py_multipart": 24,
+        "py_werkzeug": 24,
+        "rs_cd": 24,
+        "rs_hcd": 19
+      }
+    },
+    "matrix": {
+      "W001": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W002": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W003": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W004": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W005": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W006": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W007": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W008": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W009": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W010": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W011": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W012": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W013": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W014": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W015": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W016": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W017": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W018": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W019": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "match",
+          "v": "A"
+        }
+      },
+      "W020": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid parameter format",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "lib_err:invalid Content-Disposition: expected a parameter name ",
+          "v": "E"
+        }
+      },
+      "W021": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid parameter format",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "lib_err:invalid Content-Disposition: expected a parameter name ",
+          "v": "E"
+        }
+      },
+      "W022": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid parameter format",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "lib_err:invalid Content-Disposition: expected a parameter name ",
+          "v": "E"
+        }
+      },
+      "W023": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid parameter format",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "lib_err:invalid Content-Disposition: expected a parameter name ",
+          "v": "E"
+        }
+      },
+      "W024": {
+        "js_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "js_cdh": {
+          "reason": "lib_err:invalid parameter format",
+          "v": "E"
+        },
+        "js_cdp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_aiohttp": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_multipart": {
+          "reason": "match",
+          "v": "A"
+        },
+        "py_werkzeug": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_cd": {
+          "reason": "match",
+          "v": "A"
+        },
+        "rs_hcd": {
+          "reason": "lib_err:invalid Content-Disposition: expected a parameter name ",
+          "v": "E"
+        }
+      }
+    },
+    "n": 24,
+    "summary": {
+      "js_cd": {
+        "A": 24,
+        "D": 0,
+        "E": 0
+      },
+      "js_cdh": {
+        "A": 19,
+        "D": 0,
+        "E": 5
+      },
+      "js_cdp": {
+        "A": 24,
+        "D": 0,
+        "E": 0
+      },
+      "py_aiohttp": {
+        "A": 24,
+        "D": 0,
+        "E": 0
+      },
+      "py_multipart": {
+        "A": 24,
+        "D": 0,
+        "E": 0
+      },
+      "py_werkzeug": {
+        "A": 24,
+        "D": 0,
+        "E": 0
+      },
+      "rs_cd": {
+        "A": 24,
+        "D": 0,
+        "E": 0
+      },
+      "rs_hcd": {
+        "A": 19,
+        "D": 0,
+        "E": 5
+      }
+    }
+  }
+}

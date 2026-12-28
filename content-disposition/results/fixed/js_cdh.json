@@ -1,0 +1,482 @@
+{
+  "C001": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": null
+  },
+  "C002": {
+    "ok": true,
+    "disp": "inline",
+    "filename": null
+  },
+  "C003": {
+    "ok": true,
+    "disp": "inline",
+    "filename": "a.txt"
+  },
+  "C004": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "a.txt"
+  },
+  "C005": {
+    "ok": true,
+    "disp": "form-data",
+    "filename": "a.txt"
+  },
+  "C006": {
+    "ok": true,
+    "disp": "custom-disp",
+    "filename": "a.txt"
+  },
+  "C007": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "argument string is required"
+  },
+  "C008": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid type format"
+  },
+  "C009": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid parameter format"
+  },
+  "C010": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid parameter format"
+  },
+  "C011": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "report.pdf"
+  },
+  "C012": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "report.pdf"
+  },
+  "C013": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "'report.pdf'"
+  },
+  "C014": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "my report 2026.pdf"
+  },
+  "C015": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid parameter format"
+  },
+  "C016": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": ""
+  },
+  "C017": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "a.txt"
+  },
+  "C018": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "a.txt"
+  },
+  "C019": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "a.txt"
+  },
+  "C020": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid parameter format"
+  },
+  "C021": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "a\"b.txt"
+  },
+  "C022": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "a\\b.txt"
+  },
+  "C023": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "ab.txt"
+  },
+  "C024": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "a;b.txt"
+  },
+  "C025": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "a=b.txt"
+  },
+  "C026": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "a,b.txt"
+  },
+  "C027": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "foo%20bar.txt"
+  },
+  "C028": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "foo+bar.txt"
+  },
+  "C029": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "=?UTF-8?Q?hello_world.txt?="
+  },
+  "C030": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid parameter format"
+  },
+  "C031": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "€ rates.pdf"
+  },
+  "C032": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "€ rates.pdf"
+  },
+  "C033": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "hello world.txt"
+  },
+  "C034": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "£ rates.pdf"
+  },
+  "C035": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "€.txt"
+  },
+  "C036": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "plain-file_1.txt"
+  },
+  "C037": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid extended field value"
+  },
+  "C038": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid extended field value"
+  },
+  "C039": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid extended field value"
+  },
+  "C040": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "unsupported charset in extended field"
+  },
+  "C041": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid extended field value"
+  },
+  "C042": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid extended field value"
+  },
+  "C043": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "preferred.txt"
+  },
+  "C044": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "preferred.txt"
+  },
+  "C045": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid duplicate parameter"
+  },
+  "C046": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid duplicate parameter"
+  },
+  "C047": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid extended field value"
+  },
+  "C048": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "real.txt"
+  },
+  "C049": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid extended field value"
+  },
+  "C050": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "a.txt"
+  },
+  "C051": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "HIGH.txt"
+  },
+  "C052": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "spaced.txt"
+  },
+  "C053": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": null
+  },
+  "C054": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": null
+  },
+  "C055": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": null
+  },
+  "C056": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": null
+  },
+  "C057": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": null
+  },
+  "C058": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": null
+  },
+  "C059": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "plain.txt"
+  },
+  "C060": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": null
+  },
+  "C061": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "../etc/passwd"
+  },
+  "C062": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "/etc/passwd"
+  },
+  "C063": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "....win.ini"
+  },
+  "C064": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "dir/sub/file.txt"
+  },
+  "C065": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "C:tempa.txt"
+  },
+  "C066": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "../secret.txt"
+  },
+  "C067": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "..\\secret.txt"
+  },
+  "C068": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "a\u0000.txt"
+  },
+  "C069": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid parameter format"
+  },
+  "C070": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": ".."
+  },
+  "C071": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "café.txt"
+  },
+  "C072": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid parameter format"
+  },
+  "C073": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "📄.pdf"
+  },
+  "C074": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "café.txt"
+  },
+  "C075": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "‮fdp.exe"
+  },
+  "C076": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "日本語.pdf"
+  },
+  "C077": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid encoded utf-8"
+  },
+  "C078": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid encoded utf-8"
+  },
+  "C079": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "café.txt"
+  },
+  "C080": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "tabbed.txt"
+  },
+  "C081": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid type format"
+  },
+  "C082": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid type format"
+  },
+  "C083": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid type format"
+  },
+  "C084": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid parameter format"
+  },
+  "C085": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid parameter format"
+  },
+  "C086": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid parameter format"
+  },
+  "C087": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid parameter format"
+  },
+  "C088": {
+    "ok": true,
+    "disp": "attachment",
+    "filename": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.txt"
+  },
+  "C089": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid type format"
+  },
+  "C090": {
+    "ok": false,
+    "disp": "",
+    "filename": null,
+    "error": "invalid parameter format"
+  }
+}

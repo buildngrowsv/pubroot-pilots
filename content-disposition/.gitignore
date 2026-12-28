@@ -1,0 +1,4 @@
+results/.rw*
+rs/target/
+js/node_modules/
+py/.venv/
