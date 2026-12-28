@@ -1,0 +1,506 @@
+[
+  {
+    "id": "S001",
+    "cat": "line_endings",
+    "desc": "standard LF single cue",
+    "size": 45
+  },
+  {
+    "id": "S002",
+    "cat": "line_endings",
+    "desc": "CRLF line endings (two cues)",
+    "size": 87
+  },
+  {
+    "id": "S003",
+    "cat": "line_endings",
+    "desc": "CR-only line endings",
+    "size": 78
+  },
+  {
+    "id": "S004",
+    "cat": "line_endings",
+    "desc": "missing trailing newline",
+    "size": 42
+  },
+  {
+    "id": "S005",
+    "cat": "line_endings",
+    "desc": "leading blank lines before cue 1",
+    "size": 48
+  },
+  {
+    "id": "S006",
+    "cat": "line_endings",
+    "desc": "three blank lines between cues",
+    "size": 75
+  },
+  {
+    "id": "S007",
+    "cat": "line_endings",
+    "desc": "empty file",
+    "size": 0
+  },
+  {
+    "id": "S008",
+    "cat": "line_endings",
+    "desc": "whitespace-only file",
+    "size": 7
+  },
+  {
+    "id": "S009",
+    "cat": "line_endings",
+    "desc": "UTF-8 BOM before cue 1",
+    "size": 43
+  },
+  {
+    "id": "S010",
+    "cat": "numbering",
+    "desc": "sequence starting at 0",
+    "size": 43
+  },
+  {
+    "id": "S011",
+    "cat": "numbering",
+    "desc": "sequence starting at 5",
+    "size": 47
+  },
+  {
+    "id": "S012",
+    "cat": "numbering",
+    "desc": "non-sequential indices (1, 3, 2)",
+    "size": 104
+  },
+  {
+    "id": "S013",
+    "cat": "numbering",
+    "desc": "duplicate sequence numbers (1, 1)",
+    "size": 69
+  },
+  {
+    "id": "S014",
+    "cat": "numbering",
+    "desc": "missing sequence number before timestamp",
+    "size": 39
+  },
+  {
+    "id": "S015",
+    "cat": "numbering",
+    "desc": "negative sequence number -1",
+    "size": 43
+  },
+  {
+    "id": "S016",
+    "cat": "numbering",
+    "desc": "leading zeros in index 001",
+    "size": 47
+  },
+  {
+    "id": "S017",
+    "cat": "numbering",
+    "desc": "trailing spaces after index",
+    "size": 48
+  },
+  {
+    "id": "S018",
+    "cat": "numbering",
+    "desc": "large sequence number 999999",
+    "size": 47
+  },
+  {
+    "id": "S019",
+    "cat": "timestamps",
+    "desc": "dot millisecond separator",
+    "size": 39
+  },
+  {
+    "id": "S020",
+    "cat": "timestamps",
+    "desc": "mixed comma start and dot end",
+    "size": 38
+  },
+  {
+    "id": "S021",
+    "cat": "timestamps",
+    "desc": "1-digit milliseconds (,5)",
+    "size": 41
+  },
+  {
+    "id": "S022",
+    "cat": "timestamps",
+    "desc": "2-digit milliseconds (,50)",
+    "size": 43
+  },
+  {
+    "id": "S023",
+    "cat": "timestamps",
+    "desc": "1-digit hour (0:00:01,000)",
+    "size": 45
+  },
+  {
+    "id": "S024",
+    "cat": "timestamps",
+    "desc": "3-digit hour (100:00:01,000)",
+    "size": 51
+  },
+  {
+    "id": "S025",
+    "cat": "timestamps",
+    "desc": "extra spaces around arrow",
+    "size": 49
+  },
+  {
+    "id": "S026",
+    "cat": "timestamps",
+    "desc": "no spaces around arrow",
+    "size": 40
+  },
+  {
+    "id": "S027",
+    "cat": "timestamps",
+    "desc": "tab around arrow",
+    "size": 45
+  },
+  {
+    "id": "S028",
+    "cat": "timestamps",
+    "desc": "trailing spaces after end timestamp",
+    "size": 47
+  },
+  {
+    "id": "S029",
+    "cat": "timing",
+    "desc": "zero duration (start == end)",
+    "size": 41
+  },
+  {
+    "id": "S030",
+    "cat": "timing",
+    "desc": "reversed timestamp (start > end)",
+    "size": 41
+  },
+  {
+    "id": "S031",
+    "cat": "timing",
+    "desc": "overlapping cues",
+    "size": 78
+  },
+  {
+    "id": "S032",
+    "cat": "timing",
+    "desc": "out-of-order cues (cue 2 earlier than cue 1)",
+    "size": 79
+  },
+  {
+    "id": "S033",
+    "cat": "timing",
+    "desc": "minute >= 60 (00:65:00,000)",
+    "size": 39
+  },
+  {
+    "id": "S034",
+    "cat": "timing",
+    "desc": "second >= 60 (00:00:75,000)",
+    "size": 39
+  },
+  {
+    "id": "S035",
+    "cat": "timing",
+    "desc": "negative start timestamp",
+    "size": 42
+  },
+  {
+    "id": "S036",
+    "cat": "timing",
+    "desc": "4-digit milliseconds (,1234)",
+    "size": 48
+  },
+  {
+    "id": "S037",
+    "cat": "timing",
+    "desc": "missing milliseconds (00:00:01 --> 00:00:04)",
+    "size": 30
+  },
+  {
+    "id": "S038",
+    "cat": "positioning",
+    "desc": "SubRip X1/X2/Y1/Y2 coordinates",
+    "size": 72
+  },
+  {
+    "id": "S039",
+    "cat": "positioning",
+    "desc": "lowercase x1/x2/y1/y2 coordinates",
+    "size": 67
+  },
+  {
+    "id": "S040",
+    "cat": "positioning",
+    "desc": "trailing comment text after end timestamp",
+    "size": 56
+  },
+  {
+    "id": "S041",
+    "cat": "positioning",
+    "desc": "WebVTT-style align:middle after timestamp",
+    "size": 53
+  },
+  {
+    "id": "S042",
+    "cat": "positioning",
+    "desc": "WebVTT-style position:50% line:90%",
+    "size": 62
+  },
+  {
+    "id": "S043",
+    "cat": "positioning",
+    "desc": "single-dash arrow (->)",
+    "size": 43
+  },
+  {
+    "id": "S044",
+    "cat": "positioning",
+    "desc": "triple-dash arrow (--->)",
+    "size": 44
+  },
+  {
+    "id": "S045",
+    "cat": "positioning",
+    "desc": "zero start time 00:00:00,000",
+    "size": 40
+  },
+  {
+    "id": "S046",
+    "cat": "text",
+    "desc": "two-line cue text",
+    "size": 50
+  },
+  {
+    "id": "S047",
+    "cat": "text",
+    "desc": "three-line cue text",
+    "size": 41
+  },
+  {
+    "id": "S048",
+    "cat": "text",
+    "desc": "empty cue text before second cue",
+    "size": 72
+  },
+  {
+    "id": "S049",
+    "cat": "text",
+    "desc": "whitespace-only cue text line",
+    "size": 76
+  },
+  {
+    "id": "S050",
+    "cat": "text",
+    "desc": "cue text is a bare integer (42)",
+    "size": 73
+  },
+  {
+    "id": "S051",
+    "cat": "text",
+    "desc": "cue text contains arrow -->",
+    "size": 40
+  },
+  {
+    "id": "S052",
+    "cat": "text",
+    "desc": "cue text contains fake timestamp line",
+    "size": 66
+  },
+  {
+    "id": "S053",
+    "cat": "text",
+    "desc": "leading and trailing spaces in cue text",
+    "size": 48
+  },
+  {
+    "id": "S054",
+    "cat": "text",
+    "desc": "spaces on separator line between cues",
+    "size": 81
+  },
+  {
+    "id": "S055",
+    "cat": "text",
+    "desc": "missing blank line between two cues",
+    "size": 77
+  },
+  {
+    "id": "S056",
+    "cat": "markup",
+    "desc": "italic tag <i>...</i>",
+    "size": 46
+  },
+  {
+    "id": "S057",
+    "cat": "markup",
+    "desc": "bold tag <b>...</b>",
+    "size": 44
+  },
+  {
+    "id": "S058",
+    "cat": "markup",
+    "desc": "underline tag <u>...</u>",
+    "size": 45
+  },
+  {
+    "id": "S059",
+    "cat": "markup",
+    "desc": "font color tag",
+    "size": 65
+  },
+  {
+    "id": "S060",
+    "cat": "markup",
+    "desc": "nested bold and italic tags",
+    "size": 51
+  },
+  {
+    "id": "S061",
+    "cat": "markup",
+    "desc": "unclosed italic tag",
+    "size": 44
+  },
+  {
+    "id": "S062",
+    "cat": "markup",
+    "desc": "ASS alignment override {\\an8}",
+    "size": 47
+  },
+  {
+    "id": "S063",
+    "cat": "markup",
+    "desc": "ASS bold override {\\b1}...{\\b0}",
+    "size": 51
+  },
+  {
+    "id": "S064",
+    "cat": "markup",
+    "desc": "angle brackets math a < b > c",
+    "size": 42
+  },
+  {
+    "id": "S065",
+    "cat": "markup",
+    "desc": "HTML entities &amp; &lt; &gt;",
+    "size": 58
+  },
+  {
+    "id": "S066",
+    "cat": "unicode",
+    "desc": "UTF-8 accented Latin caf\u00e9",
+    "size": 45
+  },
+  {
+    "id": "S067",
+    "cat": "unicode",
+    "desc": "UTF-8 CJK Japanese",
+    "size": 48
+  },
+  {
+    "id": "S068",
+    "cat": "unicode",
+    "desc": "UTF-8 Arabic RTL",
+    "size": 58
+  },
+  {
+    "id": "S069",
+    "cat": "unicode",
+    "desc": "UTF-8 4-byte emoji",
+    "size": 44
+  },
+  {
+    "id": "S070",
+    "cat": "unicode",
+    "desc": "zero-width space U+200B in text",
+    "size": 46
+  },
+  {
+    "id": "S071",
+    "cat": "unicode",
+    "desc": "NBSP U+00A0 in text",
+    "size": 45
+  },
+  {
+    "id": "S072",
+    "cat": "unicode",
+    "desc": "raw Latin-1 byte 0xe9 in text",
+    "size": 37
+  },
+  {
+    "id": "S073",
+    "cat": "unicode",
+    "desc": "invalid UTF-8 byte 0xff in text",
+    "size": 37
+  },
+  {
+    "id": "S074",
+    "cat": "unicode",
+    "desc": "embedded NUL byte 0x00 in text",
+    "size": 36
+  },
+  {
+    "id": "S075",
+    "cat": "malformed",
+    "desc": "garbage text before cue 1",
+    "size": 54
+  },
+  {
+    "id": "S076",
+    "cat": "malformed",
+    "desc": "malformed cue between two valid cues",
+    "size": 100
+  },
+  {
+    "id": "S077",
+    "cat": "malformed",
+    "desc": "missing end timestamp",
+    "size": 26
+  },
+  {
+    "id": "S078",
+    "cat": "malformed",
+    "desc": "missing arrow between timestamps",
+    "size": 37
+  },
+  {
+    "id": "S079",
+    "cat": "malformed",
+    "desc": "dangling index only at EOF",
+    "size": 40
+  },
+  {
+    "id": "S080",
+    "cat": "malformed",
+    "desc": "dangling timestamp only at EOF",
+    "size": 70
+  },
+  {
+    "id": "S081",
+    "cat": "malformed",
+    "desc": "long cue text (1500 chars)",
+    "size": 1532
+  },
+  {
+    "id": "S082",
+    "cat": "malformed",
+    "desc": "WEBVTT header before SRT cues",
+    "size": 50
+  },
+  {
+    "id": "S083",
+    "cat": "malformed",
+    "desc": "non-numeric sequence index (abc)",
+    "size": 44
+  },
+  {
+    "id": "S084",
+    "cat": "malformed",
+    "desc": "only random prose (not SRT)",
+    "size": 60
+  }
+]

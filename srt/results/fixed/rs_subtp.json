@@ -1,0 +1,735 @@
+{
+  "S001": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 4500,
+        "text": "Hello world"
+      }
+    ]
+  },
+  "S002": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "First"
+      },
+      {
+        "start": 3000,
+        "end": 4000,
+        "text": "Second"
+      }
+    ]
+  },
+  "S003": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "First"
+      },
+      {
+        "start": 3000,
+        "end": 4000,
+        "text": "Second"
+      }
+    ]
+  },
+  "S004": {
+    "ok": false,
+    "error": "ParseError { location: \"3:11\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", [_]\" }",
+    "cues": []
+  },
+  "S005": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "After blanks"
+      }
+    ]
+  },
+  "S006": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "One"
+      },
+      {
+        "start": 3000,
+        "end": 4000,
+        "text": "Two"
+      }
+    ]
+  },
+  "S007": {
+    "ok": true,
+    "cues": []
+  },
+  "S008": {
+    "ok": true,
+    "cues": []
+  },
+  "S009": {
+    "ok": false,
+    "error": "ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", EOF, [' ' | '\\\\t'], ['0'..='9']\" }",
+    "cues": []
+  },
+  "S010": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "Zero index"
+      }
+    ]
+  },
+  "S011": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "Starts at five"
+      }
+    ]
+  },
+  "S012": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "A"
+      },
+      {
+        "start": 3000,
+        "end": 4000,
+        "text": "B"
+      },
+      {
+        "start": 5000,
+        "end": 6000,
+        "text": "C"
+      }
+    ]
+  },
+  "S013": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "A"
+      },
+      {
+        "start": 3000,
+        "end": 4000,
+        "text": "B"
+      }
+    ]
+  },
+  "S014": {
+    "ok": false,
+    "error": "ParseError { location: \"1:3\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", [' ' | '\\\\t'], ['0'..='9']\" }",
+    "cues": []
+  },
+  "S015": {
+    "ok": false,
+    "error": "ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", EOF, [' ' | '\\\\t'], ['0'..='9']\" }",
+    "cues": []
+  },
+  "S016": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "Padded index"
+      }
+    ]
+  },
+  "S017": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "Spaced index"
+      }
+    ]
+  },
+  "S018": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "Big index"
+      }
+    ]
+  },
+  "S019": {
+    "ok": false,
+    "error": "ParseError { location: \"2:9\", expected: \"\\\",\\\"\" }",
+    "cues": []
+  },
+  "S020": {
+    "ok": false,
+    "error": "ParseError { location: \"2:26\", expected: \"\\\",\\\"\" }",
+    "cues": []
+  },
+  "S021": {
+    "ok": false,
+    "error": "ParseError { location: \"2:11\", expected: \"['0'..='9']\" }",
+    "cues": []
+  },
+  "S022": {
+    "ok": false,
+    "error": "ParseError { location: \"2:12\", expected: \"['0'..='9']\" }",
+    "cues": []
+  },
+  "S023": {
+    "ok": false,
+    "error": "ParseError { location: \"2:2\", expected: \"['0'..='9']\" }",
+    "cues": []
+  },
+  "S024": {
+    "ok": false,
+    "error": "ParseError { location: \"2:3\", expected: \"\\\":\\\"\" }",
+    "cues": []
+  },
+  "S025": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 4000,
+        "text": "Extra spaces"
+      }
+    ]
+  },
+  "S026": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 4000,
+        "text": "No spaces"
+      }
+    ]
+  },
+  "S027": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 4000,
+        "text": "Tabbed arrow"
+      }
+    ]
+  },
+  "S028": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 4000,
+        "text": "Trailing ws"
+      }
+    ]
+  },
+  "S029": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 2000,
+        "end": 2000,
+        "text": "Zero dur"
+      }
+    ]
+  },
+  "S030": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 5000,
+        "end": 2000,
+        "text": "Reversed"
+      }
+    ]
+  },
+  "S031": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 5000,
+        "text": "First"
+      },
+      {
+        "start": 3000,
+        "end": 7000,
+        "text": "Second"
+      }
+    ]
+  },
+  "S032": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 10000,
+        "end": 12000,
+        "text": "Later"
+      },
+      {
+        "start": 2000,
+        "end": 4000,
+        "text": "Earlier"
+      }
+    ]
+  },
+  "S033": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 3900000,
+        "end": 3905000,
+        "text": "Min 65"
+      }
+    ]
+  },
+  "S034": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 75000,
+        "end": 80000,
+        "text": "Sec 75"
+      }
+    ]
+  },
+  "S035": {
+    "ok": false,
+    "error": "ParseError { location: \"2:1\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", [' ' | '\\\\t'], ['0'..='9']\" }",
+    "cues": []
+  },
+  "S036": {
+    "ok": false,
+    "error": "ParseError { location: \"2:13\", expected: \"one of \\\"-->\\\", \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", [' ' | '\\\\t']\" }",
+    "cues": []
+  },
+  "S037": {
+    "ok": false,
+    "error": "ParseError { location: \"2:9\", expected: \"\\\",\\\"\" }",
+    "cues": []
+  },
+  "S038": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 4000,
+        "text": "Positioned"
+      }
+    ]
+  },
+  "S039": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 4000,
+        "text": "x1:10 x2:200 y1:10 y2:50\nLower pos"
+      }
+    ]
+  },
+  "S040": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 4000,
+        "text": "speaker:Alice\nCommented"
+      }
+    ]
+  },
+  "S041": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 4000,
+        "text": "align:middle\nAligned"
+      }
+    ]
+  },
+  "S042": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 4000,
+        "text": "position:50% line:90%\nVTT pos"
+      }
+    ]
+  },
+  "S043": {
+    "ok": false,
+    "error": "ParseError { location: \"2:14\", expected: \"one of \\\"-->\\\", \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", [' ' | '\\\\t']\" }",
+    "cues": []
+  },
+  "S044": {
+    "ok": false,
+    "error": "ParseError { location: \"2:14\", expected: \"one of \\\"-->\\\", \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", [' ' | '\\\\t']\" }",
+    "cues": []
+  },
+  "S045": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 0,
+        "end": 1000,
+        "text": "At zero"
+      }
+    ]
+  },
+  "S046": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 4000,
+        "text": "Line one\nLine two"
+      }
+    ]
+  },
+  "S047": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 4000,
+        "text": "L1\nL2\nL3"
+      }
+    ]
+  },
+  "S048": {
+    "ok": false,
+    "error": "ParseError { location: \"2:18\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", [' ' | '\\\\t']\" }",
+    "cues": []
+  },
+  "S049": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "2\n00:00:03,000 --> 00:00:04,000\nSecond"
+      }
+    ]
+  },
+  "S050": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "42"
+      },
+      {
+        "start": 3000,
+        "end": 4000,
+        "text": "Next"
+      }
+    ]
+  },
+  "S051": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "A --> B"
+      }
+    ]
+  },
+  "S052": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "See 00:00:05,000 --> 00:00:06,000"
+      }
+    ]
+  },
+  "S053": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "padded text"
+      }
+    ]
+  },
+  "S054": {
+    "ok": false,
+    "error": "ParseError { location: \"5:1\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", EOF, [' ' | '\\\\t']\" }",
+    "cues": []
+  },
+  "S055": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "First\n2\n00:00:03,000 --> 00:00:04,000\nSecond"
+      }
+    ]
+  },
+  "S056": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "<i>Italic</i>"
+      }
+    ]
+  },
+  "S057": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "<b>Bold</b>"
+      }
+    ]
+  },
+  "S058": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "<u>Under</u>"
+      }
+    ]
+  },
+  "S059": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "<font color=\"#ff0000\">Red</font>"
+      }
+    ]
+  },
+  "S060": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "<b><i>Both</i></b>"
+      }
+    ]
+  },
+  "S061": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "<i>Unclosed"
+      }
+    ]
+  },
+  "S062": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "{\\an8}Top text"
+      }
+    ]
+  },
+  "S063": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "{\\b1}ASS Bold{\\b0}"
+      }
+    ]
+  },
+  "S064": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "a < b > c"
+      }
+    ]
+  },
+  "S065": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "Tom &amp; Jerry &lt;3&gt;"
+      }
+    ]
+  },
+  "S066": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "café naïve"
+      }
+    ]
+  },
+  "S067": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "日本語字幕"
+      }
+    ]
+  },
+  "S068": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "مرحبا بالعالم"
+      }
+    ]
+  },
+  "S069": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "Action 🎬"
+      }
+    ]
+  },
+  "S070": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "hello​world"
+      }
+    ]
+  },
+  "S071": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "hello world"
+      }
+    ]
+  },
+  "S072": {
+    "ok": false,
+    "error": "stream did not contain valid UTF-8",
+    "cues": []
+  },
+  "S073": {
+    "ok": false,
+    "error": "stream did not contain valid UTF-8",
+    "cues": []
+  },
+  "S074": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 2000,
+        "text": "a\u0000b"
+      }
+    ]
+  },
+  "S075": {
+    "ok": false,
+    "error": "ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", EOF, [' ' | '\\\\t'], ['0'..='9']\" }",
+    "cues": []
+  },
+  "S076": {
+    "ok": false,
+    "error": "ParseError { location: \"6:1\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", [' ' | '\\\\t'], ['0'..='9']\" }",
+    "cues": []
+  },
+  "S077": {
+    "ok": false,
+    "error": "ParseError { location: \"3:1\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", [' ' | '\\\\t'], ['0'..='9']\" }",
+    "cues": []
+  },
+  "S078": {
+    "ok": false,
+    "error": "ParseError { location: \"2:14\", expected: \"one of \\\"-->\\\", \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", [' ' | '\\\\t']\" }",
+    "cues": []
+  },
+  "S079": {
+    "ok": false,
+    "error": "ParseError { location: \"6:1\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", [' ' | '\\\\t'], ['0'..='9']\" }",
+    "cues": []
+  },
+  "S080": {
+    "ok": false,
+    "error": "ParseError { location: \"7:1\", expected: \"one of \\\"X1:\\\", \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", [' ' | '\\\\t'], [_]\" }",
+    "cues": []
+  },
+  "S081": {
+    "ok": true,
+    "cues": [
+      {
+        "start": 1000,
+        "end": 5000,
+        "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word"
+      }
+    ]
+  },
+  "S082": {
+    "ok": false,
+    "error": "ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", EOF, [' ' | '\\\\t'], ['0'..='9']\" }",
+    "cues": []
+  },
+  "S083": {
+    "ok": false,
+    "error": "ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", EOF, [' ' | '\\\\t'], ['0'..='9']\" }",
+    "cues": []
+  },
+  "S084": {
+    "ok": false,
+    "error": "ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\", \\\"\\\\r\\\", \\\"\\\\r\\\\n\\\", EOF, [' ' | '\\\\t'], ['0'..='9']\" }",
+    "cues": []
+  }
+}

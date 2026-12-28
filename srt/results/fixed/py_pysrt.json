@@ -1,0 +1,866 @@
+{
+  "S001": {
+    "cues": [
+      {
+        "end": 4500,
+        "start": 1000,
+        "text": "Hello world"
+      }
+    ],
+    "ok": true
+  },
+  "S002": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "First"
+      },
+      {
+        "end": 4000,
+        "start": 3000,
+        "text": "Second"
+      }
+    ],
+    "ok": true
+  },
+  "S003": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "First"
+      },
+      {
+        "end": 4000,
+        "start": 3000,
+        "text": "Second"
+      }
+    ],
+    "ok": true
+  },
+  "S004": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "No newline"
+      }
+    ],
+    "ok": true
+  },
+  "S005": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "After blanks"
+      }
+    ],
+    "ok": true
+  },
+  "S006": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "One"
+      },
+      {
+        "end": 4000,
+        "start": 3000,
+        "text": "Two"
+      }
+    ],
+    "ok": true
+  },
+  "S007": {
+    "cues": [],
+    "ok": true
+  },
+  "S008": {
+    "cues": [],
+    "ok": true
+  },
+  "S009": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "BOM cue"
+      }
+    ],
+    "ok": true
+  },
+  "S010": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Zero index"
+      }
+    ],
+    "ok": true
+  },
+  "S011": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Starts at five"
+      }
+    ],
+    "ok": true
+  },
+  "S012": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "A"
+      },
+      {
+        "end": 4000,
+        "start": 3000,
+        "text": "B"
+      },
+      {
+        "end": 6000,
+        "start": 5000,
+        "text": "C"
+      }
+    ],
+    "ok": true
+  },
+  "S013": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "A"
+      },
+      {
+        "end": 4000,
+        "start": 3000,
+        "text": "B"
+      }
+    ],
+    "ok": true
+  },
+  "S014": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "No index"
+      }
+    ],
+    "ok": true
+  },
+  "S015": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Neg index"
+      }
+    ],
+    "ok": true
+  },
+  "S016": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Padded index"
+      }
+    ],
+    "ok": true
+  },
+  "S017": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Spaced index"
+      }
+    ],
+    "ok": true
+  },
+  "S018": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Big index"
+      }
+    ],
+    "ok": true
+  },
+  "S019": {
+    "cues": [
+      {
+        "end": 4500,
+        "start": 1000,
+        "text": "Dot ms"
+      }
+    ],
+    "ok": true
+  },
+  "S020": {
+    "cues": [
+      {
+        "end": 4750,
+        "start": 1250,
+        "text": "Mixed"
+      }
+    ],
+    "ok": true
+  },
+  "S021": {
+    "cues": [
+      {
+        "end": 4005,
+        "start": 1005,
+        "text": "One digit ms"
+      }
+    ],
+    "ok": true
+  },
+  "S022": {
+    "cues": [
+      {
+        "end": 4050,
+        "start": 1050,
+        "text": "Two digit ms"
+      }
+    ],
+    "ok": true
+  },
+  "S023": {
+    "cues": [
+      {
+        "end": 4000,
+        "start": 1000,
+        "text": "One digit hour"
+      }
+    ],
+    "ok": true
+  },
+  "S024": {
+    "cues": [
+      {
+        "end": 360004000,
+        "start": 360001000,
+        "text": "Three digit hour"
+      }
+    ],
+    "ok": true
+  },
+  "S025": {
+    "cues": [
+      {
+        "end": 4000,
+        "start": 1000,
+        "text": "Extra spaces"
+      }
+    ],
+    "ok": true
+  },
+  "S026": {
+    "cues": [
+      {
+        "end": 4000,
+        "start": 1000,
+        "text": "No spaces"
+      }
+    ],
+    "ok": true
+  },
+  "S027": {
+    "cues": [
+      {
+        "end": 4000,
+        "start": 1000,
+        "text": "Tabbed arrow"
+      }
+    ],
+    "ok": true
+  },
+  "S028": {
+    "cues": [
+      {
+        "end": 4000,
+        "start": 1000,
+        "text": "Trailing ws"
+      }
+    ],
+    "ok": true
+  },
+  "S029": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 2000,
+        "text": "Zero dur"
+      }
+    ],
+    "ok": true
+  },
+  "S030": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 5000,
+        "text": "Reversed"
+      }
+    ],
+    "ok": true
+  },
+  "S031": {
+    "cues": [
+      {
+        "end": 5000,
+        "start": 1000,
+        "text": "First"
+      },
+      {
+        "end": 7000,
+        "start": 3000,
+        "text": "Second"
+      }
+    ],
+    "ok": true
+  },
+  "S032": {
+    "cues": [
+      {
+        "end": 12000,
+        "start": 10000,
+        "text": "Later"
+      },
+      {
+        "end": 4000,
+        "start": 2000,
+        "text": "Earlier"
+      }
+    ],
+    "ok": true
+  },
+  "S033": {
+    "cues": [
+      {
+        "end": 3905000,
+        "start": 3900000,
+        "text": "Min 65"
+      }
+    ],
+    "ok": true
+  },
+  "S034": {
+    "cues": [
+      {
+        "end": 80000,
+        "start": 75000,
+        "text": "Sec 75"
+      }
+    ],
+    "ok": true
+  },
+  "S035": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Neg time"
+      }
+    ],
+    "ok": true
+  },
+  "S036": {
+    "cues": [
+      {
+        "end": 9678,
+        "start": 2234,
+        "text": "Four digit ms"
+      }
+    ],
+    "ok": true
+  },
+  "S037": {
+    "cues": [],
+    "ok": true
+  },
+  "S038": {
+    "cues": [
+      {
+        "end": 4000,
+        "start": 1000,
+        "text": "Positioned"
+      }
+    ],
+    "ok": true
+  },
+  "S039": {
+    "cues": [
+      {
+        "end": 4000,
+        "start": 1000,
+        "text": "Lower pos"
+      }
+    ],
+    "ok": true
+  },
+  "S040": {
+    "cues": [
+      {
+        "end": 4000,
+        "start": 1000,
+        "text": "Commented"
+      }
+    ],
+    "ok": true
+  },
+  "S041": {
+    "cues": [
+      {
+        "end": 4000,
+        "start": 1000,
+        "text": "Aligned"
+      }
+    ],
+    "ok": true
+  },
+  "S042": {
+    "cues": [
+      {
+        "end": 4000,
+        "start": 1000,
+        "text": "VTT pos"
+      }
+    ],
+    "ok": true
+  },
+  "S043": {
+    "cues": [],
+    "ok": true
+  },
+  "S044": {
+    "cues": [
+      {
+        "end": 4000,
+        "start": 1000,
+        "text": "Long arrow"
+      }
+    ],
+    "ok": true
+  },
+  "S045": {
+    "cues": [
+      {
+        "end": 1000,
+        "start": 0,
+        "text": "At zero"
+      }
+    ],
+    "ok": true
+  },
+  "S046": {
+    "cues": [
+      {
+        "end": 4000,
+        "start": 1000,
+        "text": "Line one\nLine two"
+      }
+    ],
+    "ok": true
+  },
+  "S047": {
+    "cues": [
+      {
+        "end": 4000,
+        "start": 1000,
+        "text": "L1\nL2\nL3"
+      }
+    ],
+    "ok": true
+  },
+  "S048": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": ""
+      },
+      {
+        "end": 4000,
+        "start": 3000,
+        "text": "Second"
+      }
+    ],
+    "ok": true
+  },
+  "S049": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": ""
+      },
+      {
+        "end": 4000,
+        "start": 3000,
+        "text": "Second"
+      }
+    ],
+    "ok": true
+  },
+  "S050": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "42"
+      },
+      {
+        "end": 4000,
+        "start": 3000,
+        "text": "Next"
+      }
+    ],
+    "ok": true
+  },
+  "S051": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "A --> B"
+      }
+    ],
+    "ok": true
+  },
+  "S052": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "See 00:00:05,000 --> 00:00:06,000"
+      }
+    ],
+    "ok": true
+  },
+  "S053": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "  padded text"
+      }
+    ],
+    "ok": true
+  },
+  "S054": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "First"
+      },
+      {
+        "end": 4000,
+        "start": 3000,
+        "text": "Second"
+      }
+    ],
+    "ok": true
+  },
+  "S055": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "First\n2\n00:00:03,000 --> 00:00:04,000\nSecond"
+      }
+    ],
+    "ok": true
+  },
+  "S056": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "<i>Italic</i>"
+      }
+    ],
+    "ok": true
+  },
+  "S057": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "<b>Bold</b>"
+      }
+    ],
+    "ok": true
+  },
+  "S058": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "<u>Under</u>"
+      }
+    ],
+    "ok": true
+  },
+  "S059": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "<font color=\"#ff0000\">Red</font>"
+      }
+    ],
+    "ok": true
+  },
+  "S060": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "<b><i>Both</i></b>"
+      }
+    ],
+    "ok": true
+  },
+  "S061": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "<i>Unclosed"
+      }
+    ],
+    "ok": true
+  },
+  "S062": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "{\\an8}Top text"
+      }
+    ],
+    "ok": true
+  },
+  "S063": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "{\\b1}ASS Bold{\\b0}"
+      }
+    ],
+    "ok": true
+  },
+  "S064": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "a < b > c"
+      }
+    ],
+    "ok": true
+  },
+  "S065": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Tom &amp; Jerry &lt;3&gt;"
+      }
+    ],
+    "ok": true
+  },
+  "S066": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "caf\u00e9 na\u00efve"
+      }
+    ],
+    "ok": true
+  },
+  "S067": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "\u65e5\u672c\u8a9e\u5b57\u5e55"
+      }
+    ],
+    "ok": true
+  },
+  "S068": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "\u0645\u0631\u062d\u0628\u0627 \u0628\u0627\u0644\u0639\u0627\u0644\u0645"
+      }
+    ],
+    "ok": true
+  },
+  "S069": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Action \ud83c\udfac"
+      }
+    ],
+    "ok": true
+  },
+  "S070": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "hello\u200bworld"
+      }
+    ],
+    "ok": true
+  },
+  "S071": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "hello\u00a0world"
+      }
+    ],
+    "ok": true
+  },
+  "S072": {
+    "cues": [],
+    "error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe9 in position 35: invalid continuation byte",
+    "ok": false
+  },
+  "S073": {
+    "cues": [],
+    "error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 35: invalid start byte",
+    "ok": false
+  },
+  "S074": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "a\u0000b"
+      }
+    ],
+    "ok": true
+  },
+  "S075": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Valid"
+      }
+    ],
+    "ok": true
+  },
+  "S076": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Good1"
+      },
+      {
+        "end": 6000,
+        "start": 5000,
+        "text": "Good2"
+      }
+    ],
+    "ok": true
+  },
+  "S077": {
+    "cues": [
+      {
+        "end": 0,
+        "start": 1000,
+        "text": "No end"
+      }
+    ],
+    "ok": true
+  },
+  "S078": {
+    "cues": [],
+    "ok": true
+  },
+  "S079": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Good"
+      }
+    ],
+    "ok": true
+  },
+  "S080": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Good"
+      },
+      {
+        "end": 4000,
+        "start": 3000,
+        "text": ""
+      }
+    ],
+    "ok": true
+  },
+  "S081": {
+    "cues": [
+      {
+        "end": 5000,
+        "start": 1000,
+        "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word"
+      }
+    ],
+    "ok": true
+  },
+  "S082": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "After VTT"
+      }
+    ],
+    "ok": true
+  },
+  "S083": {
+    "cues": [
+      {
+        "end": 2000,
+        "start": 1000,
+        "text": "Alpha idx"
+      }
+    ],
+    "ok": true
+  },
+  "S084": {
+    "cues": [],
+    "ok": true
+  }
+}

@@ -1,0 +1,4804 @@
+{
+  "fixed": {
+    "by_cat": {
+      "line_endings": {
+        "go_astisub": 7,
+        "js_srtp2": 9,
+        "js_subsrt": 7,
+        "n": 9,
+        "py_pysrt": 9,
+        "py_pysubs2": 9,
+        "py_srt": 9,
+        "rs_srtlib": 8,
+        "rs_subtp": 7
+      },
+      "malformed": {
+        "go_astisub": 7,
+        "js_srtp2": 6,
+        "js_subsrt": 4,
+        "n": 10,
+        "py_pysrt": 6,
+        "py_pysubs2": 6,
+        "py_srt": 4,
+        "rs_srtlib": 4,
+        "rs_subtp": 4
+      },
+      "markup": {
+        "go_astisub": 1,
+        "js_srtp2": 10,
+        "js_subsrt": 10,
+        "n": 10,
+        "py_pysrt": 10,
+        "py_pysubs2": 1,
+        "py_srt": 10,
+        "rs_srtlib": 10,
+        "rs_subtp": 10
+      },
+      "numbering": {
+        "go_astisub": 9,
+        "js_srtp2": 8,
+        "js_subsrt": 4,
+        "n": 9,
+        "py_pysrt": 9,
+        "py_pysubs2": 9,
+        "py_srt": 9,
+        "rs_srtlib": 6,
+        "rs_subtp": 7
+      },
+      "positioning": {
+        "go_astisub": 8,
+        "js_srtp2": 3,
+        "js_subsrt": 3,
+        "n": 8,
+        "py_pysrt": 7,
+        "py_pysubs2": 6,
+        "py_srt": 8,
+        "rs_srtlib": 8,
+        "rs_subtp": 4
+      },
+      "text": {
+        "go_astisub": 2,
+        "js_srtp2": 6,
+        "js_subsrt": 5,
+        "n": 10,
+        "py_pysrt": 5,
+        "py_pysubs2": 4,
+        "py_srt": 9,
+        "rs_srtlib": 7,
+        "rs_subtp": 5
+      },
+      "timestamps": {
+        "go_astisub": 8,
+        "js_srtp2": 6,
+        "js_subsrt": 8,
+        "n": 10,
+        "py_pysrt": 10,
+        "py_pysubs2": 7,
+        "py_srt": 9,
+        "rs_srtlib": 7,
+        "rs_subtp": 4
+      },
+      "timing": {
+        "go_astisub": 6,
+        "js_srtp2": 6,
+        "js_subsrt": 4,
+        "n": 9,
+        "py_pysrt": 8,
+        "py_pysubs2": 7,
+        "py_srt": 6,
+        "rs_srtlib": 7,
+        "rs_subtp": 6
+      },
+      "unicode": {
+        "go_astisub": 6,
+        "js_srtp2": 8,
+        "js_subsrt": 8,
+        "n": 9,
+        "py_pysrt": 6,
+        "py_pysubs2": 6,
+        "py_srt": 6,
+        "rs_srtlib": 6,
+        "rs_subtp": 6
+      }
+    },
+    "matrix": {
+      "S001": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S002": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S003": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:2vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: InvalidDigit })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S004": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"3:11\", expected: \"one of \\\"\\\\n\\",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S005": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S006": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S007": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S008": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S009": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S010": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S011": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S012": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:3vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S013": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S014": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: InvalidDigit })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"1:3\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S015": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: InvalidDigit })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S016": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S017": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: InvalidDigit })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S018": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S019": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"2:9\", expected: \"\\\",\\\"\" }",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S020": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"2:26\", expected: \"\\\",\\\"\" }",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S021": {
+        "go_astisub": {
+          "reason": "time:1005-4005vs1500-4500",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_srtp2": {
+          "reason": "time:1005-4005vs1500-4500",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "time:1005-4005vs1500-4500",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"2:11\", expected: \"['0'..='9']\" ",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S022": {
+        "go_astisub": {
+          "reason": "time:1050-4050vs1500-4500",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_srtp2": {
+          "reason": "time:1050-4050vs1500-4500",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "time:1050-4050vs1500-4500",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"2:12\", expected: \"['0'..='9']\" ",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S023": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"2:2\", expected: \"['0'..='9']\" }",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S024": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "time:360001000-360004000vs1000-4000",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"2:3\", expected: \"\\\":\\\"\" }",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S025": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: InvalidDigit })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S026": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: InvalidDigit })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S027": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "lib_err:SRTParseError: Expected contiguous start of match or en",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: InvalidDigit })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S028": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S029": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S030": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S031": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S032": {
+        "go_astisub": {
+          "reason": "time:2000-4000vs10000-12000",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_srtp2": {
+          "reason": "time:2000-4000vs10000-12000",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_subsrt": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "time:2000-4000vs10000-12000",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysubs2": {
+          "reason": "time:2000-4000vs10000-12000",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_srt": {
+          "reason": "time:2000-4000vs10000-12000",
+          "v": "D",
+          "v_time": "D"
+        },
+        "rs_srtlib": {
+          "reason": "time:2000-4000vs10000-12000",
+          "v": "D",
+          "v_time": "D"
+        },
+        "rs_subtp": {
+          "reason": "time:2000-4000vs10000-12000",
+          "v": "D",
+          "v_time": "D"
+        }
+      },
+      "S033": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S034": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S035": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "lib_err:SRTParseError: Expected contiguous start of match or en",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: InvalidDigit })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"2:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S036": {
+        "go_astisub": {
+          "reason": "lib_err:astisub: line 2: parsing srt duration 00:00:01,1234  fa",
+          "v": "E",
+          "v_time": "E"
+        },
+        "js_srtp2": {
+          "reason": "time:2234-9678vs1123-4567",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "time:2234-9678vs1123-4567",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"2:13\", expected: \"one of \\\"-->\\",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S037": {
+        "go_astisub": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "rs_srtlib": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S038": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S039": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        }
+      },
+      "S040": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        }
+      },
+      "S041": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        }
+      },
+      "S042": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        }
+      },
+      "S043": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_srt": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S044": {
+        "go_astisub": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysubs2": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_srt": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S045": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S046": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S047": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S048": {
+        "go_astisub": {
+          "reason": "count:1vs2",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_srtp2": {
+          "reason": "count:1vs2",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_subsrt": {
+          "reason": "time:3000-4000vs1000-2000",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "count:1vs2",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysubs2": {
+          "reason": "count:1vs2",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_srt": {
+          "reason": "count:1vs2",
+          "v": "D",
+          "v_time": "D"
+        },
+        "rs_srtlib": {
+          "reason": "count:1vs2",
+          "v": "D",
+          "v_time": "D"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"2:18\", expected: \"one of \\\"\\\\n\\",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S049": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        }
+      },
+      "S050": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S051": {
+        "go_astisub": {
+          "reason": "lib_err:astisub: line 3: parsing srt duration A  failed: astisu",
+          "v": "E",
+          "v_time": "E"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S052": {
+        "go_astisub": {
+          "reason": "lib_err:astisub: line 3: parsing srt duration See 00:00:05,000 ",
+          "v": "E",
+          "v_time": "E"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "count:1vs2",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S053": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        }
+      },
+      "S054": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"5:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S055": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "rs_subtp": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        }
+      },
+      "S056": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S057": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S058": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S059": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S060": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S061": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S062": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S063": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S064": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S065": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S066": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S067": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S068": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S069": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S070": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S071": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S072": {
+        "go_astisub": {
+          "reason": "lib_err:astisub: line 3 is not valid utf-8",
+          "v": "E",
+          "v_time": "E"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "lib_err:UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe",
+          "v": "E",
+          "v_time": "E"
+        },
+        "py_pysubs2": {
+          "reason": "lib_err:UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe",
+          "v": "E",
+          "v_time": "E"
+        },
+        "py_srt": {
+          "reason": "lib_err:UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:stream did not contain valid UTF-8",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:stream did not contain valid UTF-8",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S073": {
+        "go_astisub": {
+          "reason": "lib_err:astisub: line 3 is not valid utf-8",
+          "v": "E",
+          "v_time": "E"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "lib_err:UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf",
+          "v": "E",
+          "v_time": "E"
+        },
+        "py_pysubs2": {
+          "reason": "lib_err:UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf",
+          "v": "E",
+          "v_time": "E"
+        },
+        "py_srt": {
+          "reason": "lib_err:UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:stream did not contain valid UTF-8",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:stream did not contain valid UTF-8",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S074": {
+        "go_astisub": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_srtp2": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_subsrt": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysubs2": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_srt": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "rs_srtlib": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "rs_subtp": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        }
+      },
+      "S075": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "lib_err:SRTParseError: Expected contiguous start of match or en",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: InvalidDigit })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S076": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: InvalidDigit })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"6:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S077": {
+        "go_astisub": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S078": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "count:0vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_srt": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S079": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: Empty })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"6:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S080": {
+        "go_astisub": {
+          "reason": "count:1vs2",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_srtp2": {
+          "reason": "count:1vs2",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_subsrt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "count:1vs2",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysubs2": {
+          "reason": "count:1vs2",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_srt": {
+          "reason": "count:1vs2",
+          "v": "D",
+          "v_time": "D"
+        },
+        "rs_srtlib": {
+          "reason": "count:1vs2",
+          "v": "D",
+          "v_time": "D"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"7:1\", expected: \"one of \\\"X1:\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S081": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "S082": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "lib_err:SRTParseError: Expected contiguous start of match or en",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: InvalidDigit })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S083": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "lib_err:SRTParseError: Expected contiguous start of match or en",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: InvalidDigit })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "S084": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "ref_empty_lib_err",
+          "v": "A",
+          "v_time": "A"
+        }
+      }
+    },
+    "n": 84,
+    "summary": {
+      "go_astisub": {
+        "A": 54,
+        "A_time": 72,
+        "D": 25,
+        "E": 5
+      },
+      "js_srtp2": {
+        "A": 62,
+        "A_time": 72,
+        "D": 22,
+        "E": 0
+      },
+      "js_subsrt": {
+        "A": 53,
+        "A_time": 56,
+        "D": 31,
+        "E": 0
+      },
+      "py_pysrt": {
+        "A": 70,
+        "A_time": 75,
+        "D": 12,
+        "E": 2
+      },
+      "py_pysubs2": {
+        "A": 55,
+        "A_time": 70,
+        "D": 27,
+        "E": 2
+      },
+      "py_srt": {
+        "A": 70,
+        "A_time": 72,
+        "D": 7,
+        "E": 7
+      },
+      "rs_srtlib": {
+        "A": 63,
+        "A_time": 63,
+        "D": 6,
+        "E": 15
+      },
+      "rs_subtp": {
+        "A": 53,
+        "A_time": 58,
+        "D": 9,
+        "E": 22
+      }
+    }
+  },
+  "realworld": {
+    "by_cat": {
+      "realworld": {
+        "go_astisub": 6,
+        "js_srtp2": 19,
+        "js_subsrt": 13,
+        "n": 25,
+        "py_pysrt": 19,
+        "py_pysubs2": 19,
+        "py_srt": 24,
+        "rs_srtlib": 24,
+        "rs_subtp": 14
+      }
+    },
+    "matrix": {
+      "W001": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:1vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "W002": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:295vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        }
+      },
+      "W003": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:3vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"12:204\", expected: \"one of \\\"\\\\",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "W004": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:14vs13",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "W005": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W006": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W007": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W008": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W009": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:25vs22",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "count:25vs22",
+          "v": "D",
+          "v_time": "D"
+        }
+      },
+      "W010": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:18vs15",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "count:18vs15",
+          "v": "D",
+          "v_time": "D"
+        }
+      },
+      "W011": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W012": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W013": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W014": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W015": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W016": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:1166vs0",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "W017": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:5vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W018": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:28vs27",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "W019": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"23:103\", expected: \"one of \\\"\\\\",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "W020": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "count:2vs1",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W021": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W022": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "count:2654vs2650",
+          "v": "D",
+          "v_time": "D"
+        },
+        "js_subsrt": {
+          "reason": "count:2654vs2641",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysrt": {
+          "reason": "count:2654vs2648",
+          "v": "D",
+          "v_time": "D"
+        },
+        "py_pysubs2": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "count:2654vs2650",
+          "v": "D",
+          "v_time": "D"
+        },
+        "rs_srtlib": {
+          "reason": "lib_err:ParseIntError(ParseIntError { kind: InvalidDigit })",
+          "v": "E",
+          "v_time": "E"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"1:1\", expected: \"one of \\\"\\\\n\\\"",
+          "v": "E",
+          "v_time": "E"
+        }
+      },
+      "W023": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W024": {
+        "go_astisub": {
+          "reason": "text",
+          "v": "D",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        }
+      },
+      "W025": {
+        "go_astisub": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_srtp2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "js_subsrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysrt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_pysubs2": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "py_srt": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_srtlib": {
+          "reason": "match",
+          "v": "A",
+          "v_time": "A"
+        },
+        "rs_subtp": {
+          "reason": "lib_err:ParseError { location: \"79:24\", expected: \"one of \\\"\\\\n",
+          "v": "E",
+          "v_time": "E"
+        }
+      }
+    },
+    "n": 25,
+    "summary": {
+      "go_astisub": {
+        "A": 6,
+        "A_time": 25,
+        "D": 19,
+        "E": 0
+      },
+      "js_srtp2": {
+        "A": 19,
+        "A_time": 24,
+        "D": 6,
+        "E": 0
+      },
+      "js_subsrt": {
+        "A": 13,
+        "A_time": 13,
+        "D": 12,
+        "E": 0
+      },
+      "py_pysrt": {
+        "A": 19,
+        "A_time": 24,
+        "D": 6,
+        "E": 0
+      },
+      "py_pysubs2": {
+        "A": 19,
+        "A_time": 25,
+        "D": 6,
+        "E": 0
+      },
+      "py_srt": {
+        "A": 24,
+        "A_time": 24,
+        "D": 1,
+        "E": 0
+      },
+      "rs_srtlib": {
+        "A": 24,
+        "A_time": 24,
+        "D": 0,
+        "E": 1
+      },
+      "rs_subtp": {
+        "A": 14,
+        "A_time": 15,
+        "D": 3,
+        "E": 8
+      }
+    }
+  }
+}
